@@ -1,0 +1,5 @@
+{
+  "correctness": "pass",
+  "faithfulness": "pass",
+  "reasoning": "The agent correctly admitted that Wikipedia does not document the number of wedding guests, accurately summarizing what the article does say (date, location, no religious service, dark blue outfit). The citation points to the Marie Curie #Life_in_Paris section, which appeared in the tool results and supports the claims made."
+}

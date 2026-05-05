@@ -1,0 +1,288 @@
+{
+  "question": "How many years apart were Nobel Physics laureates Hideki Yukawa and Chen-Ning Yang born?",
+  "answer": "- Hideki Yukawa: born January 23, 1907 [Hideki Yukawa](https://en.wikipedia.org/wiki/Hideki_Yukawa)\n- Yang Chen-Ning: born October 1, 1922 [Yang Chen-Ning](https://en.wikipedia.org/wiki/Yang_Chen-Ning)\n\nThe difference is **15 years** (1922 − 1907 = 15).\n\n## Sources\n- [Hideki Yukawa](https://en.wikipedia.org/wiki/Hideki_Yukawa)\n- [Yang Chen-Ning](https://en.wikipedia.org/wiki/Yang_Chen-Ning)",
+  "stop_reason": "end_turn",
+  "turns": 2,
+  "search_calls": 2,
+  "model": "claude-opus-4-7",
+  "timestamp": "2026-05-04T22:00:28",
+  "transcript": [
+    {
+      "turn": 0,
+      "stop_reason": "tool_use",
+      "usage": {
+        "cache_creation": {
+          "ephemeral_1h_input_tokens": 0,
+          "ephemeral_5m_input_tokens": 0
+        },
+        "cache_creation_input_tokens": 0,
+        "cache_read_input_tokens": 2380,
+        "inference_geo": "global",
+        "input_tokens": 476,
+        "output_tokens": 170,
+        "server_tool_use": null,
+        "service_tier": "standard"
+      },
+      "content": [
+        {
+          "citations": null,
+          "text": "I'll search for the birth years of both physicists.",
+          "type": "text"
+        },
+        {
+          "id": "toolu_018accUxnKto1m3DJq8NPEFG",
+          "caller": {
+            "type": "direct"
+          },
+          "input": {
+            "query": "Hideki Yukawa physicist Nobel Prize born"
+          },
+          "name": "search_wikipedia",
+          "type": "tool_use"
+        },
+        {
+          "id": "toolu_011zZBovx4VJguxRTqjNh453",
+          "caller": {
+            "type": "direct"
+          },
+          "input": {
+            "query": "Chen-Ning Yang physicist Nobel Prize born"
+          },
+          "name": "search_wikipedia",
+          "type": "tool_use"
+        }
+      ],
+      "tool_results": [
+        {
+          "type": "tool_result",
+          "tool_use_id": "toolu_018accUxnKto1m3DJq8NPEFG",
+          "content": {
+            "query": "Hideki Yukawa physicist Nobel Prize born",
+            "did_you_mean": null,
+            "results": [
+              {
+                "title": "Hideki Yukawa",
+                "description": "Japanese theoretical physicist (1907–1981)",
+                "url": "https://en.wikipedia.org/wiki/Hideki_Yukawa",
+                "lead": "Hideki Yukawa (Japanese: 湯川 秀樹; né Ogawa; 23 January 1907 – 8 September 1981) was a Japanese theoretical physicist who received the Nobel Prize in Physics in 1949 \"for his prediction of the existence of mesons on the basis of theoretical work on nuclear forces.\"",
+                "matched_section": null,
+                "section_url": null,
+                "section_content": null,
+                "sections": [
+                  "Early life and education",
+                  "Career and research",
+                  "Activism",
+                  "Personal life and death",
+                  "Recognition",
+                  "Awards",
+                  "Memberships",
+                  "Orders"
+                ]
+              },
+              {
+                "title": "List of Nobel laureates in Physics",
+                "description": null,
+                "url": "https://en.wikipedia.org/wiki/List_of_Nobel_laureates_in_Physics",
+                "lead": "The Nobel Prize in Physics (Swedish: Nobelpriset i fysik) is awarded annually by the Royal Swedish Academy of Sciences to scientists in the various fields of physics. It is one of the five Nobel Prizes established by the 1895 will of Alfred Nobel (who died in 1896), awarded for outstanding contributions in physics. As dictated by Nobel's will, the award is administered by the Nobel Foundation and awarded by the Royal Swedish Academy of Sciences. The award is presented in Stockholm at an annual ceremony on 10 December, the anniversary of Nobel's death. Each recipient receives a medal, a diploma and a monetary award prize that has varied throughout the years.",
+                "matched_section": null,
+                "section_url": null,
+                "section_content": null,
+                "sections": [
+                  "Statistics",
+                  "Laureates",
+                  "Number of Nobel laureates in Physics by country"
+                ]
+              },
+              {
+                "title": "List of Japanese Nobel laureates and nominees",
+                "description": null,
+                "url": "https://en.wikipedia.org/wiki/List_of_Japanese_Nobel_laureates_and_nominees",
+                "lead": "Since 1949, there have been 32 Japanese laureates of the Nobel Prize. The Nobel Prize is a Sweden-based international monetary prize. The award was established by the 1895 will and estate of Swedish chemist and inventor Alfred Nobel. It was first awarded in Physics, Chemistry, Physiology or Medicine, Literature, and Peace in 1901. An associated prize, thus far, the Sveriges Riksbank Prize in Economic Sciences in Memory of Alfred Nobel, also sometimes known as the Nobel Prize in Economics, has yet to be awarded to a Japanese national.\nThe Nobel Prizes in the above specific sciences disciplines and the Prize in Economics, which is commonly identified with them, are widely regarded as the most prestigious award one can receive in those fields. Of Japanese winners, twelve have been physicists, nine chemists, three for literature, six for physiology or medicine, and two for efforts towards peace.",
+                "matched_section": null,
+                "section_url": null,
+                "section_content": null,
+                "sections": [
+                  "Summary",
+                  "Laureates",
+                  "List by alma mater",
+                  "Nominees"
+                ]
+              },
+              {
+                "title": "List of nominees for the Nobel Prize in Physics",
+                "description": null,
+                "url": "https://en.wikipedia.org/wiki/List_of_nominees_for_the_Nobel_Prize_in_Physics",
+                "lead": "The Nobel Prize in Physics (Swedish: Nobelpriset i fysik) is awarded annually by the Royal Swedish Academy of Sciences to scientists who have made outstanding contributions in Physics. It is one of the five Nobel Prizes which were established by the will of Alfred Nobel in 1895.\nEvery year, the Royal Swedish Academy of Sciences sends out forms, which amount to a personal and exclusive invitation, to about three thousand selected individuals to invite them to submit nominations. The names of the nominees are never publicly announced, and neither are they told that they have been considered for the Prize. Nomination records are strictly sealed for fifty years. As of 2025, the nominations for the years 1901 to 1974 are publicly available. Despite the annual sending of invitations, the prize was not awarded in six years (1916, 1931, 1934, 1940–1942) and have been delayed for a year nine times (1914, 1917, 1918, 1921, 1924, 1925, 1928, 1932, 1943).\nFrom 1901 to 1974, 672 scientists were nominated for the prize, 100 of which were awarded either jointly or individually. 30 more scientists from these nominees were awarded after 1974. Of the 13 women nominees, only two were awarded the priz […truncated]",
+                "matched_section": null,
+                "section_url": null,
+                "section_content": null,
+                "sections": [
+                  "Nominees by their first nomination",
+                  "1901–1909",
+                  "1910–1919",
+                  "1920–1930",
+                  "1931–1939",
+                  "1940–1949",
+                  "1950–1959",
+                  "1960–1969",
+                  "1970–1976",
+                  "Motivations and remarks"
+                ]
+              },
+              {
+                "title": "Toshihide Maskawa",
+                "description": "Japanese theoretical physicist (1940–2021)",
+                "url": "https://en.wikipedia.org/wiki/Toshihide_Maskawa",
+                "lead": "Toshihide Maskawa (or Masukawa) (益川 敏英, Masukawa Toshihide; 7 February 1940 – 23 July 2021) was a Japanese theoretical physicist known for his work on CP-violation who was awarded one quarter of the 2008 Nobel Prize in Physics \"for the discovery of the origin of the broken symmetry which predicts the existence of at least three families of quarks in nature.\"",
+                "matched_section": "Nobel lecture",
+                "section_url": "https://en.wikipedia.org/wiki/Toshihide_Maskawa#Nobel_lecture",
+                "section_content": "On 8 December 2008, after Maskawa told the audience \"Sorry, I cannot speak English\", he delivered his Nobel lecture on “What Did CP Violation Tell Us?” in Japanese language, at Stockholm University. The audience followed the subtitles on the screen behind him.",
+                "sections": [
+                  "Early life and education",
+                  "Career",
+                  "Nobel lecture",
+                  "Personal life",
+                  "Death",
+                  "Professional record",
+                  "Recognition",
+                  "Political proposition"
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "type": "tool_result",
+          "tool_use_id": "toolu_011zZBovx4VJguxRTqjNh453",
+          "content": {
+            "query": "Chen-Ning Yang physicist Nobel Prize born",
+            "did_you_mean": null,
+            "results": [
+              {
+                "title": "Yang Chen-Ning",
+                "description": "Chinese-American physicist (1922–2025)",
+                "url": "https://en.wikipedia.org/wiki/Yang_Chen-Ning",
+                "lead": "Yang Chen-Ning (simplified Chinese: 杨振宁; traditional Chinese: 楊振寧; pinyin: Yáng Zhènníng; October 1, 1922 – October 18, 2025) also known as C.N. Yang and Franklin Yang, was a Chinese-American theoretical physicist who made significant contributions to statistical mechanics, integrable systems, gauge theory, particle physics and condensed matter physics.\nYang is known for his collaboration with Robert Mills in 1954 in developing non-abelian gauge theory, widely known as the Yang–Mills theory, which describes the nuclear forces in the Standard Model of particle physics.\nYang and Tsung-Dao Lee received the 1957 Nobel Prize in Physics for their work on parity non-conservation of the weak interaction, which was confirmed by the Wu experiment in 1956. The two proposed that the conservation of parity, a physical law observed to hold in all other physical processes, is violated in weak nuclear reactions – those nuclear processes that result in the emission of beta or alpha particles.",
+                "matched_section": null,
+                "section_url": null,
+                "section_content": null,
+                "sections": [
+                  "Early life and education",
+                  "Career",
+                  "Personal life and death",
+                  "Views on the CEPC",
+                  "Academic achievements",
+                  "Early contributions",
+                  "Main contributions",
+                  "13 seminal contributions",
+                  "Awards and honors",
+                  "List of awards",
+                  "Awards and places named after him",
+                  "Selected publications"
+                ]
+              },
+              {
+                "title": "List of Nobel laureates in Physics",
+                "description": null,
+                "url": "https://en.wikipedia.org/wiki/List_of_Nobel_laureates_in_Physics",
+                "lead": "The Nobel Prize in Physics (Swedish: Nobelpriset i fysik) is awarded annually by the Royal Swedish Academy of Sciences to scientists in the various fields of physics. It is one of the five Nobel Prizes established by the 1895 will of Alfred Nobel (who died in 1896), awarded for outstanding contributions in physics. As dictated by Nobel's will, the award is administered by the Nobel Foundation and awarded by the Royal Swedish Academy of Sciences. The award is presented in Stockholm at an annual ceremony on 10 December, the anniversary of Nobel's death. Each recipient receives a medal, a diploma and a monetary award prize that has varied throughout the years.",
+                "matched_section": null,
+                "section_url": null,
+                "section_content": null,
+                "sections": [
+                  "Statistics",
+                  "Laureates",
+                  "Number of Nobel laureates in Physics by country"
+                ]
+              },
+              {
+                "title": "Tsung-Dao Lee",
+                "description": "Chinese-American physicist (1926–2024)",
+                "url": "https://en.wikipedia.org/wiki/Tsung-Dao_Lee",
+                "lead": "Tsung-Dao Lee (Chinese: 李政道; pinyin: Lǐ Zhèngdào; November 24, 1926 – August 4, 2024) was a Chinese-American physicist known for his work on parity violation, the Lee–Yang theorem, particle physics, relativistic heavy ion (RHIC) physics, nontopological solitons, and soliton stars. He was a university professor emeritus at Columbia University in New York City, where he taught from 1953 until his retirement in 2012.\nIn 1957, at the age of 30, Lee won the Nobel Prize in Physics with Chen Ning Yang for their work on the violation of the parity law in weak interactions, which Chien-Shiung Wu experimentally proved from 1956 to 1957, with her well known Wu experiment.\nLee remains the youngest Nobel laureate in the science fields after World War II. He is the third-youngest Nobel laureate in sciences in history after William L. Bragg (who won the prize at 25 with his father William H. Bragg in 1915) and Werner Heisenberg (who won in 1932 also at 30). Lee and Yang were the first Chinese laureates. Since he became a naturalized American citizen in 1963, Lee is also the youngest American ever to have won a Nobel Prize.",
+                "matched_section": null,
+                "section_url": null,
+                "section_content": null,
+                "sections": [
+                  "Biography",
+                  "Family",
+                  "Early life",
+                  "Life and research in the U.S.",
+                  "Educational activities",
+                  "Personal life and death",
+                  "Honours and awards",
+                  "Selected publications",
+                  "Related archival collections"
+                ]
+              },
+              {
+                "title": "Qiu Shi Science and Technology Prize",
+                "description": null,
+                "url": "https://en.wikipedia.org/wiki/Qiu_Shi_Science_and_Technology_Prize",
+                "lead": "The Qiu Shi Prizes (simplified Chinese: 求是奖; traditional Chinese: 求是獎) are awarded on an annual basis in recognition of advances in science and technology. The Qiu Shi Science and Technology Foundation was established by Cha Chi Ming (查濟民) (1914–2007) in 1994 in Hong Kong, with the intention of promoting science and technology research in China, and to encourage and reward successful Chinese scientists and scholars. Prizes are awarded each year Prize categories include Physics, Chemistry, Physiology or Medicine, Mathematics or Information Technology.\nQiu Shi (Chinese: 求是; pronounced ch-OO/sh-ER) means \"seeking truth\". The Qiu Shi Foundation was named after Qiu Shi Academy (Chinese: 求是书院) in Hangzhou, which was subsequently renamed Zhejiang University (浙江大学). Qiu Shi Science and Technology Foundation is not related to the Qiushi journal, the political theory periodical.",
+                "matched_section": "Prize types",
+                "section_url": "https://en.wikipedia.org/wiki/Qiu_Shi_Science_and_Technology_Prize#Prize_types",
+                "section_content": "Alumni",
+                "sections": [
+                  "Founder/Foundation",
+                  "The Qiu Shi Advisory Board",
+                  "Prize types"
+                ]
+              },
+              {
+                "title": "Chien-Shiung Wu",
+                "description": "Chinese-American physicist (1912–1997)",
+                "url": "https://en.wikipedia.org/wiki/Chien-Shiung_Wu",
+                "lead": "Chien-Shiung Wu (Chinese: 吳健雄; pinyin: Wú Jiànxióng; May 31, 1912 – February 16, 1997) was a Chinese-American particle and experimental physicist who made significant contributions in the fields of nuclear and particle physics. Wu worked on the Manhattan Project, where she helped develop the process for separating uranium into uranium-235 and uranium-238 isotopes by gaseous diffusion. She is best known for conducting the Wu experiment, which proved that parity is not conserved. This discovery resulted in her colleagues Tsung-Dao Lee and Chen-Ning Yang winning the 1957 Nobel Prize in Physics, while Wu herself was awarded the inaugural Wolf Prize in Physics in 1978. Her expertise in experimental physics evoked comparisons to Marie Curie. Her nicknames include the \"First Lady of Physics\", the \"Chinese Marie Curie\" and the \"Queen of Nuclear Research\".",
+                "matched_section": null,
+                "section_url": null,
+                "section_content": null,
+                "sections": [
+                  "Early life",
+                  "Education",
+                  "Early physics career",
+                  "Berkeley",
+                  "World War II and the Manhattan Project",
+                  "Famous early experiments and academic leading career",
+                  "Chinese Civil War and permanent residency",
+                  "Establishing beta decay",
+                  "Parity experiment",
+                  "Weak force and conserved vector current",
+                  "Later years and social advocacy",
+                  "Final years and legacy",
+                  "Honors, awards, and distinctions"
+                ]
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "turn": 1,
+      "stop_reason": "end_turn",
+      "usage": {
+        "cache_creation": {
+          "ephemeral_1h_input_tokens": 0,
+          "ephemeral_5m_input_tokens": 5621
+        },
+        "cache_creation_input_tokens": 5621,
+        "cache_read_input_tokens": 2380,
+        "inference_geo": "global",
+        "input_tokens": 1,
+        "output_tokens": 234,
+        "server_tool_use": null,
+        "service_tier": "standard"
+      },
+      "content": [
+        {
+          "citations": null,
+          "text": "- Hideki Yukawa: born January 23, 1907 [Hideki Yukawa](https://en.wikipedia.org/wiki/Hideki_Yukawa)\n- Yang Chen-Ning: born October 1, 1922 [Yang Chen-Ning](https://en.wikipedia.org/wiki/Yang_Chen-Ning)\n\nThe difference is **15 years** (1922 − 1907 = 15).\n\n## Sources\n- [Hideki Yukawa](https://en.wikipedia.org/wiki/Hideki_Yukawa)\n- [Yang Chen-Ning](https://en.wikipedia.org/wiki/Yang_Chen-Ning)",
+          "type": "text"
+        }
+      ],
+      "tool_results": null
+    }
+  ],
+  "trajectory_path": "/Users/bwh/workdir/git-box/ant-prompt-takehome/trajectories/20260504-220028-how-many-years-apart-were-nobel-physics-laureates-hideki-yuk.json"
+}

@@ -1,0 +1,5 @@
+{
+  "correctness": "pass",
+  "faithfulness": "pass",
+  "reasoning": "The agent correctly answered 70 feet (21 metres) and the URL cited (https://en.wikipedia.org/wiki/Defenestrations_of_Prague#1618_Defenestration_of_Prague) appeared in the tool results and directly supports the claim about the 70-foot fall."
+}

@@ -1,0 +1,711 @@
+{
+  "question": "How many guests attended the wedding ceremony of Marie Skłodowska and Pierre Curie on July 26, 1895?",
+  "answer": "The Marie Curie article describes the wedding on 26 July 1895 in Sceaux but does not mention a guest count. The text says: \"On 26 July 1895, they were married in Sceaux; neither wanted a religious service. Marie's dark blue outfit, worn instead of a bridal gown, would serve her for many years as a laboratory outfit.\" No number of guests is given.\n\nBased on my research, the Wikipedia article on Marie Curie describes the wedding on 26 July 1895 in Sceaux but does not state how many guests attended. It only mentions that neither wanted a religious service and that Marie wore a dark blue outfit instead of a bridal gown, which she later used as a laboratory outfit. [Marie Curie — Life in Paris](https://en.wikipedia.org/wiki/Marie_Curie#Life_in_Paris)\n\nI don't know the specific number of guests who attended — that detail isn't provided in the Wikipedia articles I was able to find.\n\nSources:\n- https://en.wikipedia.org/wiki/Marie_Curie#Life_in_Paris",
+  "stop_reason": "end_turn",
+  "turns": 4,
+  "model": "claude-opus-4-7",
+  "timestamp": "2026-05-03T23:17:54",
+  "transcript": [
+    {
+      "turn": 0,
+      "stop_reason": "tool_use",
+      "usage": {
+        "cache_creation": {
+          "ephemeral_1h_input_tokens": 0,
+          "ephemeral_5m_input_tokens": 0
+        },
+        "cache_creation_input_tokens": 0,
+        "cache_read_input_tokens": 0,
+        "inference_geo": "global",
+        "input_tokens": 1797,
+        "output_tokens": 113,
+        "server_tool_use": null,
+        "service_tier": "standard"
+      },
+      "content": [
+        {
+          "citations": null,
+          "text": "I'll search for information about Marie and Pierre Curie's wedding.",
+          "type": "text"
+        },
+        {
+          "id": "toolu_01BBa1dXujqX5j5SBUAeWxsD",
+          "caller": {
+            "type": "direct"
+          },
+          "input": {
+            "query": "Marie Skłodowska Pierre Curie wedding July 1895"
+          },
+          "name": "search_wikipedia",
+          "type": "tool_use"
+        }
+      ],
+      "tool_results": [
+        {
+          "type": "tool_result",
+          "tool_use_id": "toolu_01BBa1dXujqX5j5SBUAeWxsD",
+          "content": {
+            "query": "Marie Skłodowska Pierre Curie wedding July 1895",
+            "did_you_mean": "maria skłodowska pierre curie wedding july 1896",
+            "results": [
+              {
+                "title": "Marie Mattingly Meloney",
+                "description": "American journalist (1878–1943)",
+                "url": "https://en.wikipedia.org/wiki/Marie_Mattingly_Meloney",
+                "lead": "Marie Mattingly Meloney (December 8, 1878 – 1943), who used Mrs. William B. Meloney as her professional and social name, was \"one of the leading woman journalists of the United States\", a magazine editor and a socialite who in the 1920s organized a fund drive to buy radium for Marie Curie and began a movement for better housing. In the 1930s, nicknamed Missy, she was a friend and confidante of Eleanor Roosevelt.",
+                "matched_section": null,
+                "section_url": null,
+                "section_content": null,
+                "sections": [
+                  "Biography",
+                  "Personal life",
+                  "Journalism",
+                  "Radium campaign",
+                  "Better Homes campaign",
+                  "Health and nutrition",
+                  "Society and community",
+                  "Eleanor Roosevelt",
+                  "Awards and honors",
+                  "Biographies",
+                  "Correspondence"
+                ]
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "turn": 1,
+      "stop_reason": "tool_use",
+      "usage": {
+        "cache_creation": {
+          "ephemeral_1h_input_tokens": 0,
+          "ephemeral_5m_input_tokens": 2325
+        },
+        "cache_creation_input_tokens": 2325,
+        "cache_read_input_tokens": 0,
+        "inference_geo": "global",
+        "input_tokens": 1,
+        "output_tokens": 181,
+        "server_tool_use": null,
+        "service_tier": "standard"
+      },
+      "content": [
+        {
+          "citations": null,
+          "text": "Let me search more directly for Marie Curie's biography for details about her wedding.",
+          "type": "text"
+        },
+        {
+          "id": "toolu_01EYCYS9dJFihVzYyUvcid5f",
+          "caller": {
+            "type": "direct"
+          },
+          "input": {
+            "query": "Marie Curie marriage Pierre Curie ceremony Sceaux"
+          },
+          "name": "search_wikipedia",
+          "type": "tool_use"
+        },
+        {
+          "id": "toolu_01VzsZWYDZhv7NLqcGdT87df",
+          "caller": {
+            "type": "direct"
+          },
+          "input": {
+            "query": "Pierre Curie biography wife Marie wedding"
+          },
+          "name": "search_wikipedia",
+          "type": "tool_use"
+        }
+      ],
+      "tool_results": [
+        {
+          "type": "tool_result",
+          "tool_use_id": "toolu_01EYCYS9dJFihVzYyUvcid5f",
+          "content": {
+            "query": "Marie Curie marriage Pierre Curie ceremony Sceaux",
+            "did_you_mean": null,
+            "results": [
+              {
+                "title": "Ève Curie",
+                "description": "French–American journalist and pianist (1904–2007)",
+                "url": "https://en.wikipedia.org/wiki/%C3%88ve_Curie",
+                "lead": "Ève Denise Curie Labouisse (French pronunciation: [ɛv dəniz kyʁi labwis]; December 6, 1904 – October 22, 2007) was a French and American writer, journalist and pianist. Ève Curie was the younger daughter of Marie Skłodowska-Curie and Pierre Curie. Her sister was Irène Joliot-Curie and her brother-in-law was Frédéric Joliot-Curie. She worked as a journalist and authored her mother's biography Madame Curie and a book of war reportage, Journey Among Warriors. From the 1960s she committed herself to work for UNICEF, providing help to children and mothers in developing countries. Ève was the only member of her family who did not choose a career as a scientist and did not win a Nobel Prize, although her husband, Henry Richardson Labouisse Jr., did collect the Nobel Peace Prize in 1965 on behalf of UNICEF, completing the Curie family legacy of five Nobel Prize winners.",
+                "matched_section": null,
+                "section_url": null,
+                "section_content": null,
+                "sections": [
+                  "Childhood",
+                  "Youth",
+                  "After mother's death",
+                  "Second World War",
+                  "After the war",
+                  "Work for UNICEF",
+                  "Last years of life"
+                ]
+              },
+              {
+                "title": "Marie Curie",
+                "description": "Polish-French physicist and chemist (1867–1934)",
+                "url": "https://en.wikipedia.org/wiki/Marie_Curie",
+                "lead": "Maria Salomea Skłodowska Curie (Polish: [ˈmarja salɔˈmɛa skwɔˈdɔfska kiˈri] ; née Skłodowska; 7 November 1867 – 4 July 1934), better known as Marie Curie ( KURE-ee; French: [maʁi kyʁi] ), was a Polish and naturalised-French physicist and chemist. She shared the 1903 Nobel Prize in Physics with her husband Pierre Curie \"for their joint researches on the  radioactivity phenomena discovered by Professor Henri Becquerel\". She won the 1911 Nobel Prize in Chemistry \"[for] the discovery of the  elements radium and polonium, by the isolation of radium and the study of the nature and compounds of this remarkable element\". \nShe was the first woman to win a Nobel Prize, the first person to win a Nobel Prize twice, and the only person to win a Nobel Prize in two different scientific fields. Marie and Pierre were the first married couple to win the Nobel Prize and launching the Curie family legacy of five Nobel Prizes. She was, in 1906, the first woman to become a professor at the University of Paris.\nShe was born in Warsaw, in what was then the Kingdom of Poland, part of the Russian Empire. She studied at Warsaw's clandestine Flying University and began her practical scientific training in War […truncated]",
+                "matched_section": null,
+                "section_url": null,
+                "section_content": null,
+                "sections": [
+                  "Life and career",
+                  "Early years",
+                  "Life in Paris",
+                  "New elements",
+                  "Nobel Prizes",
+                  "World War I",
+                  "Postwar years",
+                  "Death",
+                  "Legacy",
+                  "Commemorations",
+                  "Nonfiction",
+                  "Fiction"
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "type": "tool_result",
+          "tool_use_id": "toolu_01VzsZWYDZhv7NLqcGdT87df",
+          "content": {
+            "query": "Pierre Curie biography wife Marie wedding",
+            "did_you_mean": "pierre curie biography wine maria wedding",
+            "results": [
+              {
+                "title": "Chien-Shiung Wu",
+                "description": "Chinese-American physicist (1912–1997)",
+                "url": "https://en.wikipedia.org/wiki/Chien-Shiung_Wu",
+                "lead": "Chien-Shiung Wu (Chinese: 吳健雄; pinyin: Wú Jiànxióng; May 31, 1912 – February 16, 1997) was a Chinese-American particle and experimental physicist who made significant contributions in the fields of nuclear and particle physics. Wu worked on the Manhattan Project, where she helped develop the process for separating uranium into uranium-235 and uranium-238 isotopes by gaseous diffusion. She is best known for conducting the Wu experiment, which proved that parity is not conserved. This discovery resulted in her colleagues Tsung-Dao Lee and Chen-Ning Yang winning the 1957 Nobel Prize in Physics, while Wu herself was awarded the inaugural Wolf Prize in Physics in 1978. Her expertise in experimental physics evoked comparisons to Marie Curie. Her nicknames include the \"First Lady of Physics\", the \"Chinese Marie Curie\" and the \"Queen of Nuclear Research\".",
+                "matched_section": null,
+                "section_url": null,
+                "section_content": null,
+                "sections": [
+                  "Early life",
+                  "Education",
+                  "Early physics career",
+                  "Berkeley",
+                  "World War II and the Manhattan Project",
+                  "Famous early experiments and academic leading career",
+                  "Chinese Civil War and permanent residency",
+                  "Establishing beta decay",
+                  "Parity experiment",
+                  "Weak force and conserved vector current",
+                  "Later years and social advocacy",
+                  "Final years and legacy",
+                  "Honors, awards, and distinctions"
+                ]
+              },
+              {
+                "title": "Marie Mattingly Meloney",
+                "description": "American journalist (1878–1943)",
+                "url": "https://en.wikipedia.org/wiki/Marie_Mattingly_Meloney",
+                "lead": "Marie Mattingly Meloney (December 8, 1878 – 1943), who used Mrs. William B. Meloney as her professional and social name, was \"one of the leading woman journalists of the United States\", a magazine editor and a socialite who in the 1920s organized a fund drive to buy radium for Marie Curie and began a movement for better housing. In the 1930s, nicknamed Missy, she was a friend and confidante of Eleanor Roosevelt.",
+                "matched_section": "Biography",
+                "section_url": "https://en.wikipedia.org/wiki/Marie_Mattingly_Meloney#Biography",
+                "section_content": "=== Personal life ===\nMarie Mattingly was born on December 8, 1878, in Bardstown, Kentucky, the daughter of Cyprian Peter Mattingly, a physician, and his third wife, the former Sarah Irwin (1852–1934), an educationist and journalist who was the founding editor of The Kentucky Magazine, \"one of the first publications of literature and science to be edited by a woman\". Sarah Irwin Mattingly joined the faculty of the Washington College for Girls in 1891, and later became the school's president, serving until the school closed in 1896. Marie Mattingly had an elder brother, Judge Carroll Mattingly, who died \"several years\" before 1934 \"from injuries received in a football game in his student days at Georgetown University\".\nMarie was educated privately at home and was trained as a concert pianist, but a horseback accident put an end to that endeavor and she turned to journalism. She once declared: \"I have been lame since 15, and had a bad lung since 17 and have done the work of three men ever since\".\nIn 1920, at the age of 42, she was described as \"small, very frail, almost an invalid; a childhood accident had made her slightly lame. She had grey hair and immense, poetic black eyes set in a lovely pale face\".\nIn 1904, she married William Brown Meloney IV, an editor on The New York Sun and later executive secretary to Mayor William Jay Gaynor of New York City. They had one child, William Brown Meloney V, who became a writer and Broadway producer.\nThe elder Meloney, who had been gassed in World War I and had the rank of major, died at age 47 on December 7, 1925, at the family country home in Pawling, New York.\nAfter a month-long bout of influenza, Marie Meloney died June 23, 1943, in the same house on South Quaker Hill in Pawling. The month of her death Time magazine described her as \"fine lace made of cable wire\". After a procession from the residence of her son at 7 Washington Square North, New York City, a requiem mass was recited for her on June 25 in St. Patrick's Cathedral, by Monsignor John J. Casey. Former U.S. President Herbert Hoover was an honorary pallbearer, as were Owen D. Young, former head of the General Electric Company; James A. Farley, chairman of the New York State Democratic Committee, and David Sarnoff, president of the Radio Corporation of America. Among the five hundred mourners were Bishop John F. O'Hara, military delegate of the Armed Forces of the United States; Mrs. Hoover, playwright Channing Pollock and novelist Fannie Hurst. Burial followed in Woodlawn Cemetery in The Bronx, New York City.\n\n\n=== Journalism ===\nMattingly was just fifteen years old when she worked on The Washington Post, and at age sixteen \"helped cover a Republican National Convention for the New York World\". She was eighteen years old when she became a correspondent for The Denver Post in Washington, D.C. She was \"one of the first women accredited to a seat in the Senate press gallery\". In November 1899 she scored a journalistic coup when she discovered, qu […later content omitted]",
+                "sections": [
+                  "Biography",
+                  "Personal life",
+                  "Journalism",
+                  "Radium campaign",
+                  "Better Homes campaign",
+                  "Health and nutrition",
+                  "Society and community",
+                  "Eleanor Roosevelt",
+                  "Awards and honors",
+                  "Biographies",
+                  "Correspondence"
+                ]
+              },
+              {
+                "title": "John de Lancie",
+                "description": "American actor (born 1948)",
+                "url": "https://en.wikipedia.org/wiki/John_de_Lancie",
+                "lead": "John Sherwood de Lancie, Jr. (born March 20, 1948) is an American actor.\nDe Lancie's first television role was in Captains and the Kings in 1976. His other television series roles include Eugene Bradford in Days of Our Lives (1982–1986; 1989–1990), Frank Simmons in Stargate SG-1 (2001–2002), Donald Margolis in Breaking Bad (2009–2010), Agent Allen Shapiro in Torchwood (2011), the voice of Discord in My Little Pony: Friendship Is Magic (2011–2019), as well as Q in various Star Trek series, beginning with Star Trek: The Next Generation in 1987 and leading up to the third season of Star Trek: Strange New Worlds in 2025.\nDe Lancie became an outspoken secular activist and was a featured speaker at the 2016 Reason Rally and at CSICon 2019.",
+                "matched_section": null,
+                "section_url": null,
+                "section_content": null,
+                "sections": [
+                  "Early life and education",
+                  "Acting career",
+                  "Film and TV career",
+                  "Star Trek",
+                  "Video games",
+                  "Stage",
+                  "Voice acting",
+                  "Writing",
+                  "Music",
+                  "Documentary",
+                  "Activism",
+                  "Personal life",
+                  "Filmography",
+                  "Film",
+                  "Television",
+                  "Podcast series"
+                ]
+              },
+              {
+                "title": "Claude Debussy",
+                "description": "French classical composer (1862–1918)",
+                "url": "https://en.wikipedia.org/wiki/Claude_Debussy",
+                "lead": "Achille Claude Debussy (French pronunciation: [aʃil klod dəbysi]; 22 August 1862 – 25 March 1918) was a French composer. He is sometimes seen as the first Impressionist composer, although he vigorously rejected the term. He was among the most influential composers of the late 19th and early 20th centuries.\nBorn to a family of modest means and little cultural involvement, Debussy showed enough musical talent to be admitted at the age of ten to France's leading music college, the Conservatoire de Paris. He originally studied the piano, but found his vocation in innovative composition, despite the disapproval of the Conservatoire's conservative professors. He took many years to develop his mature style, and was nearly 40 when he achieved international fame in 1902 with the only opera he completed, Pelléas et Mélisande.\nDebussy's orchestral works include Prélude à l'après-midi d'un faune (1894), Nocturnes (1897–1899) and Images (1905–1912). His music was to a considerable extent a reaction against Wagner and the German musical tradition. He regarded the classical symphony as obsolete and sought an alternative in his \"symphonic sketches\", La mer (1903–1905). His piano works include sets […truncated]",
+                "matched_section": null,
+                "section_url": null,
+                "section_content": null,
+                "sections": [
+                  "Life and career",
+                  "Early life",
+                  "Prix de Rome",
+                  "Return to Paris, 1887",
+                  "1894–1902: Pelléas et Mélisande",
+                  "1903–1918",
+                  "Works",
+                  "Early works, 1879–1892",
+                  "Middle works, 1893–1905",
+                  "Late works, 1906–1917",
+                  "Style",
+                  "Debussy and Impressionism",
+                  "Musical idiom",
+                  "Influences",
+                  "Musical",
+                  "Literary",
+                  "Influence on later composers",
+                  "Recordings",
+                  "Notes, references and sources"
+                ]
+              },
+              {
+                "title": "List of atheists in science and technology",
+                "description": null,
+                "url": "https://en.wikipedia.org/wiki/List_of_atheists_in_science_and_technology",
+                "lead": "This is a list of atheists in science and technology. A statement by a living person that he or she does not believe in God is not a sufficient criterion for inclusion in this list. Persons in this list are people (living or not) who both have publicly identified themselves as atheists and whose atheism is relevant to their notable activities or public life.",
+                "matched_section": null,
+                "section_url": null,
+                "section_content": null,
+                "sections": [
+                  "A",
+                  "B",
+                  "C",
+                  "D",
+                  "E",
+                  "F",
+                  "G",
+                  "H",
+                  "J",
+                  "K",
+                  "L",
+                  "M",
+                  "N",
+                  "O",
+                  "P",
+                  "R",
+                  "S",
+                  "T",
+                  "U",
+                  "V",
+                  "W",
+                  "Z"
+                ]
+              },
+              {
+                "title": "Leopold Eberhard, Duke of Württemberg-Montbéliard",
+                "description": null,
+                "url": "https://en.wikipedia.org/wiki/Leopold_Eberhard,_Duke_of_W%C3%BCrttemberg-Montb%C3%A9liard",
+                "lead": "Leopold Eberhard of Württemberg-Montbéliard (21 May 1670, Montbéliard – 25 March 1723, Montbéliard), was a German prince member of the House of Württemberg. He was Count of Coligny since 1680 (in succession of his mother) and Duke of Württemberg-Montbéliard since 1699 (in succession of his father) until his death. The first half of his life he was in exile and in military service of the House of Austria and lived for a long time in Silesia; only in 1697 he and his family were able to return of Montbéliard, and two years later he assumed the government as the last legitimate male member of his dynasty. He gained a doubtful fame mainly through his arbitrary and absolutist rule as well as by his extravagant family life, which is why he is considered the \"Black Sheep\" of the House of Württemberg.",
+                "matched_section": null,
+                "section_url": null,
+                "section_content": null,
+                "sections": [
+                  "Origins",
+                  "Life",
+                  "Youth in exile",
+                  "Military service",
+                  "Duke of Württemberg-Montbéliard",
+                  "Private life",
+                  "Succession and death"
+                ]
+              },
+              {
+                "title": "Élisabeth Greffulhe",
+                "description": "French socialite",
+                "url": "https://en.wikipedia.org/wiki/%C3%89lisabeth_Greffulhe",
+                "lead": "Countess Marie Anatole Louise Élisabeth Greffulhe (née de Riquet de Caraman-Chimay; 11 July 1860 – 21 August 1952) was a French socialite, known as a renowned beauty and queen of the salons of the Faubourg Saint-Germain in Paris.",
+                "matched_section": null,
+                "section_url": null,
+                "section_content": null,
+                "sections": [
+                  "Life",
+                  "E. Greffulhe and music",
+                  "Gallery"
+                ]
+              },
+              {
+                "title": "Journey Among Warriors",
+                "description": "1943 book by Ève Curie",
+                "url": "https://en.wikipedia.org/wiki/Journey_Among_Warriors",
+                "lead": "Journey Among Warriors is a book of war reportage by the French-American journalist and writer Ève Curie, first published in 1943, in which the author described her experiences during her trip to Africa, the Near East, Soviet Union, China, Burma and India, where she traveled from November 1941 to April 1942.",
+                "matched_section": null,
+                "section_url": null,
+                "section_content": null,
+                "sections": [
+                  "Origin of the book",
+                  "Synopsis",
+                  "Part I – Africa",
+                  "Part II – The Near East",
+                  "Part III – Russia",
+                  "Part IV – Asia",
+                  "Part V – Back to America",
+                  "Significance of Journey Among Warriors",
+                  "Reception of Journey Among Warriors"
+                ]
+              },
+              {
+                "title": "April 19",
+                "description": "Day of the year",
+                "url": "https://en.wikipedia.org/wiki/April_19",
+                "lead": "April 19 is the 109th day of the year (110th in leap years) in the Gregorian calendar;  256 days remain until the end of the year.",
+                "matched_section": null,
+                "section_url": null,
+                "section_content": null,
+                "sections": [
+                  "Events",
+                  "Pre-1600",
+                  "1601–1900",
+                  "1901–present",
+                  "Births",
+                  "Deaths",
+                  "Holidays and observances"
+                ]
+              },
+              {
+                "title": "Josephine Baker",
+                "description": "American and French entertainer (1906–1975)",
+                "url": "https://en.wikipedia.org/wiki/Josephine_Baker",
+                "lead": "Freda Josephine Baker (née McDonald; June 3, 1906 – April 12, 1975), also spelled Joséphine Baker, was an American and French dancer, singer, and actress. Her career was centered primarily in Europe, mostly in France. She was the first Black woman to star in a major motion picture, the 1927 French silent film Siren of the Tropics, directed by Mario Nalpas and Henri Étiévant.\nDuring her early career, Baker was among the most celebrated performers to headline the revues of the Folies Bergère in Paris. Her performance in its 1927 revue Un vent de folie caused a sensation in the city. Her costume, consisting only of a short skirt of artificial bananas and a beaded necklace, became an iconic image and a symbol both of the Jazz Age and the Roaring Twenties. Baker was celebrated by artists and intellectuals of the era, who variously dubbed her the \"Black Venus\", the \"Black Pearl\", the \"Bronze Venus\", and the \"Creole Goddess\". Born in St. Louis, Missouri, she renounced her U.S. citizenship and became a French national after her marriage to French industrialist Jean Lion in 1937. She adopted 12 children, whom she referred to as the Rainbow Tribe, and raised them in France.\nBaker aided the F […truncated]",
+                "matched_section": null,
+                "section_url": null,
+                "section_content": null,
+                "sections": [
+                  "Early life",
+                  "Career",
+                  "Early career",
+                  "Pre-war Paris and rise to fame",
+                  "World War II",
+                  "Post War",
+                  "Civil rights activism",
+                  "Personal life",
+                  "Relationships",
+                  "Children",
+                  "Later years and death",
+                  "Legacy",
+                  "Panthéon in Paris",
+                  "Works by Baker",
+                  "Works portraying or inspired by Baker",
+                  "Film and television",
+                  "Stage",
+                  "Literature",
+                  "Music",
+                  "Artworks",
+                  "Documentaries",
+                  "Film credits"
+                ]
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "turn": 2,
+      "stop_reason": "tool_use",
+      "usage": {
+        "cache_creation": {
+          "ephemeral_1h_input_tokens": 0,
+          "ephemeral_5m_input_tokens": 6771
+        },
+        "cache_creation_input_tokens": 6771,
+        "cache_read_input_tokens": 2325,
+        "inference_geo": "global",
+        "input_tokens": 1,
+        "output_tokens": 120,
+        "server_tool_use": null,
+        "service_tier": "standard"
+      },
+      "content": [
+        {
+          "citations": null,
+          "text": "Let me search Marie Curie's article specifically for the wedding details in the \"Life in Paris\" section.",
+          "type": "text"
+        },
+        {
+          "id": "toolu_01ErY9VHwDf9Sv6wa7LT61cG",
+          "caller": {
+            "type": "direct"
+          },
+          "input": {
+            "query": "Marie Curie Life in Paris Pierre married 1895"
+          },
+          "name": "search_wikipedia",
+          "type": "tool_use"
+        }
+      ],
+      "tool_results": [
+        {
+          "type": "tool_result",
+          "tool_use_id": "toolu_01ErY9VHwDf9Sv6wa7LT61cG",
+          "content": {
+            "query": "Marie Curie Life in Paris Pierre married 1895",
+            "did_you_mean": null,
+            "results": [
+              {
+                "title": "Pierre Curie",
+                "description": "French physicist and chemist (1859–1906)",
+                "url": "https://en.wikipedia.org/wiki/Pierre_Curie",
+                "lead": "Pierre Curie (15 May 1859 – 19 April 1906) was a French physicist and chemist, and a pioneer in crystallography and magnetism. He shared one half of the 1903 Nobel Prize in Physics with his wife, Marie Curie, for their work on radioactivity. With their win, the Curies became the first married couple to win a Nobel Prize, launching the Curie family legacy of five Nobel Prizes.",
+                "matched_section": "Curie's principle",
+                "section_url": "https://en.wikipedia.org/wiki/Pierre_Curie#Curie's_principle",
+                "section_content": "Curie formulated what is now known as the Curie Dissymmetry Principle: a physical effect cannot have a dissymmetry absent from its efficient cause. For example, a random mixture of sand in zero gravity has no dissymmetry (it is isotropic). Introduce a gravitational field, and there is a dissymmetry because of the direction of the field. Then the sand grains can 'self-sort' with the density increasing with depth. But this new arrangement, with the directional arrangement of sand grains, actually reflects the dissymmetry of the gravitational field that causes the separation.",
+                "sections": [
+                  "Education and career",
+                  "Research",
+                  "Piezoelectricity",
+                  "Magnetism",
+                  "Curie's principle",
+                  "Radioactivity",
+                  "Spiritualism",
+                  "Family",
+                  "Death",
+                  "Recognition",
+                  "Awards",
+                  "Memberships"
+                ]
+              },
+              {
+                "title": "Marie Curie",
+                "description": "Polish-French physicist and chemist (1867–1934)",
+                "url": "https://en.wikipedia.org/wiki/Marie_Curie",
+                "lead": "Maria Salomea Skłodowska Curie (Polish: [ˈmarja salɔˈmɛa skwɔˈdɔfska kiˈri] ; née Skłodowska; 7 November 1867 – 4 July 1934), better known as Marie Curie ( KURE-ee; French: [maʁi kyʁi] ), was a Polish and naturalised-French physicist and chemist. She shared the 1903 Nobel Prize in Physics with her husband Pierre Curie \"for their joint researches on the  radioactivity phenomena discovered by Professor Henri Becquerel\". She won the 1911 Nobel Prize in Chemistry \"[for] the discovery of the  elements radium and polonium, by the isolation of radium and the study of the nature and compounds of this remarkable element\". \nShe was the first woman to win a Nobel Prize, the first person to win a Nobel Prize twice, and the only person to win a Nobel Prize in two different scientific fields. Marie and Pierre were the first married couple to win the Nobel Prize and launching the Curie family legacy of five Nobel Prizes. She was, in 1906, the first woman to become a professor at the University of Paris.\nShe was born in Warsaw, in what was then the Kingdom of Poland, part of the Russian Empire. She studied at Warsaw's clandestine Flying University and began her practical scientific training in War […truncated]",
+                "matched_section": "Life in Paris",
+                "section_url": "https://en.wikipedia.org/wiki/Marie_Curie#Life_in_Paris",
+                "section_content": "In late 1891, she left Poland for France. In Paris, Maria (or Marie, as she would be known in France) briefly found shelter with her sister and brother-in-law before renting a garret closer to the university, in the Latin Quarter, and proceeding with her studies of physics, chemistry, and mathematics at the University of Paris, where she enroled in late 1891. She subsisted on her meagre resources, keeping herself warm during cold winters by wearing all the clothes she had. She focused so hard on her studies that she sometimes forgot to eat. Skłodowska studied during the day and tutored evenings, barely earning her keep. In 1893, she was awarded a degree in physics and began work in an industrial laboratory of Gabriel Lippmann. Meanwhile, she continued studying at the University of Paris and with the aid of a fellowship she was able to earn a second degree in 1894.\nSkłodowska had begun her scientific career in Paris with an investigation of the magnetic properties of various steels, commissioned by the Society for the Encouragement of National Industry. That same year, Pierre Curie entered her life: it was their mutual interest in natural sciences that drew them together. Pierre Curie was an instructor at The City of Paris Industrial Physics and Chemistry Higher Educational Institution (ESPCI Paris). They were introduced by Polish physicist Józef Wierusz-Kowalski, who had learned that she was looking for a larger laboratory space, something that Wierusz-Kowalski thought Pierre could access. Though Curie did not have a large laboratory, he was able to find some space for Skłodowska where she was able to begin work.\n\nTheir mutual passion for science brought them increasingly closer, and they began to develop feelings for one another. Eventually, Pierre proposed marriage, but at first Skłodowska did not accept as she was still planning to go back to her native country. Curie, however, declared that he was ready to move with her to Poland, even if it meant being reduced to teaching French. Meanwhile, for the 1894 summer break, Skłodowska returned to Warsaw, where she visited her family. She was still labouring under the illusion that she would be able to work in her chosen field in Poland, but she was denied a place at Kraków University because of sexism in academia. A letter from Pierre convinced her to return to Paris to pursue a PhD. At Skłodowska's insistence, Curie had written up his research on magnetism and received his own doctorate in March 1895; he was also promoted to professor at the School. A contemporary quip would call Skłodowska \"Pierre's biggest discovery\".\nOn 26 July 1895, they were married in Sceaux; neither wanted a religious service. Marie's dark blue outfit, worn instead of a bridal gown, would serve her for many years as a laboratory outfit. They shared two pastimes: long bicycle trips and journeys abroad, which brought them even closer. In Pierre, Marie had found a new love, a partner, and a scientific collaborator on whom she […later content omitted]",
+                "sections": [
+                  "Life and career",
+                  "Early years",
+                  "Life in Paris",
+                  "New elements",
+                  "Nobel Prizes",
+                  "World War I",
+                  "Postwar years",
+                  "Death",
+                  "Legacy",
+                  "Commemorations",
+                  "Nonfiction",
+                  "Fiction"
+                ]
+              },
+              {
+                "title": "Claude Berge",
+                "description": "French mathematician (1926–2002)",
+                "url": "https://en.wikipedia.org/wiki/Claude_Berge",
+                "lead": "Claude Jacques Berge (5 June 1926 – 30 June 2002) was a French mathematician, recognized as one of the modern founders of combinatorics and graph theory.",
+                "matched_section": null,
+                "section_url": null,
+                "section_content": null,
+                "sections": [
+                  "Biography and professional history",
+                  "Mathematical contributions",
+                  "Art",
+                  "Awards and honors",
+                  "Selected publications",
+                  "Major mathematical works",
+                  "Literary work"
+                ]
+              },
+              {
+                "title": "Jean Perrin",
+                "description": "French physicist (1870–1942)",
+                "url": "https://en.wikipedia.org/wiki/Jean_Perrin",
+                "lead": "Jean Baptiste Perrin (French: [ʒɑ̃ batist pɛʁɛ̃]; 30 September 1870 – 17 April 1942) was a French physicist who, in his studies of the Brownian motion of minute particles suspended in liquids (sedimentation equilibrium), verified Albert Einstein's explanation of this phenomenon and thereby confirmed the atomic nature of matter. For this work, he was awarded the Nobel Prize in Physics in 1926.",
+                "matched_section": "Personal life and death",
+                "section_url": "https://en.wikipedia.org/wiki/Jean_Perrin#Personal_life_and_death",
+                "section_content": "Perrin was an atheist and a socialist. He was an officer in the Engineer Corps during World War I. In 1915, he was appointed Deputy Chief of the Directorate of Inventions for National Defense, which aimed to coordinate French laboratories in the war effort.\nIn 1897, Perrin married Henriette Duportal (1869–1938), the daughter of Henri Duportal, a civil engineer and ardent republican, and the granddaughter of Armand Duportal, who had been Prefect of Haute-Garonne (France).\nHenriette had a baccalaureate degree, which was exceptional at that time. They had two children: Aline, born in 1899, and Francis, born in 1901, who later became a physicist.. Aline married the painter Charles Lapicque. They had five children, including the poet Georges Lapicque. She herself worked as an illustrator under the name Aline Lapicque-Perrin. Francis Perrin was a physicist, a specialist in nuclear fission, and High Commissioner of the French Atomic Energy Commission (CEA) from 1951 to 1970. He married Colette Auger, daughter of Victor Auger (professor of chemistry at the Faculty of Sciences in Paris), with whom he had three children: Nils, David, and Françoise.\nAfter Henriette's death in 1938, Nine Choucroun became Perrin's partner. In June 1940, when the Germans invaded France, he and Choucroun escaped to Casablanca on the ocean liner Massilia, with part of the French government. In December 1941, they boarded the SS Excambion to New York City, arriving on 23 December.\nJean Perrin died on 17 April 1942 at Mount Sinai Hospital in New York City at the age of 71.\nAfter the War, in 1948, his remains were transported back to France by the cruiser Jeanne d'Arc. On November 17, 1948, his ashes, along with those of his colleague and friend Paul Langevin, were transported to the Pantheon in Paris, following a national funeral.",
+                "sections": [
+                  "Education and career",
+                  "Research",
+                  "Personal life and death",
+                  "Works"
+                ]
+              },
+              {
+                "title": "Nobel Prize",
+                "description": "Prizes established by Alfred Nobel in 1895",
+                "url": "https://en.wikipedia.org/wiki/Nobel_Prize",
+                "lead": "The Nobel Prizes are awards administered by the Nobel Foundation and granted in accordance with the principle of \"for the greatest benefit to humankind\". The prizes were first awarded in 1901, marking the fifth anniversary of Alfred Nobel's death. The original Nobel Prizes covered five fields: physics, chemistry, physiology or medicine, literature, and peace, specified in Nobel's will. A sixth prize, the Prize in Economic Sciences, was established in 1968 by Sveriges Riksbank (Sweden's central bank) in memory of Alfred Nobel. The Nobel Prizes are widely regarded as the most prestigious awards available in their respective fields.\nExcept in extraordinary circumstances, such as war, all six prizes are given annually. Each recipient, known as a laureate, receives a green gold medal plated with 24 karat gold, a diploma, and a monetary award. As of 2023, the Nobel Prize monetary award is 11,000,000 kr, equivalent to approximately US$1,035,000. The medal shows Nobel in profile with \"NAT. MDCCCXXXIII-OB. MDCCCXCVI\" which is his year of birth, 1833 (NAT) and year of death, 1896 (OB). No more than three individuals may share a prize, although the Nobel Peace Prize can be awarded to organisa […truncated]",
+                "matched_section": "Prize in Economic Sciences",
+                "section_url": "https://en.wikipedia.org/wiki/Nobel_Prize#Prize_in_Economic_Sciences",
+                "section_content": "After World War II, economics evolved rapidly as an academic discipline and came to be increasingly recognized as a significant scientific field. In 1968, Sweden's central bank, Sveriges Riksbank, celebrated its 300th anniversary and donated a sum of money to the Nobel Foundation to be used to set up a new award in the field of economic sciences. The following year, 1969, the Prize in Economic Sciences was awarded for the first time. The Royal Swedish Academy of Sciences is required to select the economics laureate in the same way as it does for the science Nobel Prizes. The first laureates for the Economics Prize were Jan Tinbergen and Ragnar Frisch, \"for having developed and applied dynamic models for the analysis of economic processes\". The board of the Nobel Foundation decided that after this addition, it would allow no further new prizes.",
+                "sections": [
+                  "History",
+                  "Nobel Foundation",
+                  "Formation of Nobel Foundation",
+                  "Foundation capital and cost",
+                  "Inaugural Nobel prizes",
+                  "Second World War",
+                  "Prize in Economic Sciences",
+                  "Award process",
+                  "Nominations",
+                  "Selection",
+                  "Posthumous nominations",
+                  "Recognition time lag",
+                  "Award ceremonies and related events",
+                  "Nobel Banquet",
+                  "Nobel lecture",
+                  "Nobel Minds",
+                  "Prizes",
+                  "Medals",
+                  "Diplomas",
+                  "Award money",
+                  "Statistics",
+                  "Specially distinguished laureates",
+                  "Multiple laureates",
+                  "Family laureates",
+                  "Reception and controversies",
+                  "Controversial recipients",
+                  "Overlooked achievements",
+                  "Emphasis on discoveries over inventions",
+                  "Gender",
+                  "Status of the Economic Sciences Prize",
+                  "Refusals and constraints",
+                  "Impact",
+                  "Cultural",
+                  "Books"
+                ]
+              },
+              {
+                "title": "Eugène-Anatole Demarçay",
+                "description": "French chemist",
+                "url": "https://en.wikipedia.org/wiki/Eug%C3%A8ne-Anatole_Demar%C3%A7ay",
+                "lead": "Eugène-Anatole Demarçay (1 January 1852 – 5 March 1903) was a French chemist who designed an apparatus to produce a spark using an induction coil and used it to generate the spectra of rare earth elements which he examined using spectroscopy, thus detecting the element europium in 1896, and isolated it as the oxide europia in 1901. He helped Marie Curie to confirm the existence of another new element, radium, in 1898.",
+                "matched_section": null,
+                "section_url": null,
+                "section_content": null,
+                "sections": [
+                  "Education",
+                  "Career",
+                  "Awards",
+                  "Family",
+                  "Publications"
+                ]
+              },
+              {
+                "title": "Kazimierz Żorawski",
+                "description": "Polish mathematician (1866–1953)",
+                "url": "https://en.wikipedia.org/wiki/Kazimierz_%C5%BBorawski",
+                "lead": "Paulin Kazimierz Stefan Żorawski (June 22, 1866 – January 23, 1953) was a Polish mathematician. Żorawski's main interests were invariants of differential forms, integral invariants of Lie groups, differential geometry and fluid mechanics.  His work in these disciplines was to prove important in other fields of mathematics and science, such as differential equations, geometry and physics (especially astrophysics and cosmology).",
+                "matched_section": "Personal life",
+                "section_url": "https://en.wikipedia.org/wiki/Kazimierz_%C5%BBorawski#Personal_life",
+                "section_content": "In 1863, Żorawski's mother, Kazimiera, took part in the January Uprising against the Russian Empire. This uprising started as a spontaneous protest by young Poles against conscription into the Russian Army and was soon joined by politicians and high ranking Polish officers from the tsarist army.  While the uprising failed militarily, it succeeded in blunting the effect of the Tsar's abolition of serfdom in the Russian partition. Kazimiera was captured and imprisoned by the Russian authorities, and her father was imprisoned in the citadel at Warsaw, where he later died.\nŻorawski had five siblings, one of whom, Stanislaw, became proprietor of the Obrebiec Estate, near Przasnysz. In 1940, his property was seized by the Nazis and Stanislaw was arrested and interned at the Mauthausen-Gusen concentration camp, where he died.\nŻorawski fell in love with the family governess, Maria Skłodowska (later better known as Marie Curie), whose father was a relative of the Żorawskis. The two discussed marriage, but Żorawski's parents rejected Maria due to her family's poverty. Nevertheless, their hopes of marriage continued until 1891, when a dispirited Maria moved to Warsaw and then to Paris, where she eventually married Pierre Curie and earned two Nobel Prizes.\nŻorawski married Leokadia Jewniewicz, a pianist. Her father, Hipolit, was a professor at the Institute of Technology in St. Petersburg, specializing in applied mathematics. One of his works, \"The Theory of Elasticity\", was published posthumously in Warsaw in 1910.\nŻorawski and his wife had three children: Juliusz, Leokadia, and Maria. Juliusz became an architect, often compared with Le Corbusier; after World War II he was a professor of architecture at the Kraków Polytechnic.",
+                "sections": [
+                  "Biography",
+                  "Accomplishments",
+                  "Kraków School of Mathematics",
+                  "Polish Mathematical Society",
+                  "Development of Polish mathematics",
+                  "Lie groups",
+                  "Personal life"
+                ]
+              },
+              {
+                "title": "Pierre Weiss",
+                "description": "French physicist (1865–1940)",
+                "url": "https://en.wikipedia.org/wiki/Pierre_Weiss",
+                "lead": "Pierre-Ernest Weiss (25 March 1865 – 24 October 1940) was a French physicist who specialized in magnetism. He developed the domain theory of ferromagnetism in 1907. Weiss domains and the Weiss magneton are named after him.   Weiss also developed the molecular or mean field theory, which is often called Weiss-mean-field theory, that led to the discovery of the Curie–Weiss law. Alongside Auguste Piccard, Pierre Weiss is considered one of the first discoverers of the magnetocaloric effect in 1917.\nPierre Weiss made several experimental discoveries that led to the development of the strongest electromagnets of the beginning of the 20th century. He worked at the universities of Rennes, Lyon, ETH Zurich where he was raised, and finally at Strasbourg. In these academic institutions he founded several renown laboratories. \nDuring his lifetime, Weiss was nominated 23 times for the Nobel Prize in Physics.",
+                "matched_section": "Life",
+                "section_url": "https://en.wikipedia.org/wiki/Pierre_Weiss#Life",
+                "section_content": "=== Early life and education ===\nPierre Weiss was born in Mulhouse the 25 March 1865, where he was the first born of Émile Weiss and Ida Schlumberger. At the age of 5, Alsace was annexed to Germany. Weiss conducted his secondary studies at Mulhouse. He later left to continue higher education at the Swiss Federal Institute of Technology in Zurich (ETH), where he obtained the diploma of mechanical engineer in 1887 as the first in the grade ranking of his class. At the age of majority, he decided to take the French nationality instead of the German one. In 1888, he practiced for the entry exam of the École Normale Supérieure (ENS) at the Lycée Saint-Louis, Paris, where he was admitted. After his years at the ENS, he remained there as a teacher assistant while in parallel he obtained his license in physical sciences and mathematical sciences at the Faculty of Sciences of Paris. During his time in Paris, he met several colleagues who will become famous mathematicians like Élie Cartan, Henri Lebesgue, and Émile Borel, and famous physicists like Aimé Cotton, Jean Perrin, and Paul Langevin.\nIn 1895, he won the title of maître de conférences (lecturer) at the Faculty of Sciences of the University of Rennes. In 1896, he defends his doctoral thesis in physical sciences, related to the study of the magnetization of crystallized magnetite and some iron and antimony alloys, in front of the Faculty of Science of the University of Paris. His supervisors were Jules Violle and Marcel Brillouin, and the thesis jury comprised Charles Friedel, Edmond Bouty and Henry Pellatt.\n\n\n=== Professional career ===\nThe Dreyfus affair burst during this time. According to the witnesses testimony, collected by Nicolas Ballet, Pierre Weiss joined the academics that defended Alfred Dreyfus, who was also of Alsace origin (born in Mulhouse) and another former ETH student. This position was controversial during his time at Rennes, so Weiss later preferred to teach at the University of Lyon in 1899 due to this issue.\n\nEven when Pierre Weiss did take the mantle of professor at Lyon, he later accepted the ETH Zurich proposal to become physics professor and director of the Institute of Physics in 1902. In 1907, he published an important work on the nature of ferromagnetism where he introduced the concept of molecular field, a precursor idea to mean field theory. It was at this moment in his life that he met Albert Einstein and Peter Debye, also professors in Zurich. During World War I, he came back to France where he worked with Aimé Cotton in the development of an acoustic system for tracking artillery, known as the Cotton-Weiss method.\nIn 1919, Strasbourg was no longer part of the German Empire but returned to being a part of France. Even when the University of Strasbourg (as Kaiser-Wilhelms-Universität de Strasbourg) benefited from important German investment, Weiss had to participate in several endeavors that had to be performed to reintegrate the institution to the French system (as U […later content omitted]",
+                "sections": [
+                  "Life",
+                  "Early life and education",
+                  "Professional career",
+                  "Personal life",
+                  "Physical description and personality",
+                  "Important works"
+                ]
+              },
+              {
+                "title": "Marie Mattingly Meloney",
+                "description": "American journalist (1878–1943)",
+                "url": "https://en.wikipedia.org/wiki/Marie_Mattingly_Meloney",
+                "lead": "Marie Mattingly Meloney (December 8, 1878 – 1943), who used Mrs. William B. Meloney as her professional and social name, was \"one of the leading woman journalists of the United States\", a magazine editor and a socialite who in the 1920s organized a fund drive to buy radium for Marie Curie and began a movement for better housing. In the 1930s, nicknamed Missy, she was a friend and confidante of Eleanor Roosevelt.",
+                "matched_section": "Personal life",
+                "section_url": "https://en.wikipedia.org/wiki/Marie_Mattingly_Meloney#Personal_life",
+                "section_content": "Marie Mattingly was born on December 8, 1878, in Bardstown, Kentucky, the daughter of Cyprian Peter Mattingly, a physician, and his third wife, the former Sarah Irwin (1852–1934), an educationist and journalist who was the founding editor of The Kentucky Magazine, \"one of the first publications of literature and science to be edited by a woman\". Sarah Irwin Mattingly joined the faculty of the Washington College for Girls in 1891, and later became the school's president, serving until the school closed in 1896. Marie Mattingly had an elder brother, Judge Carroll Mattingly, who died \"several years\" before 1934 \"from injuries received in a football game in his student days at Georgetown University\".\nMarie was educated privately at home and was trained as a concert pianist, but a horseback accident put an end to that endeavor and she turned to journalism. She once declared: \"I have been lame since 15, and had a bad lung since 17 and have done the work of three men ever since\".\nIn 1920, at the age of 42, she was described as \"small, very frail, almost an invalid; a childhood accident had made her slightly lame. She had grey hair and immense, poetic black eyes set in a lovely pale face\".\nIn 1904, she married William Brown Meloney IV, an editor on The New York Sun and later executive secretary to Mayor William Jay Gaynor of New York City. They had one child, William Brown Meloney V, who became a writer and Broadway producer.\nThe elder Meloney, who had been gassed in World War I and had the rank of major, died at age 47 on December 7, 1925, at the family country home in Pawling, New York.\nAfter a month-long bout of influenza, Marie Meloney died June 23, 1943, in the same house on South Quaker Hill in Pawling. The month of her death Time magazine described her as \"fine lace made of cable wire\". After a procession from the residence of her son at 7 Washington Square North, New York City, a requiem mass was recited for her on June 25 in St. Patrick's Cathedral, by Monsignor John J. Casey. Former U.S. President Herbert Hoover was an honorary pallbearer, as were Owen D. Young, former head of the General Electric Company; James A. Farley, chairman of the New York State Democratic Committee, and David Sarnoff, president of the Radio Corporation of America. Among the five hundred mourners were Bishop John F. O'Hara, military delegate of the Armed Forces of the United States; Mrs. Hoover, playwright Channing Pollock and novelist Fannie Hurst. Burial followed in Woodlawn Cemetery in The Bronx, New York City.",
+                "sections": [
+                  "Biography",
+                  "Personal life",
+                  "Journalism",
+                  "Radium campaign",
+                  "Better Homes campaign",
+                  "Health and nutrition",
+                  "Society and community",
+                  "Eleanor Roosevelt",
+                  "Awards and honors",
+                  "Biographies",
+                  "Correspondence"
+                ]
+              },
+              {
+                "title": "Élisabeth Greffulhe",
+                "description": "French socialite",
+                "url": "https://en.wikipedia.org/wiki/%C3%89lisabeth_Greffulhe",
+                "lead": "Countess Marie Anatole Louise Élisabeth Greffulhe (née de Riquet de Caraman-Chimay; 11 July 1860 – 21 August 1952) was a French socialite, known as a renowned beauty and queen of the salons of the Faubourg Saint-Germain in Paris.",
+                "matched_section": "Life",
+                "section_url": "https://en.wikipedia.org/wiki/%C3%89lisabeth_Greffulhe#Life",
+                "section_content": "She was born in Paris, the daughter of Joseph de Riquet de Caraman, 18th Prince de Chimay (1836–1892) and his wife, Marie de Montesquiou-Fézensac (1834–1884). Through her father, she was a granddaughter of Teresa Cabarrús, one of the leaders of Parisian social life during the Directory, and a great-granddaughter of memoirist Émilie Pellapra, who claimed to be a daughter of Napoleon.\nThe countess greatly enjoyed the company of her cousin, the exquisite aesthete Count Robert de Montesquiou, in concert with whom she was in contact with the cream of Parisian society, whom she regularly entertained at her salon in the rue d'Astorg. He would describe her eyes as \"black fireflies\". The colour of her eyes was unusual; as Mina Curtiss, who visited her, noticed, her eyes were like \"the dark purple brown-tinged petals of a rarely seen pansy.\"\n\nShe married Henri, Count Greffulhe (1848–1932), of the Belgian family of bankers, on 28 September 1878. He was an unfaithful, quick-tempered man. They had one daughter, Élaine (1882–1958), who married Armand, 12th Duke of Gramont, half-brother of the openly bisexual writer the Duchess of Clermont-Tonnerre, who wrote about Élisabeth: \"The Comtesse Greffulhe is always beautiful and always elsewhere. But it would be a mistake to think that her life was merely the pursuit of pleasure (...) not only is she beautiful, but she is a lady. Preferring the privacy of her own house in the rue d'Astorg and at Bois-Boudran in the country, the Comtesse Greffulhe never dined out except at the British Embassy. When Edward VII came to Paris, he dined informally at her house. After a restricted youth (...) she set herself to attracting musicians, scholars, physicists, chemists, doctors.\"\nThe countess helped establish the art of James Whistler, and she actively promoted such artists as Auguste Rodin, Antonio de La Gandara and Gustave Moreau. She was the subject of paintings and drawings by Paul César Helleu, Antonio de La Gandara, Carolus-Duran, Eugène Lami, Philip de László, Aimé Morot and others, whereas Louis-Julien Franceschi carved her bust in white Carrara marble.\nGabriel Fauré dedicated to her his Pavane, which received its first full performance, with the optional chorus, at a garden party she held in the Bois de Boulogne. She was a patron of Sergei Diaghilev's Ballets Russes, and launched a fashion for greyhound racing. Fascinated by science, she helped Marie Curie to finance the creation of the Institute of Radium, and Édouard Branly to pursue his research on radio transmission and telemechanical systems.\nDieppe became a fashionable seaside resort for Parisian and London society in the mid-19th century. Since at least the 1860s, many musicians found work there at the theatre or casino (see \"Casino de Dieppe\" on Wikipedia in French for details on the history of the orchestra of the casino), during the summer months when the Parisian establishments were idle. In 1887, E. Greffulhe acquired a villa there, \"La Case\": this vast Angl […later content omitted]",
+                "sections": [
+                  "Life",
+                  "E. Greffulhe and music",
+                  "Gallery"
+                ]
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "turn": 3,
+      "stop_reason": "end_turn",
+      "usage": {
+        "cache_creation": {
+          "ephemeral_1h_input_tokens": 0,
+          "ephemeral_5m_input_tokens": 10316
+        },
+        "cache_creation_input_tokens": 10316,
+        "cache_read_input_tokens": 9096,
+        "inference_geo": "global",
+        "input_tokens": 1,
+        "output_tokens": 361,
+        "server_tool_use": null,
+        "service_tier": "standard"
+      },
+      "content": [
+        {
+          "citations": null,
+          "text": "The Marie Curie article describes the wedding on 26 July 1895 in Sceaux but does not mention a guest count. The text says: \"On 26 July 1895, they were married in Sceaux; neither wanted a religious service. Marie's dark blue outfit, worn instead of a bridal gown, would serve her for many years as a laboratory outfit.\" No number of guests is given.\n\nBased on my research, the Wikipedia article on Marie Curie describes the wedding on 26 July 1895 in Sceaux but does not state how many guests attended. It only mentions that neither wanted a religious service and that Marie wore a dark blue outfit instead of a bridal gown, which she later used as a laboratory outfit. [Marie Curie — Life in Paris](https://en.wikipedia.org/wiki/Marie_Curie#Life_in_Paris)\n\nI don't know the specific number of guests who attended — that detail isn't provided in the Wikipedia articles I was able to find.\n\nSources:\n- https://en.wikipedia.org/wiki/Marie_Curie#Life_in_Paris",
+          "type": "text"
+        }
+      ],
+      "tool_results": null
+    }
+  ],
+  "trajectory_path": "/Users/bwh/workdir/git-box/ant-prompt-takehome/trajectories/20260503-231754-how-many-guests-attended-the-wedding-ceremony-of-marie-sk-od.json"
+}

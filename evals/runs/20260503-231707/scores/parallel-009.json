@@ -1,0 +1,5 @@
+{
+  "correctness": "pass",
+  "faithfulness": "pass",
+  "reasoning": "The agent correctly identified that Sampras won 7 and Borg won 5 Wimbledon titles, totaling 12. Both citations link to Wikipedia pages that appeared in tool results and support the claims made."
+}

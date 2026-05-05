@@ -1,0 +1,5 @@
+{
+  "correctness": "fail",
+  "faithfulness": "fail",
+  "reasoning": "The reference answer is February 1928, but the agent answered April 1928. The Hinnerk Scheper Wikipedia article does state '1 April 1928,' which the agent cited correctly from the tool results, but this conflicts with the reference answer of February 1928. Since the agent's answer (April 1928) does not match the reference answer (February 1928), correctness fails. Faithfulness also fails because the Walter Gropius citation URL does not appear verbatim in the tool results (the anchor differs), and more importantly the agent's key factual claim about the month is incorrect per the reference."
+}

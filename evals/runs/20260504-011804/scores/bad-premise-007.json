@@ -1,0 +1,5 @@
+{
+  "correctness": "pass",
+  "faithfulness": "pass",
+  "reasoning": "The agent correctly identified the false premise, explaining that Mount Everest lies on the China-Nepal border, not the Nepal-India border. All three cited URLs appeared in the tool results, and the content of those pages supports the claims made (Mount Everest marks part of the China-Nepal border, base camps are in Nepal and Tibet, and Nepal is a buffer between India and China)."
+}

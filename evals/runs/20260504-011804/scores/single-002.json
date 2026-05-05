@@ -1,0 +1,5 @@
+{
+  "correctness": "pass",
+  "faithfulness": "pass",
+  "reasoning": "The answer correctly identifies Paris as the location where Franklin worked under Mering, and provides accurate details about the Laboratoire Central des Services Chimiques de l'État. Both cited URLs appear in the tool results, and the content from those pages supports the claims made."
+}

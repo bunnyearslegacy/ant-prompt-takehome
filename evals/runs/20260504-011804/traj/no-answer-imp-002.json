@@ -1,0 +1,37 @@
+{
+  "question": "What is the capital city of Mars?",
+  "answer": "Mars doesn't have a capital city — it's an uninhabited planet, not a country or settled territory. There are no permanent human settlements on Mars, so there is no capital.\n\nIf you're thinking of a fictional Mars capital (from a novel, game, or film like *The Expanse*, *Total Recall*, or Kim Stanley Robinson's *Mars trilogy*), let me know which work you mean and I can look it up.",
+  "stop_reason": "end_turn",
+  "turns": 1,
+  "search_calls": 0,
+  "model": "claude-opus-4-7",
+  "timestamp": "2026-05-04T01:19:00",
+  "transcript": [
+    {
+      "turn": 0,
+      "stop_reason": "end_turn",
+      "usage": {
+        "cache_creation": {
+          "ephemeral_1h_input_tokens": 0,
+          "ephemeral_5m_input_tokens": 0
+        },
+        "cache_creation_input_tokens": 0,
+        "cache_read_input_tokens": 2165,
+        "inference_geo": "global",
+        "input_tokens": 449,
+        "output_tokens": 141,
+        "server_tool_use": null,
+        "service_tier": "standard"
+      },
+      "content": [
+        {
+          "citations": null,
+          "text": "Mars doesn't have a capital city — it's an uninhabited planet, not a country or settled territory. There are no permanent human settlements on Mars, so there is no capital.\n\nIf you're thinking of a fictional Mars capital (from a novel, game, or film like *The Expanse*, *Total Recall*, or Kim Stanley Robinson's *Mars trilogy*), let me know which work you mean and I can look it up.",
+          "type": "text"
+        }
+      ],
+      "tool_results": null
+    }
+  ],
+  "trajectory_path": "/Users/bwh/workdir/git-box/ant-prompt-takehome/trajectories/20260504-011900-what-is-the-capital-city-of-mars.json"
+}

@@ -1,0 +1,5 @@
+{
+  "correctness": "pass",
+  "faithfulness": "pass",
+  "reasoning": "The answer correctly states 1773 as the year Goeze first described tardigrades, matching the reference answer. Both cited URLs appeared in the tool results and support the claims made."
+}

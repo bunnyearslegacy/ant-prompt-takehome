@@ -1,0 +1,5 @@
+{
+  "correctness": "pass",
+  "faithfulness": "pass",
+  "reasoning": "The agent correctly admitted that Wikipedia does not document the specific take count for the 'Here's Johnny!' scene, matching the reference answer. The agent appropriately declined to confirm the commonly cited figure of 60 takes since it couldn't verify it from Wikipedia. The citation to The Shining (film) Wikipedia article is used only to support the general claim about Kubrick doing many takes, which is supported by the tool results."
+}

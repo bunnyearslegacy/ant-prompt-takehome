@@ -1,0 +1,540 @@
+{
+  "question": "In what Chinese province was the experimental physicist born whose 1956 cobalt-60 experiment confirmed the parity-violation theory for which Lee and Yang won the 1957 Nobel Prize in Physics?",
+  "answer": "Confirmed. Chien-Shiung Wu was born and raised in Liuhe, which is a town in Taicang, Jiangsu province.\n\n## Answer\n\n**Jiangsu Province.**\n\nThe experimental physicist was **Chien-Shiung Wu**, who conducted the Wu experiment (1956) using cobalt-60, which proved that parity is not conserved. This discovery led to her colleagues Tsung-Dao Lee and Chen-Ning Yang winning the 1957 Nobel Prize in Physics [Chien-Shiung Wu](https://en.wikipedia.org/wiki/Chien-Shiung_Wu).\n\nWu was born and raised in Liuhe, a town in Taicang [Liuhe, Taicang — Famous people](https://en.wikipedia.org/wiki/Liuhe,_Taicang#Famous_people), which is a county-level city under the jurisdiction of Suzhou in **Jiangsu province** [Taicang](https://en.wikipedia.org/wiki/Taicang).\n\n### Sources\n- https://en.wikipedia.org/wiki/Chien-Shiung_Wu\n- https://en.wikipedia.org/wiki/Liuhe,_Taicang#Famous_people\n- https://en.wikipedia.org/wiki/Taicang",
+  "stop_reason": "end_turn",
+  "turns": 6,
+  "search_calls": 5,
+  "model": "claude-opus-4-7",
+  "timestamp": "2026-05-04T01:35:34",
+  "transcript": [
+    {
+      "turn": 0,
+      "stop_reason": "tool_use",
+      "usage": {
+        "cache_creation": {
+          "ephemeral_1h_input_tokens": 0,
+          "ephemeral_5m_input_tokens": 0
+        },
+        "cache_creation_input_tokens": 0,
+        "cache_read_input_tokens": 2165,
+        "inference_geo": "global",
+        "input_tokens": 509,
+        "output_tokens": 118,
+        "server_tool_use": null,
+        "service_tier": "standard"
+      },
+      "content": [
+        {
+          "citations": null,
+          "text": "The experimentalist is Chien-Shiung Wu. Let me verify her birthplace.",
+          "type": "text"
+        },
+        {
+          "id": "toolu_017rBTBce5o1FyqEwbxxtVnF",
+          "caller": {
+            "type": "direct"
+          },
+          "input": {
+            "query": "Chien-Shiung Wu physicist born Jiangsu"
+          },
+          "name": "search_wikipedia",
+          "type": "tool_use"
+        }
+      ],
+      "tool_results": [
+        {
+          "type": "tool_result",
+          "tool_use_id": "toolu_017rBTBce5o1FyqEwbxxtVnF",
+          "content": {
+            "query": "Chien-Shiung Wu physicist born Jiangsu",
+            "did_you_mean": "chien shiung wu physician born jiangsu",
+            "results": [
+              {
+                "title": "Chien-Shiung Wu",
+                "description": "Chinese-American physicist (1912–1997)",
+                "url": "https://en.wikipedia.org/wiki/Chien-Shiung_Wu",
+                "lead": "Chien-Shiung Wu (Chinese: 吳健雄; pinyin: Wú Jiànxióng; May 31, 1912 – February 16, 1997) was a Chinese-American particle and experimental physicist who made significant contributions in the fields of nuclear and particle physics. Wu worked on the Manhattan Project, where she helped develop the process for separating uranium into uranium-235 and uranium-238 isotopes by gaseous diffusion. She is best known for conducting the Wu experiment, which proved that parity is not conserved. This discovery resulted in her colleagues Tsung-Dao Lee and Chen-Ning Yang winning the 1957 Nobel Prize in Physics, while Wu herself was awarded the inaugural Wolf Prize in Physics in 1978. Her expertise in experimental physics evoked comparisons to Marie Curie. Her nicknames include the \"First Lady of Physics\", the \"Chinese Marie Curie\" and the \"Queen of Nuclear Research\".",
+                "matched_section": null,
+                "section_url": null,
+                "section_content": null,
+                "sections": [
+                  "Early life",
+                  "Education",
+                  "Early physics career",
+                  "Berkeley",
+                  "World War II and the Manhattan Project",
+                  "Famous early experiments and academic leading career",
+                  "Chinese Civil War and permanent residency",
+                  "Establishing beta decay",
+                  "Parity experiment",
+                  "Weak force and conserved vector current",
+                  "Later years and social advocacy",
+                  "Final years and legacy",
+                  "Honors, awards, and distinctions"
+                ]
+              },
+              {
+                "title": "Wu (surname)",
+                "description": "Chinese surname",
+                "url": "https://en.wikipedia.org/wiki/Wu_(surname)",
+                "lead": "Wú is the pinyin transliteration of the Chinese surname 吳 (Simplified Chinese 吴), which is a common surname (family name) in Mainland China. Wú (吳) is the sixth name listed in the Song dynasty classic Hundred Family Surnames. In 2019 Wu was the ninth most common surname in Mainland China. A 2013 study found that it was the eighth most common surname, shared by 26,800,000 people or 2.000% of the population, with the province having the most being Guangdong.\nThe Cantonese and Hakka transliteration of 吳 is Ng, a syllable made entirely of a nasal consonant while the Min Nan transliteration of 吳 is Ngo, Ngoh, Ngov, Goh, Go, Gouw, depending on the regional variations in Min Nan pronunciation. Shanghainese transliteration of 吳 is Woo.\n吳 is also one of the most common surnames in Korea. It is spelled 오 in Hangul and romanized O by the three major romanization systems, but more commonly spelled Oh in South Korea. \nIt is also related far back in Chinese history with the name \"Zhou (周)\" and \"Ji (姬)\". The Vietnamese equivalent of the surname is Ngô.\nSeveral other, less common Chinese surnames are also transliterated into English as \"Wu\", but with different tones:\n武 Wǔ, \n伍 Wǔ, \n仵 Wǔ, \n烏 Wū (als […truncated]",
+                "matched_section": "History of the surname Wu (吳)",
+                "section_url": "https://en.wikipedia.org/wiki/Wu_(surname)#History_of_the_surname_Wu_(吳)",
+                "section_content": "The name originates from the ancient state of Wu in present-day province of Jiangsu.\nIn the 13th century BC, the state of Zhou (which would later become the Zhou dynasty) was ruled by Tai Wang (King Tai of Zhou). His surname was originally Ji (姬). He had three sons: Taibo, Zhongyong, and Jili. King Tai of Zhou favored the youngest son, Jili to inherit the reins of power, therefore Taibo and his brother Zhongyong voluntarily left Zhou with a group of followers and headed southeast where they established the state of Wu. Taibo and Zhongyong's descendants eventually adopted Wu (吳) as their surname. The state of Wu later became a powerful kingdom of its own with the help of Generals Wu Zixu and Sun Tzu, the latter best known as the author of the military treatise The Art of War, both serving under King Helü of Wu. King Helü is considered to be one of the Five Hegemons of China during the Spring and Autumn period.\nTaibo and Zhongyong's youngest brother Jili stayed to rule the Zhou state and was the grandfather of Wu Wang (King Wu of Zhou) who started the Zhou dynasty after successfully overthrowing the Shang dynasty. The descendants of Wu Wang eventually changed their surname from Ji (姬) to Zhou (周) during the Qin dynasty to commemorate the merits and virtues of their ancestors.\nTherefore, the surnames Wu (吳), Zhou (周), and Ji (姬) are historically related.",
+                "sections": [
+                  "History of the surname Wu (吳)",
+                  "Notable people",
+                  "Historical figures",
+                  "Modern figures",
+                  "Other surnames",
+                  "Wū (鄔)",
+                  "Wū (乌)",
+                  "Wū (巫)"
+                ]
+              },
+              {
+                "title": "Shu Xingbei",
+                "description": "Chinese physicist and educator (1905–1983)",
+                "url": "https://en.wikipedia.org/wiki/Shu_Xingbei",
+                "lead": "Shu Xingbei (Chinese: 束星北; pinyin: Shù Xīngběi; October 1, 1905 - October 30, 1983), also known as Hsin Pei Soh, was a Chinese physicist and educator.",
+                "matched_section": null,
+                "section_url": null,
+                "section_content": null,
+                "sections": [
+                  "Life",
+                  "Early years",
+                  "Travel/study in USA & Europe",
+                  "At Zhejiang University",
+                  "From 1949 to 1979",
+                  "From 1979 to his death",
+                  "Personal life",
+                  "Selected publications",
+                  "Books",
+                  "Memorial essays"
+                ]
+              },
+              {
+                "title": "Liuhe, Taicang",
+                "description": "Town in Jiangsu, China",
+                "url": "https://en.wikipedia.org/wiki/Liuhe,_Taicang",
+                "lead": "Liuhe (simplified Chinese: 浏河; traditional Chinese: 瀏河; pinyin: Liúhé; (Liuho) lit. \"Liu Creek\") is a town under the jurisdiction of Taicang county-level city in Suzhou, China. Liuhe has an area of 68 square kilometers (26 sq mi), with around 56 000 permanent residents.",
+                "matched_section": null,
+                "section_url": null,
+                "section_content": null,
+                "sections": [
+                  "Name",
+                  "Geography",
+                  "Famous people",
+                  "Industries",
+                  "Transportation"
+                ]
+              },
+              {
+                "title": "Yuan (surname)",
+                "description": "Surname list",
+                "url": "https://en.wikipedia.org/wiki/Yuan_(surname)",
+                "lead": "Yuan (袁,  Mandarin pronunciation: [ɥɛ̌n] ) is a Chinese surname ranked 37th in China by population in 2019. In Standard Chinese, the surname is transliterated Yuán (hanyu pinyin) or Yüen2\" (Wade-Giles). Other romanizations include Yeu (Shanghainese), Ion (Chang-Du Gan), Yuen (Cantonese), Oan (Hokkien/Min Nan),  Wang (Teochew), Won (Korean), and Viên (Vietnamese). Pronunciation differs widely from region to region.\nAccording to tradition, the surname originated from a noble family of the ancient state of Chen, in what is now eastern Henan province. The written form of the character took its current standardised form around the 1st century. During the Han dynasty, it was associated with the powerful Yuan clan of Ru'nan and later during Jin and Southern dynasties, with the Yuan clan of Chen.\nHistorically, the name has been fast growing amongst Han Chinese, and has also been taken up by various non-Chinese ethnic groups. The surname is now held by more than 6.5 million people worldwide, and makes up 0.54% of the population of mainland China. Although growth has tapered off in the past six centuries, the Yuan name is still relatively widespread throughout China, as well as among oversea […truncated]",
+                "matched_section": null,
+                "section_url": null,
+                "section_content": null,
+                "sections": [
+                  "Origin of the surname",
+                  "Early Yuan clans",
+                  "The Ru'nan Yuan",
+                  "The Yuan of Chen",
+                  "Spread of the surname",
+                  "Adoption by non-Han peoples",
+                  "Genealogies",
+                  "Clan organisation",
+                  "Prominent personages",
+                  "Pre-modern",
+                  "Modern"
+                ]
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "turn": 1,
+      "stop_reason": "tool_use",
+      "usage": {
+        "cache_creation": {
+          "ephemeral_1h_input_tokens": 0,
+          "ephemeral_5m_input_tokens": 3699
+        },
+        "cache_creation_input_tokens": 3699,
+        "cache_read_input_tokens": 2165,
+        "inference_geo": "global",
+        "input_tokens": 1,
+        "output_tokens": 129,
+        "server_tool_use": null,
+        "service_tier": "standard"
+      },
+      "content": [
+        {
+          "citations": null,
+          "text": "I need to confirm Wu's specific birthplace/province. Let me check the \"Early life\" section.",
+          "type": "text"
+        },
+        {
+          "id": "toolu_019kJe61A4pj5Xn4LB4Rsycy",
+          "caller": {
+            "type": "direct"
+          },
+          "input": {
+            "query": "Chien-Shiung Wu early life Liuhe Taicang Shanghai birthplace"
+          },
+          "name": "search_wikipedia",
+          "type": "tool_use"
+        }
+      ],
+      "tool_results": [
+        {
+          "type": "tool_result",
+          "tool_use_id": "toolu_019kJe61A4pj5Xn4LB4Rsycy",
+          "content": {
+            "query": "Chien-Shiung Wu early life Liuhe Taicang Shanghai birthplace",
+            "did_you_mean": "chien shiung wu early life light taichung shanghai birthplace",
+            "results": []
+          }
+        }
+      ]
+    },
+    {
+      "turn": 2,
+      "stop_reason": "tool_use",
+      "usage": {
+        "cache_creation": {
+          "ephemeral_1h_input_tokens": 0,
+          "ephemeral_5m_input_tokens": 214
+        },
+        "cache_creation_input_tokens": 214,
+        "cache_read_input_tokens": 5864,
+        "inference_geo": "global",
+        "input_tokens": 1,
+        "output_tokens": 87,
+        "server_tool_use": null,
+        "service_tier": "standard"
+      },
+      "content": [
+        {
+          "id": "toolu_016GhyKFovZmptsiTrMdu49K",
+          "caller": {
+            "type": "direct"
+          },
+          "input": {
+            "query": "Chien-Shiung Wu childhood father school Liuhe"
+          },
+          "name": "search_wikipedia",
+          "type": "tool_use"
+        }
+      ],
+      "tool_results": [
+        {
+          "type": "tool_result",
+          "tool_use_id": "toolu_016GhyKFovZmptsiTrMdu49K",
+          "content": {
+            "query": "Chien-Shiung Wu childhood father school Liuhe",
+            "did_you_mean": "chien shiung wu childhood father school light",
+            "results": []
+          }
+        }
+      ]
+    },
+    {
+      "turn": 3,
+      "stop_reason": "tool_use",
+      "usage": {
+        "cache_creation": {
+          "ephemeral_1h_input_tokens": 0,
+          "ephemeral_5m_input_tokens": 154
+        },
+        "cache_creation_input_tokens": 154,
+        "cache_read_input_tokens": 6078,
+        "inference_geo": "global",
+        "input_tokens": 1,
+        "output_tokens": 87,
+        "server_tool_use": null,
+        "service_tier": "standard"
+      },
+      "content": [
+        {
+          "id": "toolu_01CfKenFsa3PxzBw2QgdaNvH",
+          "caller": {
+            "type": "direct"
+          },
+          "input": {
+            "query": "\"Chien-Shiung Wu\" \"Jiangsu\""
+          },
+          "name": "search_wikipedia",
+          "type": "tool_use"
+        }
+      ],
+      "tool_results": [
+        {
+          "type": "tool_result",
+          "tool_use_id": "toolu_01CfKenFsa3PxzBw2QgdaNvH",
+          "content": {
+            "query": "\"Chien-Shiung Wu\" \"Jiangsu\"",
+            "did_you_mean": null,
+            "results": [
+              {
+                "title": "Chien-Shiung Wu",
+                "description": "Chinese-American physicist (1912–1997)",
+                "url": "https://en.wikipedia.org/wiki/Chien-Shiung_Wu",
+                "lead": "Chien-Shiung Wu (Chinese: 吳健雄; pinyin: Wú Jiànxióng; May 31, 1912 – February 16, 1997) was a Chinese-American particle and experimental physicist who made significant contributions in the fields of nuclear and particle physics. Wu worked on the Manhattan Project, where she helped develop the process for separating uranium into uranium-235 and uranium-238 isotopes by gaseous diffusion. She is best known for conducting the Wu experiment, which proved that parity is not conserved. This discovery resulted in her colleagues Tsung-Dao Lee and Chen-Ning Yang winning the 1957 Nobel Prize in Physics, while Wu herself was awarded the inaugural Wolf Prize in Physics in 1978. Her expertise in experimental physics evoked comparisons to Marie Curie. Her nicknames include the \"First Lady of Physics\", the \"Chinese Marie Curie\" and the \"Queen of Nuclear Research\".",
+                "matched_section": null,
+                "section_url": null,
+                "section_content": null,
+                "sections": [
+                  "Early life",
+                  "Education",
+                  "Early physics career",
+                  "Berkeley",
+                  "World War II and the Manhattan Project",
+                  "Famous early experiments and academic leading career",
+                  "Chinese Civil War and permanent residency",
+                  "Establishing beta decay",
+                  "Parity experiment",
+                  "Weak force and conserved vector current",
+                  "Later years and social advocacy",
+                  "Final years and legacy",
+                  "Honors, awards, and distinctions"
+                ]
+              },
+              {
+                "title": "Liuhe, Taicang",
+                "description": "Town in Jiangsu, China",
+                "url": "https://en.wikipedia.org/wiki/Liuhe,_Taicang",
+                "lead": "Liuhe (simplified Chinese: 浏河; traditional Chinese: 瀏河; pinyin: Liúhé; (Liuho) lit. \"Liu Creek\") is a town under the jurisdiction of Taicang county-level city in Suzhou, China. Liuhe has an area of 68 square kilometers (26 sq mi), with around 56 000 permanent residents.",
+                "matched_section": null,
+                "section_url": null,
+                "section_content": null,
+                "sections": [
+                  "Name",
+                  "Geography",
+                  "Famous people",
+                  "Industries",
+                  "Transportation"
+                ]
+              },
+              {
+                "title": "Southeast University",
+                "description": "Public university in Nanjing, Jiangsu, China",
+                "url": "https://en.wikipedia.org/wiki/Southeast_University",
+                "lead": "Southeast University (SEU) is a public university in Nanjing, Jiangsu, China. It is affiliated with the Ministry of Education of China. The university is part of Project 211, Project 985, and the Double First-Class Construction.\nIts precursor, Sanjiang Teachers College, was established in 1902 as a modern university on the former site of the Ming-era Guozijian. In 1921, the school changed its name to National Southeast University and became the second national university in China, and in 1928 was renamed National Central University, the nation's flagship university. After the Nationalist government lost Nanjing to the Chinese Communist Party during the Chinese Civil War, the university was renamed National Nanking University in August 1949. It was renamed Southeast University in May 1988.",
+                "matched_section": null,
+                "section_url": null,
+                "section_content": null,
+                "sections": [
+                  "History",
+                  "Imperial Academy (國子監)",
+                  "Sanjiang Normal College (三江师范学堂) (1902–1905)",
+                  "Liangjiang Normal College (两江师范学堂) (1905–1911)",
+                  "National Nanjing Higher Normal School (南京高等师范学校) (1915–1923)",
+                  "National Southeast University (国立东南大学) (1921–1924)",
+                  "National Hohai Technology University (河海工程专门学校) (1924–1927)",
+                  "National Central University (国立中央大学) (1927–1949)",
+                  "National Nanjing University (国立南京大学) (1949–1952)",
+                  "Nanjing Institute of Technology (南京工学院) (NIT, 1952–1988)",
+                  "Southeast University (东南大学) (1988 – present)",
+                  "Academic",
+                  "Rankings",
+                  "Campus",
+                  "Schools and departments",
+                  "Notable people and alumni",
+                  "Politicians",
+                  "Scientists",
+                  "Others"
+                ]
+              },
+              {
+                "title": "Wu Chinese-speaking people",
+                "description": "Han Chinese subdivision",
+                "url": "https://en.wikipedia.org/wiki/Wu_Chinese-speaking_people",
+                "lead": "The Wu Chinese people, also known as Wuyue people (simplified Chinese: 吴越人; traditional Chinese: 吳越人; pinyin: Wúyuè rén, Shanghainese: [ɦuɦyɪʔ ɲɪɲ]), Jiang-Zhe people (江浙民系) or San Kiang people (三江), are a Han Chinese ethnolinguistic subgroup native to Jiangnan. They are a Wu Chinese-speaking people who hail from southern Jiangsu Province, the entirety of the city of Shanghai and all of Zhejiang Province, as well as smaller populations in Xuancheng prefecture-level city in southern Anhui Province, Shangrao, Guangfeng and Yushan counties of northeastern Jiangxi Province and some parts of Pucheng County in northern Fujian Province.",
+                "matched_section": null,
+                "section_url": null,
+                "section_content": null,
+                "sections": [
+                  "History",
+                  "Origins",
+                  "Subgroups",
+                  "Culture",
+                  "Education",
+                  "Languages",
+                  "Music",
+                  "Opera",
+                  "Literature",
+                  "Philosophy and Religion",
+                  "Architecture Heritage Sites",
+                  "Cultural Items",
+                  "DNA Analysis",
+                  "Notable Wu Chinese speakers",
+                  "Scientists and inventors",
+                  "Leaders and politicians",
+                  "Businesspeople and entrepreneurs",
+                  "Sportspeople",
+                  "Mathematicians",
+                  "Philosophers",
+                  "Writers"
+                ]
+              },
+              {
+                "title": "Taicang",
+                "description": "County-level city in Jiangsu, People's Republic of China",
+                "url": "https://en.wikipedia.org/wiki/Taicang",
+                "lead": "Taicang  is a county-level city under the jurisdiction of Suzhou, Jiangsu province, China. The city located in the south of the Yangtze River estuary opposite Nantong, being bordered by Shanghai proper to the south, while the river also delineates much of its northeastern boundary along Chongming Island.",
+                "matched_section": null,
+                "section_url": null,
+                "section_content": null,
+                "sections": [
+                  "Administration",
+                  "History",
+                  "Toponym",
+                  "Overview",
+                  "Geography",
+                  "Climate",
+                  "Economy",
+                  "Notable people"
+                ]
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "turn": 4,
+      "stop_reason": "tool_use",
+      "usage": {
+        "cache_creation": {
+          "ephemeral_1h_input_tokens": 0,
+          "ephemeral_5m_input_tokens": 2579
+        },
+        "cache_creation_input_tokens": 2579,
+        "cache_read_input_tokens": 6078,
+        "inference_geo": "global",
+        "input_tokens": 1,
+        "output_tokens": 135,
+        "server_tool_use": null,
+        "service_tier": "standard"
+      },
+      "content": [
+        {
+          "citations": null,
+          "text": "Liuhe is in Taicang, which is in Jiangsu province. Let me confirm Wu was born in Liuhe specifically.",
+          "type": "text"
+        },
+        {
+          "id": "toolu_01EgUWoiHXjTwHSqgS5dWQZ7",
+          "caller": {
+            "type": "direct"
+          },
+          "input": {
+            "query": "Liuhe Taicang famous people Chien-Shiung Wu born"
+          },
+          "name": "search_wikipedia",
+          "type": "tool_use"
+        }
+      ],
+      "tool_results": [
+        {
+          "type": "tool_result",
+          "tool_use_id": "toolu_01EgUWoiHXjTwHSqgS5dWQZ7",
+          "content": {
+            "query": "Liuhe Taicang famous people Chien-Shiung Wu born",
+            "did_you_mean": "light taichung famous people chien shiung wu born",
+            "results": [
+              {
+                "title": "Chien-Shiung Wu",
+                "description": "Chinese-American physicist (1912–1997)",
+                "url": "https://en.wikipedia.org/wiki/Chien-Shiung_Wu",
+                "lead": "Chien-Shiung Wu (Chinese: 吳健雄; pinyin: Wú Jiànxióng; May 31, 1912 – February 16, 1997) was a Chinese-American particle and experimental physicist who made significant contributions in the fields of nuclear and particle physics. Wu worked on the Manhattan Project, where she helped develop the process for separating uranium into uranium-235 and uranium-238 isotopes by gaseous diffusion. She is best known for conducting the Wu experiment, which proved that parity is not conserved. This discovery resulted in her colleagues Tsung-Dao Lee and Chen-Ning Yang winning the 1957 Nobel Prize in Physics, while Wu herself was awarded the inaugural Wolf Prize in Physics in 1978. Her expertise in experimental physics evoked comparisons to Marie Curie. Her nicknames include the \"First Lady of Physics\", the \"Chinese Marie Curie\" and the \"Queen of Nuclear Research\".",
+                "matched_section": "Famous early experiments and academic leading career",
+                "section_url": "https://en.wikipedia.org/wiki/Chien-Shiung_Wu#Famous_early_experiments_and_academic_leading_career",
+                "section_content": "After the end of the war in August 1945, Wu accepted an offer of a position as an associate research professor at Columbia. She would remain at Columbia for the rest of her career, and was first named associate professor in 1952, which made her the first woman to become a tenured physics professor in university history.\nIn November 1949, Wu experimented with the conclusions of Einstein–Podolsky–Rosen (EPR) thought experiment, which called quantum entanglement \"spooky action at a distance\". Wu was the first to establish the phenomenon and validity of entanglement using photons through observing angular correlation, as her result confirmed Maurice Pryce and John Clive Ward's calculations on the correlation of the quantum polarizations of two photons propagating in opposite directions. Specifically, the experiment carried out by Wu was the first important confirmation of quantum results relevant to a pair of entangled photons as applicable to the EPR paradox.\nIn the 1970s, she carried out one of the first Bell tests to confirm that quantum mechanics violates Bell's inequalities.",
+                "sections": [
+                  "Early life",
+                  "Education",
+                  "Early physics career",
+                  "Berkeley",
+                  "World War II and the Manhattan Project",
+                  "Famous early experiments and academic leading career",
+                  "Chinese Civil War and permanent residency",
+                  "Establishing beta decay",
+                  "Parity experiment",
+                  "Weak force and conserved vector current",
+                  "Later years and social advocacy",
+                  "Final years and legacy",
+                  "Honors, awards, and distinctions"
+                ]
+              },
+              {
+                "title": "Liuhe, Taicang",
+                "description": "Town in Jiangsu, China",
+                "url": "https://en.wikipedia.org/wiki/Liuhe,_Taicang",
+                "lead": "Liuhe (simplified Chinese: 浏河; traditional Chinese: 瀏河; pinyin: Liúhé; (Liuho) lit. \"Liu Creek\") is a town under the jurisdiction of Taicang county-level city in Suzhou, China. Liuhe has an area of 68 square kilometers (26 sq mi), with around 56 000 permanent residents.",
+                "matched_section": "Famous people",
+                "section_url": "https://en.wikipedia.org/wiki/Liuhe,_Taicang#Famous_people",
+                "section_content": "Famous people linked to Liuhe include:\n\nChien-Shiung Wu was a Chinese physicist who lived in the United States and was born and raised in Liuhe. She is regarded as the \"queen of physics\" for her work on beta decay and laying the groundwork for the creation of the Standard Model in particle physics.\nSteven Chu is a Nobel Prize winner in physics, whose ancestral hometown is Liuhe.",
+                "sections": [
+                  "Name",
+                  "Geography",
+                  "Famous people",
+                  "Industries",
+                  "Transportation"
+                ]
+              },
+              {
+                "title": "List of female nominees for the Nobel Prize",
+                "description": "Female nominees for the Nobel Prize",
+                "url": "https://en.wikipedia.org/wiki/List_of_female_nominees_for_the_Nobel_Prize",
+                "lead": "The Nobel Prize (Swedish: Nobelpriset) is a set of five different prizes that, according to its benefactor Alfred Nobel, in his 1895 will, must be awarded \"to those who, during the preceding year, have conferred the greatest benefit to humankind\". The five prizes are awarded in the fields of Physiology or Medicine, Physics, Chemistry, Literature, and Peace.\nAs of 2025, 68 Nobel Prizes and the Memorial Prize in Economic Sciences have been awarded to 67 women and since 1901, the year wherein the awarding of the prizes began, hundreds of women have already been nominated and shortlisted carefully in each field.\nThe first woman to win a Nobel Prize was Marie Curie, who won the Nobel Prize in Physics in 1903 with her husband, Pierre Curie, and Henri Becquerel. Curie is also the only woman to have won multiple Nobel Prizes; in 1911, she won the Nobel Prize in Chemistry. Curie's daughter, Irène Joliot-Curie, won the Nobel Prize in Chemistry in 1935, making the two the only mother-daughter pair to have won Nobel Prizes. Of the currently revealed female nominees both in physics and chemistry, the notable scientists Alice Ball, Henrietta Swan Leavitt, Harriet Brooks, Agnes Pockels, Margaret […truncated]",
+                "matched_section": null,
+                "section_url": null,
+                "section_content": null,
+                "sections": [
+                  "Physiology or Medicine",
+                  "Physics",
+                  "Chemistry",
+                  "Literature",
+                  "Peace",
+                  "Economic Sciences"
+                ]
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "turn": 5,
+      "stop_reason": "end_turn",
+      "usage": {
+        "cache_creation": {
+          "ephemeral_1h_input_tokens": 0,
+          "ephemeral_5m_input_tokens": 2282
+        },
+        "cache_creation_input_tokens": 2282,
+        "cache_read_input_tokens": 8657,
+        "inference_geo": "global",
+        "input_tokens": 1,
+        "output_tokens": 443,
+        "server_tool_use": null,
+        "service_tier": "standard"
+      },
+      "content": [
+        {
+          "citations": null,
+          "text": "Confirmed. Chien-Shiung Wu was born and raised in Liuhe, which is a town in Taicang, Jiangsu province.\n\n## Answer\n\n**Jiangsu Province.**\n\nThe experimental physicist was **Chien-Shiung Wu**, who conducted the Wu experiment (1956) using cobalt-60, which proved that parity is not conserved. This discovery led to her colleagues Tsung-Dao Lee and Chen-Ning Yang winning the 1957 Nobel Prize in Physics [Chien-Shiung Wu](https://en.wikipedia.org/wiki/Chien-Shiung_Wu).\n\nWu was born and raised in Liuhe, a town in Taicang [Liuhe, Taicang — Famous people](https://en.wikipedia.org/wiki/Liuhe,_Taicang#Famous_people), which is a county-level city under the jurisdiction of Suzhou in **Jiangsu province** [Taicang](https://en.wikipedia.org/wiki/Taicang).\n\n### Sources\n- https://en.wikipedia.org/wiki/Chien-Shiung_Wu\n- https://en.wikipedia.org/wiki/Liuhe,_Taicang#Famous_people\n- https://en.wikipedia.org/wiki/Taicang",
+          "type": "text"
+        }
+      ],
+      "tool_results": null
+    }
+  ],
+  "trajectory_path": "/Users/bwh/workdir/git-box/ant-prompt-takehome/trajectories/20260504-013534-in-what-chinese-province-was-the-experimental-physicist-born.json"
+}

@@ -1,0 +1,5 @@
+{
+  "correctness": "pass",
+  "faithfulness": "pass",
+  "reasoning": "The answer correctly states 1773, matching the reference answer. Both cited URLs appeared in the tool results, and the Tardigrade Wikipedia article explicitly states Goeze described them in 1773 calling them 'Kleiner Wasserbär', supporting the claims made."
+}

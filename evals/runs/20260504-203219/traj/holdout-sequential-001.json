@@ -1,0 +1,423 @@
+{
+  "question": "In what Chinese province was the experimental physicist born whose 1956 cobalt-60 experiment confirmed the parity-violation theory for which Lee and Yang won the 1957 Nobel Prize in Physics?",
+  "answer": "I have the answer.\n\nChien-Shiung Wu, the experimental physicist who conducted the 1956 cobalt-60 experiment confirming parity violation, was born in the town of Liuhe, Taicang, in **Jiangsu province**, China, on May 31, 1912. [Chien-Shiung Wu — Early life](https://en.wikipedia.org/wiki/Chien-Shiung_Wu#Early_life)\n\nHer experiment provided the experimental confirmation of the parity-violation theory proposed by Tsung-Dao Lee and Chen Ning Yang, who won the 1957 Nobel Prize in Physics for that work. [Chien-Shiung Wu](https://en.wikipedia.org/wiki/Chien-Shiung_Wu)\n\n## Sources\n- [Chien-Shiung Wu — Early life](https://en.wikipedia.org/wiki/Chien-Shiung_Wu#Early_life)\n- [Chien-Shiung Wu](https://en.wikipedia.org/wiki/Chien-Shiung_Wu)",
+  "stop_reason": "end_turn",
+  "turns": 5,
+  "search_calls": 4,
+  "model": "claude-opus-4-7",
+  "timestamp": "2026-05-04T20:33:44",
+  "transcript": [
+    {
+      "turn": 0,
+      "stop_reason": "tool_use",
+      "usage": {
+        "cache_creation": {
+          "ephemeral_1h_input_tokens": 0,
+          "ephemeral_5m_input_tokens": 503
+        },
+        "cache_creation_input_tokens": 503,
+        "cache_read_input_tokens": 2381,
+        "inference_geo": "global",
+        "input_tokens": 6,
+        "output_tokens": 115,
+        "server_tool_use": null,
+        "service_tier": "standard"
+      },
+      "content": [
+        {
+          "citations": null,
+          "text": "I'll search for information about the cobalt-60 experiment that confirmed parity violation.",
+          "type": "text"
+        },
+        {
+          "id": "toolu_0151iBWF9EyTdY9p4eNyKbTN",
+          "caller": {
+            "type": "direct"
+          },
+          "input": {
+            "query": "Wu experiment cobalt-60 parity violation 1956"
+          },
+          "name": "search_wikipedia",
+          "type": "tool_use"
+        }
+      ],
+      "tool_results": [
+        {
+          "type": "tool_result",
+          "tool_use_id": "toolu_0151iBWF9EyTdY9p4eNyKbTN",
+          "content": {
+            "query": "Wu experiment cobalt-60 parity violation 1956",
+            "did_you_mean": null,
+            "results": [
+              {
+                "title": "Wu experiment",
+                "description": "1956 nuclear physics experiment on weak force parity conservation",
+                "url": "https://en.wikipedia.org/wiki/Wu_experiment",
+                "lead": "The Wu experiment was a particle and nuclear physics experiment conducted in 1956 by the Chinese-American physicist Chien-Shiung Wu in collaboration with the Low Temperature Group of the US National Bureau of Standards. The experiment's purpose was to establish whether conservation of parity, which was previously established in the electromagnetic and strong interactions, also applied to weak interactions. If parity conservation were universal, particle decays governed by the weak interaction would behave similarly to particle decays involving the other interactions. A parity transformation negates the coordinates in a theory. If the predictions of the theory are not altered, it is said to \"conserve parity\". A parity transformation creates a mirror image. In mirror images, objects spinning clockwise appear to spin counterclockwise. The Wu experiment created an atomic system with spin, then compared weak-interaction particle decay for spins clockwise and anti-clockwise.\nThe experiment established that conservation of parity was violated by the weak interaction, thus providing a way to operationally define left and right. This result was not expected by the physics community, which h […truncated]",
+                "matched_section": "Experiment",
+                "section_url": "https://en.wikipedia.org/wiki/Wu_experiment#Experiment",
+                "section_content": "The experiment monitored the decay of cobalt-60 (60Co) atoms that were aligned by a uniform magnetic field (the polarizing field) and cooled to near absolute zero so that thermal motions did not randomize the alignment. Cobalt-60 is an unstable isotope of cobalt that decays by beta decay to an excited state of the isotope nickel-60 (60Ni). During this decay, one of the neutrons in the cobalt-60 nucleus decays to a proton by emitting an electron (e−) and an electron antineutrino (νe). The resulting excited nickel nucleus promptly decays to its ground state by emitting two gamma rays (γ) in quick succession. Hence the overall nuclear equation of the reaction is:\n\n  \n    \n      \n        \n          \n\n          \n          \n            27\n          \n          \n            60\n          \n        \n        \n          Co\n        \n        →\n        \n          \n\n          \n          \n            28\n          \n          \n            60\n          \n        \n        \n          Ni\n        \n        +\n        \n          \n            e\n          \n          \n            −\n          \n        \n        +\n        \n          \n            \n              \n                ν\n                ¯\n              \n            \n          \n          \n            e\n          \n        \n        +\n        2\n        \n          γ\n        \n      \n    \n    {\\displaystyle {}_{27}^{60}{\\text{Co}}\\rightarrow {}_{28}^{60}{\\text{Ni}}+{\\text{e}}^{-}+{\\bar {\\nu }}_{e}+2{\\gamma }}\n  \n\nUsing a magnetic field to orient the cobalt-60 nuclei in one direction and using a reversed field to orient the nuclei in the opposite direction places the detectors in opposite hemispheres with respect to the nuclear spin. If the pattern of electron emission (beta rays) differs in these two conditions, parity is not conserved.\n\nThe gamma rays also play a crucial role in the experiment. Gamma rays are photons, and their release from the nickel-60 nucleus is an electromagnetic process. This is significant because electromagnetism was known to respect parity conservation, and therefore the gamma-ray emission pattern should be independent of changes in parity. The gamma rays are emitted in a distribution peaked around the two directions of the cobalt-60 nuclear spin axis: the degree to which the gamma rays were not distributed perfectly equally in all directions (the \"anisotropy\" of their distribution) can be used to determine how well the cobalt-60 nuclear spins had been aligned. Spin alignment is necessary to observe the anisotropy in the electron emission. If the cobalt-60 nuclei were randomly oriented, the experiment would detect equal numbers of electrons emitted in every direction.\nThe experiment then counted the rate of emission of electrons along the magnetic field, and of gamma rays along the magnetic field and perpendicularly to it. These rates were then compared with the polarizing field oriented in the opposite direction. If the electron counting rates differed significantly for the two field orientations, there […later content omitted]",
+                "sections": [
+                  "History",
+                  "Theory",
+                  "Experiment",
+                  "Materials and methods",
+                  "Results",
+                  "Mechanism and consequences",
+                  "Impact and influence"
+                ]
+              },
+              {
+                "title": "CP violation",
+                "description": "Violation of charge-parity symmetry in particle physics and cosmology",
+                "url": "https://en.wikipedia.org/wiki/CP_violation",
+                "lead": "In particle physics, CP violation is a violation of CP-symmetry (or charge conjugation parity symmetry): the combination of C-symmetry (charge conjugation symmetry) and P-symmetry (parity symmetry). CP-symmetry states that the laws of physics should be the same if a particle is interchanged with its antiparticle (C-symmetry) while its spatial coordinates are inverted (\"mirror\" or P-symmetry).\nCP violation is only observed in the weak interaction. The discovery of CP violation in 1964 in the decays of neutral kaons resulted in the Nobel Prize in Physics in 1980 for its discoverers James Cronin and Val Fitch. CP violation was subsequently discovered in many other meson decays. In 2025, the LHCb experiment discovered CP violation in baryons. There is some evidence CP violation may occur in neutrino interactions.\nIt is important to the matter-antimatter asymmetry problem, the strong CP problem, and in the study of weak interactions in particle physics. Under the CPT theorem, every CP violation is also a time-symmetry violation.",
+                "matched_section": "Indirect CP violation",
+                "section_url": "https://en.wikipedia.org/wiki/CP_violation#Indirect_CP_violation",
+                "section_content": "In 1964, James Cronin, Val Fitch and coworkers provided clear evidence from kaon decay that CP-symmetry could be broken. (cf. also Ref.). This work won them the 1980 Nobel Prize. This discovery showed that weak interactions violate not only the charge-conjugation symmetry C between particles and antiparticles and the P or parity symmetry, but also their combination. The discovery shocked particle physics and opened the door to questions still at the core of particle physics and of cosmology today. The lack of an exact CP-symmetry, but also the fact that it is so close to a symmetry, introduced a great puzzle.\nThe kind of CP violation (CPV) discovered in 1964 was linked to the fact that neutral kaons can transform into their antiparticles (in which each quark is replaced with the other's antiquark) and vice versa, but such transformation does not occur with exactly the same probability in both directions; this is called indirect CP violation.",
+                "sections": [
+                  "Overview",
+                  "History",
+                  "P-symmetry",
+                  "CP-symmetry",
+                  "Experimental status",
+                  "Indirect CP violation",
+                  "Direct CP violation",
+                  "CP violation in the Standard Model",
+                  "Strong CP problem",
+                  "Matter–antimatter imbalance"
+                ]
+              },
+              {
+                "title": "Parity (physics)",
+                "description": "Symmetry of spatially mirrored systems",
+                "url": "https://en.wikipedia.org/wiki/Parity_(physics)",
+                "lead": "In physics, a parity transformation (also called parity inversion) is the flip in the sign of one spatial coordinate. In three dimensions, it can also refer to the simultaneous flip in the sign of all three spatial coordinates (a point reflection or point inversion):\n\n  \n    \n      \n        \n          P\n        \n        :\n        \n          \n            (\n            \n              \n                \n                  x\n                \n              \n              \n                \n                  y\n                \n              \n              \n                \n                  z\n                \n              \n            \n            )\n          \n        \n        ↦\n        \n          \n            (\n            \n              \n                \n                  −\n                  x\n                \n              \n              \n                \n                  −\n                  y\n                \n              \n              \n                \n                  −\n                  z\n                \n              \n            \n            )\n          \n        \n        .\n      \n    \n    {\\displaystyle \\mathbf {P} :{\\begin{pmatrix}x\\\\y\\\\z\\end{pmatrix}}\\mapsto {\\begin{pmatrix […truncated]",
+                "matched_section": "Parity violation",
+                "section_url": "https://en.wikipedia.org/wiki/Parity_(physics)#Parity_violation",
+                "section_content": "Although parity is conserved in electromagnetism and gravity, it is violated in weak interactions, and perhaps, to some degree, in strong interactions. The Standard Model incorporates parity violation by expressing the weak interaction as a chiral gauge interaction. Only the left-handed components of particles and right-handed components of antiparticles participate in charged weak interactions in the Standard Model. This implies that parity is not a symmetry of our universe, unless a hidden mirror sector exists in which parity is violated in the opposite way.\nAn obscure 1928 experiment, undertaken by R. T. Cox, G. C. McIlwraith, and B. Kurrelmeyer, had in effect reported parity violation in weak decays, but, since the appropriate concepts had not yet been developed, those results had no impact. In 1929, Hermann Weyl explored, without any evidence, the existence of a two-component massless particle of spin one-half. This idea was rejected by Pauli, because it implied parity violation.\nBy the mid-20th century, it had been suggested by several scientists that parity might not be conserved (in different contexts), but without solid evidence these suggestions were not considered important. Then, in 1956, a careful review and analysis by theoretical physicists Tsung-Dao Lee and Chen-Ning Yang went further, showing that while parity conservation had been verified in decays by the strong or electromagnetic interactions, it was untested in the weak interaction. They proposed several possible direct experimental tests. They were mostly ignored, but Lee was able to convince his Columbia colleague Chien-Shiung Wu to try it. She needed special cryogenic facilities and expertise, so the experiment was done at the National Bureau of Standards.\nWu, Ambler, Hayward, Hoppes, and Hudson (1957) found a clear violation of parity conservation in the beta decay of cobalt-60. As the experiment was winding down, with double-checking in progress, Wu informed Lee and Yang of their positive results, and saying the results need further examination, she asked them not to publicize the results first. However, Lee revealed the results to his Columbia colleagues on 4 January 1957 at a \"Friday lunch\" gathering of the Physics Department of Columbia. Three of them, R. L. Garwin, L. M. Lederman, and R. M. Weinrich, modified an existing cyclotron experiment, and immediately verified the parity violation. They delayed publication of their results until after Wu's group was ready, and the two papers appeared back-to-back in the same physics journal.\nThe discovery of parity violation explained the outstanding τ–θ puzzle in the physics of kaons.\nIn 2010, it was reported that physicists working with the Relativistic Heavy Ion Collider had created a short-lived parity symmetry-breaking bubble in quark–gluon plasmas. An experiment conducted by several physicists in the STAR collaboration, suggested that parity may also be violated in the strong interaction. It is predicted that this local […later content omitted]",
+                "sections": [
+                  "Simple symmetry relations",
+                  "Representations of O(3)",
+                  "Classical mechanics",
+                  "Effect of spatial inversion on some variables of classical physics",
+                  "Odd",
+                  "Even",
+                  "Quantum mechanics",
+                  "Possible eigenvalues",
+                  "Consequences of parity symmetry",
+                  "Many-particle systems: atoms, molecules, nuclei",
+                  "Atoms",
+                  "Molecules",
+                  "Nuclei",
+                  "Quantum field theory",
+                  "Parity in the Standard Model",
+                  "Fixing the global symmetries",
+                  "Parity of the pion",
+                  "Parity violation",
+                  "Intrinsic parity of hadrons"
+                ]
+              },
+              {
+                "title": "Chien-Shiung Wu",
+                "description": "Chinese-American physicist (1912–1997)",
+                "url": "https://en.wikipedia.org/wiki/Chien-Shiung_Wu",
+                "lead": "Chien-Shiung Wu (Chinese: 吳健雄; pinyin: Wú Jiànxióng; May 31, 1912 – February 16, 1997) was a Chinese-American particle and experimental physicist who made significant contributions in the fields of nuclear and particle physics. Wu worked on the Manhattan Project, where she helped develop the process for separating uranium into uranium-235 and uranium-238 isotopes by gaseous diffusion. She is best known for conducting the Wu experiment, which proved that parity is not conserved. This discovery resulted in her colleagues Tsung-Dao Lee and Chen-Ning Yang winning the 1957 Nobel Prize in Physics, while Wu herself was awarded the inaugural Wolf Prize in Physics in 1978. Her expertise in experimental physics evoked comparisons to Marie Curie. Her nicknames include the \"First Lady of Physics\", the \"Chinese Marie Curie\" and the \"Queen of Nuclear Research\".",
+                "matched_section": "Parity experiment",
+                "section_url": "https://en.wikipedia.org/wiki/Chien-Shiung_Wu#Parity_experiment",
+                "section_content": "At Columbia, Wu knew the Chinese-born theoretical physicist Tsung-Dao Lee personally. In the mid-1950s, Lee and another Chinese theoretical physicist, Chen Ning Yang, grew to question a hypothetical law of elementary particle physics, the \"law of conservation of parity\". One example highlighting the problem was the puzzle of the theta and tau particles, two apparently differently charged, strange mesons. They were so similar that they would ordinarily be considered to be the same particle, but different decay modes resulting in two different parity states were observed, suggesting that Θ+ and τ+ were different particles, if parity is conserved:\n\nLee and Yang's research into existing experimental results convinced them that parity was conserved for electromagnetic interactions and for the strong interaction. For this reason, scientists had expected that it would also be true for the weak interaction, but it had not been tested, and Lee and Yang's theoretical studies showed that it might not hold true for the weak interaction. Lee and Yang worked out a pencil-and-paper design of an experiment for testing conservation of parity in the laboratory. Because of her expertise in choosing and then working out the hardware manufacture, set-up, and laboratory procedures, Wu then informed Lee that she could carry out the experiment.\n\nWu chose to do this by taking a sample of radioactive cobalt-60 and cooling it to cryogenic temperatures with liquid gases. Cobalt-60 is an isotope that decays by beta particle emission, and Wu was also an expert on beta decay. The extremely low temperatures were needed to reduce the amount of thermal vibration of the cobalt atoms to almost zero. Also, Wu needed to apply a constant and uniform magnetic field across the sample of cobalt-60 in order to cause the spin axes of the atomic nuclei to line up in the same direction. For this cryogenic work, she needed the facilities of the National Bureau of Standards and its expertise in working with liquid gases, and traveled to its headquarters in Maryland with her equipment to carry out the experiments.\nLee and Yang's theoretical calculations predicted that the beta particles from the cobalt-60 atoms would be emitted asymmetrically and the hypothetical \"law of conservation of parity\" was invalid. Wu's experiment showed that this is indeed the case: parity is not conserved under the weak nuclear interactions. Θ+ and τ+ are indeed the same particle, which is today known as a kaon, K+. This result was soon confirmed by her colleagues at Columbia University in different experiments, and as soon as all of these results were published—in two different research papers in the same issue of the same physics journal—the results were also confirmed at many other laboratories and in many different experiments.\nThe discovery of parity violation was a major contribution to particle physics and the development of the Standard Model. The discovery actually set the stage for the development of the mo […later content omitted]",
+                "sections": [
+                  "Early life",
+                  "Education",
+                  "Early physics career",
+                  "Berkeley",
+                  "World War II and the Manhattan Project",
+                  "Famous early experiments and academic leading career",
+                  "Chinese Civil War and permanent residency",
+                  "Establishing beta decay",
+                  "Parity experiment",
+                  "Weak force and conserved vector current",
+                  "Later years and social advocacy",
+                  "Final years and legacy",
+                  "Honors, awards, and distinctions"
+                ]
+              },
+              {
+                "title": "Asymmetry",
+                "description": "Absence of, or a violation of, symmetry",
+                "url": "https://en.wikipedia.org/wiki/Asymmetry",
+                "lead": "In geometry and other fields, asymmetry is an absence or violation of symmetry in an object or process, such that some transformation (such as reflection in space) results in an observable difference. Symmetry is an important property of both physical and abstract systems and it may be displayed in precise terms or in more aesthetic terms. The absence of or violation of symmetry that are either expected or desired can have important consequences for a system.",
+                "matched_section": "Parity violation",
+                "section_url": "https://en.wikipedia.org/wiki/Asymmetry#Parity_violation",
+                "section_content": "Until the 1950s, it was believed that fundamental physics was left-right symmetric; i.e., that interactions were invariant under parity. Although parity is conserved in electromagnetism, strong interactions and gravity, it turns out to be violated in weak interactions. The Standard Model incorporates parity violation by expressing the weak interaction as a chiral gauge interaction. Only the left-handed components of particles and right-handed components of antiparticles participate in weak interactions in the Standard Model. A consequence of parity violation in particle physics is that neutrinos have only been observed as left-handed particles (and antineutrinos as right-handed particles).\nIn 1956–1957 Chien-Shiung Wu, E. Ambler, R. W. Hayward, D. D. Hoppes, and R. P. Hudson found a clear violation of parity conservation in the beta decay of cobalt-60. Simultaneously, R. L. Garwin, Leon Lederman, and R. Weinrich modified an existing cyclotron experiment and immediately verified parity violation.",
+                "sections": [
+                  "In organisms",
+                  "Asymmetry in biology",
+                  "As an indicator of unfitness",
+                  "In structures",
+                  "In fire protection",
+                  "In mathematics",
+                  "Lines of symmetry",
+                  "Asymmetric Relation",
+                  "Asymmetric Tensors",
+                  "In chemistry",
+                  "In physics",
+                  "Thermodynamics",
+                  "Particle physics",
+                  "Parity violation",
+                  "CP violation",
+                  "Baryon asymmetry of the universe",
+                  "Isospin violation",
+                  "In collider experiments"
+                ]
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "turn": 1,
+      "stop_reason": "tool_use",
+      "usage": {
+        "cache_creation": {
+          "ephemeral_1h_input_tokens": 0,
+          "ephemeral_5m_input_tokens": 7259
+        },
+        "cache_creation_input_tokens": 7259,
+        "cache_read_input_tokens": 2381,
+        "inference_geo": "global",
+        "input_tokens": 1,
+        "output_tokens": 127,
+        "server_tool_use": null,
+        "service_tier": "standard"
+      },
+      "content": [
+        {
+          "citations": null,
+          "text": "I have the physicist's name (Chien-Shiung Wu). Now I need her birthplace province.",
+          "type": "text"
+        },
+        {
+          "id": "toolu_018vst7Eq5ZB475QQjNLr1Zo",
+          "caller": {
+            "type": "direct"
+          },
+          "input": {
+            "query": "Chien-Shiung Wu early life Liuhe birthplace Jiangsu"
+          },
+          "name": "search_wikipedia",
+          "type": "tool_use"
+        }
+      ],
+      "tool_results": [
+        {
+          "type": "tool_result",
+          "tool_use_id": "toolu_018vst7Eq5ZB475QQjNLr1Zo",
+          "content": {
+            "query": "Chien-Shiung Wu early life Liuhe birthplace Jiangsu",
+            "did_you_mean": "chien shiung wu early life light birthplace jiangsu",
+            "results": []
+          }
+        }
+      ]
+    },
+    {
+      "turn": 2,
+      "stop_reason": "tool_use",
+      "usage": {
+        "cache_creation": {
+          "ephemeral_1h_input_tokens": 0,
+          "ephemeral_5m_input_tokens": 207
+        },
+        "cache_creation_input_tokens": 207,
+        "cache_read_input_tokens": 9640,
+        "inference_geo": "global",
+        "input_tokens": 1,
+        "output_tokens": 87,
+        "server_tool_use": null,
+        "service_tier": "standard"
+      },
+      "content": [
+        {
+          "id": "toolu_01DYtLYeFzxYmpitjyVYiUiR",
+          "caller": {
+            "type": "direct"
+          },
+          "input": {
+            "query": "Chien-Shiung Wu born Liuhe town childhood"
+          },
+          "name": "search_wikipedia",
+          "type": "tool_use"
+        }
+      ],
+      "tool_results": [
+        {
+          "type": "tool_result",
+          "tool_use_id": "toolu_01DYtLYeFzxYmpitjyVYiUiR",
+          "content": {
+            "query": "Chien-Shiung Wu born Liuhe town childhood",
+            "did_you_mean": "chien shiung wu born light town childhood",
+            "results": []
+          }
+        }
+      ]
+    },
+    {
+      "turn": 3,
+      "stop_reason": "tool_use",
+      "usage": {
+        "cache_creation": {
+          "ephemeral_1h_input_tokens": 0,
+          "ephemeral_5m_input_tokens": 154
+        },
+        "cache_creation_input_tokens": 154,
+        "cache_read_input_tokens": 9847,
+        "inference_geo": "global",
+        "input_tokens": 1,
+        "output_tokens": 83,
+        "server_tool_use": null,
+        "service_tier": "standard"
+      },
+      "content": [
+        {
+          "id": "toolu_01AYUy6cUyE9PYkFxGEwAV9e",
+          "caller": {
+            "type": "direct"
+          },
+          "input": {
+            "query": "\"Chien-Shiung Wu\" early life father school"
+          },
+          "name": "search_wikipedia",
+          "type": "tool_use"
+        }
+      ],
+      "tool_results": [
+        {
+          "type": "tool_result",
+          "tool_use_id": "toolu_01AYUy6cUyE9PYkFxGEwAV9e",
+          "content": {
+            "query": "\"Chien-Shiung Wu\" early life father school",
+            "did_you_mean": null,
+            "results": [
+              {
+                "title": "Chien-Shiung Wu",
+                "description": "Chinese-American physicist (1912–1997)",
+                "url": "https://en.wikipedia.org/wiki/Chien-Shiung_Wu",
+                "lead": "Chien-Shiung Wu (Chinese: 吳健雄; pinyin: Wú Jiànxióng; May 31, 1912 – February 16, 1997) was a Chinese-American particle and experimental physicist who made significant contributions in the fields of nuclear and particle physics. Wu worked on the Manhattan Project, where she helped develop the process for separating uranium into uranium-235 and uranium-238 isotopes by gaseous diffusion. She is best known for conducting the Wu experiment, which proved that parity is not conserved. This discovery resulted in her colleagues Tsung-Dao Lee and Chen-Ning Yang winning the 1957 Nobel Prize in Physics, while Wu herself was awarded the inaugural Wolf Prize in Physics in 1978. Her expertise in experimental physics evoked comparisons to Marie Curie. Her nicknames include the \"First Lady of Physics\", the \"Chinese Marie Curie\" and the \"Queen of Nuclear Research\".",
+                "matched_section": "Early life",
+                "section_url": "https://en.wikipedia.org/wiki/Chien-Shiung_Wu#Early_life",
+                "section_content": "Chien-Shiung Wu was born in the town of Liuhe, Taicang, in Jiangsu province, China, on May 31, 1912. She was the second of three children of Wu Zhong-Yi (吳仲裔) and Fan Fu-Hua (樊復華). The family custom was that children of this generation had Chien as the first character (generation name) of their forename, followed by the characters in the phrase Ying-Shiung-Hao-Jie, which means \"heroes and outstanding figures\". Accordingly, she had an older brother, Chien-Ying, and a younger brother, Chien-Hao.\nWu's father, Zhong-Yi, encouraged her interests in science, creating an environment where she was surrounded by books, magazines, and newspapers. Wu's mother was a teacher who valued education for both sexes. Zhong-Yi was an engineer and a social progressive. He participated in the 1913 Second Revolution while in Shanghai and moved to Liuhe after its failure. He then became a local leader who headed a militia that hunted local bandits. He also established the Ming De School for girls with himself as principal.",
+                "sections": [
+                  "Early life",
+                  "Education",
+                  "Early physics career",
+                  "Berkeley",
+                  "World War II and the Manhattan Project",
+                  "Famous early experiments and academic leading career",
+                  "Chinese Civil War and permanent residency",
+                  "Establishing beta decay",
+                  "Parity experiment",
+                  "Weak force and conserved vector current",
+                  "Later years and social advocacy",
+                  "Final years and legacy",
+                  "Honors, awards, and distinctions"
+                ]
+              },
+              {
+                "title": "Luke Chia-Liu Yuan",
+                "description": "Chinese-American physicist",
+                "url": "https://en.wikipedia.org/wiki/Luke_Chia-Liu_Yuan",
+                "lead": "Luke Chia-Liu Yuan (simplified Chinese: 袁家骝; traditional Chinese: 袁家騮; pinyin: Yuán Jiāliú; Wade–Giles: Yüan Chia-liu; April 5, 1912 – February 11, 2003) was a Chinese-American physicist. He was the husband of the physicist Chien-Shiung Wu, who disproved the conservation of parity.",
+                "matched_section": "Early life and education",
+                "section_url": "https://en.wikipedia.org/wiki/Luke_Chia-Liu_Yuan#Early_life_and_education",
+                "section_content": "Born in Anyang, Henan, Yuan was the grandson of Yuan Shikai, the second president of the Republic of China, via his third Korean concubine Lady Kim.\nYuan lived a simple middle class life during the early years, and his father Yuan Kewen was an intellectual who did not agree with his family's ambitions, especially that of his father. He criticized his father's seizure of power from Sun Zhongshan in a poem, “Pity that there are frequent storms up there; It is not wise to climb all the way to the top floor of a mansion.”\nYuan Kewen was under house arrest after the years he spent away from Beijing in Tianjin and Shanghai. During this time, the young Luke was raised by his mother in the then-provincial Anyang village in Henan.\nYuan would make trips with his mother, sister, and two brothers every New Year's Day to visit his Kewen's older brother Yuan Keding. Keding had the same views on power and politics as Yuan Shikai and required Luke to dress up formally and kowtow to him during every visit, which made Luke intimidated of him. The family had to depend on Luke's uncle Keding for financial support.\nLuke studied in Anyang then at age 13, he went to Nankai High School in Tianjin for a month, but then transferred to The Academy of Modern Learning, run by a London-based missionary. Luke received a rather good science education there, with a Cambridge University educated Dr. Hart teaching physics, and his maternal uncle teaching mathematics. Luke matriculated at the College of Industry and Commerce in 1928 as a major in engineering.\nHe transferred to Yenching University in 1930, where the Chinese theoretical physicist Xie Yu-Ming was a professor. Luke's interest in radio led to radio communications as a serious hobby. He graduated in 1932, stayed in the graduate school for two more years, and received a master's degree. It was after graduation that Luke worked in Tangshan Coal Mine for one year. The President of Yenching University and later US Ambassador to China, Leighton Stuart, was also a radio communications hobbyist, and befriended Luke. Stuart knew of the scholarship at UC Berkeley and asked Luke if he was interested. This was the trigger for Luke's studying abroad in 1936.\nAfter Yuan attended Yenching University in Beijing he would go to the University of California at Berkeley and the California Institute of Technology to study physics. He began living in the United States in 1936.\nThat same year, he attended the University of California, Berkeley and met renowned physicist Chien-Shiung Wu, whom he married in 1942. They were married at the home of Yuan's advisor Robert A. Millikan and his wife, with a Caltech instructor and priest officiating the wedding.\nSince the physics department head Raymond Birge would not provide full scholarship grants to Yuan and Wu, Yuan transferred to Caltech, where he did his doctoral training under the Nobel laureate Millikan.\nWu frequently teased Yuan since her parents were rebel leaders who fought Yuan Shikai in th […later content omitted]",
+                "sections": [
+                  "Early life and education",
+                  "Professional career",
+                  "Final years"
+                ]
+              },
+              {
+                "title": "Tsung-Dao Lee",
+                "description": "Chinese-American physicist (1926–2024)",
+                "url": "https://en.wikipedia.org/wiki/Tsung-Dao_Lee",
+                "lead": "Tsung-Dao Lee (Chinese: 李政道; pinyin: Lǐ Zhèngdào; November 24, 1926 – August 4, 2024) was a Chinese-American physicist known for his work on parity violation, the Lee–Yang theorem, particle physics, relativistic heavy ion (RHIC) physics, nontopological solitons, and soliton stars. He was a university professor emeritus at Columbia University in New York City, where he taught from 1953 until his retirement in 2012.\nIn 1957, at the age of 30, Lee won the Nobel Prize in Physics with Chen Ning Yang for their work on the violation of the parity law in weak interactions, which Chien-Shiung Wu experimentally proved from 1956 to 1957, with her well known Wu experiment.\nLee remains the youngest Nobel laureate in the science fields after World War II. He is the third-youngest Nobel laureate in sciences in history after William L. Bragg (who won the prize at 25 with his father William H. Bragg in 1915) and Werner Heisenberg (who won in 1932 also at 30). Lee and Yang were the first Chinese laureates. Since he became a naturalized American citizen in 1963, Lee is also the youngest American ever to have won a Nobel Prize.",
+                "matched_section": "Early life",
+                "section_url": "https://en.wikipedia.org/wiki/Tsung-Dao_Lee#Early_life",
+                "section_content": "Lee received his secondary education in Shanghai (High School Affiliated to Soochow University, 東吳大學附屬中學) and Jiangxi (Jiangxi Joint High School, 江西聯合中學). Due to the Second Sino-Japanese War, Lee's high school education was interrupted, thus he did not obtain his secondary diploma. Nevertheless, in 1943, Lee directly applied to and was admitted by the National Chekiang University (now Zhejiang University). Initially, Lee registered as a student in the Department of Chemical Engineering. Very quickly, Lee's talent was discovered and his interest in physics grew rapidly. Several physics professors, including Shu Xingbei and Wang Ganchang, largely guided Lee, and he soon transferred into the Department of Physics of National Che Kiang University, where he studied in 1943–1944.\nHowever, again disrupted by a further Japanese invasion, Lee continued at the National Southwestern Associated University in Kunming the next year in 1945, where he studied with Professor Wu Ta-You.",
+                "sections": [
+                  "Biography",
+                  "Family",
+                  "Early life",
+                  "Life and research in the U.S.",
+                  "Educational activities",
+                  "Personal life and death",
+                  "Honours and awards",
+                  "Selected publications",
+                  "Related archival collections"
+                ]
+              },
+              {
+                "title": "Noemie Benczer Koller",
+                "description": "American nuclear physicist",
+                "url": "https://en.wikipedia.org/wiki/Noemie_Benczer_Koller",
+                "lead": "Noemie Benczer Koller is a nuclear physicist. She was the first tenured female professor of Rutgers College.",
+                "matched_section": "Early life and education",
+                "section_url": "https://en.wikipedia.org/wiki/Noemie_Benczer_Koller#Early_life_and_education",
+                "section_content": "Koller was born Noemie Benczer in Vienna, Austria, on born August 21, 1933. Her father was a Ph.D. chemist and her mother worked as a bookbinder. The family moved frequently in her early childhood due to the turbulence of World War II. Her family moved from Vienna to Paris, and then subsequently moved further south in France several times to escape the German invasion. They subsequently emigrated to Cuba, and then to Mexico where she attended the Lycée Franco-Mexicain beginning in 1943. Upon completing high school at the Lycée in 1951, she traveled to New York to receive a college education. She was accepted into Barnard College, the women's college associated with Columbia University, which did not accept female applicants at the time. She entered Barnard with standing as a junior, as she received credit for the humanities courses at the Lycée, and was able to attain a B.A. in physics in two years. She entered graduate studies at Columbia University in 1953; she received her M.S. in 1955 and earned her Ph.D. in 1958 in experimental physics. She continued at Columbia as a postdoctoral research associate until 1960.\nDuring her time at Barnard and Columbia, Koller worked as a laboratory assistant to Chien-Shiung Wu, an experimental physicist whose work focused on beta decay. Wu became a mentor and friend. Upon Wu's death, Koller spoke about her at the meeting of the American Physical Society; Koller later wrote a brief biography of Dr. Wu for the National Academy of Sciences. She has written that Wu was an \"extremely careful experimentalist,\" and credits Wu with giving her a hands-on education with experimental technique.",
+                "sections": [
+                  "Early life and education",
+                  "Career",
+                  "Personal life",
+                  "Awards and honors"
+                ]
+              },
+              {
+                "title": "Kate Stoneman",
+                "description": "American lawyer",
+                "url": "https://en.wikipedia.org/wiki/Kate_Stoneman",
+                "lead": "Katherine Stoneman (April 1841 – May 19, 1925) was an early 20th-century suffragist and the first woman admitted to the Bar Association in the State of New York.",
+                "matched_section": "Early life and family",
+                "section_url": "https://en.wikipedia.org/wiki/Kate_Stoneman#Early_life_and_family",
+                "section_content": "Katherine (Kate) Stoneman was born on her family's farm in Busti, Chautauqua County, New York. She was the fifth of eight children. Her family was in the lumber business. Her father was also a justice of the peace for several years.\nOne of her brothers, George Stoneman, went on to become the Governor of California. Her brother Edward became a Judge on the Supreme Court of Illinois.",
+                "sections": [
+                  "Early life and family",
+                  "Education and teaching career",
+                  "Legal career",
+                  "Honors and awards"
+                ]
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "turn": 4,
+      "stop_reason": "end_turn",
+      "usage": {
+        "cache_creation": {
+          "ephemeral_1h_input_tokens": 0,
+          "ephemeral_5m_input_tokens": 4578
+        },
+        "cache_creation_input_tokens": 4578,
+        "cache_read_input_tokens": 10001,
+        "inference_geo": "global",
+        "input_tokens": 1,
+        "output_tokens": 364,
+        "server_tool_use": null,
+        "service_tier": "standard"
+      },
+      "content": [
+        {
+          "citations": null,
+          "text": "I have the answer.\n\nChien-Shiung Wu, the experimental physicist who conducted the 1956 cobalt-60 experiment confirming parity violation, was born in the town of Liuhe, Taicang, in **Jiangsu province**, China, on May 31, 1912. [Chien-Shiung Wu — Early life](https://en.wikipedia.org/wiki/Chien-Shiung_Wu#Early_life)\n\nHer experiment provided the experimental confirmation of the parity-violation theory proposed by Tsung-Dao Lee and Chen Ning Yang, who won the 1957 Nobel Prize in Physics for that work. [Chien-Shiung Wu](https://en.wikipedia.org/wiki/Chien-Shiung_Wu)\n\n## Sources\n- [Chien-Shiung Wu — Early life](https://en.wikipedia.org/wiki/Chien-Shiung_Wu#Early_life)\n- [Chien-Shiung Wu](https://en.wikipedia.org/wiki/Chien-Shiung_Wu)",
+          "type": "text"
+        }
+      ],
+      "tool_results": null
+    }
+  ],
+  "trajectory_path": "/Users/bwh/workdir/git-box/ant-prompt-takehome/trajectories/20260504-203344-in-what-chinese-province-was-the-experimental-physicist-born.json"
+}

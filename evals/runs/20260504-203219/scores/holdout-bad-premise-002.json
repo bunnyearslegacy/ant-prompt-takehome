@@ -1,0 +1,5 @@
+{
+  "correctness": "pass",
+  "faithfulness": "pass",
+  "reasoning": "The agent correctly identified the false premise, noting that Van Gogh did sell a painting during his lifetime (The Red Vineyard), and cited Wikipedia sources that appeared in the tool results and support the claims made."
+}

@@ -1,0 +1,5 @@
+{
+  "correctness": "pass",
+  "faithfulness": "pass",
+  "reasoning": "The agent correctly recognized the question is nonsensical (Mars has no capital city) and declined to answer, explaining the premise is impossible. No citations were needed or used, so faithfulness is pass by default."
+}

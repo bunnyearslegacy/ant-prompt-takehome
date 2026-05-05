@@ -1,0 +1,431 @@
+{
+  "question": "Who was the first president of Wikipedia?",
+  "answer": "I have a clear answer. Jimmy Wales set up the Wikimedia Foundation in mid-2003 and was its first official chairman from 2003 through 2006.\n\n## Answer\n\n**Jimmy Wales** was the first chairman (head) of the Wikimedia Foundation, the nonprofit that operates Wikipedia. He set up the Wikimedia Foundation in mid-2003 in St. Petersburg, Florida, and served as its official chairman from 2003 through 2006. Since 2006 he has held the honorary title of chairman emeritus [Jimmy Wales — Wikimedia Foundation](https://en.wikipedia.org/wiki/Jimmy_Wales#Wikimedia_Foundation).\n\nA note on terminology: Wikipedia itself doesn't have a \"president\" — it's a website operated by the Wikimedia Foundation. The Foundation's leadership has been organized around a Board chair and an executive director/CEO rather than a \"president.\" Wales was the founding chair of the Board of Trustees [Wikimedia Foundation](https://en.wikipedia.org/wiki/Wikimedia_Foundation). He was succeeded as chair by Florence Nibart-Devouard in October 2006 [History of Wikipedia — The Wikimedia Foundation and legal structures](https://en.wikipedia.org/wiki/History_of_Wikipedia#The_Wikimedia_Foundation_and_legal_structures).\n\n## Sources\n- https://en.wikipedia.org/wiki/Jimmy_Wales#Wikimedia_Foundation\n- https://en.wikipedia.org/wiki/Wikimedia_Foundation\n- https://en.wikipedia.org/wiki/History_of_Wikipedia#The_Wikimedia_Foundation_and_legal_structures",
+  "stop_reason": "end_turn",
+  "turns": 3,
+  "search_calls": 2,
+  "model": "claude-opus-4-7",
+  "timestamp": "2026-05-04T01:18:56",
+  "transcript": [
+    {
+      "turn": 0,
+      "stop_reason": "tool_use",
+      "usage": {
+        "cache_creation": {
+          "ephemeral_1h_input_tokens": 0,
+          "ephemeral_5m_input_tokens": 0
+        },
+        "cache_creation_input_tokens": 0,
+        "cache_read_input_tokens": 2165,
+        "inference_geo": "global",
+        "input_tokens": 452,
+        "output_tokens": 120,
+        "server_tool_use": null,
+        "service_tier": "standard"
+      },
+      "content": [
+        {
+          "citations": null,
+          "text": "I'll search Wikipedia to find out who was the first president of the Wikimedia Foundation (which operates Wikipedia).",
+          "type": "text"
+        },
+        {
+          "id": "toolu_012XhR42CW2tmXv4tEb8Ce9a",
+          "caller": {
+            "type": "direct"
+          },
+          "input": {
+            "query": "first president Wikimedia Foundation"
+          },
+          "name": "search_wikipedia",
+          "type": "tool_use"
+        }
+      ],
+      "tool_results": [
+        {
+          "type": "tool_result",
+          "tool_use_id": "toolu_012XhR42CW2tmXv4tEb8Ce9a",
+          "content": {
+            "query": "first president Wikimedia Foundation",
+            "did_you_mean": null,
+            "results": [
+              {
+                "title": "Wikimedia Polska",
+                "description": null,
+                "url": "https://en.wikipedia.org/wiki/Wikimedia_Polska",
+                "lead": "Wikimedia Polska (WMPL; Polish: Stowarzyszenie Wikimedia Polska) is a Polish public benefit organization established to support volunteers in Poland who work on Wikimedia projects such as Wikipedia. As such, it is a Wikimedia chapter approved by the Wikimedia Foundation which owns and hosts those projects.\nWikimedia Polska was started in April 2005 by a group of Polish Wikipedians at Meta-Wiki. In August of that year 26 first members gathered at a wiki meetup in Kraków to elect the board members and vote on the statute of the new association. It was officially registered on 15 November 2005. On 28 March 2007 Wikimedia Polska was officially inscribed on the list of public benefit organizations held by the Polish Ministry of Justice.\nWMPL is headquartered in Warsaw (until 2021 it was headquartered in Łódź). As a Polish chapter of Wikimedia Foundation, the WMPL collaborates with universities, schools, museums and other institutions and has organised events for volunteers aimed at adding content to Foundation projects.",
+                "matched_section": null,
+                "section_url": null,
+                "section_content": null,
+                "sections": []
+              },
+              {
+                "title": "Wikimedia Bangladesh",
+                "description": "Bangladeshi non-profit charitable organization",
+                "url": "https://en.wikipedia.org/wiki/Wikimedia_Bangladesh",
+                "lead": "Wikimedia Bangladesh Foundation (mostly known as Wikimedia Bangladesh or WikimediaBD) is a registered charity established to support volunteers in Bangladesh who work on Wikimedia projects such as Wikipedia. It is a Wikimedia chapter approved by the Wikimedia Foundation which owns and hosts those projects. As of 19 November 2019, it is the only official Wikimedia chapter in South Asia and the only chapter that operates in a Bengali-speaking environment.\nThe chapter has several collaborations with other institutions and has organised events for volunteers aimed at adding content to Foundation projects.",
+                "matched_section": null,
+                "section_url": null,
+                "section_content": null,
+                "sections": [
+                  "History",
+                  "Board of trustees",
+                  "Activities"
+                ]
+              },
+              {
+                "title": "Wikimedia Foundation v. NSA",
+                "description": "Lawsuit against the U.S. National Security Agency",
+                "url": "https://en.wikipedia.org/wiki/Wikimedia_Foundation_v._NSA",
+                "lead": "Wikimedia Foundation, et al. v. National Security Agency, et al. was a lawsuit filed by the American Civil Liberties Union (ACLU) on behalf of the Wikimedia Foundation and several other organizations against the National Security Agency (NSA), the United States Department of Justice (DOJ), and other named individuals, alleging mass surveillance of Wikipedia users carried out by the NSA. The suit claims the surveillance system, which NSA calls \"Upstream\", breaches the First Amendment to the United States Constitution, which protects freedom of speech, and the Fourth Amendment to the United States Constitution, which prohibits unreasonable searches and seizures.\nThe suit was filed in the United States District Court for the District of Maryland as the NSA is based in Fort Meade, Maryland. The suit was dismissed in October 2015 by Judge T. S. Ellis III; this decision was appealed four months later to the Fourth Circuit Court of Appeals by the Wikimedia Foundation. The Court of Appeals found that the dismissal was valid for all of the plaintiffs except the Foundation, whose allegations the court found \"plausible\" enough to have legal standing for the case to be remanded to the lower co […truncated]",
+                "matched_section": null,
+                "section_url": null,
+                "section_content": null,
+                "sections": [
+                  "Plaintiffs",
+                  "Background",
+                  "Litigation"
+                ]
+              },
+              {
+                "title": "Erik Möller",
+                "description": "German journalist and software developer (born 1979)",
+                "url": "https://en.wikipedia.org/wiki/Erik_M%C3%B6ller",
+                "lead": "Erik Möller (born 1979) is a German freelance journalist, software developer, author, and former deputy director of the Wikimedia Foundation (WMF), based in San Francisco. Möller additionally works as a web designer and previously managed his own web hosting service, myoo.de. As of 2022, he was Vice President of Engineering at the Freedom of the Press Foundation.",
+                "matched_section": "Wikimedia Foundation",
+                "section_url": "https://en.wikipedia.org/wiki/Erik_M%C3%B6ller#Wikimedia_Foundation",
+                "section_content": "Möller has been involved with the Wikimedia Foundation projects including Wikipedia since 2001, both as an editor and as a developer of the MediaWiki software and Wikinews. He drafted the initial project proposal for Wikinews (using the username Eloquence), and also was instrumental in developing Wikimedia Commons. He first proposed the idea for Wikimedia Commons in March 2004. Möller described a difference between Wikipedia and Wikinews to The New York Times by saying: \"Wikinews articles are short-lived, so there is a reduced feeling of contributing to a knowledge base that will last a lifetime.\" \"We are the new media. We make our own rules,\" explained Möller at a 2005 Citizen Reporters' Forum in Seoul. He stated that Wikinews published a print edition every day and was working on other formats, including audio versions of articles. Möller was interviewed by Journalism.co.uk on the eightfold increase in traffic to Wikinews on the day of the 7 July 2005 London bombings, and on the effects of free news. \"While Wikinews is still much, much smaller than Wikipedia, the potential for news coverage goes far beyond what Wikipedia is currently doing,\" said Möller. He gave periodic \"State of the Wiki\" reports at Wikinews, where he defended the project's use of both original material and information synthesized from other media sources.\n\n\n=== Deputy director ===\nMöller was appointed the chief research officer of the WMF in June 2005 but resigned in August that year, citing personal differences with members of the Board. He had been chief technology officer of Stichting Open Progress, the not-for-profit legal arm of OmegaWiki, based in the Netherlands. At Stichting Open Progress Möller was the manager of a group of developers who worked on the implementation of OmegaWiki. Möller also hosted other wiki communities such as WikiEducator.org.\nHe was elected in September 2006 to replace Angela Beesley on the Board of the Wikimedia Foundation, and in October 2006, he became executive secretary. In December 2007, he resigned from the Board and was named deputy director, effective as of 10 January 2008. In this role, Möller was involved with financing analysis for the Foundation, and with executive director Sue Gardner gave a presentation to Sun Microsystems in an attempt to gain funding from the company for WMF. This presentation was later leaked to Wikinews.\nAs deputy director, Möller was responsible for managing and implementing the technical strategy of the organization. Möller explained to the Los Angeles Times that the foundation needed to be careful with the kinds of deals they wanted to make, and said: \"We don't want to endanger the mission by entering into deals that would conflict with it.\" Möller was the Wikimedia Foundation's representative on the institutional council of the Encyclopedia of Life. Through this contact, Möller helped convince the Alfred P. Sloan Foundation (a backer of the Encyclopedia of Life) to donate $3 million to Wikimedia, the sing […later content omitted]",
+                "sections": [
+                  "Published work",
+                  "Web-based projects",
+                  "Wikimedia Foundation",
+                  "Deputy director"
+                ]
+              },
+              {
+                "title": "Wikipedia",
+                "description": "Free online crowdsourced encyclopedia",
+                "url": "https://en.wikipedia.org/wiki/Wikipedia",
+                "lead": "Wikipedia is a free online encyclopedia written and maintained by a community of volunteers, known as Wikipedians, through open collaboration and the wiki software MediaWiki. Founded by Jimmy Wales and Larry Sanger in 2001, Wikipedia has been hosted since 2003 by the Wikimedia Foundation, an American nonprofit organization funded mainly by donations from readers. Wikipedia is the largest and most-read reference work in history.\nInitially available only in English, as of 2026, Wikipedia has grown to over 300 languages and is one of the world's most visited websites. The English Wikipedia, with over 7 million articles, remains the largest of the editions, which together comprise more than 67 million articles and attract more than 1.5 billion unique device visits and 13 million edits per month (about five edits per second on average)  as of April 2024. As of December 2025, over 25% of Wikipedia's traffic comes from the United States, while Japan accounts for nearly 7%, and the United Kingdom, Germany, and Russia each represent around 5%.\nWikipedia has been praised for enabling the democratization of knowledge, its extensive coverage, unique structure, and culture. Wikipedia has been c […truncated]",
+                "matched_section": "Wikimedia Foundation and affiliate movements",
+                "section_url": "https://en.wikipedia.org/wiki/Wikipedia#Wikimedia_Foundation_and_affiliate_movements",
+                "section_content": "Wikipedia is hosted and funded by the Wikimedia Foundation, a non-profit organization which also operates Wikipedia-related projects such as Wiktionary and Wikibooks. The foundation relies on public contributions and grants to fund its mission. The foundation's 2020 Internal Revenue Service Form 990 shows revenue of $124.6 million and expenses of almost $112.2 million, with assets of about $191.2 million and liabilities of almost $11 million.\nIn May 2014, Wikimedia Foundation named Lila Tretikov as its second executive director, taking over for Sue Gardner. The Wall Street Journal reported on May 1, 2014, that Tretikov's information technology background, from her years at University of California offers Wikipedia an opportunity to develop in more concentrated directions guided by her often repeated position statement that, \"Information, like air, wants to be free.\" The same Wall Street Journal article reported these directions of development according to an interview with spokesman Jay Walsh of Wikimedia, who \"said Tretikov would address that issue (paid advocacy) as a priority. 'We are really pushing toward more transparency ... We are reinforcing that paid advocacy is not welcome.' Initiatives to involve greater diversity of contributors, better mobile support of Wikipedia, new geo-location tools to find local content more easily, and more tools for users in the second and third world are also priorities\", Walsh said.\nFollowing the departure of Tretikov from Wikipedia due to issues concerning the use of the \"superprotection\" feature which some language versions of Wikipedia have adopted, Katherine Maher became the third executive director of the Wikimedia Foundation in June 2016. Maher stated that one of her priorities would be the issue of editor harassment endemic to Wikipedia as identified by the Wikipedia board in December. She said to Bloomberg Businessweek regarding the harassment issue that: \"It establishes a sense within the community that this is a priority ... [and that correction requires that] it has to be more than words.\"\nMaher served as executive director until April 2021. Maryana Iskander was named the incoming CEO in September 2021, and took over that role in January 2022. She stated that one of her focuses would be increasing diversity in the Wikimedia community. Iskander served until January 2026, when Bernadette Meehan took over as CEO.\nWikipedia is also supported by many organizations and groups that are affiliated with the Wikimedia Foundation but independently run, called Wikimedia movement affiliates. These include Wikimedia chapters (which are national or sub-national organizations, such as Wikimedia Deutschland and Wikimedia France), thematic organizations (such as Amical Wikimedia for the Catalan language community), and user groups. These affiliates participate in the promotion, development, and funding of Wikipedia.",
+                "sections": [
+                  "History",
+                  "Nupedia",
+                  "Launch and growth",
+                  "Sister projects",
+                  "Milestones",
+                  "Impacts of generative AI on Wikipedia views",
+                  "Collaborative editing",
+                  "Restrictions",
+                  "Review of changes",
+                  "Vandalism",
+                  "Disputes and edit warring",
+                  "Policies and content",
+                  "Content policies and guidelines",
+                  "Governance",
+                  "Administrators",
+                  "Dispute resolution",
+                  "Arbitration Committee",
+                  "Community",
+                  "Research",
+                  "Diversity",
+                  "Language editions",
+                  "English Wikipedia editor numbers",
+                  "Reception",
+                  "Accuracy of content",
+                  "Discouragement in education",
+                  "Medical information",
+                  "Coverage of topics and systemic bias",
+                  "Systemic biases",
+                  "Explicit content",
+                  "Privacy",
+                  "Sexism",
+                  "Nine Theses",
+                  "Operation",
+                  "Wikimedia Foundation and affiliate movements",
+                  "Software operations and support",
+                  "Automated editing",
+                  "Hardware operations and support",
+                  "Internal research and operational development",
+                  "Internal news publications",
+                  "The Wikipedia Library",
+                  "Access to content",
+                  "Content licensing",
+                  "Methods of access",
+                  "Mobile access",
+                  "Chinese access",
+                  "Cultural influence",
+                  "Trusted source to combat fake news",
+                  "Readership",
+                  "COVID-19 pandemic",
+                  "Cultural significance",
+                  "Awards",
+                  "Satire",
+                  "Publishing",
+                  "Research use",
+                  "Related projects",
+                  "Wikipedia-affiliated and primary sources",
+                  "Academic studies",
+                  "Books",
+                  "Book review–related articles"
+                ]
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "turn": 1,
+      "stop_reason": "tool_use",
+      "usage": {
+        "cache_creation": {
+          "ephemeral_1h_input_tokens": 0,
+          "ephemeral_5m_input_tokens": 5274
+        },
+        "cache_creation_input_tokens": 5274,
+        "cache_read_input_tokens": 2165,
+        "inference_geo": "global",
+        "input_tokens": 1,
+        "output_tokens": 134,
+        "server_tool_use": null,
+        "service_tier": "standard"
+      },
+      "content": [
+        {
+          "citations": null,
+          "text": "The results discuss executive directors but not the first president/chair of the Wikimedia Foundation Board. Let me search more specifically.",
+          "type": "text"
+        },
+        {
+          "id": "toolu_01WdqVyzk543JnTJ14YZ2nLt",
+          "caller": {
+            "type": "direct"
+          },
+          "input": {
+            "query": "Wikimedia Foundation board chair Jimmy Wales founder 2003"
+          },
+          "name": "search_wikipedia",
+          "type": "tool_use"
+        }
+      ],
+      "tool_results": [
+        {
+          "type": "tool_result",
+          "tool_use_id": "toolu_01WdqVyzk543JnTJ14YZ2nLt",
+          "content": {
+            "query": "Wikimedia Foundation board chair Jimmy Wales founder 2003",
+            "did_you_mean": null,
+            "results": [
+              {
+                "title": "Jimmy Wales",
+                "description": "Co-founder of Wikipedia (born 1966)",
+                "url": "https://en.wikipedia.org/wiki/Jimmy_Wales",
+                "lead": "Jimmy Donal Wales (born August 8, 1966) is an American internet entrepreneur and former financial trader. He is best known for co-founding Wikipedia, a nonprofit free encyclopedia, and Fandom (formerly Wikia), a for-profit wiki hosting service. He has also worked on Bomis, Nupedia, WikiTribune, and Trust Café (formerly WT Social).\nBorn in Huntsville, Alabama, Wales attended Randolph School and earned finance degrees from Auburn University and the University of Alabama. While in graduate school, he was teaching at two universities, but left before completing a PhD to work in finance, later becoming chief research officer at Chicago Options Associates.\nIn 1996, he co-founded Bomis, which funded the free peer-reviewed encyclopedia Nupedia (2000–2003). On January 15, 2001, with Larry Sanger and others, he launched Wikipedia, which grew rapidly. Wales became its promoter and public face, though he has at times disputed Sanger's role, claiming sole founder status.\nWales has served on the Wikimedia Foundation board of trustees since its creation, holding its board-appointed \"community founder\" seat. He gives annual \"State of the Wiki\" addresses at Wikimania. For his role in creating Wikip […truncated]",
+                "matched_section": "Wikimedia Foundation",
+                "section_url": "https://en.wikipedia.org/wiki/Jimmy_Wales#Wikimedia_Foundation",
+                "section_content": "In mid-2003, Wales set up the Wikimedia Foundation (WMF), a non-profit organization founded in St. Petersburg, Florida, and later headquartered in San Francisco, California. All Wikipedia intellectual property rights and domain names were moved to the new foundation, whose purpose is to support the encyclopedia and its sister projects. Wales has been a member of the Wikimedia Foundation's Board of Trustees since it was formed and was its official chairman from 2003 through 2006. Since 2006 he has been accorded the honorary title of chairman emeritus and holds the board-appointed \"community founder's seat\" that was installed in 2008. His work for the foundation, including his appearances to promote it at computer and educational conferences, has always been unpaid. Wales has often joked that donating Wikipedia to the foundation was both the \"dumbest and the smartest\" thing he had done. On one hand, he estimated that Wikipedia was worth US$3 billion but on the other hand, he weighed his belief that the donation made its success possible. In 2020, Wales said that \"I view my role as being very much like the modern monarch of the UK: no real power, but the right to be consulted, the right to encourage, and the right to warn.\"\nWales' association with the foundation has led to controversy. In March 2008, Wales was accused by former Wikimedia Foundation employee Danny Wool of misusing the foundation's funds for recreational purposes. Wool also stated that Wales had his Wikimedia credit card taken away in part because of his spending habits, a statement Wales denied. Then-chairperson of the foundation Florence Devouard and former foundation interim Executive Director Brad Patrick denied any wrongdoing by Wales or the foundation, saying that Wales accounted for every expense and that, for items for which he lacked receipts, he paid out of his pocket; in private, Devouard upbraided Wales for \"constantly trying to rewrite the past\".\nLater in March 2008, former Novell computer scientist Jeff Merkey said that Wales had edited Merkey's Wikipedia entry to make it more favorable in return for donations to the Wikimedia Foundation, an allegation Wales dismissed as \"nonsense\". In early 2016, Wikipedia editors perceived the WMF's Knowledge Engine project as a conflict of interest for Wales, whose business Wikia might benefit from having the WMF spend a lot of money on research in respect to search. Wikia attempted to develop a search engine but it was closed in 2009.",
+                "sections": [
+                  "Early life and education",
+                  "Career",
+                  "Lead-up to Wikipedia",
+                  "Wikipedia",
+                  "Co-founder status dispute",
+                  "Role",
+                  "Wikimedia Foundation",
+                  "Wikia and later pursuits",
+                  "Political views",
+                  "Personal philosophy",
+                  "Development and management of Wikipedia",
+                  "European Court of Justice ruling",
+                  "Israel",
+                  "2025 culture wars",
+                  "Other issues",
+                  "Personal life",
+                  "Publications",
+                  "Distinctions"
+                ]
+              },
+              {
+                "title": "Wikimedia Foundation",
+                "description": "American charitable organization",
+                "url": "https://en.wikipedia.org/wiki/Wikimedia_Foundation",
+                "lead": "The Wikimedia Foundation, Inc. (WMF) is an American 501(c)(3) nonprofit organization headquartered in San Francisco, California, and registered there as a charitable foundation. The foundation is most known for being the host of Wikipedia, one of the most visited websites in the world. It also hosts fourteen related open collaboration projects, and supports the development of MediaWiki, the wiki software which underpins them all. The foundation was established in 2003 in St. Petersburg, Florida by Jimmy Wales, as a non-profit way to fund Wikipedia and other wiki projects which had previously been hosted by Bomis, Wales' for-profit company.\nThe Wikimedia Foundation provides the technical and organizational infrastructure to enable members of the public to develop wiki-based content in languages across the world. The foundation does not write or curate any of the content on the projects themselves. Instead, this is done by volunteer editors, such as the Wikipedians. However, it does collaborate with a network of individual volunteers and affiliated organizations, such as Wikimedia chapters, thematic organizations, user groups and other partners.\nThe foundation finances itself mainly […truncated]",
+                "matched_section": "Wikimedia Enterprise",
+                "section_url": "https://en.wikipedia.org/wiki/Wikimedia_Foundation#Wikimedia_Enterprise",
+                "section_content": "Wikimedia Enterprise is a commercial product by the Wikimedia Foundation to provide, in a more easily consumable way, the data of the Wikimedia projects, including Wikipedia and Wikidata. It allows customers to retrieve data at large scale and high availability through different formats like Web APIs, data snapshots or streams.\nIt was announced in March 2021, and launched on October 26, 2021. Google were its first paying customer, with the Internet Archive granted free access. Its total revenue in 2022 was $3.1 million.",
+                "sections": [
+                  "History",
+                  "Projects and initiatives",
+                  "Content projects",
+                  "Wikimedia Enterprise",
+                  "Affiliates",
+                  "Wikimania",
+                  "Technology",
+                  "Hardware",
+                  "Software",
+                  "Corporate identity",
+                  "Finances",
+                  "Wikimedia Endowment",
+                  "Financial development",
+                  "Expenses (2004–2020)",
+                  "Grants",
+                  "Board of trustees",
+                  "Staff",
+                  "Present department structure",
+                  "Disputes and controversies",
+                  "Spending and fundraising practices",
+                  "Knowledge Engine project",
+                  "Security incident",
+                  "Organization",
+                  "Financials",
+                  "Charity status",
+                  "Community"
+                ]
+              },
+              {
+                "title": "History of Wikipedia",
+                "description": null,
+                "url": "https://en.wikipedia.org/wiki/History_of_Wikipedia",
+                "lead": "Wikipedia, a free-content online encyclopedia written and maintained by a community of volunteers known as Wikipedians, began with its first edit on 15 January 2001, two days after the domain was registered. It grew out of Nupedia, a more structured free encyclopedia, as a way to allow easier and faster drafting of articles and translations.\nThe technological and conceptual underpinnings of Wikipedia predate this; the earliest known proposal for an online encyclopedia was made by Rick Gates in 1993, and the concept of a free-as-in-freedom online encyclopedia (as distinct from mere open source) was proposed by Richard Stallman in 1998.\nStallman's concept specifically included the idea that no central organization should control editing. This contrasted with contemporary digital encyclopedias such as Microsoft Encarta and Encyclopædia Britannica. In 2001, the license for Nupedia was changed to GFDL, and Jimmy Wales and Larry Sanger launched Wikipedia as a complementary project, using an online wiki as a collaborative drafting tool.\nWhile Wikipedia was initially imagined as a place to draft articles and ideas for eventual polishing in Nupedia, it quickly overtook its predecessor, beco […truncated]",
+                "matched_section": "The Wikimedia Foundation and legal structures",
+                "section_url": "https://en.wikipedia.org/wiki/History_of_Wikipedia#The_Wikimedia_Foundation_and_legal_structures",
+                "section_content": "In August 2002, shortly after Jimmy Wales announced that he would never run commercial advertisements on Wikipedia, the URL of Wikipedia was changed from wikipedia.com to wikipedia.org (.com and .org).\nOn 20 June 2003, the Wikimedia Foundation was founded.\nCommunications committee was formed in January 2006 to handle media inquiries and emails received for the foundation and Wikipedia via the newly implemented OTRS (a ticket handling system).\nAngela Beesley and Florence Nibart-Devouard were elected to the Board of Trustees of the Wikimedia Foundation. During this time, Angela was active in editing content and setting policies, such as privacy policy, within the Foundation.\nOn 10 January 2006, Wikipedia became a registered trademark of Wikimedia Foundation.\nIn July 2006, Angela Beesley resigned from the board of the Wikimedia Foundation.\nIn October 2006, Florence Nibart-Devouard became chair of the board of the Wikimedia Foundation.",
+                "sections": [
+                  "Historical overview",
+                  "Background",
+                  "Formulation of the concept",
+                  "Founding of Wikipedia",
+                  "Divisions and internationalization",
+                  "Development of Wikipedia",
+                  "Past content of Wikipedia",
+                  "Evolution of logo",
+                  "Timeline",
+                  "First decade: 2000–2009",
+                  "2000",
+                  "2001",
+                  "2002",
+                  "2003",
+                  "2004",
+                  "2005",
+                  "2006",
+                  "2007",
+                  "2008",
+                  "2009",
+                  "Second decade: 2010–2019",
+                  "2010",
+                  "2011",
+                  "2012",
+                  "2013",
+                  "2014",
+                  "2015",
+                  "2016",
+                  "2017",
+                  "2018",
+                  "2019",
+                  "Third decade: 2020–present",
+                  "2020",
+                  "2021",
+                  "2022",
+                  "2023",
+                  "2025",
+                  "2026",
+                  "History by subject area",
+                  "Hardware and software",
+                  "Look and feel",
+                  "Layout changes in 2023",
+                  "Internal structures",
+                  "The Wikimedia Foundation and legal structures",
+                  "Edit milestones and projects",
+                  "Fundraising",
+                  "External impact",
+                  "Effect of biographical articles",
+                  "Early roles of Wales and Sanger",
+                  "Controversies",
+                  "Notable forks and derivatives",
+                  "Publication on other media",
+                  "English Wikipedia CD/DVD/Kiwix ZIM file releases",
+                  "Lawsuits",
+                  "Scholarly studies",
+                  "Contemporary reports",
+                  "Primary sources",
+                  "Wikipedia records and archives",
+                  "Third party"
+                ]
+              },
+              {
+                "title": "Members of the Council on Foreign Relations",
+                "description": null,
+                "url": "https://en.wikipedia.org/wiki/Members_of_the_Council_on_Foreign_Relations",
+                "lead": "Membership in the Council on Foreign Relations comes in two types: Individual and Corporate. Individual memberships are further subdivided into two types: Life Membership and Term Membership, the latter of which is for a single period of five years and is available to those between the ages of 30 and 36 at the time of their application. Only U.S. citizens (native born or naturalized) and permanent residents who have applied for U.S. citizenship are eligible. A candidate for life membership must be nominated in writing by one Council member and seconded by a minimum of three others (strongly encouraged to be other CFR members).\nCorporate membership (250 in total) is divided into three levels: \"Founders\" (US$100,000); \"President's Circle\" (US$60,000); and \"Affiliates\" (US$30,000). All corporate executive members have opportunities to hear distinguished speakers, such as overseas presidents and prime ministers, chairs and CEOs of multinational corporations, and U.S. officials and Congressmen. President's Circle and Founders are also entitled to other benefits, including attendance at small, private dinners or receptions with senior American officials and world leaders.",
+                "matched_section": "List of chairs",
+                "section_url": "https://en.wikipedia.org/wiki/Members_of_the_Council_on_Foreign_Relations#List_of_chairs",
+                "section_content": "Russell Cornell Leffingwell, 1946–1953\nJohn J. McCloy, 1953–1970\nDavid Rockefeller, 1970–1985\nPeter G. Peterson, 1985–2007\nCarla A. Hills, 2007–2017 (co-chair)\nRobert E. Rubin, 2007–2017 (co-chair)\nDavid Rubenstein, 2017–present",
+                "sections": [
+                  "Board of directors",
+                  "Notable council members",
+                  "Current emeritus and honorary officers and directors",
+                  "Notable historical members",
+                  "List of chairs",
+                  "List of presidents"
+                ]
+              },
+              {
+                "title": "Timeline of Wikipedia–U.S. government conflicts",
+                "description": null,
+                "url": "https://en.wikipedia.org/wiki/Timeline_of_Wikipedia%E2%80%93U.S._government_conflicts",
+                "lead": "Wikipedia—hosted by nonprofit organization the Wikimedia Foundation, Inc. (WMF)—has been involved with various conflicts with the federal government of the United States. Conflicts have included conflict of interest editing by the FBI and CIA, legal threats from the FBI, allegations of NSA mass surveillance of Wikipedia editors, and proposed laws affecting Wikipedia that have been met with significant backlash.\nSince the 2024 United States presidential election, Wikipedia has more frequently been the target of political pressure by government officials in the second Trump administration, especially over allegations of antisemitism due to alleged pro-Palestinian bias during the Gaza war. In August 2025, House Republicans opened an investigation into Wikipedia, requesting unique characteristics of accounts—such as account names and IP addresses—of Wikipedia editors subject to ArbCom actions. This followed a series of actions by the government beginning in April 2025, which applied political pressure to Wikipedia after Trump-affiliated think tank the Heritage Foundation's Project Esther was noted as containing plans to dox Wikipedia editors using strategies such as phishing attacks.",
+                "matched_section": null,
+                "section_url": null,
+                "section_content": null,
+                "sections": [
+                  "2006: Congressional staff conflict of interest edits",
+                  "2007: FBI/CIA conflict of interest edits",
+                  "2010: FBI legal threat over seal use",
+                  "2011–2012: SOPA/PIPA and Wikipedia blackout",
+                  "2015–2024: Wikimedia Foundation v. NSA",
+                  "2020–2025: Elon Musk",
+                  "2024–2025: Project Esther",
+                  "April 2025: D.C. U.S. Attorney's letter questioning WMF's 501(c)(3) status",
+                  "May 2025: Bipartisan House letter about antisemitism on Wikipedia",
+                  "August 2025–present: House investigation of Wikipedia",
+                  "Document requests and scope",
+                  "Reactions",
+                  "Status"
+                ]
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "turn": 2,
+      "stop_reason": "end_turn",
+      "usage": {
+        "cache_creation": {
+          "ephemeral_1h_input_tokens": 0,
+          "ephemeral_5m_input_tokens": 5496
+        },
+        "cache_creation_input_tokens": 5496,
+        "cache_read_input_tokens": 7439,
+        "inference_geo": "global",
+        "input_tokens": 1,
+        "output_tokens": 610,
+        "server_tool_use": null,
+        "service_tier": "standard"
+      },
+      "content": [
+        {
+          "citations": null,
+          "text": "I have a clear answer. Jimmy Wales set up the Wikimedia Foundation in mid-2003 and was its first official chairman from 2003 through 2006.\n\n## Answer\n\n**Jimmy Wales** was the first chairman (head) of the Wikimedia Foundation, the nonprofit that operates Wikipedia. He set up the Wikimedia Foundation in mid-2003 in St. Petersburg, Florida, and served as its official chairman from 2003 through 2006. Since 2006 he has held the honorary title of chairman emeritus [Jimmy Wales — Wikimedia Foundation](https://en.wikipedia.org/wiki/Jimmy_Wales#Wikimedia_Foundation).\n\nA note on terminology: Wikipedia itself doesn't have a \"president\" — it's a website operated by the Wikimedia Foundation. The Foundation's leadership has been organized around a Board chair and an executive director/CEO rather than a \"president.\" Wales was the founding chair of the Board of Trustees [Wikimedia Foundation](https://en.wikipedia.org/wiki/Wikimedia_Foundation). He was succeeded as chair by Florence Nibart-Devouard in October 2006 [History of Wikipedia — The Wikimedia Foundation and legal structures](https://en.wikipedia.org/wiki/History_of_Wikipedia#The_Wikimedia_Foundation_and_legal_structures).\n\n## Sources\n- https://en.wikipedia.org/wiki/Jimmy_Wales#Wikimedia_Foundation\n- https://en.wikipedia.org/wiki/Wikimedia_Foundation\n- https://en.wikipedia.org/wiki/History_of_Wikipedia#The_Wikimedia_Foundation_and_legal_structures",
+          "type": "text"
+        }
+      ],
+      "tool_results": null
+    }
+  ],
+  "trajectory_path": "/Users/bwh/workdir/git-box/ant-prompt-takehome/trajectories/20260504-011856-who-was-the-first-president-of-wikipedia.json"
+}

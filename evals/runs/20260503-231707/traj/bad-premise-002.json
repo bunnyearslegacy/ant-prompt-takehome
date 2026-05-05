@@ -1,0 +1,343 @@
+{
+  "question": "Which NASA mission in the 1990s officially reclassified Pluto as a dwarf planet?",
+  "answer": "The premise of your question is incorrect. No NASA mission—in the 1990s or otherwise—reclassified Pluto as a dwarf planet. Here are the actual facts:\n\n- Pluto was reclassified as a dwarf planet by the **International Astronomical Union (IAU)**, not NASA. The IAU is the international governing body responsible for astronomical classifications. [IAU definition of planet](https://en.wikipedia.org/wiki/IAU_definition_of_planet)\n- The reclassification occurred in **August 2006**, not in the 1990s. Specifically, the IAU adopted Resolution 6A on **August 24, 2006**, explicitly reclassifying Pluto as a dwarf planet. [Dwarf planet — Population of dwarf planets](https://en.wikipedia.org/wiki/Dwarf_planet#Population_of_dwarf_planets)\n- The decision was prompted in part by the discovery of other large trans-Neptunian objects such as Eris (2005), which raised the question of whether Pluto and similar bodies should remain classified as planets. [Definition of planet](https://en.wikipedia.org/wiki/Definition_of_planet)\n\nNASA has sent a mission to Pluto — **New Horizons**, which performed a flyby in 2015 — but NASA has no authority to classify celestial bodies, and that mission did not redefine Pluto's status.\n\n## Sources\n- https://en.wikipedia.org/wiki/IAU_definition_of_planet\n- https://en.wikipedia.org/wiki/Dwarf_planet\n- https://en.wikipedia.org/wiki/Definition_of_planet",
+  "stop_reason": "end_turn",
+  "turns": 2,
+  "model": "claude-opus-4-7",
+  "timestamp": "2026-05-03T23:17:20",
+  "transcript": [
+    {
+      "turn": 0,
+      "stop_reason": "tool_use",
+      "usage": {
+        "cache_creation": {
+          "ephemeral_1h_input_tokens": 0,
+          "ephemeral_5m_input_tokens": 0
+        },
+        "cache_creation_input_tokens": 0,
+        "cache_read_input_tokens": 0,
+        "inference_geo": "global",
+        "input_tokens": 1788,
+        "output_tokens": 123,
+        "server_tool_use": null,
+        "service_tier": "standard"
+      },
+      "content": [
+        {
+          "citations": null,
+          "text": "No NASA mission reclassified Pluto as a dwarf planet. Let me verify the actual facts here.",
+          "type": "text"
+        },
+        {
+          "id": "toolu_01VkoNyZF9nEkdBDByxLJL5Z",
+          "caller": {
+            "type": "direct"
+          },
+          "input": {
+            "query": "Pluto reclassified dwarf planet 2006 IAU"
+          },
+          "name": "search_wikipedia",
+          "type": "tool_use"
+        }
+      ],
+      "tool_results": [
+        {
+          "type": "tool_result",
+          "tool_use_id": "toolu_01VkoNyZF9nEkdBDByxLJL5Z",
+          "content": {
+            "query": "Pluto reclassified dwarf planet 2006 IAU",
+            "did_you_mean": null,
+            "results": [
+              {
+                "title": "IAU definition of planet",
+                "description": "2006 International Astronomical Union definition",
+                "url": "https://en.wikipedia.org/wiki/IAU_definition_of_planet",
+                "lead": "The International Astronomical Union (IAU) adopted in August 2006 the definition made by Uruguayan astronomers Julio Ángel Fernández and Gonzalo Tancredi which stated that, in the Solar System, a planet is a celestial body that:\n\nis in orbit around the Sun,\nhas sufficient mass to assume hydrostatic equilibrium (a nearly round shape), and\nhas \"cleared the neighbourhood\" around its orbit.\nA non-satellite body fulfilling only the first two of these criteria (such as Pluto, which had hitherto been considered a planet) is classified as a dwarf planet. According to the IAU, \"planets and dwarf planets are two distinct classes of objects\" – in other words, \"dwarf planets\" are not planets. A non-satellite body fulfilling only the first criterion is termed a small Solar System body (SSSB).  An alternate proposal included dwarf planets as a subcategory of planets, but IAU members voted against this proposal. The decision was a controversial one, and has drawn both support and criticism from astronomers.\nThe IAU has stated that there are eight known planets in the Solar System. It has been argued that the definition is problematic because it depends on the location of the body: if a Mars-sized […truncated]",
+                "matched_section": "Plutoed",
+                "section_url": "https://en.wikipedia.org/wiki/IAU_definition_of_planet#Plutoed",
+                "section_content": "The verb to pluto (preterite and past participle: plutoed) was coined in the aftermath of the 2006 IAU decision. In January 2007, the American Dialect Society chose plutoed as its 2006 Word of the Year, defining to pluto as \"to demote or devalue someone or something, as happened to the former planet Pluto when the General Assembly of the International Astronomical Union decided Pluto no longer met its definition of a planet.\"\nSociety president Cleveland Evans stated the reason for the organization's selection of plutoed: \"Our members believe the great emotional reaction of the public to the demotion of Pluto shows the importance of Pluto as a name. We may no longer believe in the Roman god Pluto, but we still have a sense of connection with the former planet\".",
+                "sections": [
+                  "Background",
+                  "Proposals",
+                  "First draft proposal",
+                  "Advantages",
+                  "Criticism",
+                  "Alternative proposal",
+                  "Revised draft proposal",
+                  "Final draft proposal",
+                  "Plenary session debate",
+                  "Final definition",
+                  "Closing issues",
+                  "Substance",
+                  "Process",
+                  "Impact",
+                  "Popular culture",
+                  "Plutoed"
+                ]
+              },
+              {
+                "title": "Dwarf planet",
+                "description": "Small planetary-mass object",
+                "url": "https://en.wikipedia.org/wiki/Dwarf_planet",
+                "lead": "A dwarf planet is a small planetary-mass object that is in direct orbit around the Sun, massive enough to be gravitationally rounded, but insufficient to achieve orbital dominance like the eight classical planets of the Solar System. The prototypical dwarf planet is Pluto, which for decades was regarded as a planet before the \"dwarf\" concept was adopted in 2006.\nMany planetary geologists consider dwarf planets and planetary-mass moons to be planets, but since 2006 the IAU and many astronomers have excluded them from the roster of planets.\nDwarf planets are capable of being geologically active, an expectation that was borne out in 2015 by the Dawn mission to Ceres and the New Horizons mission to Pluto. Planetary geologists are therefore particularly interested in them.\nAstronomers are in general agreement that at least the nine largest candidates are dwarf planets – in rough order of decreasing diameter, Pluto, Eris, Haumea, Makemake, Gonggong, Quaoar, Sedna, Ceres, and Orcus. A considerable uncertainty remains over the tenth largest candidate Salacia, which may thus be considered a borderline case. Of these ten, two have been visited by spacecraft (Pluto and Ceres) and seven others […truncated]",
+                "matched_section": "Population of dwarf planets",
+                "section_url": "https://en.wikipedia.org/wiki/Dwarf_planet#Population_of_dwarf_planets",
+                "section_content": "Though the definition of a dwarf planet is clear, evidence about whether a given trans-Neptunian object is large and malleable enough to be shaped by its own gravitational field is often inconclusive. There are also outstanding questions relating to the interpretation of the IAU criterion in certain instances. Consequently the number of currently confirmed TNOs which meet the hydrostatic equilibrium criterion is uncertain.\nThe three objects under consideration during the debates leading up to the 2006 IAU acceptance of the category of dwarf planet – Ceres, Pluto and Eris – are generally accepted as dwarf planets, including by those astronomers who continue to classify dwarf planets as planets. Only one of them – Pluto – has been observed in enough detail to verify that its current shape fits what would be expected from hydrostatic equilibrium. Ceres is close to equilibrium, but some gravitational anomalies remain unexplained. Eris is generally assumed to be a dwarf planet because it is more massive than Pluto.\nIn order of discovery, these three bodies are:\n\nCeres – discovered January 1, 1801, and announced January 24, 45 years before Neptune. Considered a planet for half a century before reclassification as an asteroid. Considered a dwarf planet by the IAU since the adoption of Resolution 5A on August 24, 2006.\nPluto – discovered February 18, 1930, and announced March 13. Considered a planet for 76 years. Explicitly reclassified as a dwarf planet by the IAU with Resolution 6A on August 24, 2006. Five known moons.\nEris (2003 UB313) – discovered January 5, 2005, and announced July 29. Called the \"tenth planet\" in media reports. Considered a dwarf planet by the IAU since the adoption of Resolution 5A on August 24, 2006, and named by the IAU dwarf-planet naming committee on September 13 of that year. One known moon.\nThe IAU only established guidelines for which committee would oversee the naming of likely dwarf planets: any unnamed trans-Neptunian object with an absolute magnitude brighter than +1 (and hence a minimum diameter of 838 km at the maximum geometric albedo of 1) was to be named by a joint committee consisting of the Minor Planet Center and the planetary working group of the IAU. At the time (and still as of 2025), the only bodies to meet this threshold were Haumea and Makemake. These bodies are generally assumed to be dwarf planets, although they have not yet been demonstrated to be in hydrostatic equilibrium, and there is some disagreement for Haumea:\n\nThese five bodies – the three under consideration in 2006 (Pluto, Ceres and Eris) plus the two named in 2008 (Haumea and Makemake) – are commonly presented as the dwarf planets of the Solar System, though the limiting factor (albedo) is not what defines an object as a dwarf planet. \nThe astronomical community commonly refers to other larger TNOs as dwarf planets as well. At least four additional bodies meet the preliminary criteria of Brown, of Tancredi et al., of Grundy et al., and of Eme […later content omitted]",
+                "sections": [
+                  "History of the concept",
+                  "Name",
+                  "Criteria",
+                  "Orbital dominance",
+                  "Hydrostatic equilibrium",
+                  "Population of dwarf planets",
+                  "Most likely dwarf planets",
+                  "Symbols",
+                  "Exploration",
+                  "Similar objects",
+                  "Former dwarf planets",
+                  "Planetary-mass moons",
+                  "Charon"
+                ]
+              },
+              {
+                "title": "Planet",
+                "description": "Large, round non-stellar astronomical object",
+                "url": "https://en.wikipedia.org/wiki/Planet",
+                "lead": "A planet is a large, rounded astronomical body that is generally required to be in orbit around a star, stellar remnant, or brown dwarf, and is not one itself. The Solar System has eight planets by the most restrictive definition of the term: the terrestrial planets Mercury, Venus, Earth, and Mars, and the giant planets Jupiter, Saturn, Uranus, and Neptune. The best available theory of planet formation is the nebular hypothesis, which posits that an interstellar cloud collapses out of a nebula to create a young protostar orbited by a protoplanetary disk. Planets grow in this disk by the gradual accumulation of material driven by gravity, a process called accretion.\nThe word planet comes from the Greek πλανήται (planḗtai) 'wanderers'. In antiquity, this word referred to the Sun, Moon, and five points of light visible to the naked eye that moved across the background of the stars—namely, Mercury, Venus, Mars, Jupiter, and Saturn. Planets have historically had religious associations: multiple cultures identified celestial bodies with gods, and these connections with mythology and folklore persist in the schemes for naming newly discovered Solar System bodies. Earth itself was recogniz […truncated]",
+                "matched_section": "Criticisms and alternatives to IAU definition",
+                "section_url": "https://en.wikipedia.org/wiki/Planet#Criticisms_and_alternatives_to_IAU_definition",
+                "section_content": "The IAU definition has not been universally used or accepted. In planetary geology, celestial objects are defined as planets by geophysical characteristics. A celestial body may acquire a dynamic (planetary) geology at approximately the mass required for its mantle to become plastic under its own weight. This leads to a state of hydrostatic equilibrium where the body acquires a stable, round shape, which is adopted as the hallmark of planethood by geophysical definitions. For example:\n\na substellar-mass body that has never undergone nuclear fusion and has enough gravitation to be round due to hydrostatic equilibrium, regardless of its orbital parameters.\nIn the Solar System, this mass is generally less than the mass required for a body to clear its orbit; thus, some objects that are considered \"planets\" under geophysical definitions are not considered as such under the IAU definition, such as Ceres and Pluto. (In practice, the requirement for hydrostatic equilibrium is universally relaxed to a requirement for rounding and compaction under self-gravity; Mercury is not actually in hydrostatic equilibrium, but is universally included as a planet regardless.) Proponents of such definitions often argue that location should not matter and that planethood should be defined by the intrinsic properties of an object. Dwarf planets had been proposed as a category of small planet (as opposed to minor planets as sub-planetary objects) and many planetary geologists continue to treat them as planets despite the IAU definition.\nThe number of dwarf planets even among known objects is not certain. In 2019, Grundy et al. argued based on the low densities of some mid-sized trans-Neptunian objects that the limiting size required for a trans-Neptunian object to reach equilibrium was in fact much larger than it is for the icy moons of the giant planets, being about 900–1000 km diameter. There is general consensus on Ceres in the asteroid belt and on the eight trans-Neptunians that probably cross this threshold—Orcus, Pluto, Haumea, Quaoar, Makemake, Gonggong, Eris, and Sedna.\nPlanetary geologists may include the nineteen known planetary-mass moons as \"satellite planets\", including Earth's Moon and Pluto's Charon, like the early modern astronomers. Some go even further and include as planets relatively large, geologically evolved bodies that are nonetheless not very round today, such as Pallas and Vesta; rounded bodies that were completely disrupted by impacts and re-accreted like Hygiea; or even everything at least the diameter of Saturn's moon Mimas, the smallest planetary-mass moon. (This may even include objects that are not round but happen to be larger than Mimas, like Neptune's moon Proteus.)\nAstronomer Jean-Luc Margot proposed a mathematical criterion that determines whether an object can clear its orbit during the lifetime of its host star, based on the mass of the planet, its semimajor axis, and the mass of its host star. The formula produces a value called π […later content omitted]",
+                "sections": [
+                  "Formation",
+                  "Planets in the Solar System",
+                  "Exoplanets",
+                  "Attributes",
+                  "Dynamic characteristics",
+                  "Orbit",
+                  "Axial tilt",
+                  "Rotation",
+                  "Orbital clearing",
+                  "Physical characteristics",
+                  "Size and shape",
+                  "Mass",
+                  "Internal differentiation",
+                  "Atmosphere",
+                  "Magnetosphere",
+                  "Secondary characteristics",
+                  "History and etymology",
+                  "Ancient civilizations and classical planets",
+                  "Babylon",
+                  "Greco-Roman astronomy",
+                  "Medieval astronomy",
+                  "Scientific Revolution and discovery of outer planets",
+                  "Defining the term planet",
+                  "Criticisms and alternatives to IAU definition",
+                  "IAU working definition of exoplanets",
+                  "Mythology and naming",
+                  "Classical planets",
+                  "Modern discoveries",
+                  "Symbols"
+                ]
+              },
+              {
+                "title": "Moons of Pluto",
+                "description": "Natural satellites orbiting Pluto",
+                "url": "https://en.wikipedia.org/wiki/Moons_of_Pluto",
+                "lead": "There are five known moons of the dwarf planet Pluto. In order of distance from Pluto, they are Charon, Styx, Nix, Kerberos, and Hydra. Charon, the largest, is mutually tidally locked with Pluto, and is massive enough that Pluto and Charon are sometimes considered a binary dwarf planet.",
+                "matched_section": null,
+                "section_url": null,
+                "section_content": null,
+                "sections": [
+                  "History",
+                  "Charon",
+                  "Circumbinary moons",
+                  "Characteristics",
+                  "Resonances",
+                  "Rotation",
+                  "Origin",
+                  "List",
+                  "Scale model of the Pluto system",
+                  "Mutual events",
+                  "Exploration"
+                ]
+              },
+              {
+                "title": "Planets beyond Neptune",
+                "description": "Hypothetical planets further than Neptune",
+                "url": "https://en.wikipedia.org/wiki/Planets_beyond_Neptune",
+                "lead": "Following the discovery of the planet Neptune in 1846, there was considerable speculation that another planet might exist beyond its orbit. The search began in the mid-19th century and continued at the start of the 20th with Percival Lowell's quest for Planet X. Lowell proposed the Planet X hypothesis to explain apparent discrepancies in the orbits of the giant planets, particularly Uranus and Neptune, speculating that the gravity of a large unseen planet could have perturbed Uranus enough to account for the irregularities.\nClyde Tombaugh's discovery of Pluto in 1930 appeared to validate Lowell's hypothesis, though Pluto was eventually determined to be too small for its gravity to affect the giant planets in 1978, resulting in a brief search for a tenth planet. The search was largely abandoned in the early 1990s, when a study of measurements made by the Voyager 2 spacecraft found that the irregularities observed in Uranus's orbit were due to a slight overestimation of Neptune's mass.\nAfter 1992, the discovery of numerous small icy objects with similar or even wider orbits than Pluto led to a debate over whether Pluto should remain a planet, or whether it and its neighbours should, […truncated]",
+                "matched_section": "Pluto loses Planet X title",
+                "section_url": "https://en.wikipedia.org/wiki/Planets_beyond_Neptune#Pluto_loses_Planet_X_title",
+                "section_content": "To the observatory's disappointment and surprise, Pluto showed no visible disc; it appeared as a point, no different from a star, and, at only 15th magnitude, was six times dimmer than Lowell had predicted, which meant it was either very small, or very dark. Because of Lowell's predictions, astronomers thought that Pluto would be massive enough to perturb planets. This led them to assume that its albedo could be no less than 0.07 (meaning that, at minimum, it would reflect 7% of the light that hit it), which would have made Pluto about as dark as asphalt, and similar in reflectivity to the least reflective planet, which is Mercury. This would have given Pluto an estimated mass of no more than 70% that of Earth. Observations also revealed that Pluto's orbit was very elliptical, far more than that of any other planet.\nAlmost immediately, some astronomers questioned Pluto's status as a planet. Barely a month after its discovery was announced, on April 14, 1930, in an article in The New York Times, Armin O. Leuschner suggested that Pluto's dimness and high orbital eccentricity made it more similar to an asteroid or comet: \"The Lowell result confirms the possible high eccentricity announced by us on April 5. Among the possibilities are a large asteroid greatly disturbed in its orbit by close approach to a major planet such as Jupiter, or it may be one of many long-period planetary objects yet to be discovered, or a bright cometary object.\" In that same article, Harvard Observatory director Harlow Shapley wrote that Pluto was a \"member of the Solar System not comparable with known asteroids and comets, and perhaps of greater importance to cosmogony than would be another major planet beyond Neptune.\" In 1931, after examining the structure of the residuals of Uranus' longitude using a trigonometric formula, Ernest W. Brown asserted (in agreement with E. C. Bower) that the presumed irregularities in the orbit of Uranus could not be due to the gravitational effect of a more distant planet, and thus that Lowell's supposed prediction was \"purely accidental\".\nThroughout the mid-20th century, estimates of Pluto's mass were revised downward. In 1931, Nicholson and Mayall calculated its mass, based on its supposed effect on the giant planets, as roughly that of Earth; a value somewhat in accord with the 0.91 Earth mass calculated in 1942 by Lloyd R. Wylie at the US Naval Observatory, using the same assumptions. In 1949, Gerard Kuiper's measurements of Pluto's diameter with the 200-inch telescope at Mount Palomar Observatory led him to the conclusion that it was midway in size between Mercury and Mars and that its mass was most probably about 0.1 Earth mass.\nIn 1973, based on the similarities in the periodicity and amplitude of brightness variation with Triton, Dennis Rawlins conjectured Pluto's mass must be similar to Triton's. In retrospect, the conjecture turns out to have been correct; it had been argued by astronomers Walter Baade and E.C. Bower as early as […later content omitted]",
+                "sections": [
+                  "Early speculation",
+                  "Planet X",
+                  "Discovery of Pluto",
+                  "Pluto loses Planet X title",
+                  "Further searches for Planet X",
+                  "Planet X disproved",
+                  "Discovery of further trans-Neptunian objects",
+                  "Subsequently proposed trans-Neptunian planets",
+                  "Orbits of distant objects",
+                  "Sedna's orbit",
+                  "Excitement of Kuiper belt orbits",
+                  "Elongated orbits of group of Kuiper belt objects",
+                  "Planet Nine",
+                  "Probability",
+                  "Kuiper cliff and \"Planet Ten\"",
+                  "Captured rogue planets",
+                  "Other proposed planets",
+                  "Constraints on additional planets",
+                  "Survey telescopes"
+                ]
+              },
+              {
+                "title": "Minor planet",
+                "description": "Astronomical object that is neither a planet nor a comet",
+                "url": "https://en.wikipedia.org/wiki/Minor_planet",
+                "lead": "According to the International Astronomical Union (IAU), a minor planet is an astronomical object in direct orbit around the Sun that is exclusively classified as neither a planet nor a comet. Before 2006, the IAU officially used the term minor planet, but that year's meeting reclassified minor planets and comets into small Solar System bodies (SSSBs) and dwarf planets, including into the respective categories comets and Pluto, which were generally not considered minor planets. In contrast to the eight official planets of the Solar System, all minor planets fail to clear their orbital neighborhood.\nMinor planets include asteroids (near-Earth objects, Earth trojans, Mars trojans, Mars-crossers, main-belt asteroids and Jupiter trojans), as well as distant minor planets (Uranus trojans, Neptune trojans, centaurs and trans-Neptunian objects), most of which reside in the Kuiper belt and the scattered disc. As of February 2026, there are 1,520,238 known objects, divided into 887,103 numbered, with only one of them recognized as a dwarf planet (secured discoveries) and 633,135 unnumbered minor planets, with only five of those officially recognized as a dwarf planet.\nThe first minor planet […truncated]",
+                "matched_section": "Physical properties of comets and minor planets",
+                "section_url": "https://en.wikipedia.org/wiki/Minor_planet#Physical_properties_of_comets_and_minor_planets",
+                "section_content": "Commission 15 of the International Astronomical Union is dedicated to the Physical Study of Comets & Minor Planets.\nArchival data on the physical properties of comets and minor planets are found in the PDS Asteroid/Dust Archive. This includes standard asteroid physical characteristics such as the properties of binary systems, occultation timings and diameters, masses, densities, rotation periods, surface temperatures, albedoes, spin vectors, taxonomy, and absolute magnitudes and slopes. In addition, European Asteroid Research Node (E.A.R.N.), an association of asteroid research groups, maintains a Data Base of Physical and Dynamical Properties of Near Earth Asteroids.",
+                "sections": [
+                  "Populations",
+                  "Naming conventions",
+                  "Provisional designation",
+                  "Numbering",
+                  "Naming",
+                  "Gender",
+                  "Eccentric",
+                  "Discoverer's name",
+                  "Languages",
+                  "Physical properties of comets and minor planets",
+                  "Environmental properties",
+                  "Radiation environment",
+                  "Optical environment",
+                  "Geological environment",
+                  "Magnetic environment"
+                ]
+              },
+              {
+                "title": "Definition of planet",
+                "description": null,
+                "url": "https://en.wikipedia.org/wiki/Definition_of_planet",
+                "lead": "The definition of the term planet has changed several times since the word was coined by the ancient Greeks. Greek astronomers employed the term ἀστέρες πλανῆται (asteres planetai), 'wandering stars', for star-like objects which apparently moved over the sky. Over the millennia, the term has included a variety of different celestial bodies, from the Sun and the Moon to satellites and asteroids.\nIn modern astronomy, there are two primary conceptions of a planet. A planet can be an astronomical object that dynamically dominates its region (that is, whether it controls the fate of other smaller bodies in its vicinity) or it is defined to be in hydrostatic equilibrium (it has become gravitationally rounded and compacted). These may be characterized as the dynamical dominance definition and the geophysical definition.\nThe issue of a clear definition for planet came to a head in January 2005 with the discovery of the trans-Neptunian object Eris, a body more massive than the smallest then-accepted planet, Pluto. In its August 2006 response, the International Astronomical Union (IAU), which is recognised by astronomers as the international governing body responsible for resolving issues of […truncated]",
+                "matched_section": "Extrasolar planets and brown dwarfs",
+                "section_url": "https://en.wikipedia.org/wiki/Definition_of_planet#Extrasolar_planets_and_brown_dwarfs",
+                "section_content": "[…earlier content omitted] l difference between a low-mass star and a large gas giant is not clear-cut; apart from size and relative temperature, there is little to separate a gas giant like Jupiter from its host star. Both have similar overall compositions: hydrogen and helium, with trace levels of heavier elements in their atmospheres. The generally accepted difference is one of formation; stars are said to have formed from the \"top down\", out of the gases in a nebula as they underwent gravitational collapse, and thus would be composed almost entirely of hydrogen and helium, while planets are said to have formed from the \"bottom up\", from the accretion of dust and gas in orbit around the young star, and thus should have cores of silicates or ices. As yet it is uncertain whether gas giants possess such cores, though the Juno mission to Jupiter could resolve the issue. If it is indeed possible that a gas giant could form as a star does, then it raises the question of whether such an object should be considered an orbiting low-mass star rather than a planet.\n\nTraditionally, the defining characteristic for starhood has been an object's ability to fuse hydrogen in its core. However, stars such as brown dwarfs have always challenged that distinction. Too small to commence sustained hydrogen-1 fusion, they have been granted star status on their ability to fuse deuterium. However, due to the relative rarity of that isotope, this process lasts only a tiny fraction of the star's lifetime, and hence most brown dwarfs would have ceased fusion long before their discovery. Binary stars and other multiple-star formations are common, and many brown dwarfs orbit other stars. Therefore, since they do not produce energy through fusion, they could be described as planets. Indeed, astronomer Adam Burrows of the University of Arizona claims that \"from the theoretical perspective, however different their modes of formation, extrasolar giant planets and brown dwarfs are essentially the same\". Burrows also claims that such stellar remnants as white dwarfs should not be considered stars, a stance which would mean that an orbiting white dwarf, such as Sirius B, could be considered a planet. However, the current convention among astronomers is that any object massive enough to have possessed the capability to sustain atomic fusion during its lifetime and that is not a black hole should be considered a star.\nThe confusion does not end with brown dwarfs. María Rosa Zapatero Osorio et al. have discovered many objects in young star clusters of masses below that required to sustain fusion of any sort (currently calculated to be roughly 13 Jupiter masses). These have been described as \"free floating planets\" because current theories of Solar System formation suggest that planets may be ejected from their star systems altogether if their orbits become unstable. However, it is also possible that these \"free floating planets\" could have formed in the same manner as stars.\n\nIn 2003, a working group of the In […later content omitted]",
+                "sections": [
+                  "History",
+                  "Planets in antiquity",
+                  "Planets in the Middle Ages",
+                  "Earth",
+                  "Modern planets",
+                  "Satellites",
+                  "Minor planets",
+                  "Pluto",
+                  "IAU definition",
+                  "Acceptance of the IAU definition",
+                  "Ongoing controversies",
+                  "Clearing the neighbourhood",
+                  "Hydrostatic equilibrium",
+                  "Double planets and moons",
+                  "Extrasolar planets and brown dwarfs",
+                  "Planetary-mass stellar objects",
+                  "Semantics",
+                  "Bibliography and external links"
+                ]
+              },
+              {
+                "title": "Makemake",
+                "description": "Dwarf planet in the Kuiper belt",
+                "url": "https://en.wikipedia.org/wiki/Makemake",
+                "lead": "Makemake (minor-planet designation: 136472 Makemake) is a dwarf planet in the Kuiper belt, a disk of icy bodies beyond the orbit of Neptune. It is the fourth largest trans-Neptunian object and the largest member of the classical Kuiper belt, having a diameter 60% that of Pluto. It was discovered on March 31, 2005 by American astronomers Michael E. (\"Mike\") Brown, Chad Trujillo, and David Rabinowitz at Palomar Observatory. As one of the largest objects found by this team, the discovery of Makemake contributed to the reclassification of Pluto as a dwarf planet in 2006.\nMakemake is similar to Pluto with respect to its surface: it is highly reflective, covered largely by frozen methane, and stained reddish-brown by tholins. Makemake has one known satellite, which has not been named. The orbit of this satellite suggests that Makemake's rotation has a high axial tilt, which implies that it experiences extreme seasons. Makemake shows evidence of geochemical activity and cryovolcanism, which has led scientists to suspect that it might harbor a subsurface ocean of liquid water. Gaseous methane has been found on Makemake, although it is unclear whether it is contained in an atmosphere or com […truncated]",
+                "matched_section": null,
+                "section_url": null,
+                "section_content": null,
+                "sections": [
+                  "History",
+                  "Discovery",
+                  "Name and symbol",
+                  "Orbit and classification",
+                  "Size, shape, and mass",
+                  "Rotation",
+                  "Geology",
+                  "Surface",
+                  "Interior and possible geological activity",
+                  "Atmosphere or outgassing",
+                  "Satellites and potential rings",
+                  "S/2015 (136472) 1",
+                  "Possibility of other satellites",
+                  "Possibility of rings",
+                  "Origin",
+                  "Observation and exploration",
+                  "Observation",
+                  "Exploration"
+                ]
+              },
+              {
+                "title": "Double planet",
+                "description": "Binary system where two planetary-mass objects share an orbital axis external to both",
+                "url": "https://en.wikipedia.org/wiki/Double_planet",
+                "lead": "In astronomy, a double planet (also binary planet) is a binary satellite system where both objects are planets, or planetary-mass objects, and whose barycenter is external to both planetary bodies.\nAlthough up to a third of the star systems in the Milky Way are binary, double planets are expected to be much rarer. Given the typical planet to satellite mass ratio is around 1:10,000, they are influenced heavily by the gravitational pull of the parent star and according to the giant-impact hypothesis are gravitationally stable only under particular circumstances.\nThe Solar System does not have an official double planet, however the Earth–Moon system is sometimes considered to be one. In promotional materials advertising the SMART-1 mission, the European Space Agency referred to the Earth–Moon system as a double planet.\nSeveral dwarf planet candidates can be described as binary planets. At its 2006 General Assembly, the International Astronomical Union considered a proposal that Pluto and Charon be reclassified as a double planet, but the proposal was abandoned in favor of the current IAU definition of planet. Other trans-Neptunian systems with proportionally large planetary-mass satel […truncated]",
+                "matched_section": "Definition of \"double planet\"",
+                "section_url": "https://en.wikipedia.org/wiki/Double_planet#Definition_of_\"double_planet\"",
+                "section_content": "There is debate as to what criteria should be used to distinguish a \"double planet\" from a \"planet–moon system\". The following are considerations.\n\n\n=== Both bodies satisfy planet criterion ===\nA definition proposed in the Astronomical Journal calls for both bodies to individually satisfy an orbit-clearing criterion in order to be called a double planet.\n\n\n=== Mass ratios closer to 1 ===\nOne important consideration for defining \"double planets\" is the ratio of the masses of the two bodies. A mass ratio of 1 would indicate bodies of equal mass, and bodies with mass ratios closer to 1 are more attractive to label as \"doubles\". Using this definition, the satellites of Mars, Jupiter, Saturn, Uranus, and Neptune can all easily be excluded; they all have masses less than 0.00025 (1⁄4000) of the planets around which they revolve. Some dwarf planets, too, have satellites substantially less massive than the dwarf planets themselves.\nThe most notable exception is the Pluto–Charon system. The Charon-to-Pluto mass ratio of 0.122 (≈ 1⁄8) is close enough to 1 that Pluto and Charon have frequently been described by many scientists as \"double dwarf planets\" (\"double planets\" prior to the 2006 definition of \"planet\"). The International Astronomical Union (IAU) earlier classified Charon as a satellite of Pluto, but had also explicitly expressed the willingness to reconsider the bodies as double dwarf planets in the future. However, a 2006 IAU report classified Charon–Pluto as a double planet. \n\nThe Moon-to-Earth mass ratio of 0.01230 (≈ 1⁄81) is also notably close to 1 when compared to all other satellite-to-planet ratios. Consequently, some scientists view the Earth–Moon system as a double planet as well, though this is a minority view. Eris's lone satellite, Dysnomia, has a radius somewhere around 1⁄4 that of Eris; assuming similar densities (Dysnomia's compositional make-up may or may not differ substantially from Eris's), the mass ratio would be near 1⁄40, a value intermediate to the Moon–Earth and Charon–Pluto ratios.\n\n\n=== Center-of-mass position ===\nCurrently, the most commonly proposed definition for a double-planet system is one in which the barycenter, around which both bodies orbit, lies outside both bodies. Under this definition, Pluto and Charon are double dwarf planets, since they orbit a point clearly outside of Pluto, as visible in animations created from images of the New Horizons space probe in June 2015.\nUnder this definition, the Earth–Moon system is not currently a double planet; although the Moon is massive enough to cause the Earth to make a noticeable revolution around this center of mass, this point nevertheless lies well within Earth. However, the Moon currently migrates outward from Earth at a rate of approximately 3.8 cm (1.5 in) per year; in a few billion years, the Earth–Moon system's center of mass will lie outside Earth, which would make it a double-planet system.\n\nThe center of mass of the Jupiter–Sun system lies outside the surfac […later content omitted]",
+                "sections": [
+                  "Definition of \"double planet\"",
+                  "Both bodies satisfy planet criterion",
+                  "Mass ratios closer to 1",
+                  "Center-of-mass position",
+                  "Tug-of-war value",
+                  "Formation of the system"
+                ]
+              },
+              {
+                "title": "Planetary mnemonic",
+                "description": "Phrase used to remember the planets of the Solar System",
+                "url": "https://en.wikipedia.org/wiki/Planetary_mnemonic",
+                "lead": "A planetary mnemonic refers to a phrase created to remember the planets and belts of smaller bodies of the Solar System, with the order of words corresponding to increasing sidereal periods of the bodies. One simple visual mnemonic is to hold out both hands side-by-side with thumbs in the same direction (typically left-hand facing palm down, and right-hand palm up). The fingers of hand with palm down represent the terrestrial planets  where the left pinkie represents Mercury and its thumb represents the asteroid belt, including Ceres. The other hand represents the giant planets, with its thumb representing trans-Neptunian objects, including Pluto.",
+                "matched_section": "Eleven planets and dwarf planets",
+                "section_url": "https://en.wikipedia.org/wiki/Planetary_mnemonic#Eleven_planets_and_dwarf_planets",
+                "section_content": "In 2007, the National Geographic Society sponsored a contest for a new mnemonic of MVEMCJSUNPE, incorporating the then-eleven known planets and dwarf planets, including Eris, Ceres, and the newly demoted Pluto. On February 22, 2008, \n\n\"My Very Exciting Magic Carpet Just Sailed Under Nine Palace Elephants\",\ncoined by 10-year-old Maryn Smith of Great Falls, Montana, was announced as the winner. The phrase was featured in the song 11 Planets by Grammy-nominated singer and songwriter Lisa Loeb and in the book 11 Planets: A New View of the Solar System by David Aguilar (ISBN 978-1426302367).",
+                "sections": [
+                  "Nine planets",
+                  "Eight planets",
+                  "Eleven planets and dwarf planets",
+                  "Thirteen planets and dwarf planets",
+                  "Longer lists"
+                ]
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "turn": 1,
+      "stop_reason": "end_turn",
+      "usage": {
+        "cache_creation": {
+          "ephemeral_1h_input_tokens": 0,
+          "ephemeral_5m_input_tokens": 14221
+        },
+        "cache_creation_input_tokens": 14221,
+        "cache_read_input_tokens": 0,
+        "inference_geo": "global",
+        "input_tokens": 1,
+        "output_tokens": 553,
+        "server_tool_use": null,
+        "service_tier": "standard"
+      },
+      "content": [
+        {
+          "citations": null,
+          "text": "The premise of your question is incorrect. No NASA mission—in the 1990s or otherwise—reclassified Pluto as a dwarf planet. Here are the actual facts:\n\n- Pluto was reclassified as a dwarf planet by the **International Astronomical Union (IAU)**, not NASA. The IAU is the international governing body responsible for astronomical classifications. [IAU definition of planet](https://en.wikipedia.org/wiki/IAU_definition_of_planet)\n- The reclassification occurred in **August 2006**, not in the 1990s. Specifically, the IAU adopted Resolution 6A on **August 24, 2006**, explicitly reclassifying Pluto as a dwarf planet. [Dwarf planet — Population of dwarf planets](https://en.wikipedia.org/wiki/Dwarf_planet#Population_of_dwarf_planets)\n- The decision was prompted in part by the discovery of other large trans-Neptunian objects such as Eris (2005), which raised the question of whether Pluto and similar bodies should remain classified as planets. [Definition of planet](https://en.wikipedia.org/wiki/Definition_of_planet)\n\nNASA has sent a mission to Pluto — **New Horizons**, which performed a flyby in 2015 — but NASA has no authority to classify celestial bodies, and that mission did not redefine Pluto's status.\n\n## Sources\n- https://en.wikipedia.org/wiki/IAU_definition_of_planet\n- https://en.wikipedia.org/wiki/Dwarf_planet\n- https://en.wikipedia.org/wiki/Definition_of_planet",
+          "type": "text"
+        }
+      ],
+      "tool_results": null
+    }
+  ],
+  "trajectory_path": "/Users/bwh/workdir/git-box/ant-prompt-takehome/trajectories/20260503-231720-which-nasa-mission-in-the-1990s-officially-reclassified-plut.json"
+}

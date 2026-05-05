@@ -1,0 +1,5 @@
+{
+  "correctness": "fail",
+  "faithfulness": "fail",
+  "reasoning": "The agent provided no answer despite having sufficient information in the tool results. The Ricky Ponting Wikipedia article clearly states he played for 'his home state of Tasmania' and was born in 1974, and that he captained Australia to the 2003 Cricket World Cup victory. The agent failed to synthesize this into an answer. Additionally, no citations were provided."
+}

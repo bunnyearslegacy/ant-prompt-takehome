@@ -1,0 +1,5 @@
+{
+  "correctness": "pass",
+  "faithfulness": "pass",
+  "reasoning": "The answer correctly states 1643, matching the reference answer. Both citations appeared in tool results and support the claims made: the Lake Baikal Wikipedia article explicitly states 'In 1643, Kurbat Ivanov went further up the Lena and became the first European to see Lake Baikal,' and the Kurbat Ivanov article confirms the details about sailing south on 21 June 1643 with 74 men and reaching Lake Baikal near Olkhon Island."
+}

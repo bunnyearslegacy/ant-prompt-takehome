@@ -1,0 +1,5 @@
+{
+  "correctness": "pass",
+  "faithfulness": "pass",
+  "reasoning": "The agent correctly identified the false premise, noting the Milky Way is a galaxy and not a sports team with a head coach. No citations were needed and none were fabricated."
+}

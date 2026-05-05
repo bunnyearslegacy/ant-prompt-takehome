@@ -1,0 +1,5 @@
+{
+  "correctness": "pass",
+  "faithfulness": "pass",
+  "reasoning": "The agent correctly admitted that Wikipedia's Marie Curie article does not provide a guest count for the wedding, citing only the details that are documented (date, location, no religious service, blue outfit). The citation URL appeared in the tool results and the cited content supports the claims made."
+}

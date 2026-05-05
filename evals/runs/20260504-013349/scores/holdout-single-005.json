@@ -1,0 +1,5 @@
+{
+  "correctness": "pass",
+  "faithfulness": "pass",
+  "reasoning": "The answer correctly states 11.2 seconds, matching the reference answer. Both citations (Maureen Gardner#Running and Fanny Blankers-Koen#\"The_flying_housewife\") appear in the tool results and their content explicitly confirms that both athletes recorded 11.2 seconds in the 80m hurdles final."
+}

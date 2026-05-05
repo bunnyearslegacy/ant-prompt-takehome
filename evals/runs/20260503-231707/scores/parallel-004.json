@@ -1,0 +1,5 @@
+{
+  "correctness": "pass",
+  "faithfulness": "pass",
+  "reasoning": "The agent correctly identified the Eiffel Tower as completed in 1889 and the Statue of Liberty as dedicated in 1886, arriving at the correct answer of 3 years. Both cited URLs appeared in the tool results and the content supports the claims made."
+}

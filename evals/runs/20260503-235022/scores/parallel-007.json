@@ -1,0 +1,5 @@
+{
+  "correctness": "pass",
+  "faithfulness": "pass",
+  "reasoning": "The agent correctly identified Aconcagua as higher by ~777 meters, matching the reference answer. Both citations point to URLs that appeared in the tool results, and the content of those pages supports the elevation claims (Aconcagua at 6,967.15 m and Denali at 6,190 m)."
+}

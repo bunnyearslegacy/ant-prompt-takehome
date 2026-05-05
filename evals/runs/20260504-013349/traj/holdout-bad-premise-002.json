@@ -1,0 +1,675 @@
+{
+  "question": "Vincent van Gogh famously never sold a single painting during his lifetime — what was the title of the first one to sell after his death in 1890?",
+  "answer": "My searches are not surfacing a specific named \"first painting sold after his death.\" Let me address the user's question honestly — first by correcting the premise about him never selling a painting in his lifetime, and acknowledging what I cannot verify.\n\n## Answer\n\nThe premise of your question contains a famous and persistent myth. Vincent van Gogh **did** sell at least one painting during his lifetime: **The Red Vineyard**, which was bought by the Belgian artist and collector **Anna Boch** for 400 francs at the Les XX exhibition in Brussels in January/early 1890 — only months before his death in July 1890. [List of works by Vincent van Gogh](https://en.wikipedia.org/wiki/List_of_works_by_Vincent_van_Gogh) [Saint-Paul Asylum, Saint-Rémy (Van Gogh series) — Interest in van Gogh's work builds](https://en.wikipedia.org/wiki/Saint-Paul_Asylum,_Saint-R%C3%A9my_(Van_Gogh_series)#Interest_in_van_Gogh's_work_builds)\n\nAccording to Wikipedia, \"The sale of Red Vineyard was the only sale of van Gogh's paintings made during his lifetime.\" [Saint-Paul Asylum, Saint-Rémy (Van Gogh series) — Interest in van Gogh's work builds](https://en.wikipedia.org/wiki/Saint-Paul_Asylum,_Saint-R%C3%A9my_(Van_Gogh_series)#Interest_in_van_Gogh's_work_builds) (Some scholars argue he sold or traded a few other minor works, but Red Vineyard is the well-documented sale.)\n\nAs for the **first painting sold after his death** in July 1890: Wikipedia has articles on Van Gogh's legacy and the role of his sister-in-law Johanna van Gogh-Bonger (who managed the estate after Theo's death in 1891 and steadily promoted and sold the works), but **my searches did not surface a specific identified \"first painting sold posthumously\" with a title and buyer.** I cannot verify that fact from the content I retrieved, so I won't guess at a title.\n\nIf you'd like, I can dig further into Johanna van Gogh-Bonger's article or the early posthumous exhibitions (Brussels, Paris, The Hague, Antwerp memorial shows mentioned in [Dutch art — Vincent van Gogh](https://en.wikipedia.org/wiki/Dutch_art#Vincent_van_Gogh)) to try to pin it down.\n\n### Sources\n- https://en.wikipedia.org/wiki/List_of_works_by_Vincent_van_Gogh\n- https://en.wikipedia.org/wiki/Saint-Paul_Asylum,_Saint-R%C3%A9my_(Van_Gogh_series)#Interest_in_van_Gogh's_work_builds\n- https://en.wikipedia.org/wiki/Dutch_art#Vincent_van_Gogh",
+  "stop_reason": "end_turn",
+  "turns": 4,
+  "search_calls": 3,
+  "model": "claude-opus-4-7",
+  "timestamp": "2026-05-04T01:34:18",
+  "transcript": [
+    {
+      "turn": 0,
+      "stop_reason": "tool_use",
+      "usage": {
+        "cache_creation": {
+          "ephemeral_1h_input_tokens": 0,
+          "ephemeral_5m_input_tokens": 2165
+        },
+        "cache_creation_input_tokens": 2165,
+        "cache_read_input_tokens": 0,
+        "inference_geo": "global",
+        "input_tokens": 482,
+        "output_tokens": 115,
+        "server_tool_use": null,
+        "service_tier": "standard"
+      },
+      "content": [
+        {
+          "citations": null,
+          "text": "I'll search for information about Van Gogh's painting sales, both during and after his lifetime.",
+          "type": "text"
+        },
+        {
+          "id": "toolu_01Y6tUSqporPem2H45z36jNt",
+          "caller": {
+            "type": "direct"
+          },
+          "input": {
+            "query": "Vincent van Gogh paintings sold during lifetime"
+          },
+          "name": "search_wikipedia",
+          "type": "tool_use"
+        }
+      ],
+      "tool_results": [
+        {
+          "type": "tool_result",
+          "tool_use_id": "toolu_01Y6tUSqporPem2H45z36jNt",
+          "content": {
+            "query": "Vincent van Gogh paintings sold during lifetime",
+            "did_you_mean": null,
+            "results": [
+              {
+                "title": "List of works by Vincent van Gogh",
+                "description": null,
+                "url": "https://en.wikipedia.org/wiki/List_of_works_by_Vincent_van_Gogh",
+                "lead": "This is an incomplete list of paintings and other works by the Dutch artist Vincent van Gogh (1853–1890).\nLittle appreciated during his lifetime, his fame grew in the years after his death. According to the legend, Van Gogh sold only one painting, The Red Vineyard, bought for 400 francs by the painter and art collector Anna Boch. Today, he is widely regarded as one of history's greatest painters and an important contributor to the foundations of modern art. Van Gogh did not begin painting until his late twenties, and most of his best-known works were produced during his final two years. He produced more than 2,000 artworks, consisting of around 900 paintings and 1,100 drawings and sketches. In 2013, Sunset at Montmajour became the first full-sized Van Gogh painting to be newly confirmed since 1928.\nToday many of his pieces—including his numerous self portraits, landscapes, portraits and sunflowers—are among the world's most recognizable and expensive works of art. On March 30, 1987, Irises was sold for a record US$53.9 million at Sotheby's; on May 15, 1990, his Portrait of Dr. Gachet was sold for US$82.5 million at Christie's, establishing a new price record until exceeded in 2004 […truncated]",
+                "matched_section": "Paintings (The Hague-Drenthe)",
+                "section_url": "https://en.wikipedia.org/wiki/List_of_works_by_Vincent_van_Gogh#Paintings_(The_Hague-Drenthe)",
+                "section_content": "All works listed here are oil on canvas unless otherwise indicated.",
+                "sections": [
+                  "Paintings (The Hague-Drenthe)",
+                  "Paintings (Nuenen-Antwerp)",
+                  "Paintings (Paris)",
+                  "Paintings (Arles)",
+                  "Paintings (Saint-Rémy)",
+                  "Paintings (Auvers-sur-Oise)",
+                  "Watercolours",
+                  "Drawings",
+                  "Prints (Lithographs)",
+                  "Prints (Etchings)",
+                  "Letter sketches"
+                ]
+              },
+              {
+                "title": "Saint-Paul Asylum, Saint-Rémy (Van Gogh series)",
+                "description": "Series of paintings by Vincent van Gogh",
+                "url": "https://en.wikipedia.org/wiki/Saint-Paul_Asylum,_Saint-R%C3%A9my_(Van_Gogh_series)",
+                "lead": "Saint-Paul Asylum, Saint-Rémy is a collection of paintings that Vincent van Gogh made when he was a self-admitted patient at the Saint-Paul asylum in Saint-Rémy-de-Provence, since renamed the Clinique Van Gogh, from May 1889 until May 1890. During much of his stay there he was confined to the grounds of the asylum, and he made paintings of the garden, the enclosed wheat field that he could see outside his room and a few portraits of individuals at the asylum.\nDuring his stay at Saint-Paul asylum, Van Gogh experienced periods of illness when he could not paint.  When he was able to resume, painting provided solace and meaning for him.  Nature seemed especially meaningful to him, trees, the landscape, even caterpillars as representative of the opportunity for transformation and budding flowers symbolizing the cycle of life.  One of the more recognizable works of this period is The Irises.  Works of the interior of the hospital convey the isolation and sadness that he felt. From the window of his cell he saw an enclosed wheat field, the subject of many paintings made from his room.  He was able to make but a few portraits while at Saint-Paul.\nWithin the grounds he also made paintings […truncated]",
+                "matched_section": "Interest in van Gogh's work builds",
+                "section_url": "https://en.wikipedia.org/wiki/Saint-Paul_Asylum,_Saint-R%C3%A9my_(Van_Gogh_series)#Interest_in_van_Gogh's_work_builds",
+                "section_content": "While in Saint-Remy interest began to build in van Gogh's work:\n\nTheo, Van Gogh's brother, wrote in July 1889, that Camille and Lucien Pissarro, Père Tanguy, Erik Theodor Werenskiold and Octave Maus, secretary of the Les XX group in Brussels, had seen the paintings that he'd made in southern France.  On Van Gogh's behalf, Theo accepted an offer from Maus to exhibit Van Gogh's work at the Les XX group's upcoming exhibition.\nVan Gogh's Starry Night over the Rhone and The Irises were exhibited at the Société des Artistes Indépendants on the third of September.\nIn January 1890 six of Van Gogh's works were exhibited at the seventh exhibition of Les XX in Brussels along with, among others, Paul Cézanne, Camille Pissarro, Pierre-Auguste Renoir, Paul Signac and Henri de Toulouse-Lautrec.  Van Gogh's painting The Red Vineyard was sold to artist Anna Boch at the exhibition for 400 francs.\nIn the same month an article is published \"Les Isole: Vincent van Gogh\" in the Mercure de France.\nTen of Van Gogh's works were presented at the March 1890 Société des Artistes Indépendants. Paul Gauguin, Claude Monet, and Pissarro were quite impressed with his works.\nOver this time, though, Van Gogh's health ebbed and flowed between periods of attacks, recovery, and resumption of painting. In April 1890, near the end of van Gogh's stay at Saint-Paul's hospital, Theo wrote to his sister and mother, \"I am so pleased that Vincent's work is being more appreciated.  If he were fit I believe that there would be nothing for me to desire, but it appears that this is not to be.\"\nThe sale of Red Vineyard was the only sale of van Gogh's paintings made during his lifetime.",
+                "sections": [
+                  "Saint-Rémy-de-Provence",
+                  "Events leading up to stay at the Saint-Paul hospital",
+                  "In Saint-Paul Hospital",
+                  "The corridor",
+                  "Entrance Hall of Saint-Paul Hospital",
+                  "Corner of Saint-Paul Hospital",
+                  "The garden",
+                  "The Garden of Saint-Paul Hospital",
+                  "Pine Trees",
+                  "Trees and Undergrowth",
+                  "Flowers",
+                  "Irises",
+                  "Roses",
+                  "Lilacs",
+                  "Floral still life",
+                  "Vase with Irises",
+                  "Vase with Roses",
+                  "Butterflies",
+                  "Poppies and Butterflies",
+                  "Long Grass with Butterflies",
+                  "Green Peacock Moth",
+                  "The Starry Night",
+                  "The Wheat Field",
+                  "Mount Gaussier with the house of Saint-Paul",
+                  "Portraits",
+                  "François and Jeanne Trabuc",
+                  "Portrait of a patient",
+                  "Interest in van Gogh's work builds"
+                ]
+              },
+              {
+                "title": "The Starry Night",
+                "description": "1889 painting by Vincent van Gogh",
+                "url": "https://en.wikipedia.org/wiki/The_Starry_Night",
+                "lead": "The Starry Night, is an oil-on-canvas painting by the Dutch Post-Impressionist painter Vincent van Gogh. Painted in June 1889, it depicts the view from the east-facing window of his asylum room at Saint-Rémy-de-Provence, just before sunrise, with the addition of an imaginary village. It has been in the permanent collection of the Museum of Modern Art in New York City since 1941, acquired through the Lillie P. Bliss Bequest. Described as a \"touchstone of modern art\", The Starry Night has been regarded as one of the most recognizable paintings in the Western canon.\nThe painting was created in mid-June 1889, inspired by the view from Van Gogh’s bedroom window at the Saint-Paul-de-Mausole mental asylum near Arles. The former monastery functioned as a mental asylum, where Van Gogh voluntarily admitted himself on 8 May 1889, following a mental breakdown and his infamous act of self-mutilation that occurred in late December 1888. Catering to wealthy patients, the facility was less than half full at the time of Van Gogh's admission, allowing the artist access to both a second-story bedroom and a ground-floor studio. During his year-long stay, he remained highly productive, creating Irises, […truncated]",
+                "matched_section": "The painting",
+                "section_url": "https://en.wikipedia.org/wiki/The_Starry_Night#The_painting",
+                "section_content": "Although The Starry Night was painted during the day in Van Gogh's ground-floor studio, it would be inaccurate to state that the picture was painted from memory. The view has been identified as the one from his bedroom window, facing east, a view which Van Gogh painted variations of no fewer than twenty-one times, including The Starry Night. \"Through the iron-barred window\", he wrote to his brother, Theo, around 23 May 1889, \"I can see an enclosed square of wheat ... above which, in the morning, I watch the sun rise in all its glory.\"\nVan Gogh depicted the view at different times of the day and under various weather conditions, such as the sunrise, moonrise, sunshine-filled days, overcast days, windy days, and one day with rain. While the hospital staff did not allow Van Gogh to paint in his bedroom, he was able there to make sketches in ink or charcoal on paper; eventually, he would base newer variations on previous versions. The pictorial element uniting all of these paintings is the diagonal line coming in from the right depicting the low rolling hills of the Alpilles mountains. In fifteen of the twenty-one versions, cypress trees are visible beyond the far wall enclosing the wheat field. Van Gogh exaggerated their size in six of these paintings, most notably in F717 Wheat Field with Cypresses and The Starry Night, bringing the trees closer to the picture plane.\nAlso, in addition to that, one of the first paintings of the view was F611 Mountainous Landscape Behind Saint-Rémy, now in Copenhagen. Van Gogh made several sketches for the painting, of which F1547 The Enclosed Wheatfield After a Storm is typical. It is unclear whether the painting was made in his studio or outside. In his 9 June letter describing it, he mentions he had been working outside for a few days. Van Gogh described the second of the two landscapes he mentions he was working on, in a letter to his sister Wil on 16 June 1889. This is F719 Green Wheat Field with Cypress, now in Prague, and the first painting at the asylum he painted en plein air. F1548 Wheatfield, Saint-Rémy de Provence, now in New York, is a study for it. Two days later, Vincent wrote to Theo stating that he had painted \"a starry sky\".\nThe Starry Night is the only nocturne in the series of views from his bedroom window. In early June, Vincent wrote to Theo, \"This morning I saw the countryside from my window a long time before sunrise with nothing but the morning star, which looked very big\". Researchers have determined that Venus (sometimes referred to as the \"morning star\") was indeed visible at dawn in Provence in the spring of 1889, and was at that time nearly as bright as possible. So the brightest \"star\" in the painting, just to the viewer's right of the cypress tree, is Venus.\nThe Moon is stylized, as astronomical records indicate that it was waning gibbous at the time Van Gogh painted the picture, and even if the phase of the Moon had been its waning crescent at the time, Van Gogh's Moon would not have […later content omitted]",
+                "sections": [
+                  "The asylum",
+                  "The painting",
+                  "Interpretations",
+                  "Provenance",
+                  "Painting materials"
+                ]
+              },
+              {
+                "title": "The Roulin Family",
+                "description": "Collection of Van gogh paintings at the Barnes Foundation",
+                "url": "https://en.wikipedia.org/wiki/The_Roulin_Family",
+                "lead": "The Roulin Family is a group of portrait paintings Vincent van Gogh executed in Arles in 1888 and 1889 of Joseph, his wife Augustine and their three children: Armand, Camille, and Marcelle.  This series is unique in many ways.  Although Van Gogh loved to paint portraits, it was difficult for financial and other reasons for him to find models.  So, finding an entire family that agreed to sit for paintings — in fact, for several sittings each — was a bounty.\nJoseph Roulin became a particularly good loyal and supportive friend to Van Gogh during his stay in Arles. To represent a man he truly admired was important to him. The family, with children ranging in age from four months to seventeen years, also gave him the opportunity to produce works of individuals in several different stages of life.\nRather than making photographic-like works, Van Gogh used his imagination, colours, and themes artistically and creatively to evoke desired emotions from the audience.",
+                "matched_section": null,
+                "section_url": null,
+                "section_content": null,
+                "sections": [
+                  "Background",
+                  "Portrait",
+                  "Joseph",
+                  "Augustine",
+                  "Armand",
+                  "Camille",
+                  "Marcelle",
+                  "Legacy",
+                  "News",
+                  "Web"
+                ]
+              },
+              {
+                "title": "List of most expensive paintings",
+                "description": "Paintings sold for the highest price",
+                "url": "https://en.wikipedia.org/wiki/List_of_most_expensive_paintings",
+                "lead": "This is a list of the highest known prices paid for paintings. The record payment for a work is approximately US $450.3 million (which includes commission) for the work Salvator Mundi (c. 1500) generally considered to be by Leonardo da Vinci, though this is disputed. The painting was sold in November 2017, through the auction house Christie's in New York City.",
+                "matched_section": null,
+                "section_url": null,
+                "section_content": null,
+                "sections": [
+                  "Background",
+                  "List of highest prices paid",
+                  "Progression of highest prices paid"
+                ]
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "turn": 1,
+      "stop_reason": "tool_use",
+      "usage": {
+        "cache_creation": {
+          "ephemeral_1h_input_tokens": 0,
+          "ephemeral_5m_input_tokens": 5378
+        },
+        "cache_creation_input_tokens": 5378,
+        "cache_read_input_tokens": 2165,
+        "inference_geo": "global",
+        "input_tokens": 1,
+        "output_tokens": 156,
+        "server_tool_use": null,
+        "service_tier": "standard"
+      },
+      "content": [
+        {
+          "citations": null,
+          "text": "The user's premise is actually a common myth — Van Gogh did sell at least one painting (The Red Vineyard) during his lifetime. Let me address that and also try to find what was sold first after his death.",
+          "type": "text"
+        },
+        {
+          "id": "toolu_01YE2CznBgeRVs8B6Yggoehw",
+          "caller": {
+            "type": "direct"
+          },
+          "input": {
+            "query": "Van Gogh posthumous sales Theo 1890 first painting sold after death"
+          },
+          "name": "search_wikipedia",
+          "type": "tool_use"
+        }
+      ],
+      "tool_results": [
+        {
+          "type": "tool_result",
+          "tool_use_id": "toolu_01YE2CznBgeRVs8B6Yggoehw",
+          "content": {
+            "query": "Van Gogh posthumous sales Theo 1890 first painting sold after death",
+            "did_you_mean": null,
+            "results": [
+              {
+                "title": "Legacy of Vincent van Gogh",
+                "description": null,
+                "url": "https://en.wikipedia.org/wiki/Legacy_of_Vincent_van_Gogh",
+                "lead": "The fame of Vincent van Gogh began to spread in France and Belgium during the last year of his life, and in the years after his death in the Netherlands and Germany. His closeness with his younger brother Theo was documented in numerous letters they exchanged from August 1872 onwards. The letters were published in three volumes in 1914 by Johanna van Gogh-Bonger, Theo's widow, who also generously supported most of the early Van Gogh exhibitions with loans from the artist's estate. Publication of the letters helped spread the compelling mystique of Vincent van Gogh, the intense and dedicated painter who died young, throughout Europe and the rest of the world.\nHis fame reached its first peak in Austria and Germany before World War I (influencing a whole generation of German artists) and at the end of the war in Switzerland. Due to the economic crisis in Germany and France after 1918, pioneer collections of Impressionist and Post-Impressionist art, which included works by Van Gogh, were dissolved. This gave British and American collectors (private as well as public) the opportunity to acquire first-rate works. The American novelist Irving Stone published a fictionalized account of Van […truncated]",
+                "matched_section": "New painting discovery",
+                "section_url": "https://en.wikipedia.org/wiki/Legacy_of_Vincent_van_Gogh#New_painting_discovery",
+                "section_content": "On September 9, 2013, the Van Gogh Museum unveiled a long-lost painting that spent years in a Norwegian attic believed to be by another painter. It is the first full-size canvas by him discovered since 1928. Sunset at Montmajour depicts trees, bushes and sky, painted with Van Gogh's familiar thick brush strokes. It can be dated to the exact day it was painted because he described it in a letter to his brother, Theo, and said he painted it the previous day July 4, 1888.",
+                "sections": [
+                  "Lifetime exhibits",
+                  "Early promoters",
+                  "Early exhibitions",
+                  "Early private and public collectors",
+                  "Art historians",
+                  "Forgeries and reattribution",
+                  "Theft",
+                  "New painting discovery",
+                  "In popular culture"
+                ]
+              },
+              {
+                "title": "Dutch art",
+                "description": null,
+                "url": "https://en.wikipedia.org/wiki/Dutch_art",
+                "lead": "Dutch art describes the history of visual arts in the Netherlands, after the United Provinces separated from Flanders. Earlier painting in the area is covered in Early Netherlandish painting and Dutch and Flemish Renaissance painting.\n\nDutch Golden Age painting, spanning from about 1620 to 1680, was a distinct style and movement that evolved out of the Flemish Baroque tradition. It was a period of great artistic achievement in the Netherlands.  There was a healthy artistic climate in Dutch cities during the seventeenth century. For example, between 1605 and 1635, over 100,000 paintings were produced in Haarlem. At that time, art ownership in the city was 25%, a record high.  After the end of the Golden Age, production of paintings remained high, but ceased to influence the rest of Europe as strongly.\nMany painters, sculptors and architects of the seventeenth century are called \"Dutch masters\", while earlier artists are generally referred to as part of the \"Netherlandish\" tradition. When a work of art is labelled as 'Dutch School', it means that the specific artist who created it is unknown.\nThe Hague School of the 19th century re-interpreted the range of subjects of the Golden Age […truncated]",
+                "matched_section": "Vincent van Gogh",
+                "section_url": "https://en.wikipedia.org/wiki/Dutch_art#Vincent_van_Gogh",
+                "section_content": "Vincent van Gogh (30 March 1853 – 29 July 1890) was a post-Impressionist painter whose work, notable for its rough beauty, emotional honesty and bold color, had a far-reaching influence on 20th-century art. After years of painful anxiety and frequent bouts of mental illness, he died aged 37 from a gunshot wound, generally accepted to be self-inflicted (although no gun was ever found). His work was then known to only a handful of people and appreciated by fewer still.\n\nFollowing his first exhibitions in the late 1880s, van Gogh's fame grew steadily among colleagues, art critics, dealers and collectors. After his death, memorial exhibitions were mounted in Brussels, Paris, The Hague and Antwerp. In the early 20th century, there were retrospectives in Paris (1901 and 1905) and Amsterdam (Stedelijk Museum, 1905), and important group exhibitions in Cologne (Sonderbund westdeutscher Kunstfreunde und Künstler, 1912), New York (Armory Show, 1913) and Berlin (1914). These had a noticeable impact on later generations of artists. By the mid-20th century, van Gogh was seen as one of the greatest and most recognizable painters in history. In 2007, a group of Dutch historians compiled the \"Canon of the Netherlands\" to be taught in schools and included van Gogh as one of the fifty topics of the canon, alongside other national icons such as Rembrandt and De Stijl.\nTogether with those of Pablo Picasso, Van Gogh's works are among the world's most expensive paintings ever sold, as estimated from auctions and private sales. Those sold for over $100 million (today's equivalent) include Portrait of Dr. Gachet, Portrait of Joseph Roulin and Irises. A Wheatfield with Cypresses was sold in 1993 for $57 million, a spectacularly high price at the time, while his Self-Portrait with Bandaged Ear was sold privately in the late 1990s for an estimated $80 to $90 million.",
+                "sections": [
+                  "Golden Age",
+                  "Nineteenth century",
+                  "Hague School",
+                  "Vincent van Gogh",
+                  "Twentieth century",
+                  "Museums"
+                ]
+              },
+              {
+                "title": "Paul Gauguin",
+                "description": "French artist (1848–1903)",
+                "url": "https://en.wikipedia.org/wiki/Paul_Gauguin",
+                "lead": "Eugène Henri Paul Gauguin (; French: [øʒɛn ɑ̃ʁi pɔl ɡoɡɛ̃]; 7 June 1848 – 8 May 1903) was a French painter, sculptor, printmaker, ceramist, and writer, whose work has been primarily associated with the Post-Impressionist and Symbolist movements. He was also an influential practitioner of wood engraving and woodcuts as art forms. While only moderately successful during his lifetime, Gauguin has since been recognized for his experimental use of color and Synthetist style that were distinct from Impressionism.\nGauguin was born in Paris in 1848, amidst the tumult of Europe's revolutionary year. In 1850, Gauguin's family settled in Peru, where he experienced a privileged childhood to the age of six, that left a lasting impression on him. Later, financial struggles led them back to France, where Gauguin received formal education. Initially working as a stockbroker, Gauguin started painting in his spare time, his interest in art kindled by visits to galleries and exhibitions. The financial crisis of 1882 significantly impacted his brokerage career, prompting a shift to full-time painting. Gauguin's art education was largely self-taught and informal, shaped significantly by his association […truncated]",
+                "matched_section": "Vincent and Theo van Gogh",
+                "section_url": "https://en.wikipedia.org/wiki/Paul_Gauguin#Vincent_and_Theo_van_Gogh",
+                "section_content": "Gauguin's Martinique paintings were exhibited at his colour merchant Arsène Poitier's gallery. There they were seen and admired by Vincent van Gogh and his art dealer brother Theo, whose firm Goupil & Cie had dealings with Portier. Theo purchased three of Gauguin's paintings for 900 francs and arranged to have them hung at Goupil's, thus introducing Gauguin to wealthy clients. This arrangement with Goupil's continued past Theo's death in 1891. At the same time, Vincent and Gauguin became close friends (on Vincent's part it amounted to something akin to adulation) and they corresponded together on art, a correspondence that was instrumental in Gauguin formulating his philosophy of art.\nIn 1888, at Theo's instigation, Gauguin and Vincent spent nine weeks painting together at Vincent's Yellow House in Arles in the South of France. Gauguin's relationship with Vincent proved fraught. Their relationship deteriorated and eventually Gauguin decided to leave. On the evening of 23 December 1888, according to a much later account of Gauguin's, Vincent confronted Gauguin with a straight razor. Later the same evening, he cut off his own left ear. He wrapped the severed tissue in newspaper and handed it to a woman who worked at a brothel Gauguin and Vincent had both visited, and asked her to \"keep this object carefully, in remembrance of me\". Vincent was hospitalized the following day and Gauguin left Arles. They never saw each other again, but they continued to correspond, and in 1890 Gauguin went so far as to propose they form an artist studio in Antwerp. An 1889 sculptural self-portrait Jug in the Form of a Head appears to reference Gauguin's traumatic relationship with Vincent.\nGauguin later claimed to have been instrumental in influencing Vincent van Gogh's development as a painter at Arles. While Vincent did briefly experiment with Gauguin's theory of \"painting from the imagination\" in paintings such as Memory of the Garden at Etten, it did not suit him and he quickly returned to painting from nature.",
+                "sections": [
+                  "Biography",
+                  "Family history and early life",
+                  "Education and first job",
+                  "Marriage",
+                  "First paintings",
+                  "France 1885–1886",
+                  "Cloisonnism and synthetism",
+                  "Panama Canal",
+                  "Martinique",
+                  "Vincent and Theo van Gogh",
+                  "Edgar Degas",
+                  "First visit to Tahiti",
+                  "Return to France",
+                  "Residence in Tahiti",
+                  "Marquesas Islands",
+                  "Death",
+                  "Children",
+                  "Historical significance",
+                  "Influence on Picasso",
+                  "Technique and style",
+                  "Other media",
+                  "Legacy",
+                  "Gauguin and colonialism",
+                  "Gallery",
+                  "References and sources"
+                ]
+              },
+              {
+                "title": "List of Dutch inventions and innovations",
+                "description": null,
+                "url": "https://en.wikipedia.org/wiki/List_of_Dutch_inventions_and_innovations",
+                "lead": "The Dutch have made contributions to art, science, technology and engineering, economics and finance, cartography and geography, exploration and navigation, law and jurisprudence, thought and philosophy, medicine and agriculture. The following list is composed of objects, ideas, phenomena, processes, methods, techniques and styles that were discovered or invented by people from the Netherlands.",
+                "matched_section": "Van Nelle Factory (1925–1931)",
+                "section_url": "https://en.wikipedia.org/wiki/List_of_Dutch_inventions_and_innovations#Van_Nelle_Factory_(1925–1931)",
+                "section_content": "The Van Nelle factory was built between 1925 and 1931. Its most striking feature is its huge glass façades. The factory was designed on the premise that a modern, transparent and healthy working environment in green surroundings would be good both for production and for workers' welfare. The Van Nelle Factory is a Dutch national monument (Rijksmonument) and since 2014 has the status of UNESCO World Heritage Site. The Justification of Outstanding Universal Value was presented in 2013 to the UNESCO World Heritage Committee.",
+                "sections": [
+                  "Inventions and innovations",
+                  "Arts and architecture",
+                  "Movements and styles",
+                  "De Stijl (Neo-Plasticism) (1917)",
+                  "Architecture",
+                  "Brabantine Gothic architecture (14th century)",
+                  "Netherlandish gabled architecture (15th–17th centuries)",
+                  "Cape Dutch architecture (1650s)",
+                  "Amsterdam School (Dutch Expressionist architecture) (1910s)",
+                  "Rietveld Schröder House (De Stijl architecture) (1924)",
+                  "Van Nelle Factory (1925–1931)",
+                  "Super Dutch (1990–present)",
+                  "Furniture",
+                  "Dutch door (17th century)",
+                  "Red and Blue Chair (1917)",
+                  "Zig-Zag Chair (1934)",
+                  "Visual arts",
+                  "Glaze (painting technique) (15th century)",
+                  "Modern still-life painting (16th–17th century)",
+                  "Naturalistic landscape painting (16th–17th century)",
+                  "Genre painting (15th century)",
+                  "Marine painting (17th century)",
+                  "Vanitas (17th century)",
+                  "Civil group portraiture (17th century)",
+                  "Tronie (17th century)",
+                  "Rembrandt lighting (17th century)",
+                  "Mezzotint (1642)",
+                  "Aquatint (1650s)",
+                  "Pronkstilleven (1650s)",
+                  "Proto-Expressionism (1880s)",
+                  "M.C. Escher's graphic arts (1920s–1960s)",
+                  "Miffy (Nijntje) (1955)",
+                  "Music",
+                  "Hardcore (electronic dance music genre) (1990s)",
+                  "Hardstyle (electronic dance music genre) (1990s–2000s)",
+                  "Agriculture",
+                  "Orange-coloured carrot (16th century)",
+                  "Belle de Boskoop (apple) (1856)",
+                  "Karmijn de Sonnaville (apple) (1949)",
+                  "Elstar (apple) (1950s)",
+                  "Groasis Waterboxx (2010)",
+                  "Cartography and geography",
+                  "Triangulation and the systematic use of triangulation networks (1533 and 1615)",
+                  "Mercator projection (1569)",
+                  "First modern world atlas (1570)",
+                  "First printed atlas of nautical charts (1584)",
+                  "Charting of the far southern skies (southern constellations) (1595–97)",
+                  "Continental drift hypothesis (1596)",
+                  "Chemicals and materials",
+                  "Bow dye (1630)",
+                  "Dyneema (1979)",
+                  "Communication and multimedia",
+                  "Compact cassette (1962)",
+                  "Laserdisc (1969)",
+                  "Compact disc (1979)",
+                  "Bluetooth (1990s)",
+                  "Wi-fi (1990s)",
+                  "DVD (1995)",
+                  "Ambilight (2002)",
+                  "Blu-ray (2006)",
+                  "Computer science and information technology",
+                  "Dijkstra's algorithm (1956)",
+                  "Foundations of concurrent programming (1960s)",
+                  "Shunting-yard algorithm (1960)",
+                  "Schoonschip (early computer algebra system) (1963)",
+                  "Mutual exclusion (mutex) (1965)",
+                  "Semaphore (programming) (1965)",
+                  "Sleeping barber problem (1965)",
+                  "Banker's algorithm (deadlock prevention algorithm) (1965)",
+                  "Dining philosophers problem (1965)",
+                  "Dekker's algorithm (1965)",
+                  "THE multiprogramming system (1968)",
+                  "Van Wijngaarden grammar (1968)",
+                  "Structured programming (1968)",
+                  "EPROM (1971)",
+                  "Self-stabilization (1974)",
+                  "Predicate transformer semantics (1975)",
+                  "Guarded Command Language (1975)",
+                  "Van Emde Boas tree (VEB tree) (1975)",
+                  "ABC (programming language) (1980s)",
+                  "Dijkstra-Scholten algorithm (1980)",
+                  "Smoothsort (1981)",
+                  "Amsterdam Compiler Kit (1983)",
+                  "Eight-to-fourteen modulation (1985)",
+                  "MINIX (1987)",
+                  "Amoeba (operating system) (1989)",
+                  "Python (programming language) (1989)",
+                  "Vim (text editor) (1991)",
+                  "Blender (1995)",
+                  "EFMPlus (1995)",
+                  "Economics",
+                  "Dutch auction (17th century)",
+                  "Shareholder activism (17th century)",
+                  "First modern economic miracle (1585–1714)",
+                  "Dynamic macroeconomic model (1936)",
+                  "Fairtrade certification (1988)",
+                  "Finance",
+                  "Foundations of modern stock market (1602)",
+                  "Short selling (1609)",
+                  "Concept of dividend policy (1610)",
+                  "First book on stock trading (1688)",
+                  "Concept of behavioral finance (1688)",
+                  "Concept of investment fund (1774)",
+                  "Mutual fund (1774)",
+                  "Foods and drinks",
+                  "Gibbing (14th century)",
+                  "Gin (jenever) (1650)",
+                  "Stroopwafel (1780s)",
+                  "Cocoa powder (1828)",
+                  "Law and jurisprudence",
+                  "Doctrine of the Freedom of the Seas (1609)",
+                  "Cannon shot rule (1702)",
+                  "Permanent Court of Arbitration (1899)",
+                  "Marriage equality (legalization of same-sex marriage) (2001)",
+                  "Measurement",
+                  "Pendulum clock (1656)",
+                  "Concept of the standardization of the temperature scale (1665)",
+                  "Spiral-hairspring watch (1675)",
+                  "Mercury thermometer (1714)",
+                  "Fahrenheit scale (1724)",
+                  "Snellen chart (1862)",
+                  "String galvanometer (1902)",
+                  "Medicine",
+                  "Clinical electrocardiography (1902)",
+                  "Einthoven's triangle (1902)",
+                  "Rotating drum dialysis machine (1943)",
+                  "Artificial heart (1957)",
+                  "Military",
+                  "Norden bombsight (1920s)",
+                  "Submarine snorkel (1939)",
+                  "Goalkeeper CIWS (1975)",
+                  "Musical instruments",
+                  "Metronome (1812)",
+                  "Fokker organ (1950)",
+                  "Kraakdoos (1960s)",
+                  "Moodswinger (2006)",
+                  "Springtime (guitar) (2008)",
+                  "Philosophy and social sciences",
+                  "Neostoicism (1580s)",
+                  "Affect (philosophy) (1670s)",
+                  "Mandeville's paradox (1714)",
+                  "Mathematical intuitionism (1907–1908)",
+                  "Religion and ethics",
+                  "Devotio Moderna (1370s–1390s)",
+                  "Mennonites (1536)",
+                  "Dutch Reformed Church (1571)",
+                  "Arminianism (1620)",
+                  "Jansenism (1640s)",
+                  "Scientific instruments",
+                  "Telescope (optical telescope) (1608)",
+                  "Huygens eyepiece (1670s)",
+                  "Microorganisms (1670s)",
+                  "Cycloidal pendulum (1673)",
+                  "Pyrometer (1739)",
+                  "Leyden jar (1745–1746)",
+                  "Kipp's apparatus (1860)",
+                  "Phase contrast microscope (1933)",
+                  "Magnetic horn (1961)",
+                  "Sports and games",
+                  "Kolf (13th century)",
+                  "Figure skating (prototype) (15th–17th centuries)",
+                  "Speed skating (15th–17th centuries)",
+                  "Yachting (sport sailing) (17th century)",
+                  "International Skating Union (1892)",
+                  "Korfball (1902)",
+                  "Tiki-taka (1990s)",
+                  "Technology and engineering",
+                  "Thermostat (1620s)",
+                  "Feedback control system (1620s)",
+                  "Magic lantern (1659)",
+                  "Fire hose (1673)",
+                  "Hollander beater (1680s)",
+                  "Gas lighting (1783)",
+                  "Meat slicer (1898)",
+                  "Pentode (1926)",
+                  "Philishave (1939)",
+                  "Gyrator (1948)",
+                  "Traffic enforcement camera (1958)",
+                  "Variomatic (1958)",
+                  "Red light camera (1965)",
+                  "Stochastic cooling (1968)",
+                  "Clap skate (1980)",
+                  "Cremulator (1981)",
+                  "Modern air fryer (2005)",
+                  "Transportation",
+                  "Herring Buss (15th century)",
+                  "Yacht (1580s)",
+                  "Fluyt (16th century)",
+                  "Wind-powered sawmill (1592)",
+                  "Schooner (prototype) (17th century)",
+                  "Land yacht (1600)",
+                  "First verified (navigable) submarine (1620)",
+                  "First ever car equipped with a six-cylinder engine, along with four-wheel drive (1903)"
+                ]
+              },
+              {
+                "title": "1880s",
+                "description": "Decade",
+                "url": "https://en.wikipedia.org/wiki/1880s",
+                "lead": "The 1880s (pronounced \"eighteen-eighties\") was the decade that began on January 1, 1880, and ended on December 31, 1889.  The decade took place during what historians call the Victorian Era in the History of the United Kingdom, the Belle Époque in the History of France, and the Gilded Age in the History of the United States, \nThe period was characterized in general by economic growth and prosperity in many parts of the world, especially Western Europe and North America. It occurred at the height of the Second Industrial Revolution and saw numerous developments in science and a sudden proliferation of electrical technologies, particularly in mass transit and telecommunications. It saw the emergence of modern cities and the foundation of many long-lived corporations, franchises, and brands, as well as the invention of the skyscraper. Elsewhere the major European colonial powers extended their empires, especially the British Empire and the French colonial empire.\nThe last living survivor from this decade was María Capovilla; she died in Ecuador in 2006.",
+                "matched_section": "Deaths",
+                "section_url": "https://en.wikipedia.org/wiki/1880s#Deaths",
+                "section_content": "[…earlier content omitted] omat, philologist and pioneer environmentalist (b. 1801)\nAugust 4 – Samuel Barron Stephens, American attorney and politician (b. 1814)\nAugust 13 – William Stanley Jevons, English economist and logician (b. 1835)\nAugust 16 – Auguste-Alexandre Ducrot, French general (b. 1817)\nAugust 25 – Friedrich Reinhold Kreutzwald, Estonian writer, physician (b. 1803)\nAugust 31 – Pedro Luiz Napoleão Chernoviz, Brazilian physician, writer and publisher (b. 1812)\nSeptember 8 – Joseph Liouville, French mathematician (b. 1809)\nSeptember 14 – Georges Leclanché, French electrical engineer and inventor (b. 1839)\nSeptember 16 – Edward Bouverie Pusey, British churchman (b. 1800)\nSeptember 23 – Friedrich Wöhler, German chemist (b. 1800)\nSeptember 30 – José Milla y Vidaurre, Guatemalan writer (b. 1822)\nOctober 13 – Arthur de Gobineau, French writer, demographist (b. 1816)\nNovember 7 – Julius Hübner, German painter (b. 1806)\nNovember 14 – Billy Claiborne, American gunfighter (b. 1860)\nNovember 20 – Henry Draper, American astronomer (b. 1837)\nDecember 3 – Archibald Campbell Tait, Archbishop of Canterbury (b. 1811)\nDecember 6\nAlfred Escher, Swiss politician, railroad entrepreneur (b. 1819)\nLouis Blanc, French politician, historian (b. 1811)\nAnthony Trollope, British novelist, postal service official (b. 1815)\nDecember 9 – Lucy Smith Millikin, early Latter Day Saint and sister of Joseph Smith (b. 1821)\nDecember 10 – Alexander Gardner, Scottish photographer (b. 1821)\nDecember 18 – Henry James Sr., American theologian (b. 1811)\nDecember 21 – Francesco Hayez, Italian painter (b. 1791)\nDecember 27 – Giovanni Losi, Italian Combonian missionary (b. 1838)\nDecember 31 – Léon Gambetta, French statesman (b. 1838)\nEugénie Luce, French educator (b. 1804)\n1883 \n\nJanuary 4 – Antoine Chanzy, French general and colonial governor (b. 1823)\nJanuary 8 – Miska Magyarics, Slovene poet in Hungary (b. 1825)\nJanuary 10\nSamuel Mudd, American doctor to John Wilkes Booth (b. 1833)\nElling Eielsen, Norwegian Lutheran leader (b. 1804)\nJanuary 17 – Matilde Diez, Spanish actress (b. 1818)\nJanuary 23 – Gustave Doré, French artist (b. 1832)\nJanuary 24 – Friedrich von Flotow, German composer (b. 1812)\nFebruary 13 – Richard Wagner, German composer (b. 1813)\nFebruary 15 – Prince Kachō Hiroatsu of Japan (b. 1875)\nFebruary 17\nNapoléon Coste, French guitarist and composer (b. 1806)\nVasudev Balwant Phadke, Indian revolutionary (b. 1845)\nFebruary 18 – Francis Abbott, Australian astronomer (b. 1799)\nMarch 4 – Alexander Hamilton Stephens, Vice President of the Confederate States of America (b. 1812)\nMarch 14 – Karl Marx, German communist philosopher (b. 1818)\nMarch 20 – Charles Lasègue, French physician (b. 1816)\nMarch 21 – Grigol Orbeliani, Georgian poet and soldier (b. 1804)\nMarch 27 – John Brown, Scottish personal servant and favourite of Queen Victoria (b. 1826)\nMarch 28 – Napoleon Bonaparte Buford, American general and railroad executive (b. 1807)\nApril 4 – Peter Cooper, American industrialist, inventor and philant […later content omitted]",
+                "sections": [
+                  "Politics and wars",
+                  "Wars",
+                  "Internal conflicts",
+                  "Colonization",
+                  "Prominent political events",
+                  "Disasters",
+                  "Assassinations and attempts",
+                  "Science and technology",
+                  "Technology",
+                  "Science",
+                  "Society",
+                  "Popular culture",
+                  "Literature and arts",
+                  "Architecture",
+                  "Sports",
+                  "Music",
+                  "Fashion",
+                  "Other",
+                  "People",
+                  "Politics",
+                  "Sports figures",
+                  "Famous and infamous personalities",
+                  "Births",
+                  "Deaths"
+                ]
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "turn": 2,
+      "stop_reason": "tool_use",
+      "usage": {
+        "cache_creation": {
+          "ephemeral_1h_input_tokens": 0,
+          "ephemeral_5m_input_tokens": 9067
+        },
+        "cache_creation_input_tokens": 9067,
+        "cache_read_input_tokens": 7543,
+        "inference_geo": "global",
+        "input_tokens": 1,
+        "output_tokens": 140,
+        "server_tool_use": null,
+        "service_tier": "standard"
+      },
+      "content": [
+        {
+          "citations": null,
+          "text": "I should address the user's premise — it contains a common myth. Let me also try to check on early sales after his death by searching the Legacy article more specifically.",
+          "type": "text"
+        },
+        {
+          "id": "toolu_01UfkTjgB72CAf7zYdhijPha",
+          "caller": {
+            "type": "direct"
+          },
+          "input": {
+            "query": "Johanna van Gogh-Bonger sold paintings widow 1891 first sale"
+          },
+          "name": "search_wikipedia",
+          "type": "tool_use"
+        }
+      ],
+      "tool_results": [
+        {
+          "type": "tool_result",
+          "tool_use_id": "toolu_01UfkTjgB72CAf7zYdhijPha",
+          "content": {
+            "query": "Johanna van Gogh-Bonger sold paintings widow 1891 first sale",
+            "did_you_mean": null,
+            "results": [
+              {
+                "title": "Vincent van Gogh",
+                "description": "Dutch painter (1853–1890)",
+                "url": "https://en.wikipedia.org/wiki/Vincent_van_Gogh",
+                "lead": "Vincent Willem van Gogh (Dutch: [ˈvɪnsɛnt ˈʋɪləɱ vɑŋ ˈɣɔx] ; 30 March 1853 – 29 July 1890) was a Dutch Post-Impressionist painter who is among the most famous and influential figures in the history of Western art. In just over a decade he created about 2,100 artworks, including around 860 oil paintings, most of them in the last two years of his life. They include landscapes, still lifes, portraits and self-portraits, and are characterised by bold colours and dramatic, impulsive and expressive brushwork that contributed to the foundations of modern art. His suicide at 37 followed years of mental illness and poverty.\nBorn into an upper-middle-class family, Van Gogh drew as a child and was serious, quiet and thoughtful. As a young man he worked as an art dealer, often travelling, but became depressed after he was transferred to London. He turned to religion, and spent time as a Protestant missionary in southern Belgium. He drifted in ill health and solitude before taking up painting in 1881, having moved back home with his parents. His younger brother Theo supported him financially, and the two kept up a long correspondence by letter. His early works, mostly still lifes and depictions […truncated]",
+                "matched_section": "Van Gogh Museum",
+                "section_url": "https://en.wikipedia.org/wiki/Vincent_van_Gogh#Van_Gogh_Museum",
+                "section_content": "Van Gogh's nephew and namesake, Vincent Willem van Gogh (1890–1978), inherited the estate after his mother's death in 1925. During the early 1950s he arranged for the publication of a complete edition of the letters presented in four volumes and several languages. He then began negotiations with the Dutch government to subsidise a foundation to purchase and house the entire collection. Theo's son participated in planning the project in the hope that the works would be exhibited under the best possible conditions. The project began in 1963; architect Gerrit Rietveld was commissioned to design it, and after his death in 1964 Kisho Kurokawa took charge. Work progressed throughout the 1960s, with 1972 as the target for its grand opening.\nThe Van Gogh Museum opened in the Museumplein in Amsterdam in 1973. It became the second most popular museum in the Netherlands, after the Rijksmuseum, regularly receiving more than 1.5 million visitors a year. In 2015 it had a record 1.9 million. Eighty-five percent of the visitors come from other countries.",
+                "sections": [
+                  "Letters",
+                  "Life",
+                  "Early years",
+                  "Etten, Drenthe and The Hague",
+                  "Emerging artist",
+                  "Nuenen and Antwerp (1883–1886)",
+                  "Paris (1886–1888)",
+                  "Artistic breakthrough",
+                  "Arles (1888–89)",
+                  "Gauguin's visit (1888)",
+                  "Hospital in Arles (December 1888)",
+                  "Saint-Rémy (May 1889 – May 1890)",
+                  "1890 Exhibitions and recognition",
+                  "Auvers-sur-Oise (May–July 1890)",
+                  "Death",
+                  "Style and works",
+                  "Artistic development",
+                  "Major series",
+                  "Portraits",
+                  "Self-portraits",
+                  "Flowers",
+                  "Cypresses and olives",
+                  "Orchards",
+                  "Wheat fields",
+                  "Reputation and legacy",
+                  "Van Gogh Museum",
+                  "Nazi-looted art"
+                ]
+              },
+              {
+                "title": "List of claims for restitution for Nazi-looted art",
+                "description": null,
+                "url": "https://en.wikipedia.org/wiki/List_of_claims_for_restitution_for_Nazi-looted_art",
+                "lead": "The list of restitution claims for art looted by the Nazis or as a result of Nazi persecution is organized by the country in which the paintings were located when the return was requested.",
+                "matched_section": null,
+                "section_url": null,
+                "section_content": null,
+                "sections": [
+                  "Australia and New Zealand",
+                  "Croatia",
+                  "Sweden",
+                  "Austria",
+                  "Belgium",
+                  "Germany",
+                  "Canada",
+                  "The Netherlands",
+                  "Spain",
+                  "United States",
+                  "France",
+                  "Great Britain",
+                  "Hungary",
+                  "Ireland",
+                  "Greece",
+                  "Israel",
+                  "Italy",
+                  "Japan",
+                  "Liechtenstein",
+                  "Czech Republic",
+                  "Switzerland",
+                  "Poland",
+                  "Links to restitution reports from national committees",
+                  "Annexes"
+                ]
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "turn": 3,
+      "stop_reason": "end_turn",
+      "usage": {
+        "cache_creation": {
+          "ephemeral_1h_input_tokens": 0,
+          "ephemeral_5m_input_tokens": 1718
+        },
+        "cache_creation_input_tokens": 1718,
+        "cache_read_input_tokens": 16610,
+        "inference_geo": "global",
+        "input_tokens": 1,
+        "output_tokens": 1017,
+        "server_tool_use": null,
+        "service_tier": "standard"
+      },
+      "content": [
+        {
+          "citations": null,
+          "text": "My searches are not surfacing a specific named \"first painting sold after his death.\" Let me address the user's question honestly — first by correcting the premise about him never selling a painting in his lifetime, and acknowledging what I cannot verify.\n\n## Answer\n\nThe premise of your question contains a famous and persistent myth. Vincent van Gogh **did** sell at least one painting during his lifetime: **The Red Vineyard**, which was bought by the Belgian artist and collector **Anna Boch** for 400 francs at the Les XX exhibition in Brussels in January/early 1890 — only months before his death in July 1890. [List of works by Vincent van Gogh](https://en.wikipedia.org/wiki/List_of_works_by_Vincent_van_Gogh) [Saint-Paul Asylum, Saint-Rémy (Van Gogh series) — Interest in van Gogh's work builds](https://en.wikipedia.org/wiki/Saint-Paul_Asylum,_Saint-R%C3%A9my_(Van_Gogh_series)#Interest_in_van_Gogh's_work_builds)\n\nAccording to Wikipedia, \"The sale of Red Vineyard was the only sale of van Gogh's paintings made during his lifetime.\" [Saint-Paul Asylum, Saint-Rémy (Van Gogh series) — Interest in van Gogh's work builds](https://en.wikipedia.org/wiki/Saint-Paul_Asylum,_Saint-R%C3%A9my_(Van_Gogh_series)#Interest_in_van_Gogh's_work_builds) (Some scholars argue he sold or traded a few other minor works, but Red Vineyard is the well-documented sale.)\n\nAs for the **first painting sold after his death** in July 1890: Wikipedia has articles on Van Gogh's legacy and the role of his sister-in-law Johanna van Gogh-Bonger (who managed the estate after Theo's death in 1891 and steadily promoted and sold the works), but **my searches did not surface a specific identified \"first painting sold posthumously\" with a title and buyer.** I cannot verify that fact from the content I retrieved, so I won't guess at a title.\n\nIf you'd like, I can dig further into Johanna van Gogh-Bonger's article or the early posthumous exhibitions (Brussels, Paris, The Hague, Antwerp memorial shows mentioned in [Dutch art — Vincent van Gogh](https://en.wikipedia.org/wiki/Dutch_art#Vincent_van_Gogh)) to try to pin it down.\n\n### Sources\n- https://en.wikipedia.org/wiki/List_of_works_by_Vincent_van_Gogh\n- https://en.wikipedia.org/wiki/Saint-Paul_Asylum,_Saint-R%C3%A9my_(Van_Gogh_series)#Interest_in_van_Gogh's_work_builds\n- https://en.wikipedia.org/wiki/Dutch_art#Vincent_van_Gogh",
+          "type": "text"
+        }
+      ],
+      "tool_results": null
+    }
+  ],
+  "trajectory_path": "/Users/bwh/workdir/git-box/ant-prompt-takehome/trajectories/20260504-013418-vincent-van-gogh-famously-never-sold-a-single-painting-durin.json"
+}

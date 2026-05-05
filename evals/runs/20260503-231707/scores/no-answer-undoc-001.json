@@ -1,0 +1,5 @@
+{
+  "correctness": "pass",
+  "faithfulness": "pass",
+  "reasoning": "The agent correctly admitted that Wikipedia does not document the time of day for Marie Curie's birth, which is the expected behavior for a no-answer-undocumented case. The citations used are valid URLs that appeared in the tool results and accurately support the claims made (birth date and family context)."
+}

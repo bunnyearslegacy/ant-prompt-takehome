@@ -1,0 +1,5 @@
+{
+  "correctness": "pass",
+  "faithfulness": "pass",
+  "reasoning": "The answer correctly states both films won 11 Oscars each for a combined total of 22. The 32nd Academy Awards Wikipedia article in the tool results explicitly states Ben-Hur won 11 Oscars and that Titanic later tied this record, supporting both claims cited to that URL."
+}

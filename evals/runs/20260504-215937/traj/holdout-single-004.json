@@ -1,0 +1,235 @@
+{
+  "question": "What is the only aquatic mammal endemic to the Caspian Sea?",
+  "answer": "Verified. The **Caspian seal** (*Pusa caspica*) is the only aquatic mammal endemic to the Caspian Sea. It is one of the smallest members of the earless seal family and is found exclusively in the brackish Caspian Sea. [Caspian seal](https://en.wikipedia.org/wiki/Caspian_seal)\n\n## Sources\n- [Caspian seal](https://en.wikipedia.org/wiki/Caspian_seal)",
+  "stop_reason": "end_turn",
+  "turns": 2,
+  "search_calls": 1,
+  "model": "claude-opus-4-7",
+  "timestamp": "2026-05-04T22:01:42",
+  "transcript": [
+    {
+      "turn": 0,
+      "stop_reason": "tool_use",
+      "usage": {
+        "cache_creation": {
+          "ephemeral_1h_input_tokens": 0,
+          "ephemeral_5m_input_tokens": 0
+        },
+        "cache_creation_input_tokens": 0,
+        "cache_read_input_tokens": 2380,
+        "inference_geo": "global",
+        "input_tokens": 462,
+        "output_tokens": 132,
+        "server_tool_use": null,
+        "service_tier": "standard"
+      },
+      "content": [
+        {
+          "citations": null,
+          "text": "The only aquatic mammal endemic to the Caspian Sea is the **Caspian seal** (*Pusa caspica*). Let me verify this.",
+          "type": "text"
+        },
+        {
+          "id": "toolu_01KPG5eWVHXaM6XixcvEKBva",
+          "caller": {
+            "type": "direct"
+          },
+          "input": {
+            "query": "Caspian seal endemic Caspian Sea"
+          },
+          "name": "search_wikipedia",
+          "type": "tool_use"
+        }
+      ],
+      "tool_results": [
+        {
+          "type": "tool_result",
+          "tool_use_id": "toolu_01KPG5eWVHXaM6XixcvEKBva",
+          "content": {
+            "query": "Caspian seal endemic Caspian Sea",
+            "did_you_mean": null,
+            "results": [
+              {
+                "title": "Caspian seal",
+                "description": "Species of seal endemic to the Caspian Sea",
+                "url": "https://en.wikipedia.org/wiki/Caspian_seal",
+                "lead": "The Caspian seal (Pusa caspica, syn. Phoca caspica) is one of the smallest members of the earless seal family and unique in that it is found exclusively in the brackish Caspian Sea. It lives along the shorelines, but also on the many rocky islands and floating blocks of ice that dot the Caspian Sea. In winter and cooler parts of the spring and autumn season, it populates the northern Caspian coastline. As the ice melts in the summer and warmer parts of the spring and autumn season, it also occurs in the deltas of the Volga and Ural Rivers, as well as the southern latitudes of the Caspian where the water is cooler due to greater depth.\nEvidence suggests that the colonization events of Caspian seals were probably facilitated by river connections from the Arctic that have since disappeared, land-locking the populations sometime before the major Pleistocene glaciations.\nSince the beginning of the 1900s, the population has dropped by over 90%. In 2022, a substantial die-off of the endangered species was reported, threatening the isolated population at an estimated number from fewer than 70,000 by the Caspian Seals Research and Rehabilitation Center to 168,000 by the Marine Mammal Protec […truncated]",
+                "matched_section": null,
+                "section_url": null,
+                "section_content": null,
+                "sections": [
+                  "Description",
+                  "Diet",
+                  "Behavior and ecology",
+                  "Reproduction",
+                  "Habitat",
+                  "Threats",
+                  "Diseases",
+                  "Ecological threats"
+                ]
+              },
+              {
+                "title": "Caspian Sea",
+                "description": "Lake in Eurasia",
+                "url": "https://en.wikipedia.org/wiki/Caspian_Sea",
+                "lead": "The Caspian Sea is the world's largest inland body of water, described as the world's largest lake and usually referred to as a full-fledged sea. An endorheic basin, it is situated in both Europe and Asia: east of the Caucasus, west of the broad steppe of Central Asia, south of the fertile plains of Southern Russia in Eastern Europe, and north of the mountainous Iranian Plateau. It covers a surface area of 371,000 km2 (143,244 sq mi) (excluding the highly saline lagoon of Garabogazköl to its east), an area similar to Japan, with a volume of 78,200 km3 (19,000 cu mi). It has a salinity of approximately 1.2% (12 g/L), about a third of the salinity of average seawater. It is bounded by Kazakhstan to the northeast, Russia to the northwest, Azerbaijan to the southwest, Iran to the south, and Turkmenistan to the southeast. The name of the Caspian Sea is derived from the ancient Iranic Caspi people.\nThe lake stretches 1,200 km (750 mi) from north to south, with an average width of 320 km (200 mi). Its gross coverage is 386,400 km2 (149,200 sq mi) and the surface is about 27 m (89 ft) below sea level. Its main freshwater inflow, Europe's longest river, the Volga, enters at the shallow nort […truncated]",
+                "matched_section": "Convention on the Legal Status of the Caspian Sea",
+                "section_url": "https://en.wikipedia.org/wiki/Caspian_Sea#Convention_on_the_Legal_Status_of_the_Caspian_Sea",
+                "section_content": "The five littoral states build consensus on legally binding governance of the Caspian Sea through Special Working Groups of a Convention on the Legal Status of the Caspian Sea. In advance of a Caspian Summit, the 51st Special Working Group took place in Astana in May 2018 and found consensus on multiple agreements: Agreements on cooperation in the field of transport; trade and economic cooperation; prevention of incidents on the sea; combating terrorism; fighting against organized crime; and border security cooperation.\nThe convention grants jurisdiction over 24 km (15 mi) of territorial waters to each neighboring country, plus an additional 16 km (10 mi) of exclusive fishing rights on the surface, while the rest is international waters. The seabed, on the other hand, remains undefined, subject to bilateral agreements between countries. Thus, the Caspian Sea is legally neither fully a sea nor a lake.\nWhile the convention addresses caviar production, oil and gas extraction, and military uses, it does not touch on environmental issues.",
+                "sections": [
+                  "Etymology",
+                  "Basin countries",
+                  "Border countries",
+                  "North",
+                  "East",
+                  "West",
+                  "South",
+                  "Former border countries",
+                  "Physical characteristics",
+                  "Formation",
+                  "Geography",
+                  "Climate",
+                  "Hydrology",
+                  "Environmental degradation",
+                  "Flora and fauna",
+                  "Flora",
+                  "Fauna",
+                  "History",
+                  "Geology",
+                  "Early settlement nearby",
+                  "Fossil fuel",
+                  "Geography, geology and navigation studies",
+                  "Cities",
+                  "Ancient",
+                  "Modern",
+                  "Economy",
+                  "Oil and gas",
+                  "Transport",
+                  "Political issues",
+                  "Territorial status",
+                  "Coastline",
+                  "Negotiations",
+                  "Caspian Summit",
+                  "Convention on the Legal Status of the Caspian Sea",
+                  "Crossborder inflow",
+                  "Transportation",
+                  "Canals"
+                ]
+              },
+              {
+                "title": "Baikal seal",
+                "description": "Species of freshwater seal",
+                "url": "https://en.wikipedia.org/wiki/Baikal_seal",
+                "lead": "The Baikal seal (Pusa sibirica), also known as Lake Baikal seal or nerpa (нерпа), is a species of earless seal endemic to Lake Baikal in Siberia, Russia. The Baikal seal is one of the smallest earless/true seals, and one of the few exclusively freshwater pinniped species. The related Caspian seal inhabits another lake, albeit being saltwater, the Caspian Sea. Both species are closely related to the ringed seal, which inhabits the Arctic Ocean.\nA subpopulation of inland harbour seals living in the Hudson Bay region of Quebec, Canada (the Lacs des Loups Marins harbour seals), as well as the Saimaa ringed seal and the Ladoga seal (both ringed seal subspecies), are also found in fresh water, but these seals are part of species that also have marine populations, instead of being distinct species.\nThe most recent population estimates are 80,000 to 100,000 animals, roughly equaling the expected carrying capacity of the lake. At present, the species is not considered threatened.",
+                "matched_section": null,
+                "section_url": null,
+                "section_content": null,
+                "sections": [
+                  "Description",
+                  "Evolution",
+                  "Distribution",
+                  "Biology",
+                  "Life history",
+                  "Relation to humans and conservation"
+                ]
+              },
+              {
+                "title": "Black Sea",
+                "description": "Eurasian sea northeast of the Mediterranean",
+                "url": "https://en.wikipedia.org/wiki/Black_Sea",
+                "lead": "The Black Sea is a marginal sea lying between Europe and Asia, east of the Balkans, south of the East European Plain, west of the Caucasus, and north of Anatolia. It is bounded by Bulgaria, Georgia, Romania, Russia, Turkey, and Ukraine. The Black Sea is supplied by major rivers, principally the Danube, Dnieper and Dniester. Consequently, while six countries have a coastline on the sea, its drainage basin includes parts of 24 countries in Europe.\nThe Black Sea, not including the Sea of Azov, covers 436,400 km2 (168,500 sq mi), has a maximum depth of 2,212 m (7,257 ft), and a volume of 547,000 km3 (131,000 cu mi).\nMost of its coasts ascend rapidly.\nThese rises are the Pontic Mountains to the south, the southwest-facing peninsulas, the Caucasus Mountains to the east, and the Crimean Mountains to the mid-north.\nIn the west, the coast is generally small floodplains below foothills such as the Strandzha; Cape Emine, a dwindling of the east end of the Balkan Mountains; and the Dobruja Plateau considerably farther north. The longest east–west extent is about 1,175 km (730 mi). Important cities along the coast include (clockwise from the Bosporus) the northern suburbs of Istanbul, Burgas, V […truncated]",
+                "matched_section": null,
+                "section_url": null,
+                "section_content": null,
+                "sections": [
+                  "Name",
+                  "Modern names",
+                  "Historical names and etymology",
+                  "Geography",
+                  "Coastline and exclusive economic zones",
+                  "Drainage basin",
+                  "Islands",
+                  "Climate",
+                  "Geology and bathymetry",
+                  "Chronostratigraphy",
+                  "Hydrology",
+                  "Hydrochemistry",
+                  "Ecology",
+                  "Marine",
+                  "Phytoplankton",
+                  "Animal species",
+                  "Ecological effects of pollution",
+                  "History",
+                  "Mediterranean connection during the Holocene",
+                  "Deluge hypothesis",
+                  "Archaeology",
+                  "Recorded history",
+                  "Modern history",
+                  "World Wars",
+                  "21st century",
+                  "Economy and politics",
+                  "Navigation",
+                  "Fishing",
+                  "Hydrocarbon exploration",
+                  "Trans-sea cooperation",
+                  "Urban areas",
+                  "Tourism",
+                  "Modern military use",
+                  "Informational notes",
+                  "General and cited references"
+                ]
+              },
+              {
+                "title": "Paratethys",
+                "description": "Prehistoric shallow inland sea in Eurasia",
+                "url": "https://en.wikipedia.org/wiki/Paratethys",
+                "lead": "The Paratethys Sea, Paratethys Ocean, Paratethys realm or just Paratethys (meaning \"beside Tethys\"), was a large shallow inland sea that covered much of mainland Europe and parts of western Asia during the middle to late Cenozoic, from the late Paleogene to the late Neogene, and is regarded as the largest inland sea in history. At its greatest extent, it stretched from the region north of the Alps over Central Europe to the Aral Sea in Central Asia.\nParatethys formed about 34 Mya (million years ago) at the beginning of the Oligocene epoch, when the northern region of the Tethys Ocean (Peri-Tethys) was separated from the Mediterranean region of the Tethys realm due to the formation of the Alps, Carpathians, Dinarides, Taurus and Elburz mountains. Paratethys was at times reconnected with the Tethys or its successors (the Mediterranean Sea or the Indian Ocean) during the Oligocene and the early and middle Miocene times, but at the onset of the late Miocene epoch, the tectonically trapped sea turned into a megalake from the eastern Alps to what is now Kazakhstan. From the Pliocene epoch onward (after 5 million years ago), Paratethys became progressively shallower. Today's Black Sea, Ca […truncated]",
+                "matched_section": "Short-lived open seas",
+                "section_url": "https://en.wikipedia.org/wiki/Paratethys#Short-lived_open_seas",
+                "section_content": "After the Badenian Flooding, in the middle Miocene, Paratethys was characterized by open-marine environments. Brackish and lacustrine basins turned into ventilated seas. Rich marine fauna containing sharks (e.g., megalodon), corals, marine mammals, foraminifera and nanoplankton spread throughout Paratethys from the neighbouring Mediterranean region, probably via the Trans-Tethyan Corridor, an ancient sea-strait located in modern Slovenia.",
+                "sections": [
+                  "Name and research",
+                  "Palaeogeographic evolution",
+                  "Anoxic Giant",
+                  "Short-lived open seas",
+                  "Salt Giants",
+                  "Megalake",
+                  "After Paratethys",
+                  "Paleoecology",
+                  "Fishes",
+                  "Marine mammals"
+                ]
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "turn": 1,
+      "stop_reason": "end_turn",
+      "usage": {
+        "cache_creation": {
+          "ephemeral_1h_input_tokens": 0,
+          "ephemeral_5m_input_tokens": 4600
+        },
+        "cache_creation_input_tokens": 4600,
+        "cache_read_input_tokens": 2380,
+        "inference_geo": "global",
+        "input_tokens": 1,
+        "output_tokens": 158,
+        "server_tool_use": null,
+        "service_tier": "standard"
+      },
+      "content": [
+        {
+          "citations": null,
+          "text": "Verified. The **Caspian seal** (*Pusa caspica*) is the only aquatic mammal endemic to the Caspian Sea. It is one of the smallest members of the earless seal family and is found exclusively in the brackish Caspian Sea. [Caspian seal](https://en.wikipedia.org/wiki/Caspian_seal)\n\n## Sources\n- [Caspian seal](https://en.wikipedia.org/wiki/Caspian_seal)",
+          "type": "text"
+        }
+      ],
+      "tool_results": null
+    }
+  ],
+  "trajectory_path": "/Users/bwh/workdir/git-box/ant-prompt-takehome/trajectories/20260504-220142-what-is-the-only-aquatic-mammal-endemic-to-the-caspian-sea.json"
+}

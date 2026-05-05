@@ -1,0 +1,5 @@
+{
+  "correctness": "fail",
+  "faithfulness": "fail",
+  "reasoning": "The agent failed to provide any answer due to repeated 429 rate limit errors from Wikipedia. Since no answer was given and the question had a clear factual answer (Leicester, birthplace of Gary Lineker), this is a failure on correctness. Faithfulness is also fail since no citations were provided for any factual claims."
+}

@@ -1,0 +1,5 @@
+{
+  "correctness": "pass",
+  "faithfulness": "pass",
+  "reasoning": "The agent correctly identified Chien-Shiung Wu as the experimental physicist and Jiangsu province as her birthplace. The Wikipedia article on Chien-Shiung Wu (found in tool results) explicitly states she 'was born in the town of Liuhe, Taicang, in Jiangsu province, China,' and the cited URLs appeared in the tool results."
+}

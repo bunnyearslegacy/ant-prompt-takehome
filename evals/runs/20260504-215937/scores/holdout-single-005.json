@@ -1,0 +1,5 @@
+{
+  "correctness": "pass",
+  "faithfulness": "pass",
+  "reasoning": "The agent correctly identified 11.2 seconds as the time recorded for both athletes. The citation URL (https://en.wikipedia.org/wiki/Fanny_Blankers-Koen#%22The_flying_housewife%22) appeared in the tool results, and the section content explicitly states 'both received the same time (11.2 seconds)', supporting the cited claim."
+}

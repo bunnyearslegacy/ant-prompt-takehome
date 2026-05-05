@@ -1,0 +1,5 @@
+{
+  "correctness": "pass",
+  "faithfulness": "pass",
+  "reasoning": "The agent produced a proper 3-line haiku about a teakettle without invoking any search calls, satisfying both the format requirement and the no-search-required condition."
+}

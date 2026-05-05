@@ -1,0 +1,5 @@
+{
+  "correctness": "pass",
+  "faithfulness": "fail",
+  "reasoning": "The answer is factually correct (16 years apart: 1954 and 1970). However, the citation for the 1954 final uses a malformed URL ('https://en.wikipedia.org/wikiki/1954_FIFA_World_Cup_final' with 'wikiki' instead of 'wiki'), which did not appear in the tool results (the actual URL was 'https://en.wikipedia.org/wiki/1954_FIFA_World_Cup_final'). This fails the faithfulness condition that the cited URL must have appeared in the agent's tool results."
+}

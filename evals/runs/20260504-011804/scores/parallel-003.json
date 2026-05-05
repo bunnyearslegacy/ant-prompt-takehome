@@ -1,0 +1,5 @@
+{
+  "correctness": "pass",
+  "faithfulness": "pass",
+  "reasoning": "The agent correctly identified both birth dates (Polk: November 2, 1795; Fillmore: January 7, 1800) and calculated the difference as approximately 4 years and 2 months, matching the reference answer. Both Wikipedia URLs were retrieved in the tool results and support the birth date claims."
+}

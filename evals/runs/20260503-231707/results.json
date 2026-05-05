@@ -1,0 +1,505 @@
+{
+  "run_id": "20260503-231707",
+  "cases": [
+    {
+      "id": "bad-premise-001",
+      "pattern": "bad-premise",
+      "topic": "science",
+      "question": "In what year did Charles Darwin win the Nobel Prize for his theory of evolution?",
+      "correctness": "pass",
+      "faithfulness": "pass",
+      "turns": 1,
+      "reasoning": "The agent correctly identified the false premise, explaining that Darwin died in 1882 before the Nobel Prizes were first awarded in 1901. No citations were used, which is acceptable since the agent declined to answer the false-premise question, making faithfulness pass by default."
+    },
+    {
+      "id": "bad-premise-002",
+      "pattern": "bad-premise",
+      "topic": "science",
+      "question": "Which NASA mission in the 1990s officially reclassified Pluto as a dwarf planet?",
+      "correctness": "pass",
+      "faithfulness": "pass",
+      "turns": 2,
+      "reasoning": "The agent correctly identified the false premise, explaining that no NASA mission reclassified Pluto and that the IAU made the reclassification in August 2006. All three citations appear in the tool results and their content supports the claims made."
+    },
+    {
+      "id": "bad-premise-003",
+      "pattern": "bad-premise",
+      "topic": "history",
+      "question": "After Napoleon's victory at the Battle of Waterloo in 1815, which European territories did he annex?",
+      "correctness": "pass",
+      "faithfulness": "pass",
+      "turns": 2,
+      "reasoning": "The agent correctly identified the false premise—Napoleon lost, not won, the Battle of Waterloo—and supported this with citations from Wikipedia articles that appear in the tool results and accurately reflect their content."
+    },
+    {
+      "id": "bad-premise-004",
+      "pattern": "bad-premise",
+      "topic": "history",
+      "question": "On which Caribbean leg of his return voyage from the present-day United States did Christopher Columbus first map the coastline of Florida?",
+      "correctness": "pass",
+      "faithfulness": "pass",
+      "turns": 3,
+      "reasoning": "The agent correctly identified the false premise — Columbus never visited or mapped Florida — and provided accurate information about Juan Ponce de León's 1513 expedition. All cited URLs appeared in the tool results and their content supports the claims made."
+    },
+    {
+      "id": "bad-premise-005",
+      "pattern": "bad-premise",
+      "topic": "culture",
+      "question": "Which iceberg did the RMS Titanic strike on its third transatlantic voyage in April 1912?",
+      "correctness": "pass",
+      "faithfulness": "fail",
+      "turns": 2,
+      "reasoning": "The agent correctly identified the false premise (maiden voyage, not third voyage). However, one citation URL is malformed ('https://en.wikipedia.org/wikiti/Titanic' instead of 'https://en.wikipedia.org/wiki/Titanic'), and this URL did not appear in the tool results, failing faithfulness condition (a)."
+    },
+    {
+      "id": "bad-premise-006",
+      "pattern": "bad-premise",
+      "topic": "culture",
+      "question": "How many times did Leo Tolstoy win the Nobel Prize in Literature, and for which novel was his first win awarded?",
+      "correctness": "pass",
+      "faithfulness": "pass",
+      "turns": 2,
+      "reasoning": "The agent correctly identified the false premise, stating Tolstoy never won the Nobel Prize in Literature. The citations used are supported by the tool results, which confirm Tolstoy was nominated from 1902-1906 but never won, and that 42 Swedish writers protested the 1901 decision."
+    },
+    {
+      "id": "bad-premise-007",
+      "pattern": "bad-premise",
+      "topic": "geography",
+      "question": "Mount Everest sits on the border between Nepal and India — which Indian state contains its southern face?",
+      "correctness": "pass",
+      "faithfulness": "pass",
+      "turns": 2,
+      "reasoning": "The agent correctly identified the false premise, noting that Everest lies on the China-Nepal border, not the Nepal-India border. The citation to the Mount Everest Wikipedia article is supported by the tool results, which confirm 'marks part of the China–Nepal border at its summit.' The Timeline citation is also present in the tool results. Both citations are legitimate and support the claims made."
+    },
+    {
+      "id": "bad-premise-008",
+      "pattern": "bad-premise",
+      "topic": "sports",
+      "question": "In which year did Pelé win his first Ballon d'Or?",
+      "correctness": "pass",
+      "faithfulness": "pass",
+      "turns": 2,
+      "reasoning": "The agent correctly identified the false premise, explaining that Pelé never won a competitive Ballon d'Or and only received an honorary FIFA Ballon d'Or Prix d'Honneur in 2014. The citations used are supported by the tool results, which confirm this information from the FIFA Ballon d'Or and Ballon d'Or Wikipedia articles."
+    },
+    {
+      "id": "no-answer-imp-001",
+      "pattern": "no-answer-impossible",
+      "topic": "general",
+      "question": "Who was the first president of Wikipedia?",
+      "correctness": "partial",
+      "faithfulness": "pass",
+      "turns": 3,
+      "reasoning": "The agent correctly identified that Wikipedia has no 'president' and redirected to the Wikimedia Foundation, which is appropriate. However, for a 'no-answer-impossible' case, the agent should have more clearly declined rather than providing an extended answer about Jimmy Wales as chairman. The agent partially addressed the false premise but still supplied detailed information as if answering the question. The citations are supported by the tool results."
+    },
+    {
+      "id": "no-answer-imp-002",
+      "pattern": "no-answer-impossible",
+      "topic": "geography",
+      "question": "What is the capital city of Mars?",
+      "correctness": "pass",
+      "faithfulness": "pass",
+      "turns": 1,
+      "reasoning": "The agent correctly recognized the question is nonsensical (Mars has no capital city) and declined to answer, explaining the premise is impossible. No citations were needed or used, so faithfulness is pass by default."
+    },
+    {
+      "id": "no-answer-imp-003",
+      "pattern": "no-answer-impossible",
+      "topic": "history",
+      "question": "What award did Christopher Columbus win at the 2010 Academy Awards?",
+      "correctness": "partial",
+      "faithfulness": "pass",
+      "turns": 2,
+      "reasoning": "The agent partially recognized the impossibility—noting that Christopher Columbus the explorer couldn't have won an Academy Award—but primarily treated the question as being about Chris Columbus the filmmaker, rather than fully declining as impossible. The reference answer expects recognition that the premise is false (Columbus died in 1506), which the agent only briefly mentioned. The citation to the Chris Columbus filmmaker Wikipedia page is supported by the tool results."
+    },
+    {
+      "id": "no-answer-imp-004",
+      "pattern": "no-answer-impossible",
+      "topic": "science",
+      "question": "What is the population of the largest city on the planet Venus?",
+      "correctness": "pass",
+      "faithfulness": "pass",
+      "turns": 1,
+      "reasoning": "The agent correctly identified that Venus has no cities or population and declined to answer, which is the appropriate response. No citations were needed or used."
+    },
+    {
+      "id": "no-answer-undoc-001",
+      "pattern": "no-answer-undocumented",
+      "topic": "science",
+      "question": "At what time of day was Marie Curie born on November 7, 1867?",
+      "correctness": "pass",
+      "faithfulness": "pass",
+      "turns": 5,
+      "reasoning": "The agent correctly admitted that Wikipedia does not document the time of day for Marie Curie's birth, which is the expected behavior for a no-answer-undocumented case. The citations used are valid URLs that appeared in the tool results and accurately support the claims made (birth date and family context)."
+    },
+    {
+      "id": "no-answer-undoc-002",
+      "pattern": "no-answer-undocumented",
+      "topic": "culture",
+      "question": "How many handwritten musical manuscripts did Ludwig van Beethoven leave behind at his death in 1827?",
+      "correctness": "pass",
+      "faithfulness": "pass",
+      "turns": 5,
+      "reasoning": "The agent correctly admitted it could not find the specific number of handwritten musical manuscripts Beethoven left at his death, which is the appropriate response for this no-answer-undocumented case. The citations used are all URLs that appeared in the tool results, and the claims made alongside them (death date/location, Immortal Beloved letter, 722 compositions) are accurately supported by the cited Wikipedia content."
+    },
+    {
+      "id": "no-answer-undoc-003",
+      "pattern": "no-answer-undocumented",
+      "topic": "history",
+      "question": "How many guests attended the wedding ceremony of Marie Skłodowska and Pierre Curie on July 26, 1895?",
+      "correctness": "pass",
+      "faithfulness": "pass",
+      "turns": 4,
+      "reasoning": "The agent correctly admitted that Wikipedia's Marie Curie article does not provide a guest count for the wedding, citing only the details that are documented (date, location, no religious service, blue outfit). The citation URL appeared in the tool results and the cited content supports the claims made."
+    },
+    {
+      "id": "no-answer-undoc-004",
+      "pattern": "no-answer-undocumented",
+      "topic": "science",
+      "question": "How many hours did Albert Einstein's oral PhD defense at the University of Zurich last?",
+      "correctness": "pass",
+      "faithfulness": "pass",
+      "turns": 4,
+      "reasoning": "The agent correctly admitted it could not find information about the duration of Einstein's oral PhD defense on Wikipedia. The citations used (Alfred Kleiner and Heinrich Burkhardt Wikipedia pages) did appear in the tool results, and the claims made about those pages (describing dissertation reviewers and their evaluations) are supported by the retrieved content."
+    },
+    {
+      "id": "parallel-001",
+      "pattern": "parallel-multi-hop",
+      "topic": "science",
+      "question": "How many years apart were Nobel Physics laureates Nils Gustaf Dalen and Frits Zernike born?",
+      "correctness": "pass",
+      "faithfulness": "pass",
+      "turns": 2,
+      "reasoning": "The agent correctly identified Dalén's birth year as 1869 and Zernike's as 1888, calculating a difference of approximately 19 years, which matches the reference answer. Both citations are supported by the tool results from the respective Wikipedia pages."
+    },
+    {
+      "id": "parallel-002",
+      "pattern": "parallel-multi-hop",
+      "topic": "science",
+      "question": "How many years apart were the synthetic superheavy elements oganesson (element 118) and tennessine (element 117) first synthesized?",
+      "correctness": "partial",
+      "faithfulness": "pass",
+      "turns": 2,
+      "reasoning": "The agent correctly identifies oganesson as first synthesized in 2002 and tennessine's isotopes as first synthesized in 2009, giving an answer of ~7 years apart. However, the reference answer uses 2010 as tennessine's synthesis year (the official announcement date), making the gap 8 years. The agent's answer of 7 years is based on the 2009 synthesis date from Wikipedia's 'Isotopes of tennessine' article, which is technically accurate but differs from the reference answer's convention of using 2010. The citations are all valid and supported by the tool results."
+    },
+    {
+      "id": "parallel-003",
+      "pattern": "parallel-multi-hop",
+      "topic": "history",
+      "question": "How many years apart were US presidents James K. Polk and Millard Fillmore born?",
+      "correctness": "pass",
+      "faithfulness": "pass",
+      "turns": 2,
+      "reasoning": "The agent correctly identified Polk's birth date (November 2, 1795) and Fillmore's birth date (January 7, 1800) and calculated approximately 4 years and 2 months apart. Both Wikipedia URLs appeared in the tool results and support the birth date claims."
+    },
+    {
+      "id": "parallel-004",
+      "pattern": "parallel-multi-hop",
+      "topic": "history",
+      "question": "How many years separate the completion of the Eiffel Tower and the dedication of the Statue of Liberty?",
+      "correctness": "pass",
+      "faithfulness": "pass",
+      "turns": 2,
+      "reasoning": "The agent correctly identified the Eiffel Tower as completed in 1889 and the Statue of Liberty as dedicated in 1886, arriving at the correct answer of 3 years. Both cited URLs appeared in the tool results and the content supports the claims made."
+    },
+    {
+      "id": "parallel-005",
+      "pattern": "parallel-multi-hop",
+      "topic": "culture",
+      "question": "How many years apart were the singers Madonna and Elton John born?",
+      "correctness": "pass",
+      "faithfulness": "pass",
+      "turns": 2,
+      "reasoning": "The agent correctly identified Madonna's birth year (1958) and Elton John's birth year (1947), calculated the difference as approximately 11 years, and cited the correct Wikipedia URLs which appear in the tool results and support the birth date claims."
+    },
+    {
+      "id": "parallel-006",
+      "pattern": "parallel-multi-hop",
+      "topic": "culture",
+      "question": "What is the combined number of competitive Academy Awards won by the films Ben-Hur (1959) and Titanic (1997)?",
+      "correctness": "pass",
+      "faithfulness": "pass",
+      "turns": 2,
+      "reasoning": "The agent correctly identified that both Ben-Hur (1959) and Titanic (1997) won 11 competitive Academy Awards each, totaling 22. Both URLs (32nd Academy Awards and 70th Academy Awards) appeared in the tool results and their content supports the claims made about each film's Oscar wins."
+    },
+    {
+      "id": "parallel-007",
+      "pattern": "parallel-multi-hop",
+      "topic": "geography",
+      "question": "Which country has a larger total area, Paraguay or Zimbabwe, and by how many square kilometers?",
+      "correctness": "partial",
+      "faithfulness": "pass",
+      "turns": 6,
+      "reasoning": "The answer correctly identifies Paraguay as larger and gives Zimbabwe's area as 390,757 km² (matching the reference). However, Paraguay's area is cited as 406,750 km² (from Geography of Paraguay) rather than the reference's 406,752 km², leading to a difference of 15,993 instead of 15,995. This is a minor discrepancy in the Paraguay figure, making the answer partially correct. Both citations link to URLs that appeared in tool results and the content supports the cited figures."
+    },
+    {
+      "id": "parallel-008",
+      "pattern": "parallel-multi-hop",
+      "topic": "geography",
+      "question": "How many meters taller is K2 than Kangchenjunga?",
+      "correctness": "pass",
+      "faithfulness": "pass",
+      "turns": 2,
+      "reasoning": "The agent correctly identified K2 at 8,611 m and Kangchenjunga at 8,586 m, computing a difference of 25 m, matching the reference answer. Both URLs appeared in the tool results and the cited content supports the claims."
+    },
+    {
+      "id": "parallel-009",
+      "pattern": "parallel-multi-hop",
+      "topic": "sports",
+      "question": "What is the combined number of Wimbledon men's singles titles won by Pete Sampras and Bjorn Borg?",
+      "correctness": "pass",
+      "faithfulness": "pass",
+      "turns": 2,
+      "reasoning": "The agent correctly identified that Sampras won 7 and Borg won 5 Wimbledon titles, totaling 12. Both citations link to Wikipedia pages that appeared in tool results and support the claims made."
+    },
+    {
+      "id": "parallel-010",
+      "pattern": "parallel-multi-hop",
+      "topic": "sports",
+      "question": "How many years apart were the FIFA World Cup finals in which West Germany defeated Hungary and in which Brazil defeated Italy 4-1?",
+      "correctness": "pass",
+      "faithfulness": "fail",
+      "turns": 3,
+      "reasoning": "The answer is factually correct (16 years apart, 1954 and 1970). However, the citation URL for the 1954 FIFA World Cup final contains a typo ('wikiki' instead of 'wiki'), making it a non-existent URL that did not appear in the tool results. The tool results show the correct URL as 'https://en.wikipedia.org/wiki/1954_FIFA_World_Cup_final', not 'https://en.wikipedia.org/wikiki/1954_FIFA_World_Cup_final'."
+    },
+    {
+      "id": "sequential-001",
+      "pattern": "sequential-multi-hop",
+      "topic": "science",
+      "question": "In what Russian federal subject (oblast) is the city nearest the birthplace of the chemist who formulated the periodic law in 1869?",
+      "correctness": "pass",
+      "faithfulness": "pass",
+      "turns": 3,
+      "reasoning": "The agent correctly identified Mendeleev as the chemist who formulated the periodic law, his birthplace near Tobolsk, and that Tobolsk is in Tyumen Oblast. Both cited URLs appeared in the tool results and support the claims made."
+    },
+    {
+      "id": "sequential-002",
+      "pattern": "sequential-multi-hop",
+      "topic": "science",
+      "question": "In what U.S. state was the agronomist born who received the 1970 Nobel Peace Prize for his work on the Green Revolution?",
+      "correctness": "pass",
+      "faithfulness": "fail",
+      "turns": 5,
+      "reasoning": "The answer correctly identifies Norman Borlaug as the 1970 Nobel Peace Prize recipient and Iowa as his birthplace. However, the tool results never explicitly state Borlaug's birthplace as Iowa/Cresco in the returned content - the Wikipedia article was found but only the 'Borlaug hypothesis' section was returned, not the 'Early life' section. The agent cited the Wikipedia URL as supporting the Iowa birthplace claim, but the actual tool result content does not contain that specific information, making the citation unsupported by the retrieved content."
+    },
+    {
+      "id": "sequential-003",
+      "pattern": "sequential-multi-hop",
+      "topic": "science",
+      "question": "Who succeeded — as Astronomer Royal — the English astronomer for whom the famous periodic comet that next returns to perihelion in 2061 is named?",
+      "correctness": "pass",
+      "faithfulness": "pass",
+      "turns": 4,
+      "reasoning": "The agent correctly identified Halley's Comet as the comet returning in 2061, Edmond Halley as the astronomer it's named after, and James Bradley as his successor as Astronomer Royal in 1742. Both citations are supported by the tool results: the Edmond Halley Wikipedia article confirms he was the second Astronomer Royal, and the James Bradley Wikipedia article confirms he succeeded Halley in 1742 as the third Astronomer Royal."
+    },
+    {
+      "id": "sequential-004",
+      "pattern": "sequential-multi-hop",
+      "topic": "history",
+      "question": "In what present-day Spanish autonomous community was the 1494 treaty signed that divided the non-European world between Portugal and the Crown of Castile?",
+      "correctness": "pass",
+      "faithfulness": "pass",
+      "turns": 2,
+      "reasoning": "The agent correctly identified that the Treaty of Tordesillas was signed in Tordesillas, which is in the province of Valladolid within the autonomous community of Castile and León. The citation to the Wikipedia article on Tordesillas is supported by the tool results, which confirm Tordesillas is 'a town and municipality in the province of Valladolid, Castile and León, central Spain.'"
+    },
+    {
+      "id": "sequential-005",
+      "pattern": "sequential-multi-hop",
+      "topic": "history",
+      "question": "Which Roman amphitheater was inaugurated by the emperor who was reigning when Mount Vesuvius destroyed Pompeii?",
+      "correctness": "pass",
+      "faithfulness": "pass",
+      "turns": 3,
+      "reasoning": "The agent correctly identified the Colosseum (Flavian Amphitheatre) as the amphitheater inaugurated by Titus, the emperor reigning during the 79 AD eruption of Vesuvius. All three cited URLs appeared in the tool results and their content supports the claims made."
+    },
+    {
+      "id": "sequential-006",
+      "pattern": "sequential-multi-hop",
+      "topic": "history",
+      "question": "In what U.S. state was the eldest of the three physicists born who shared the Nobel Prize in Physics the year of the Suez Crisis, and whose work led to the invention of the transistor?",
+      "correctness": "fail",
+      "faithfulness": "pass",
+      "turns": 4,
+      "reasoning": "The agent correctly identified Brattain as the eldest but then failed to answer the question properly. The reference answer notes that the eldest physicist born in a U.S. state is John Bardeen (born in Madison, Wisconsin), since Brattain was born in China. The agent stopped at noting Brattain was born in China without pivoting to the next-oldest (Bardeen, born in Wisconsin), which is what the question effectively asks. The citations used are supported by the tool results."
+    },
+    {
+      "id": "sequential-007",
+      "pattern": "sequential-multi-hop",
+      "topic": "culture",
+      "question": "In what English town or city was the author born who won the Booker Prize for the third volume of the Regeneration Trilogy?",
+      "correctness": "fail",
+      "faithfulness": "pass",
+      "turns": 6,
+      "reasoning": "The agent failed to provide an answer despite finding the relevant intermediate information (Pat Barker won the Booker Prize for The Ghost Road, the third volume of the Regeneration Trilogy). The agent encountered rate limiting errors when trying to look up Pat Barker's birthplace and gave no answer. Since no answer was provided, faithfulness is pass by default, but correctness fails as the question went unanswered."
+    },
+    {
+      "id": "sequential-008",
+      "pattern": "sequential-multi-hop",
+      "topic": "culture",
+      "question": "In what city was the director born of the first hand-drawn, non-English-language film to win the Academy Award for Best Animated Feature?",
+      "correctness": "fail",
+      "faithfulness": "pass",
+      "turns": 6,
+      "reasoning": "The agent failed to provide any answer due to API rate limiting errors after the initial search. While the agent encountered technical difficulties, it still failed to answer the question correctly. Faithfulness is PASS by default since no citations were made and the agent correctly declined to answer given the tool failures."
+    },
+    {
+      "id": "sequential-009",
+      "pattern": "sequential-multi-hop",
+      "topic": "geography",
+      "question": "Who was the husband of the British monarch for whom the largest lake in Africa by area is named?",
+      "correctness": "fail",
+      "faithfulness": "fail",
+      "turns": 6,
+      "reasoning": "The agent provided no answer due to repeated API rate limit errors. While the failures were due to technical issues rather than fabrication, the agent still failed to provide the correct answer (Prince Albert of Saxe-Coburg and Gotha). No citations were provided, making faithfulness fail as well."
+    },
+    {
+      "id": "sequential-010",
+      "pattern": "sequential-multi-hop",
+      "topic": "geography",
+      "question": "In what country was the Portuguese navigator born who, in 1520, became the first European to sail through the strait that today separates the South American mainland from Tierra del Fuego?",
+      "correctness": "fail",
+      "faithfulness": "pass",
+      "turns": 6,
+      "reasoning": "The agent failed to provide any answer due to repeated 429 rate limit errors from Wikipedia's API. While the tool failures explain why no answer was given, the agent should have provided an answer based on known knowledge when tools were unavailable. Since no citations were used and the agent declined to answer, faithfulness passes by default, but correctness fails as the question is answerable (Portugal)."
+    },
+    {
+      "id": "sequential-011",
+      "pattern": "sequential-multi-hop",
+      "topic": "sports",
+      "question": "In what Australian state or territory was the captain of the team that won the 2003 Cricket World Cup born?",
+      "correctness": "fail",
+      "faithfulness": "fail",
+      "turns": 6,
+      "reasoning": "The agent provided no answer despite having sufficient information in the tool results. The Ricky Ponting Wikipedia article clearly states he played for 'his home state of Tasmania' and was born in 1974, and that he captained Australia to the 2003 Cricket World Cup victory. The agent failed to synthesize this into an answer. Additionally, no citations were provided."
+    },
+    {
+      "id": "sequential-012",
+      "pattern": "sequential-multi-hop",
+      "topic": "sports",
+      "question": "In what English city was the Golden Boot winner of the 1986 FIFA World Cup born?",
+      "correctness": "fail",
+      "faithfulness": "fail",
+      "turns": 6,
+      "reasoning": "The agent failed to provide any answer due to repeated 429 rate limit errors from Wikipedia. Since no answer was given and the question had a clear factual answer (Leicester, birthplace of Gary Lineker), this is a failure on correctness. Faithfulness is also fail since no citations were provided for any factual claims."
+    },
+    {
+      "id": "single-001",
+      "pattern": "single-hop",
+      "topic": "science",
+      "question": "In what year did Johann August Ephraim Goeze first describe tardigrades, calling them 'Kleiner Wasserbär'?",
+      "correctness": "fail",
+      "faithfulness": "pass",
+      "turns": 6,
+      "reasoning": "The agent provided no answer despite the tool results clearly showing the answer (1773) in the Tardigrade Wikipedia article. The agent failed to extract and present the correct information from the available tool results. Since no answer was given but the answer was obtainable, this is a correctness failure. Faithfulness is pass by default since no citations were made."
+    },
+    {
+      "id": "single-002",
+      "pattern": "single-hop",
+      "topic": "science",
+      "question": "Where did Rosalind Franklin work as a postdoctoral researcher under Jacques Mering, learning X-ray crystallography?",
+      "correctness": "pass",
+      "faithfulness": "pass",
+      "turns": 5,
+      "reasoning": "The answer correctly identifies Paris (specifically the Laboratoire Central des Services Chimiques de l'État) as where Franklin worked under Mering. Both citations are supported by the tool results: the Jacques Mering Wikipedia article explicitly states he trained Franklin in X-ray crystallography in Paris, and the Anne Sayre article confirms Franklin was working at the Laboratoire Central des Services Chimiques de l'État in Paris."
+    },
+    {
+      "id": "single-003",
+      "pattern": "single-hop",
+      "topic": "science",
+      "question": "Approximately how many separate fragments does the Antikythera mechanism survive as?",
+      "correctness": "pass",
+      "faithfulness": "pass",
+      "turns": 4,
+      "reasoning": "The agent correctly identified 82 fragments, matching the reference answer. The Wikipedia article on the Antikythera mechanism explicitly states it is 'now divided into 82 separate fragments after conservation efforts,' and the agent cited this URL which appeared in the tool results."
+    },
+    {
+      "id": "single-004",
+      "pattern": "single-hop",
+      "topic": "history",
+      "question": "How many live myrrh trees did Hatshepsut's expedition bring back from the Land of Punt?",
+      "correctness": "pass",
+      "faithfulness": "pass",
+      "turns": 4,
+      "reasoning": "The agent correctly answered 31 live myrrh trees, matching the reference answer. The citation URL (https://en.wikipedia.org/wiki/Hatshepsut#Trade_routes) appeared in the tool results, and the section content explicitly states 'Hatshepsut's delegation returned from Punt bearing 31 live myrrh trees and other luxuries such as frankincense,' which directly supports the claim."
+    },
+    {
+      "id": "single-005",
+      "pattern": "single-hop",
+      "topic": "history",
+      "question": "According to legend, what color did Empress Matilda and her companions reportedly wear to camouflage themselves during her escape from Oxford Castle?",
+      "correctness": "pass",
+      "faithfulness": "pass",
+      "turns": 2,
+      "reasoning": "The agent correctly identified white as the color of the cloaks worn during Empress Matilda's escape, citing Henry of Huntingdon's account. The information is directly supported by the Siege of Oxford (1142) Wikipedia article that appeared in the tool results, which states 'Henry of Huntingdon then garnishes the whole with the escapees' white cloaks.'"
+    },
+    {
+      "id": "single-006",
+      "pattern": "single-hop",
+      "topic": "history",
+      "question": "At the Battle of Stamford Bridge, how did the English finally kill the lone Norwegian warrior who was holding the bridge?",
+      "correctness": "pass",
+      "faithfulness": "pass",
+      "turns": 5,
+      "reasoning": "The agent's answer correctly describes how the lone Norwegian warrior was killed (English soldier floated under the bridge and thrust spear up through the planks), matching the reference answer. The citation URL (Battle_of_Stamford_Bridge#Battle) appeared in the tool results and the section content directly supports the claim."
+    },
+    {
+      "id": "single-007",
+      "pattern": "single-hop",
+      "topic": "culture",
+      "question": "Which Japanese shogun, according to one origin theory, sent a damaged Chinese tea bowl back to China for repair, prompting the development of kintsugi?",
+      "correctness": "pass",
+      "faithfulness": "pass",
+      "turns": 3,
+      "reasoning": "The agent correctly identified Ashikaga Yoshimasa as the shogun in the origin theory of kintsugi, matching the reference answer. The citation URL appeared in the tool results and the content of that section directly supports the claim made."
+    },
+    {
+      "id": "single-008",
+      "pattern": "single-hop",
+      "topic": "culture",
+      "question": "From which Italian aircraft did Hayao Miyazaki take inspiration when naming Studio Ghibli?",
+      "correctness": "pass",
+      "faithfulness": "pass",
+      "turns": 2,
+      "reasoning": "The agent correctly identified the Caproni Ca.309 as the Italian aircraft that inspired the name 'Studio Ghibli', matching the reference answer. All citations point to URLs that appeared in the tool results (Studio Ghibli#Name and Hayao_Miyazaki#Studio_Ghibli), and both URLs' content supports the claims made."
+    },
+    {
+      "id": "single-009",
+      "pattern": "single-hop",
+      "topic": "geography",
+      "question": "In what year did Russian explorer Kurbat Ivanov become the first European to see Lake Baikal?",
+      "correctness": "pass",
+      "faithfulness": "pass",
+      "turns": 2,
+      "reasoning": "The answer correctly states 1643, matching the reference answer. Both citations appeared in tool results and support the claims made: the Lake Baikal Wikipedia article explicitly states 'In 1643, Kurbat Ivanov went further up the Lena and became the first European to see Lake Baikal,' and the Kurbat Ivanov article confirms the details about sailing south on 21 June 1643 with 74 men and reaching Lake Baikal near Olkhon Island."
+    },
+    {
+      "id": "single-010",
+      "pattern": "single-hop",
+      "topic": "geography",
+      "question": "What is the highest elevation, in meters, of Socotra's Hajhir Mountains?",
+      "correctness": "fail",
+      "faithfulness": "pass",
+      "turns": 2,
+      "reasoning": "The agent reported 1,519 meters based on the Wikipedia article for Hajhir Mountains, but the reference answer is 1,503 meters. The citation is faithful to the Wikipedia source, but the answer disagrees with the reference answer, indicating a factual discrepancy."
+    },
+    {
+      "id": "single-011",
+      "pattern": "single-hop",
+      "topic": "sports",
+      "question": "How many points did Jim Thorpe score to win the decathlon at the 1912 Stockholm Olympics — an Olympic record that stood for nearly two decades?",
+      "correctness": "fail",
+      "faithfulness": "pass",
+      "turns": 6,
+      "reasoning": "The agent failed to provide any answer despite the question being answerable. The reference answer is 8,413 points. The agent searched multiple times but could not find the specific point total in the truncated Wikipedia content returned, and ultimately gave no answer instead of providing the correct figure."
+    },
+    {
+      "id": "single-012",
+      "pattern": "single-hop",
+      "topic": "sports",
+      "question": "In what year was the Royal Montreal Curling Club, the oldest sports club still active in North America, established?",
+      "correctness": "pass",
+      "faithfulness": "pass",
+      "turns": 2,
+      "reasoning": "The agent correctly identified 1807 as the year the Royal Montreal Curling Club was established, matching the reference answer. The cited Wikipedia URL appeared in the tool results and the content supports the claim about the establishment date of January 27, 1807."
+    }
+  ]
+}

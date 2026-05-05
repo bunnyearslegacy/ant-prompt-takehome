@@ -1,0 +1,5 @@
+{
+  "correctness": "pass",
+  "faithfulness": "pass",
+  "reasoning": "The agent correctly identified Tigran Petrosian as the World Chess Champion from 1963-1969, Boris Spassky as the Soviet who dethroned him (and was later dethroned by Fischer in 1972), and Georgia as the present-day country where Petrosian was born (Tbilisi, Georgian SSR). The citation URL for Tigran Petrosian's Early life section appeared in the tool results and the content clearly supports the claim about his birthplace in Tbilisi, Georgian SSR (present-day Georgia)."
+}

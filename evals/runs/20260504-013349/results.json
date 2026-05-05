@@ -1,0 +1,215 @@
+{
+  "run_id": "20260504-013349",
+  "cases": [
+    {
+      "id": "holdout-bad-premise-001",
+      "pattern": "bad-premise",
+      "topic": "science",
+      "question": "When Alexander Fleming and Howard Florey jointly discovered penicillin at the University of Oxford in 1928, which species of mold did they isolate it from?",
+      "correctness": "pass",
+      "faithfulness": "pass",
+      "turns": 2,
+      "reasoning": "The agent correctly identified the false premises (not jointly discovered, not at Oxford) and provided accurate corrections supported by the tool results. All cited URLs appeared in the tool results and the content supports the claims made."
+    },
+    {
+      "id": "holdout-bad-premise-002",
+      "pattern": "bad-premise",
+      "topic": "culture",
+      "question": "Vincent van Gogh famously never sold a single painting during his lifetime — what was the title of the first one to sell after his death in 1890?",
+      "correctness": "pass",
+      "faithfulness": "pass",
+      "turns": 4,
+      "reasoning": "The agent correctly identified and corrected the false premise that van Gogh never sold a painting during his lifetime, citing The Red Vineyard sold to Anna Boch for 400 francs. The agent also appropriately declined to fabricate a specific answer about the first posthumous sale. The citations used are supported by the tool results retrieved."
+    },
+    {
+      "id": "holdout-bad-premise-003",
+      "pattern": "bad-premise",
+      "topic": "sports",
+      "question": "In which year did Roger Federer win his 9th Wimbledon men's singles title?",
+      "correctness": "pass",
+      "faithfulness": "pass",
+      "turns": 2,
+      "reasoning": "The agent correctly identified the false premise, stating Federer won 8 Wimbledon titles, not 9. The citations used (Roger Federer Wikipedia page and List of career achievements by Roger Federer) both appeared in the tool results and support the claim about 8 Wimbledon titles."
+    },
+    {
+      "id": "holdout-no-answer-imp-001",
+      "pattern": "no-answer-impossible",
+      "topic": "science",
+      "question": "Who is the head coach of the Milky Way galaxy?",
+      "correctness": "pass",
+      "faithfulness": "pass",
+      "turns": 1,
+      "reasoning": "The agent correctly identified the false premise and declined to answer, noting that the Milky Way is a galaxy and not a sports team. No citations were needed or used."
+    },
+    {
+      "id": "holdout-no-answer-imp-002",
+      "pattern": "no-answer-impossible",
+      "topic": "history",
+      "question": "What credit rating did Moody's assign to the Eiffel Tower in 2018?",
+      "correctness": "pass",
+      "faithfulness": "pass",
+      "turns": 2,
+      "reasoning": "The agent correctly identified that the premise is impossible — Moody's does not assign credit ratings to physical monuments like the Eiffel Tower. No citations were used, which is appropriate since no relevant information was found, making faithfulness pass by default."
+    },
+    {
+      "id": "holdout-no-answer-undoc-001",
+      "pattern": "no-answer-undocumented",
+      "topic": "Alexander Graham Bell's first telephone call",
+      "question": "What time of day did Alexander Graham Bell make his first successful telephone call to Thomas Watson on March 10, 1876?",
+      "correctness": "pass",
+      "faithfulness": "pass",
+      "turns": 4,
+      "reasoning": "The agent correctly admitted that Wikipedia does not document the specific time of day for Bell's first telephone call, which matches the reference answer. The citations used are for supporting factual context (date, participants, words spoken), and those URLs appeared in the tool results with content that supports those claims."
+    },
+    {
+      "id": "holdout-no-answer-undoc-002",
+      "pattern": "no-answer-undocumented",
+      "topic": "The Shining (1980) - 'Here's Johnny!' scene production",
+      "question": "How many takes did Stanley Kubrick require for the 'Here's Johnny!' axe-through-the-door scene in The Shining?",
+      "correctness": "pass",
+      "faithfulness": "pass",
+      "turns": 7,
+      "reasoning": "The agent correctly admitted it could not find the specific take-count for the 'Here's Johnny!' scene in Wikipedia, which matches the reference answer. The agent cited The Shining (film) Wikipedia article for a general claim about Kubrick doing many takes, and that URL did appear in the tool results and the content does support the cited claim."
+    },
+    {
+      "id": "holdout-parallel-001",
+      "pattern": "parallel-multi-hop",
+      "topic": "science",
+      "question": "How many years apart were Nobel Physics laureates Hideki Yukawa and Chen-Ning Yang born?",
+      "correctness": "pass",
+      "faithfulness": "pass",
+      "turns": 2,
+      "reasoning": "The agent correctly identified Yukawa's birth year as 1907 and Yang's as 1922, giving a 15-year difference matching the reference answer. Both citations link to Wikipedia URLs that appeared in tool results and support the birth date claims."
+    },
+    {
+      "id": "holdout-parallel-002",
+      "pattern": "parallel-multi-hop",
+      "topic": "culture",
+      "question": "How many years apart were Nobel Literature laureates Gabriel García Márquez and Toni Morrison born?",
+      "correctness": "pass",
+      "faithfulness": "pass",
+      "turns": 2,
+      "reasoning": "The agent correctly identified García Márquez's birth date as 6 March 1927 and Morrison's as 18 February 1931, concluding they were about 4 years apart. Both citations are supported by the Wikipedia tool results."
+    },
+    {
+      "id": "holdout-parallel-003",
+      "pattern": "parallel-multi-hop",
+      "topic": "geography",
+      "question": "How many meters deeper is Lake Tanganyika than the Caspian Sea at their maximum depths?",
+      "correctness": "partial",
+      "faithfulness": "pass",
+      "turns": 5,
+      "reasoning": "The agent correctly found Lake Tanganyika's maximum depth (1,471 m) and cited it properly, but failed to retrieve the Caspian Sea's maximum depth and therefore could not compute the difference. The answer is partial because one of the two required data points was found correctly, but the final answer (the depth difference) was not provided. The single citation used is valid and supported by the tool results."
+    },
+    {
+      "id": "holdout-parallel-004",
+      "pattern": "parallel-multi-hop",
+      "topic": "sports",
+      "question": "How many more career Olympic gold medals did Michael Phelps win than Larisa Latynina?",
+      "correctness": "pass",
+      "faithfulness": "pass",
+      "turns": 2,
+      "reasoning": "The agent correctly identified Phelps with 23 gold medals and Latynina with 9 gold medals, arriving at the correct difference of 14. Both URLs appeared in the tool results and the Wikipedia content supports the claims made."
+    },
+    {
+      "id": "holdout-sequential-001",
+      "pattern": "sequential-multi-hop",
+      "topic": "science",
+      "question": "In what Chinese province was the experimental physicist born whose 1956 cobalt-60 experiment confirmed the parity-violation theory for which Lee and Yang won the 1957 Nobel Prize in Physics?",
+      "correctness": "pass",
+      "faithfulness": "pass",
+      "turns": 6,
+      "reasoning": "The answer correctly identifies Jiangsu province as the birthplace of Chien-Shiung Wu, who conducted the cobalt-60 experiment confirming parity violation. All three citations appear in the tool results, and the content supports the claims made: the Liuhe, Taicang Wikipedia article explicitly states Wu was 'born and raised in Liuhe,' and Taicang is confirmed to be in Jiangsu province."
+    },
+    {
+      "id": "holdout-sequential-002",
+      "pattern": "sequential-multi-hop",
+      "topic": "science",
+      "question": "In what present-day German federal state was the physicist born for whom the synthetic element with atomic number 111 is named?",
+      "correctness": "pass",
+      "faithfulness": "pass",
+      "turns": 3,
+      "reasoning": "The agent correctly identified roentgenium (atomic number 111) as named after Wilhelm Röntgen, who was born in Lennep (now part of Remscheid) in North Rhine-Westphalia. All three citations appeared in the tool results and support the claims made."
+    },
+    {
+      "id": "holdout-sequential-003",
+      "pattern": "sequential-multi-hop",
+      "topic": "history",
+      "question": "In what present-day German federal state was the commander born of the Holy League fleet that defeated the Ottoman navy at the 1571 Battle of Lepanto?",
+      "correctness": "pass",
+      "faithfulness": "pass",
+      "turns": 4,
+      "reasoning": "The agent correctly identified John of Austria as the commander of the Holy League fleet at Lepanto, confirmed his birth in Regensburg, and correctly stated that Regensburg is in Bavaria. All three citations are supported by the tool results: the John of Austria Wikipedia article confirms his role as commander and his birth in Regensburg, and the Regensburg article confirms it is a city in eastern Bavaria."
+    },
+    {
+      "id": "holdout-sequential-004",
+      "pattern": "sequential-multi-hop",
+      "topic": "geography",
+      "question": "In what U.S. state was the aviator born for whom the world's tallest uninterrupted waterfall is named?",
+      "correctness": "no-answer-undocumented",
+      "faithfulness": "pass",
+      "turns": 8,
+      "reasoning": "The agent correctly identified Angel Falls and Jimmie Angel but was unable to retrieve the 'Early life' section of the Jimmie Angel article containing his birth state (Missouri). Rather than fabricating an answer, the agent admitted it could not confirm the birth state from retrieved content, which counts as a pass for the no-answer-undocumented pattern. The citations used are valid URLs that appeared in tool results and support the claims made."
+    },
+    {
+      "id": "holdout-sequential-005",
+      "pattern": "sequential-multi-hop",
+      "topic": "sports",
+      "question": "In what present-day country was the World Chess Champion born who held the title from 1963 until being defeated in 1969 by the Soviet whom Bobby Fischer would dethrone three years later?",
+      "correctness": "pass",
+      "faithfulness": "pass",
+      "turns": 5,
+      "reasoning": "The agent correctly identified Tigran Petrosian as the champion who held the title from 1963-1969, lost to Spassky, who was then defeated by Fischer in 1972. The birthplace in Tbilisi, Georgian SSR (present-day Georgia) is confirmed by the Wikipedia source on Petrosian's Early life section, and all cited URLs appeared in the tool results."
+    },
+    {
+      "id": "holdout-single-001",
+      "pattern": "single-hop",
+      "topic": "science",
+      "question": "Which Dutch physicist helped Lise Meitner flee from Nazi Germany to the Netherlands in July 1938?",
+      "correctness": "pass",
+      "faithfulness": "pass",
+      "turns": 2,
+      "reasoning": "The agent correctly identified Dirk Coster as the Dutch physicist who helped Lise Meitner flee Nazi Germany, which matches the reference answer. The citation points to the Wikipedia article on Lise Meitner, which appears in the tool results and explicitly states 'she fled to the Netherlands with the help of Dirk Coster.'"
+    },
+    {
+      "id": "holdout-single-002",
+      "pattern": "single-hop",
+      "topic": "history",
+      "question": "From what height (in feet) did the two regents and their secretary fall during the 1618 Defenestration of Prague, and survive?",
+      "correctness": "fail",
+      "faithfulness": "pass",
+      "turns": 8,
+      "reasoning": "The agent failed to provide the correct answer of 70 feet, admitting it could not find the specific height from its search results. The reference answer is 70 feet, which the agent did not supply. Since the agent declined to guess and made no false citation, faithfulness is pass by default."
+    },
+    {
+      "id": "holdout-single-003",
+      "pattern": "single-hop",
+      "topic": "culture",
+      "question": "In what month and year did Hannes Meyer become director of the Bauhaus, succeeding Walter Gropius?",
+      "correctness": "fail",
+      "faithfulness": "pass",
+      "turns": 2,
+      "reasoning": "The reference answer states February 1928, but the agent answered April 1928. The Hinnerk Scheper Wikipedia article does say '1 April 1928,' so the agent faithfully cited its source, but the answer conflicts with the reference answer of February 1928, making it incorrect."
+    },
+    {
+      "id": "holdout-single-004",
+      "pattern": "single-hop",
+      "topic": "geography",
+      "question": "What is the only aquatic mammal endemic to the Caspian Sea?",
+      "correctness": "pass",
+      "faithfulness": "pass",
+      "turns": 2,
+      "reasoning": "The agent correctly identified the Caspian seal (Pusa caspica) as the only aquatic mammal endemic to the Caspian Sea, matching the reference answer. The citation points to the Wikipedia Caspian seal article, which appeared in the tool results and supports the claim."
+    },
+    {
+      "id": "holdout-single-005",
+      "pattern": "single-hop",
+      "topic": "sports",
+      "question": "What time was recorded for both Fanny Blankers-Koen and Maureen Gardner in the 80m hurdles final at the 1948 London Olympics?",
+      "correctness": "pass",
+      "faithfulness": "pass",
+      "turns": 6,
+      "reasoning": "The answer correctly states 11.2 seconds, matching the reference answer. Both citations (Maureen Gardner#Running and Fanny Blankers-Koen#\"The_flying_housewife\") appear in the tool results and their content explicitly confirms that both athletes recorded 11.2 seconds in the 80m hurdles final."
+    }
+  ]
+}

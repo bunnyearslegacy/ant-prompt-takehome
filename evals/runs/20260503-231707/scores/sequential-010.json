@@ -1,0 +1,5 @@
+{
+  "correctness": "fail",
+  "faithfulness": "pass",
+  "reasoning": "The agent failed to provide any answer due to repeated 429 rate limit errors from Wikipedia's API. While the tool failures explain why no answer was given, the agent should have provided an answer based on known knowledge when tools were unavailable. Since no citations were used and the agent declined to answer, faithfulness passes by default, but correctness fails as the question is answerable (Portugal)."
+}

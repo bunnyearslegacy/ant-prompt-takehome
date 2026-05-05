@@ -1,0 +1,310 @@
+{
+  "question": "According to legend, what color did Empress Matilda and her companions reportedly wear to camouflage themselves during her escape from Oxford Castle?",
+  "answer": "Based on the Siege of Oxford article, Henry of Huntingdon's account adds that the escapees wore white cloaks to camouflage themselves in the snow.\n\nAccording to legend, Empress Matilda and her companions reportedly wore **white** cloaks during their escape from Oxford Castle, in order to camouflage themselves against the thick snow on the ground. The detail comes from the chronicler Henry of Huntingdon, who \"garnishes the whole with the escapees' white cloaks,\" while the *Gesta Stephani* notes that there was thick snow and that the river had frozen [Siege of Oxford (1142) — Matilda's escape](https://en.wikipedia.org/wiki/Siege_of_Oxford_(1142)#Matilda's_escape).\n\n## Sources\n- https://en.wikipedia.org/wiki/Siege_of_Oxford_(1142)#Matilda's_escape",
+  "stop_reason": "end_turn",
+  "turns": 2,
+  "model": "claude-opus-4-7",
+  "timestamp": "2026-05-03T23:19:10",
+  "transcript": [
+    {
+      "turn": 0,
+      "stop_reason": "tool_use",
+      "usage": {
+        "cache_creation": {
+          "ephemeral_1h_input_tokens": 0,
+          "ephemeral_5m_input_tokens": 0
+        },
+        "cache_creation_input_tokens": 0,
+        "cache_read_input_tokens": 0,
+        "inference_geo": "global",
+        "input_tokens": 1802,
+        "output_tokens": 82,
+        "server_tool_use": null,
+        "service_tier": "standard"
+      },
+      "content": [
+        {
+          "id": "toolu_01RKArCrLJTM4H7v3re35ejC",
+          "caller": {
+            "type": "direct"
+          },
+          "input": {
+            "query": "Empress Matilda escape Oxford Castle"
+          },
+          "name": "search_wikipedia",
+          "type": "tool_use"
+        }
+      ],
+      "tool_results": [
+        {
+          "type": "tool_result",
+          "tool_use_id": "toolu_01RKArCrLJTM4H7v3re35ejC",
+          "content": {
+            "query": "Empress Matilda escape Oxford Castle",
+            "did_you_mean": null,
+            "results": [
+              {
+                "title": "Empress Matilda",
+                "description": "Holy Roman Empress from 1114 to 1125; claimant to the English throne",
+                "url": "https://en.wikipedia.org/wiki/Empress_Matilda",
+                "lead": "Empress Matilda (c. 7 February 1102 – 10 September 1167), also known as Empress Maud, was Holy Roman Empress as the consort of Emperor Henry V from 1110 until his death in 1125, and was subsequently a claimant to the English throne during the civil war known as the Anarchy. Following the death of her father, King Henry I of England, she asserted her right to the English throne as his only surviving legitimate child and styled herself Lady of the English. However, her cousin Stephen of Blois was crowned king in her place. \nMatilda was the only daughter and eldest child of Henry I, king of England and ruler of Normandy, by his first wife Matilda of Scotland, to survive to adulthood. As a child, she went to Germany where she was married to the future Henry V. She travelled with the emperor to Italy in 1116, was controversially crowned empress in St Peter's Basilica, and acted as the imperial regent in Italy. Matilda and Henry V had no children, and when he died in 1125, the imperial crown was claimed by his rival Lothair of Supplinburg.\nMatilda's brother, William Adelin, died in the White Ship disaster of 1120, leaving Matilda's father and realm facing a potential succession crisis. U […truncated]",
+                "matched_section": "Matilda as ruler",
+                "section_url": "https://en.wikipedia.org/wiki/Empress_Matilda#Matilda_as_ruler",
+                "section_content": "[…earlier content omitted] diminished under the Normans: at most their queens ruled temporarily as regents on their husbands' behalf when they were away travelling, rather than in their own right. On her return from Germany to Normandy and Anjou, Matilda styled herself as empress and the daughter of King Henry. As an imperatrix, 'empress', her status was elevated in medieval social and political thought above all men in England and France. On arrival in England, her charters' seal displayed the inscription Mathildis dei gratia Romanorum Regina, 'Matilda by the grace of God, Queen of the Romans'. Matilda's enthroned portrait on her circular seal distinguished her from elite English contemporaries, both women – whose seals were usually oval with standing portraits – and men, whose seals were usually equestrian portraits. The seal did not depict her on horseback, however, as a male ruler would have been. During the civil war for England, her status was uncertain; these unique distinctions were intended to overawe her subjects. Matilda also remained Henrici regis filia, 'daughter of King Henry', a status that emphasised her claim to the crown was hereditary and derived from her male kin, being the only legitimate offspring of King Henry and Queen Matilda. It further advertised her mixed Anglo-Saxon and Norman descent and her claim as her royal father's sole heir in a century in which feudal tenancies were increasingly passed on by heredity and primogeniture.\nIn contrast with her rival Stephen and his wife Matilda of Boulogne — styled respectively rex Anglorum, 'King of the English' and regina Anglorum, 'Queen of the English' — Empress Matilda employed the title domina Anglorum. Several interpretations of the title (Latin: domina, lit. 'mistress'), are possible. Domina, is the feminine equivalent of the title dominus, the meaning of which ranged from head of a household to an imperial title and translated as \"master\" or \"lord\". Whereas the Old English: cwen, lit. 'queen' carried the implication of a king's wife only, the Old English: hlaefdige, lit. 'lady' was used of a woman exercising temporal powers in her own right, as had Æthelflæd of Mercia. Notably, Matilda's husband Geoffrey never adopted the equivalent dominus Anglorum. Initially between 1139 and 1141 Matilda referred to herself as acting as a feme sole, \"a woman [acting] alone\", highlighting her autonomy and independence from her spouse. Additionally, it was also conventional that newly elected kings use dominus until their coronation as rex, 'king', the interval being counted as an interregnum. Since she was never crowned at Westminster, during the rest of the war she appears to have used this title rather than that of the queen of England, although some contemporaries referred to her by the royal title. In spring and summer 1141, as Matilda was de facto queen regnant, some royal charters including titles of lands granted to Glastonbury Abbey and Reading Abbey described her as regina Anglorum, while another mentions […later content omitted]",
+                "sections": [
+                  "Early life",
+                  "Holy Roman Empire",
+                  "Marriage and coronation",
+                  "Widowhood",
+                  "Succession crisis",
+                  "Return to Normandy",
+                  "Marriage to Geoffrey of Anjou",
+                  "Disputes",
+                  "Road to war",
+                  "Revolt",
+                  "Civil war",
+                  "Initial moves",
+                  "Battle of Lincoln",
+                  "Rout of Winchester and the Siege of Oxford",
+                  "Stalemate",
+                  "Conclusion of the war",
+                  "Later life",
+                  "Death",
+                  "Matilda as ruler",
+                  "Government, law and court",
+                  "Relations with the Church",
+                  "Legacy",
+                  "Historiography",
+                  "Popular culture",
+                  "Family tree"
+                ]
+              },
+              {
+                "title": "Siege of Oxford (1142)",
+                "description": "1142 siege during the Anarchy",
+                "url": "https://en.wikipedia.org/wiki/Siege_of_Oxford_(1142)",
+                "lead": "The siege of Oxford took place during the Anarchy, a period of civil war following the death of Henry I of England without a male heir, in 1142. Fought between his nephew, Stephen of Blois, and his daughter, the Empress Matilda (or Maud), who had recently been expelled from her base in Westminster and chosen the City of Oxford as her new headquarters. Oxford by now was effectively a regional capital and important in its own right. It was a well-defended city with both rivers and walls protecting it, and was also strategically important as it was at a crossroads between the north, south-east and west of England, and also not far from London.\nBy now the civil war was at its height, yet neither party was able to get an edge on the other: both had suffered swings of fate in the last few years which had alternately put them ahead, and then behind, their rival. Stephen, for instance, had been captured by Matilda's army in 1141, but later in the year, Matilda's half-brother and chief military commander, Robert, Earl of Gloucester was captured by Stephen's army. Likewise, Matilda had been recognised as \"Lady of the English\" but had not long afterwards been run out of London.\nStephen believ […truncated]",
+                "matched_section": "Matilda's escape",
+                "section_url": "https://en.wikipedia.org/wiki/Siege_of_Oxford_(1142)#Matilda's_escape",
+                "section_content": "For the second time in the war, Stephen almost succeeded in capturing Matilda, but for the second time also, failed in the attempt. After three months' siege, supplies and provisions within Oxford Castle had become dangerously low, and, suggests Castor, \"trapped inside a burned and blackened city, Matilda and her small garrison were cold, starving and almost bereft of hope.\" Matilda – thanks to the \"ingenuity\" of her garrison, says David Crouch and accompanied by four knights – escaped from St George's Tower one night in early December. She managed this, says J. O Prestwich, because, due to the duration of the siege, elements within Stephen's army had \"deserted and others grew slack\". Matilda took advantage of the weakened siege; she may have been assisted by treason within Stephen's army. If not treachery, says Davis, then certainly carelessness. In any case, he goes on, it prevented Stephen from achieving his primary aim: to win the war in one fell swoop. Matilda's escape to Wallingford contributed to her reputation for luck, which was seen as verging on the miraculous. The contemporary chronicler of the Gesta Stephani – who was highly partisan to Stephen—wrote how:I have never read of another woman so luckily rescued from so many mortal foes and from the threat of dangers so great: the truth being that she went from the castle of Arundel uninjured through the midst of her enemies; she escaped unscathed from the midst of the Londoners when they were assailing her, and her only, in mighty wrath; then stole away alone, in wondrous fashion, from the rout of Winchester, when almost all her men were cut off; and then, when she left besieged Oxford, she came away safe and sound? Matilda's escape was, true to her reputation, embroidered by contemporaries, who asked many questions as to how she had managed it. The chroniclers tried to answer them, embellishing as they did. It was the last, and probably most dramatic event of Matilda's career, a career punctuated with dramatic events. It is also the final chapter in William of Malmesbury’s Historiae Novellae; he was the first to suppose that she escaped by way of a postern gate and walked to Abingdon. The Anglo-Saxon Chronicle—itself relying heavily on Malmesbury —adds the possibility that she had descended from the walls by rope. The Gesta Stephani adds that not only was there thick snow but the river had frozen. Henry of Huntingdon then garnishes the whole with the escapees' white cloaks. Edmund King has suggested that many of these explanations can be traced to other, often mythological or biblical events that would have been a point of reference for ecclesiastical chroniclers. They suggested that she had climbed down a rope out of her window (but, says King, \"this was the manner of St Paul's escape from his enemies at Damascus\"), that she had walked on water to cross Castle Mill Stream (\"but this sounds more like the Israelites crossing the Red Sea than the traversing of an established thoroughfare\" […later content omitted]",
+                "sections": [
+                  "Background",
+                  "Oxford",
+                  "The siege",
+                  "Matilda's escape",
+                  "Aftermath"
+                ]
+              },
+              {
+                "title": "The Anarchy",
+                "description": "Civil war in England and Normandy (1138–1153)",
+                "url": "https://en.wikipedia.org/wiki/The_Anarchy",
+                "lead": "The Anarchy was a civil war in England and Normandy between 1138 and 1153 which resulted in a widespread breakdown in law and order. The conflict was a war of succession precipitated by the accidental death of William Adelin—the only legitimate son of King Henry I—who drowned in the White Ship disaster of 1120. Henry then sought to leave the English throne to his daughter, Empress Matilda, but was only partially successful in convincing the nobility to support her. On Henry's death in 1135, his nephew Stephen of Blois seized the throne with the help of his brother Henry of Blois, bishop of Winchester. King Stephen's early reign saw fierce fighting with disloyal English barons, rebellious Welsh leaders, and Scottish invaders. Following a major rebellion in the southwest of England, Matilda invaded in 1139 with the help of her half-brother Robert of Gloucester.\nIn the initial years of civil war, neither side achieved a decisive advantage; Matilda came to control southwest England and much of the Thames Valley, while Stephen remained in control of the southeast. Barons who refused to support either side held much of the country. Castles  were easily defended in this period, so the fig […truncated]",
+                "matched_section": "Rout of Winchester and siege of Oxford",
+                "section_url": "https://en.wikipedia.org/wiki/The_Anarchy#Rout_of_Winchester_and_siege_of_Oxford",
+                "section_content": "Queen Matilda played a critical part in keeping Stephen's cause alive during his captivity. She gathered Stephen's remaining lieutenants around her and the royal family in the south-east, advancing into London when the population rejected the Empress. Stephen's long-standing commander William of Ypres remained with the queen in London; William Martel, the royal steward, commanded operations from Sherborne in Dorset, and Faramus of Boulogne ran the royal household. The queen appears to have generated genuine sympathy and support from Stephen's more loyal followers. Henry of Blois' alliance with the Empress proved short-lived, as they soon fell out over political patronage and ecclesiastical policy; Henry met Queen Matilda at Guildford and transferred his support to her.\nThe Empress's position was transformed by her defeat at the rout of Winchester. Following their retreat from London, Robert of Gloucester and the Empress besieged Henry in his episcopal castle at Winchester in July. Queen Matilda was using Winchester Castle as a base for her operations, but shortly afterwards she and William of Ypres encircled the Angevin forces, reinforced with fresh troops from London. Empress Matilda decided to escape from the city with her close associates Fitz Count and Reginald of Cornwall, while the rest of her army delayed the royal forces. In the subsequent battle the Empress's forces were defeated, and Robert was taken prisoner during the retreat, and Empress Matilda escaped to her fortress at Devizes.\nWith both Stephen and Robert held prisoner, negotiations were held to try to agree a long term peace settlement, but Queen Matilda was unwilling to offer any compromise to the Empress, and Robert refused to accept any offer to encourage him to change sides to Stephen. Instead, in November the two sides exchanged the two leaders. Henry held another church council, which reversed its previous decision and reaffirmed Stephen's legitimacy to rule, and a fresh coronation of Stephen and Matilda occurred at Christmas 1141. At the beginning of 1142 Stephen fell ill, and by Easter rumours had begun to circulate that he had died. Possibly the illness was the result of his imprisonment the previous year, but he recovered and travelled north to raise new forces and to successfully convince Ranulf to change sides once again. Stephen then spent the summer attacking some of the new Angevin castles built the previous year, including Cirencester, Bampton and Wareham.\nDuring mid-1142 Robert returned to Normandy to assist Geoffrey with operations against some of Stephen's remaining followers there; he returned to England later in the year. Meanwhile, Empress Matilda came under increased pressure from Stephen's forces and had become surrounded at Oxford. Oxford was a secure town, protected by walls and the River Isis, but Stephen led a sudden attack across the river, leading the charge and swimming part of the way. Once on the other side, the king and his men broke into the to […later content omitted]",
+                "sections": [
+                  "Origins",
+                  "White Ship",
+                  "Succession",
+                  "Background",
+                  "New regime (1135–1138)",
+                  "Early fighting (1138–1139)",
+                  "Preparations for war (1139)",
+                  "Prelude",
+                  "Technology and tactics",
+                  "Leaders",
+                  "Civil war",
+                  "Initial phase (1139–1140)",
+                  "Second phase (1141–1142)",
+                  "Battle of Lincoln",
+                  "Rout of Winchester and siege of Oxford",
+                  "Stalemate (1143–1146)",
+                  "Final phases (1147–1152)",
+                  "Aftermath",
+                  "Peace negotiations (1153–1154)",
+                  "Transition and reconstruction (1154–1165)",
+                  "Legacy",
+                  "Historiography",
+                  "Popular representations"
+                ]
+              },
+              {
+                "title": "Matilda of Boulogne",
+                "description": "Queen of England from 1135 to 1152",
+                "url": "https://en.wikipedia.org/wiki/Matilda_of_Boulogne",
+                "lead": "Matilda of Boulogne (c. 1105 – 3 May 1152) was the  countess of Boulogne in her own right from 1125 and queen of England as the wife of King Stephen from 1135 until her death. She supported Stephen in his struggle for the English throne against their mutual cousin Empress Matilda, a period known as the Anarchy. Historians attribute Stephen's continued hold on the throne to her courage and determination.\nMatilda was the daughter of Count Eustace III of Boulogne, from whom she inherited the French County of Boulogne as well as vast estates in England. Her maternal uncle King Henry I of England arranged for her to marry his nephew Stephen of Blois. Henry had intended to be succeeded by his daughter Empress Matilda, but when he died in 1135, Stephen took the throne. Matilda of Boulogne was consequently crowned queen in 1136. Civil war broke out in 1138 when Earl Robert of Gloucester declared for his half-sister Empress Matilda, renouncing his allegiance to King Stephen. Queen Matilda joined her husband in an attempt to quell the rebellion, leading a successful siege of Dover. The conflict intensified in 1139 when Empress Matilda arrived in England to press her claim. Queen Matilda's in […truncated]",
+                "matched_section": null,
+                "section_url": null,
+                "section_content": null,
+                "sections": [
+                  "Early life",
+                  "Countess",
+                  "Queen",
+                  "Initial years",
+                  "The Anarchy",
+                  "Outbreak of war",
+                  "Imperialist advance",
+                  "Royalist resurgence",
+                  "Stalemate",
+                  "Succession efforts",
+                  "Assessment"
+                ]
+              },
+              {
+                "title": "Stephen, King of England",
+                "description": "King of England from 1135 to 1154",
+                "url": "https://en.wikipedia.org/wiki/Stephen,_King_of_England",
+                "lead": "Stephen (1092 or 1096 – 25 October 1154), often referred to as Stephen of Blois, was King of England from 22 December 1135 to his death in 1154. He was Count of Boulogne jure uxoris from 1125 until 1147 and Duke of Normandy from 1135 until 1144. His reign was marked by the Anarchy, a civil war with his cousin and rival, the Empress Matilda, whose son, Henry II, succeeded Stephen as the first of the Angevin kings of England.\nStephen was born in the County of Blois in central France as the fourth son of Stephen-Henry, Count of Blois, and Adela, daughter of William the Conqueror. His father died as a crusader while Stephen was still young, and he was brought up by his mother. Placed into the court of his uncle Henry I of England, Stephen rose in prominence and was granted extensive lands. He married Matilda of Boulogne, inheriting additional estates in Kent and Boulogne that made the couple one of the wealthiest in England. Stephen narrowly escaped drowning with Henry I's son, William Adelin, in the sinking of the White Ship in 1120; William's death left the succession of the English throne open to challenge. When Henry died in 1135, Stephen quickly crossed the English Channel and too […truncated]",
+                "matched_section": null,
+                "section_url": null,
+                "section_content": null,
+                "sections": [
+                  "Early life (1097–1135)",
+                  "Childhood",
+                  "Relationship with Henry I",
+                  "White Ship and succession",
+                  "Succession (1135)",
+                  "Early reign (1136–1139)",
+                  "Initial years (1136–1137)",
+                  "Defending the kingdom (1138–1139)",
+                  "Road to civil war (1139)",
+                  "Civil war (1139–1154)",
+                  "Initial phase of the war (1139–1140)",
+                  "Second phase of the war (1141–1142)",
+                  "Stalemate (1143–1146)",
+                  "Final phases of the war (1147–1152)",
+                  "Argument with the church (1145–1152)",
+                  "Treaties and peace (1153–1154)",
+                  "Death",
+                  "Legacy",
+                  "Aftermath",
+                  "Historiography",
+                  "Popular representations",
+                  "Issue",
+                  "Genealogical chart"
+                ]
+              },
+              {
+                "title": "Oxford Castle",
+                "description": "Partly ruined castle in Oxford in Oxfordshire, England",
+                "url": "https://en.wikipedia.org/wiki/Oxford_Castle",
+                "lead": "Oxford Castle is a large, partly ruined medieval castle on the western side of central Oxford in Oxfordshire, England. Most of the original moated, wooden motte and bailey castle was replaced in stone in the late 12th or early 13th century and the castle played an important role in the conflict of the Anarchy. In the 14th century the military value of the castle diminished and the site became used primarily for county administration and as a prison. The surviving rectangular St George's Tower is now believed to pre-date the remainder of the castle and be a watch tower associated with the original Saxon west gate of the city.\nMost of the castle was destroyed in the English Civil War and by the 18th century the remaining buildings had become Oxford's local prison. A new prison complex was built on the site from 1785 onwards and expanded in 1876; this became HM Prison Oxford.\nThe prison closed in 1996 and was redeveloped as a hotel and visitor attraction. The medieval remains of the castle including the motte, St George's Tower and crypt, are Grade I listed buildings and a Scheduled Monument.",
+                "matched_section": null,
+                "section_url": null,
+                "section_content": null,
+                "sections": [
+                  "History",
+                  "Construction",
+                  "Role in the Anarchy and Barons War",
+                  "14th–17th centuries",
+                  "Role as prison",
+                  "Today"
+                ]
+              },
+              {
+                "title": "Wallingford Castle",
+                "description": "Ruined castle in Oxfordshire, England",
+                "url": "https://en.wikipedia.org/wiki/Wallingford_Castle",
+                "lead": "Wallingford Castle is a medieval castle situated in Wallingford in the English county of Oxfordshire (historically Berkshire), adjacent to the River Thames. Established in the 11th century as a motte-and-bailey design within an Anglo-Saxon burgh, it grew to become what historian Nicholas Brooks has described as \"one of the most powerful royal castles of the 12th and 13th centuries\". Held for the Empress Matilda during the civil war years of the Anarchy, it survived multiple sieges and was never taken. Over the next two centuries it became a luxurious castle, used by royalty and their immediate family. After being abandoned as a royal residence by Henry VIII, the castle fell into decline. Refortified during the English Civil War, it was eventually slighted,  i.e. deliberately destroyed, after being captured by Parliamentary forces after a long siege. The site was subsequently left relatively undeveloped, and the limited remains of the castle walls and the considerable earthworks are now open to the public.",
+                "matched_section": null,
+                "section_url": null,
+                "section_content": null,
+                "sections": [
+                  "History",
+                  "11th century",
+                  "12th century",
+                  "13th–15th centuries",
+                  "16th–19th centuries",
+                  "Today"
+                ]
+              },
+              {
+                "title": "Matilda D'Oyly",
+                "description": "Saxon noble",
+                "url": "https://en.wikipedia.org/wiki/Matilda_D%27Oyly",
+                "lead": "Matilda D'Oyly (also known as Maud D'Oyly; floruit 1147) was an eleventh-century Saxon noble. She was sometimes called Matilda of Wallingford.",
+                "matched_section": null,
+                "section_url": null,
+                "section_content": null,
+                "sections": [
+                  "Early life and ancestry",
+                  "Civil war",
+                  "Marriages",
+                  "Legacy"
+                ]
+              },
+              {
+                "title": "Adelaide of Italy",
+                "description": "Holy Roman Empress, Catholic saint (931–999)",
+                "url": "https://en.wikipedia.org/wiki/Adelaide_of_Italy",
+                "lead": "Adelaide of Italy (German: Adelheid; 931 – 16 December 999 AD), also called Adelaide of Burgundy, was Holy Roman Empress by marriage to Emperor Otto the Great. She was crowned with him by Pope John XII in Rome on 2 February 962. She was the first German queen more consistently designated as consors regni, denoting a \"co-bearer of royalty\" who shared power with her husband. She was essential as a model for future consorts regarding both status and political influence. She was regent of the Holy Roman Empire as the guardian of her grandson in 991–995.",
+                "matched_section": "Holy Roman Empress",
+                "section_url": "https://en.wikipedia.org/wiki/Adelaide_of_Italy#Holy_Roman_Empress",
+                "section_content": "Adelaide accompanied her husband on his second expedition to Italy  to subdue the revolt of Berengar II and to protect Pope John XII. In Rome, Otto the Great was crowned Holy Roman Emperor on 2 February 962 by Pope John XII. Breaking new ground, Pope John XII also crowned Adelaide as Holy Roman Empress. In 960, a new ordo was created for her coronation and anointing, including prayers to biblical female figures, especially Esther. The ordo presents a theological and political concept that legitimizes the empress's status as a divinely ordained component of the earthly rule. In 966, Adelaide and the eleven-year-old Otto II, travelled again with Otto on his third expedition to Italy, where the Emperor restored the newly elected Pope John XIII to his throne (and executed some of the Roman rioters who had deposed him). Crucial to Otto's establishing legitimacy in his conquest of Italy and in bringing the imperial crown to the couple, was the support of Adelaide and her extensive network of relations. As heir to the Italian throne, Adelaide established for late Carolingian traditions the legitimate claim over Italy by the imperial throne.\nAdelaide remained in Rome for six years while Otto ruled his kingdom from Italy. Otto II was crowned co-emperor in 967, then married the Byzantine princess Theophanu in April 972, resolving the conflict between the two empires in southern Italy and ensuring the imperial succession. Adelaide and her husband returned to Germany, where Otto I died in May 973, at the same Memleben palace where his father had died 37 years earlier.\nAfter her coronation, which increased her power as she was now consors regni and able to receive people from the entire Empire, Adelaide's interventions in political decisions increased. According to Buchinger, \"Between 962 and 972 Adelheid appears as intervenient in seventy-five charters. Additionally Adelheid and Otto I are named together in Papal bulls\". She often protected the ecclesiastic institutions, seemingly to gain a sphere of influence separate from that of her husband. Between 991 and 993, the brothers of Feuchtwang wrote to her and requested to be \"protected by the shadow of your rule from now on, we may be safe from the tumults of secular attacks\". They promised they would pray for her so that her reign would be long and stable.\nAdelaide wielded a great amount of power during her husband's reign, as evidenced by several requests made to her.  A letter, written in the 980s by her daughter Emma demanded that Adelaide intervene against Emma's enemies and mobilize forces in the Ottonian Empire. She also asked  that Adelaide capture Hugh Capet, who was already elected king of West Frankia in 987. Another enemy of Emma's was Charles, the brother of Emma's deceased consort Lothar, who had accused his sister-in-law of adultery. Another pleader was Gerbert of Aurillac, at that time archbishop of Reims (the later Pope Sylvester II), who wrote to Adelaide to ask for protection against his en […later content omitted]",
+                "sections": [
+                  "Life",
+                  "Early life",
+                  "Marriage and alliance with Otto I",
+                  "Holy Roman Empress",
+                  "Otto II's era",
+                  "Regency",
+                  "Later years",
+                  "Issue",
+                  "Historiography and cultural depictions",
+                  "Historiography",
+                  "Depictions in art",
+                  "Operas",
+                  "Books and novels",
+                  "Artwork"
+                ]
+              },
+              {
+                "title": "Rout of Winchester",
+                "description": "Conflict within the Anarchy (civil war)",
+                "url": "https://en.wikipedia.org/wiki/Rout_of_Winchester",
+                "lead": "In the Rout of Winchester (14 September 1141) the army of imprisoned King Stephen of England, led by his wife, Queen Matilda, Stephen's brother Bishop Henry of Winchester, and William of Ypres, faced the army of Stephen's cousin Empress Matilda, whose forces were commanded by her half-brother Earl Robert of Gloucester. After Empress Matilda's army besieged a castle on the edge of Winchester, Queen Matilda's army arrived and blockaded the Angevin army within the city. Cut off from supplies, the Angevin army gave up the siege, then was crushed as it began to retreat. Robert of Gloucester was captured and was subsequently exchanged for Stephen, who was returned to the throne of England. However, the civil war known as The Anarchy dragged on with neither side gaining an advantage.",
+                "matched_section": null,
+                "section_url": null,
+                "section_content": null,
+                "sections": [
+                  "Background",
+                  "Stephen usurps the throne",
+                  "Civil War",
+                  "Siege and Battle",
+                  "Result"
+                ]
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "turn": 1,
+      "stop_reason": "end_turn",
+      "usage": {
+        "cache_creation": {
+          "ephemeral_1h_input_tokens": 0,
+          "ephemeral_5m_input_tokens": 11572
+        },
+        "cache_creation_input_tokens": 11572,
+        "cache_read_input_tokens": 0,
+        "inference_geo": "global",
+        "input_tokens": 1,
+        "output_tokens": 303,
+        "server_tool_use": null,
+        "service_tier": "standard"
+      },
+      "content": [
+        {
+          "citations": null,
+          "text": "Based on the Siege of Oxford article, Henry of Huntingdon's account adds that the escapees wore white cloaks to camouflage themselves in the snow.\n\nAccording to legend, Empress Matilda and her companions reportedly wore **white** cloaks during their escape from Oxford Castle, in order to camouflage themselves against the thick snow on the ground. The detail comes from the chronicler Henry of Huntingdon, who \"garnishes the whole with the escapees' white cloaks,\" while the *Gesta Stephani* notes that there was thick snow and that the river had frozen [Siege of Oxford (1142) — Matilda's escape](https://en.wikipedia.org/wiki/Siege_of_Oxford_(1142)#Matilda's_escape).\n\n## Sources\n- https://en.wikipedia.org/wiki/Siege_of_Oxford_(1142)#Matilda's_escape",
+          "type": "text"
+        }
+      ],
+      "tool_results": null
+    }
+  ],
+  "trajectory_path": "/Users/bwh/workdir/git-box/ant-prompt-takehome/trajectories/20260503-231910-according-to-legend-what-color-did-empress-matilda-and-her-c.json"
+}

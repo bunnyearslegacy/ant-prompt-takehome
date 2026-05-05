@@ -1,0 +1,5 @@
+{
+  "correctness": "fail",
+  "faithfulness": "pass",
+  "reasoning": "The agent answered April 1928, citing the Hinnerk Scheper Wikipedia article which states '1 April 1928,' but the reference answer is February 1928. While the citation is faithful to the Wikipedia source used, the answer is factually incorrect per the reference."
+}

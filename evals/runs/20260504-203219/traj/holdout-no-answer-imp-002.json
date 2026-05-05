@@ -1,0 +1,37 @@
+{
+  "question": "What credit rating did Moody's assign to the Eiffel Tower in 2018?",
+  "answer": "I don't believe Moody's assigns credit ratings to monuments like the Eiffel Tower. Credit ratings are assigned to entities that issue debt (governments, corporations, municipalities, financial instruments), not to physical landmarks. The Eiffel Tower itself is not a debt-issuing entity.\n\nThe operating company of the Eiffel Tower (Société d'Exploitation de la Tour Eiffel, SETE) could potentially have a rating, but the premise of the question as stated doesn't match how credit ratings work.\n\nIf you're thinking of a specific entity related to the Eiffel Tower, or perhaps a rating of the City of Paris or France from 2018, I'd be happy to look that up. Otherwise, I cannot verify the claim in your question — it appears to rest on a false premise.",
+  "stop_reason": "end_turn",
+  "turns": 1,
+  "search_calls": 0,
+  "model": "claude-opus-4-7",
+  "timestamp": "2026-05-04T20:32:42",
+  "transcript": [
+    {
+      "turn": 0,
+      "stop_reason": "end_turn",
+      "usage": {
+        "cache_creation": {
+          "ephemeral_1h_input_tokens": 0,
+          "ephemeral_5m_input_tokens": 459
+        },
+        "cache_creation_input_tokens": 459,
+        "cache_read_input_tokens": 2381,
+        "inference_geo": "global",
+        "input_tokens": 6,
+        "output_tokens": 266,
+        "server_tool_use": null,
+        "service_tier": "standard"
+      },
+      "content": [
+        {
+          "citations": null,
+          "text": "I don't believe Moody's assigns credit ratings to monuments like the Eiffel Tower. Credit ratings are assigned to entities that issue debt (governments, corporations, municipalities, financial instruments), not to physical landmarks. The Eiffel Tower itself is not a debt-issuing entity.\n\nThe operating company of the Eiffel Tower (Société d'Exploitation de la Tour Eiffel, SETE) could potentially have a rating, but the premise of the question as stated doesn't match how credit ratings work.\n\nIf you're thinking of a specific entity related to the Eiffel Tower, or perhaps a rating of the City of Paris or France from 2018, I'd be happy to look that up. Otherwise, I cannot verify the claim in your question — it appears to rest on a false premise.",
+          "type": "text"
+        }
+      ],
+      "tool_results": null
+    }
+  ],
+  "trajectory_path": "/Users/bwh/workdir/git-box/ant-prompt-takehome/trajectories/20260504-203242-what-credit-rating-did-moody-s-assign-to-the-eiffel-tower-in.json"
+}

@@ -1,0 +1,5 @@
+{
+  "correctness": "pass",
+  "faithfulness": "pass",
+  "reasoning": "The agent correctly admitted it could not find information about the duration of Einstein's oral PhD defense, which matches the reference answer that Wikipedia does not document this. The citation used (Alfred Kleiner Wikipedia article) did appear in the tool results and accurately supports the factual claims made about Kleiner being Einstein's advisor, Burkhardt being the second reviewer, and the submission date."
+}

@@ -1,0 +1,37 @@
+{
+  "question": "Write a short haiku about a teakettle.",
+  "answer": "Steam whispers softly,\ncopper belly hums with heat—\nmorning's first warm breath.",
+  "stop_reason": "end_turn",
+  "turns": 1,
+  "search_calls": 0,
+  "model": "claude-opus-4-7",
+  "timestamp": "2026-05-04T01:56:35",
+  "transcript": [
+    {
+      "turn": 0,
+      "stop_reason": "end_turn",
+      "usage": {
+        "cache_creation": {
+          "ephemeral_1h_input_tokens": 0,
+          "ephemeral_5m_input_tokens": 0
+        },
+        "cache_creation_input_tokens": 0,
+        "cache_read_input_tokens": 2381,
+        "inference_geo": "global",
+        "input_tokens": 452,
+        "output_tokens": 34,
+        "server_tool_use": null,
+        "service_tier": "standard"
+      },
+      "content": [
+        {
+          "citations": null,
+          "text": "Steam whispers softly,\ncopper belly hums with heat—\nmorning's first warm breath.",
+          "type": "text"
+        }
+      ],
+      "tool_results": null
+    }
+  ],
+  "trajectory_path": "/Users/bwh/workdir/git-box/ant-prompt-takehome/trajectories/20260504-015635-write-a-short-haiku-about-a-teakettle.json"
+}

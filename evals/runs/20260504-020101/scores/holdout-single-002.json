@@ -1,0 +1,5 @@
+{
+  "correctness": "pass",
+  "faithfulness": "pass",
+  "reasoning": "The agent correctly identified the fall height as 70 feet (21 meters) and cited the Filip Fabricius Wikipedia article, which appeared in the tool results and contains the exact claim: 'Only Slavata was seriously wounded by the 70-foot (21 m) fall.'"
+}

@@ -1,0 +1,5 @@
+{
+  "correctness": "pass",
+  "faithfulness": "pass",
+  "reasoning": "The agent correctly admitted it could not find a specific count of handwritten musical manuscripts Beethoven left at his death in 1827, which is the expected behavior for this no-answer-undocumented case. The agent's citations are used only to indicate sources consulted (not to support a fabricated answer), and the URLs appeared in the tool results. No false information was asserted."
+}

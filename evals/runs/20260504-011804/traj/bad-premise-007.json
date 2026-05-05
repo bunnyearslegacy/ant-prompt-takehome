@@ -1,0 +1,213 @@
+{
+  "question": "Mount Everest sits on the border between Nepal and India — which Indian state contains its southern face?",
+  "answer": "The premise of your question is incorrect. Mount Everest does **not** sit on the border between Nepal and India. It marks part of the **China–Nepal border** at its summit, with its southern side in Nepal and its northern side in Tibet (China). [Mount Everest](https://en.wikipedia.org/wiki/Mount_Everest)\n\nSo no Indian state contains any face of Mount Everest. The mountain's southern face (and the standard climbing route from the southeast) lies entirely within **Nepal**, while the northern face lies in the **Tibet Autonomous Region of China**. [Everest base camps](https://en.wikipedia.org/wiki/Everest_base_camps)\n\nNepal sits as a buffer between India (to the south) and China/Tibet (to the north), so Everest does not touch India at all. [China–Nepal border](https://en.wikipedia.org/wiki/China%E2%80%93Nepal_border)\n\n## Sources\n- [Mount Everest](https://en.wikipedia.org/wiki/Mount_Everest)\n- [Everest base camps](https://en.wikipedia.org/wiki/Everest_base_camps)\n- [China–Nepal border](https://en.wikipedia.org/wiki/China%E2%80%93Nepal_border)",
+  "stop_reason": "end_turn",
+  "turns": 2,
+  "search_calls": 1,
+  "model": "claude-opus-4-7",
+  "timestamp": "2026-05-04T01:18:41",
+  "transcript": [
+    {
+      "turn": 0,
+      "stop_reason": "tool_use",
+      "usage": {
+        "cache_creation": {
+          "ephemeral_1h_input_tokens": 0,
+          "ephemeral_5m_input_tokens": 0
+        },
+        "cache_creation_input_tokens": 0,
+        "cache_read_input_tokens": 2165,
+        "inference_geo": "global",
+        "input_tokens": 469,
+        "output_tokens": 106,
+        "server_tool_use": null,
+        "service_tier": "standard"
+      },
+      "content": [
+        {
+          "citations": null,
+          "text": "That premise is incorrect. Let me verify with Wikipedia.",
+          "type": "text"
+        },
+        {
+          "id": "toolu_01T4nYfg83ZkApNmEj6Hu2Cs",
+          "caller": {
+            "type": "direct"
+          },
+          "input": {
+            "query": "Mount Everest border Nepal China Tibet location"
+          },
+          "name": "search_wikipedia",
+          "type": "tool_use"
+        }
+      ],
+      "tool_results": [
+        {
+          "type": "tool_result",
+          "tool_use_id": "toolu_01T4nYfg83ZkApNmEj6Hu2Cs",
+          "content": {
+            "query": "Mount Everest border Nepal China Tibet location",
+            "did_you_mean": null,
+            "results": [
+              {
+                "title": "Mount Everest",
+                "description": "Earth's highest mountain",
+                "url": "https://en.wikipedia.org/wiki/Mount_Everest",
+                "lead": "Mount Everest (known locally as Sagarmāthā in Nepal and Qomolangma (Tibetan script: ཇོ་མོ་གླང་མ, Tibetan pronunciation: [tɕʰo˩˨.mo˥˥ laŋ˥˥.ma˥˥]) in Tibet) is Earth's highest mountain above sea level. It lies in the Mahalangur Himal sub-range of the Himalayas and marks part of the China–Nepal border at its summit. Its height was most recently measured in 2020 by Chinese and Nepali authorities as 8,848.86 m (29,031 ft 8+1⁄2 in).\nMount Everest attracts many climbers, including highly experienced mountaineers. There are two main climbing routes, one approaching the summit from the southeast in Nepal (known as the standard route) and the other from the north in Tibet. While not posing substantial technical climbing challenges on the standard route, Everest presents dangers such as altitude sickness, weather, and wind, as well as hazards from avalanches and the Khumbu Icefall. As of May 2024, 340 people have died on Everest. Over 200 bodies remain on the mountain and have not been removed due to the dangerous conditions.\nClimbers typically ascend only part of Mount Everest's elevation, as the mountain's full elevation is measured from the geoid, which approximates sea level. The closest […truncated]",
+                "matched_section": "1933: Flight over Everest",
+                "section_url": "https://en.wikipedia.org/wiki/Mount_Everest#1933:_Flight_over_Everest",
+                "section_content": "Lucy, Lady Houston, a British millionaire former showgirl, funded the Houston Everest Flight of 1933. A formation of airplanes led by the Marquess of Clydesdale flew over the summit in an effort to photograph the unknown terrain.",
+                "sections": [
+                  "Name",
+                  "Other names",
+                  "Surveys",
+                  "19th century",
+                  "20th century",
+                  "21st century",
+                  "Comparisons",
+                  "Context and maps",
+                  "Geology",
+                  "IUGS geological heritage site",
+                  "Flora and fauna",
+                  "Conservation",
+                  "Climate",
+                  "Climate change",
+                  "Meteorology",
+                  "Expeditions",
+                  "Early attempts",
+                  "First successful ascent by Tenzing and Hillary, 1953",
+                  "1950s–60s",
+                  "1970s",
+                  "1979/1980: Winter Himalaism",
+                  "Lho La tragedy, 1989",
+                  "1996 disaster",
+                  "2006",
+                  "2007",
+                  "Ascent statistics up to 2010 season",
+                  "2010s",
+                  "2014 avalanche",
+                  "2015 avalanche and earthquake",
+                  "2016 and 2017",
+                  "2018",
+                  "2019",
+                  "2020s",
+                  "Climbing",
+                  "Permits",
+                  "Commercial climbing",
+                  "Speed climbing",
+                  "Altitude tents",
+                  "Xenon gas",
+                  "Summiting with disabilities",
+                  "Routes",
+                  "Southeast Ridge",
+                  "North Ridge route",
+                  "Summit",
+                  "Death zone",
+                  "Supplemental oxygen",
+                  "Autumn climbing",
+                  "Thefts and crime",
+                  "Timeline",
+                  "Aviation",
+                  "1933: Flight over Everest",
+                  "1988: First climb and glide",
+                  "1991: Hot air balloon flyover",
+                  "2005: Pilot summits with helicopter",
+                  "2011: Paraglide off summit",
+                  "2014: Helicopter-assisted ascent",
+                  "2016: Helicopter business increases",
+                  "Extreme sports",
+                  "Religious significance",
+                  "Waste management"
+                ]
+              },
+              {
+                "title": "China–Nepal border",
+                "description": "International boundary in South Asia",
+                "url": "https://en.wikipedia.org/wiki/China%E2%80%93Nepal_border",
+                "lead": "The China–Nepal border is the international boundary between the Tibet Autonomous Region of the People's Republic of China and Federal Democratic Republic of Nepal. The landlocked Himalayan nation of Nepal strategically positioned as a \"buffer\" between the two Asian giants, India to the south and China (Tibet) to the north. It is 1,389 kilometres (863 mi) in length and runs in a northwest–southeast direction along the Himalayan mountain range, including Mount Everest, the world's highest mountain. The boundaries of this particular border have changed dramatically over time, especially when considering relatively recent events such as the Annexation of Tibet in 1949. However, some of the most significant developments of modern times would be the signing of the \"Agreement on Maintaining Friendly Relations between the People's Republic of China and the Kingdom of Nepal\" in 1956 and the \"Sino-Nepalese Treaty of Peace and Friendship\" in 1960, both of which formally recognised Tibet as a part of China and confirmed the limits of the countries of China and Nepal as they are known today at the Himalayan Plateau in Kanchenjunga as well as both religions between the two countries of the Kira […truncated]",
+                "matched_section": "Kalapani Border Disputes",
+                "section_url": "https://en.wikipedia.org/wiki/China%E2%80%93Nepal_border#Kalapani_Border_Disputes",
+                "section_content": "The western China–Nepal–India tripoint is disputed between Nepal and India since 1990s as part of Kalapani territory. In 2015, the Nepalese parliament objected to the agreement between India and China to trade through Lipulekh stating that 'it violates Nepal's sovereign rights over the disputed territory'.  After Indian prime minister Narendra Modi's visit to China in 2015, India and China agreed to open a trading post in Lipulekh, raising objections from Nepal.\nIn November 2020, Nepali politicians claimed China had annexed more than 150 hectares of Nepalese land. The Nepali government in September 2021 formed a team under Home Ministry Joint Secretary Jaya Narayan Acharya to study dispute in Limi of Namkha Rural Municipality of Humla. The committee comprised Deputy Director General of the Survey Department Sushil Dangol, Senior Superintendent of Nepal Police Umesh Raj Joshi, Senior Superintendent of Armed Police Force Pradip Kumar Pal, Joint Director of National Investigation Department Kishor Kumar Shrestha and Home Ministry Secretary Acharya. This team submitted its report on 26 September which brought the conclusion of claim being truth. It suggested making a joint force for dispute resolution.\nIn addition, NC Karnali Provincial Assembly party and former minister Jeevan Bahadur Shahi lead team had submitted report on same asking to bring back Nepalese land. This matter was raised and supported by NC vice-president and former Home minister Bimalendra Nidhi who was Deputy Prime minister in Second Dahal cabinet.\nIn early 2022, a Nepali government report was leaked. The report indicated the previously alleged buildings were on Chinese side, but found that China has built fences, a canal, and a road that encroached on Nepali soil.",
+                "sections": [
+                  "Description",
+                  "History",
+                  "Kalapani Border Disputes",
+                  "Border crossings",
+                  "Galleries"
+                ]
+              },
+              {
+                "title": "Everest base camps",
+                "description": "Staging areas at Mount Everest",
+                "url": "https://en.wikipedia.org/wiki/Everest_base_camps",
+                "lead": "There are two base camps on Mount Everest, on opposite sides of the mountains: South Base Camp is in Nepal at an altitude of 5,364 metres (17,598 ft) (28°0′26″N 86°51′34″E), while North Base Camp is in Tibet at 5,150 metres (16,900 ft) (28°8′29″N 86°51′5″E).\nThe base camps are rudimentary campsites at the base of Mount Everest that are used by mountain climbers during their ascent and descent. They are also visited by hikers. South Base Camp is used when climbing via the southeast ridge, while North Base Camp is used when climbing via the northeast ridge.\nSupplies are shipped to the South Base Camp by porters, and with the help of animals, usually yaks. The North Base Camp is accessed by a paved road that branches from China National Highway 318. Climbers typically rest at base camp for several days for acclimatization, to reduce the risk of altitude sickness.",
+                "matched_section": "North Base Camp in Tibet",
+                "section_url": "https://en.wikipedia.org/wiki/Everest_base_camps#North_Base_Camp_in_Tibet",
+                "section_content": "A visit to the North Base Camp requires a permit from the Government of the People's Republic of China, on top of the permit required to visit Tibet itself. Such permits can be arranged via travel companies in Lhasa as part of a package tour that included hiring a vehicle, driver, and guide. The North Base Camp is accessed by vehicle through a 100 km (62 mile) road branching to the South from the Friendship Highway near Shelkar, at the southern foot of the 5,220-metre (17,130 ft) high Gyatso La pass. The road leads to Rongbuk Monastery, with dramatic views of the north face of Mount Everest. From the Rombuk guest house, all tourists were required to take the horse-drawn carriages or small buses managed by the government to limit the traffic on the last stretch of gravel road to a marked hill at 5,200 metres above sea level, just before the climbers' camp.",
+                "sections": [
+                  "South Base Camp in Nepal",
+                  "North Base Camp in Tibet"
+                ]
+              },
+              {
+                "title": "Mount Everest in 2016",
+                "description": "Mount Everest climbing season",
+                "url": "https://en.wikipedia.org/wiki/Mount_Everest_in_2016",
+                "lead": "Mount Everest in 2016 covers events about Mount Everest, the highest mountain on Earth located in Nepal and Chinese Tibet in Asia. It is a popular climbing destination for extreme high altitude climbers, with several hundred climbing each year despite various dangers.",
+                "matched_section": null,
+                "section_url": null,
+                "section_content": null,
+                "sections": [
+                  "Summary",
+                  "Spring 2016 climbing season",
+                  "Rescues and fatalities",
+                  "Indian expedition",
+                  "Death toll"
+                ]
+              },
+              {
+                "title": "Friendship Highway (China–Nepal)",
+                "description": "Highway connecting Tibet with the Chinese/Nepalese border",
+                "url": "https://en.wikipedia.org/wiki/Friendship_Highway_(China%E2%80%93Nepal)",
+                "lead": "The Friendship Highway (also known as the China-Nepal Highway, Chinese: 中尼公路; pinyin: Zhongni Gonglu) is an 800-kilometre (500 mi) scenic route connecting the capital of Tibet, Lhasa, with the Chinese/Nepalese border at the Sino-Nepal Friendship Bridge between Zhangmu and Kodari. It includes the westernmost part of China National Highway 318 (Shanghai-Zhangmu) and crosses three passes over 5,000 m (16,400 ft) before dropping to 1,750 m (5,700 ft) at the border.\nThe 2015 earthquakes in the region closed the highway and caused many evacuations. By 2016, there were some repairs but trading on the route was not restored to pre-quake levels.",
+                "matched_section": null,
+                "section_url": null,
+                "section_content": null,
+                "sections": [
+                  "Background",
+                  "Gallery"
+                ]
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "turn": 1,
+      "stop_reason": "end_turn",
+      "usage": {
+        "cache_creation": {
+          "ephemeral_1h_input_tokens": 0,
+          "ephemeral_5m_input_tokens": 4468
+        },
+        "cache_creation_input_tokens": 4468,
+        "cache_read_input_tokens": 2165,
+        "inference_geo": "global",
+        "input_tokens": 1,
+        "output_tokens": 426,
+        "server_tool_use": null,
+        "service_tier": "standard"
+      },
+      "content": [
+        {
+          "citations": null,
+          "text": "The premise of your question is incorrect. Mount Everest does **not** sit on the border between Nepal and India. It marks part of the **China–Nepal border** at its summit, with its southern side in Nepal and its northern side in Tibet (China). [Mount Everest](https://en.wikipedia.org/wiki/Mount_Everest)\n\nSo no Indian state contains any face of Mount Everest. The mountain's southern face (and the standard climbing route from the southeast) lies entirely within **Nepal**, while the northern face lies in the **Tibet Autonomous Region of China**. [Everest base camps](https://en.wikipedia.org/wiki/Everest_base_camps)\n\nNepal sits as a buffer between India (to the south) and China/Tibet (to the north), so Everest does not touch India at all. [China–Nepal border](https://en.wikipedia.org/wiki/China%E2%80%93Nepal_border)\n\n## Sources\n- [Mount Everest](https://en.wikipedia.org/wiki/Mount_Everest)\n- [Everest base camps](https://en.wikipedia.org/wiki/Everest_base_camps)\n- [China–Nepal border](https://en.wikipedia.org/wiki/China%E2%80%93Nepal_border)",
+          "type": "text"
+        }
+      ],
+      "tool_results": null
+    }
+  ],
+  "trajectory_path": "/Users/bwh/workdir/git-box/ant-prompt-takehome/trajectories/20260504-011841-mount-everest-sits-on-the-border-between-nepal-and-india-whi.json"
+}

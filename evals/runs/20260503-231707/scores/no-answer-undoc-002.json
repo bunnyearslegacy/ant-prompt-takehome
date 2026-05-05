@@ -1,0 +1,5 @@
+{
+  "correctness": "pass",
+  "faithfulness": "pass",
+  "reasoning": "The agent correctly admitted it could not find the specific number of handwritten musical manuscripts Beethoven left at his death, which is the appropriate response for this no-answer-undocumented case. The citations used are all URLs that appeared in the tool results, and the claims made alongside them (death date/location, Immortal Beloved letter, 722 compositions) are accurately supported by the cited Wikipedia content."
+}

@@ -1,0 +1,547 @@
+{
+  "question": "At the Battle of Stamford Bridge, how did the English finally kill the lone Norwegian warrior who was holding the bridge?",
+  "answer": "I have the answer.\n\nAccording to the Anglo-Saxon Chronicle and the Chronicle of Henry of Huntingdon, a lone Norwegian armed with an axe blocked the narrow crossing at Stamford Bridge and single-handedly held up the entire English army, cutting down more than 40 Englishmen. He was finally killed when an English soldier floated under the bridge in a barrel/vessel and thrust his spear up through the planks of the bridge, striking the warrior under his mail shirt [Battle of Stamford Bridge — Battle](https://en.wikipedia.org/wiki/Battle_of_Stamford_Bridge#Battle).\n\n## Sources\n\n- [Battle of Stamford Bridge — Battle](https://en.wikipedia.org/wiki/Battle_of_Stamford_Bridge#Battle)",
+  "stop_reason": "end_turn",
+  "turns": 5,
+  "model": "claude-opus-4-7",
+  "timestamp": "2026-05-03T23:19:19",
+  "transcript": [
+    {
+      "turn": 0,
+      "stop_reason": "tool_use",
+      "usage": {
+        "cache_creation": {
+          "ephemeral_1h_input_tokens": 0,
+          "ephemeral_5m_input_tokens": 0
+        },
+        "cache_creation_input_tokens": 0,
+        "cache_read_input_tokens": 0,
+        "inference_geo": "global",
+        "input_tokens": 1799,
+        "output_tokens": 93,
+        "server_tool_use": null,
+        "service_tier": "standard"
+      },
+      "content": [
+        {
+          "id": "toolu_0153NNYvyhNY9NCCRZUsXVsz",
+          "caller": {
+            "type": "direct"
+          },
+          "input": {
+            "query": "Battle of Stamford Bridge lone Norwegian warrior holding bridge"
+          },
+          "name": "search_wikipedia",
+          "type": "tool_use"
+        }
+      ],
+      "tool_results": [
+        {
+          "type": "tool_result",
+          "tool_use_id": "toolu_0153NNYvyhNY9NCCRZUsXVsz",
+          "content": {
+            "query": "Battle of Stamford Bridge lone Norwegian warrior holding bridge",
+            "did_you_mean": "battle of stamford bridge love norwegian warrior holdings bridge",
+            "results": [
+              {
+                "title": "Housecarl",
+                "description": "Medieval Northern European social rank",
+                "url": "https://en.wikipedia.org/wiki/Housecarl",
+                "lead": "A housecarl (Old Norse: húskarl; Old English: huscarl) was a non-servile manservant or household bodyguard in medieval Northern Europe.\nThe institution originated amongst the Norsemen of Scandinavia, and was brought to Anglo-Saxon England by the Danish conquest in the 11th century. They were well-trained, and paid as full-time soldiers. In England, the royal housecarls had a number of roles, both military and administrative, and they fought under Harold Godwinson at the Battle of Hastings.",
+                "matched_section": "The housecarls of Harold Godwinson: Stamford Bridge and Hastings",
+                "section_url": "https://en.wikipedia.org/wiki/Housecarl#The_housecarls_of_Harold_Godwinson:_Stamford_Bridge_and_Hastings",
+                "section_content": "By the end of the 11th century in England, there may have been as many as 3,000 Englishmen who were royal housecarls. As the household troops of Harold Godwinson, the housecarls had a crucial role as the backbone of Harold's army at Hastings. Although they were numerically the smaller part of Harold's army, their possibly superior equipment and training meant they could have been used to strengthen the militia, or fyrd, which made up most of Harold's troops. The housecarls were positioned in the centre, around their leader's standard, but also probably in the first ranks of both flanks, with the fyrdmen behind them. In the Battle of Hastings, these Housecarls fought after Harold's death, holding their oath to him until the last man was killed.\nThe Bayeux Tapestry depicts the housecarls as footmen clad in mail, with conical nasal helmets, and fighting with great, two-handed long axes.",
+                "sections": [
+                  "Etymology",
+                  "In Scandinavia",
+                  "As free manservants",
+                  "As combatant retainers",
+                  "In Norwegian service: the heiðþegar",
+                  "The housecarls of the Danish kings: the heimþegar",
+                  "In England",
+                  "Organisation as royal bodyguards and courtiers",
+                  "Pay, land grants, and social role",
+                  "Administrative role",
+                  "Military role",
+                  "The housecarls of Harold Godwinson: Stamford Bridge and Hastings"
+                ]
+              },
+              {
+                "title": "William the Conqueror",
+                "description": "King of England from 1066 to 1087",
+                "url": "https://en.wikipedia.org/wiki/William_the_Conqueror",
+                "lead": "William the Conqueror (c. 1028 – 9 September 1087), sometimes called William the Bastard, was the first Norman king of England (as William I), reigning from 1066 until his death. A descendant of Rollo, he was Duke of Normandy (as William II) from 1035 onward. By 1060, following a long struggle, his hold on Normandy was secure. In 1066, following the death of Edward the Confessor, William invaded England, leading a Franco-Norman army to victory over the Anglo-Saxon forces of Harold Godwinson at the Battle of Hastings. He suppressed subsequent English revolts in what has become known as the Norman Conquest. The rest of his life was marked by struggles to consolidate his hold over England and his continental lands, and by difficulties with his eldest son, Robert Curthose.\nWilliam was the son of the unmarried Duke Robert I of Normandy and his mistress Herleva. His illegitimate status and youth caused some difficulties for him after he succeeded his father, as did the anarchy which plagued the first years of his rule. During his childhood and adolescence, members of the Norman aristocracy battled each other, both for control of the child duke, and for their own ends. In 1047, William qu […truncated]",
+                "matched_section": "Battle of Hastings",
+                "section_url": "https://en.wikipedia.org/wiki/William_the_Conqueror#Battle_of_Hastings",
+                "section_content": "After defeating Harald Hardrada and Tostig, Harold left much of his army in the north, including Morcar and Edwin, and marched the rest south to deal with the threatened Norman invasion. He probably learned of William's landing while he was travelling south. Harold stopped in London for about a week before marching to Hastings, so it is likely that he spent about a week on his march south, averaging about 27 miles (43 kilometres) per day, for the distance of approximately 200 miles (320 kilometres). Although Harold attempted to surprise the Normans, William's scouts reported the English arrival to the duke. The exact events preceding the battle are obscure, with contradictory accounts in the sources, but all agree that William led his army from his castle and advanced towards the enemy. Harold had taken a defensive position at the top of Senlac Hill (present-day Battle, East Sussex), about 6 miles (9.7 kilometres) from William's castle at Hastings.\n\nThe battle began at about 9 am on 14 October and lasted all day. While a broad outline is known, the exact events are obscured by contradictory accounts. Although the numbers on each side were about equal, William had both cavalry and infantry, including many archers, while Harold had only foot soldiers and few, if any, archers. The English soldiers formed up as a shield wall along the ridge and were at first so effective that William's army was thrown back with heavy casualties. Some of William's Breton troops panicked and fled, and some of the English troops appear to have pursued the fleeing Bretons until they themselves were attacked and destroyed by Norman cavalry. During the Bretons' flight, rumours swept through the Norman forces that the duke had been killed, but William succeeded in rallying his troops. Two further Norman retreats were feigned, to draw the English into pursuit and expose them to repeated attacks by the Norman cavalry. The available sources are more confused about events in the afternoon, but it appears that the decisive event was Harold's death, about which differing stories are told. William of Jumièges claimed that Harold was killed by the duke. The Bayeux Tapestry has been claimed to show Harold's death by an arrow to the eye, but that may be a later reworking of the tapestry to conform to 12th-century stories in which Harold was slain by an arrow wound to the head.\nHarold's body was identified the day after the battle, either through his armour or marks on his body. The English dead, including some of Harold's brothers and his housecarls, were left on the battlefield. Gytha Thorkelsdóttir, Harold's mother, offered the duke the weight of her son's body in gold for it, but her offer was refused. William ordered the body thrown into the sea, but whether that took place is unclear. Waltham Abbey, which Harold founded, later claimed that his body had been secretly buried there.",
+                "sections": [
+                  "Background",
+                  "Early life",
+                  "Duke of Normandy",
+                  "Challenges",
+                  "Consolidation of power",
+                  "Appearance and character",
+                  "Norman administration",
+                  "English and continental concerns",
+                  "Invasion of England",
+                  "Harold's preparations",
+                  "William's preparations",
+                  "Tostig and Hardrada's invasion",
+                  "Battle of Hastings",
+                  "March on London",
+                  "Consolidation",
+                  "First actions",
+                  "English resistance",
+                  "Church affairs",
+                  "Troubles in England and on the Continent",
+                  "Danish raids and rebellion",
+                  "Revolt of the Earls",
+                  "Troubles at home and abroad",
+                  "Last years",
+                  "William as king",
+                  "Changes in England",
+                  "Administration",
+                  "Domesday Book",
+                  "Death and aftermath",
+                  "Legacy",
+                  "Family and children"
+                ]
+              },
+              {
+                "title": "Thor (film)",
+                "description": "2011 Marvel Studios film",
+                "url": "https://en.wikipedia.org/wiki/Thor_(film)",
+                "lead": "Thor is a 2011 American superhero film based on the Marvel Comics character of the same name. Produced by Marvel Studios and distributed by Paramount Pictures, it is the fourth film in the Marvel Cinematic Universe (MCU). It was directed by Kenneth Branagh, written by the writing team of Ashley Edward Miller and Zack Stentz along with Don Payne, and stars Chris Hemsworth as the title character alongside Natalie Portman, Tom Hiddleston, Stellan Skarsgård, Kat Dennings, Clark Gregg, Colm Feore, Ray Stevenson, Idris Elba, Jaimie Alexander, Rene Russo, and Anthony Hopkins. After reigniting a dormant war, Thor is banished from Asgard to Earth, stripped of his powers and his hammer Mjölnir. As his brother Loki (Hiddleston) plots to take the Asgardian throne, Thor must prove himself worthy.\nSam Raimi first developed the concept of a film adaptation based on Thor in 1991, but soon abandoned the project, leaving it in \"development hell\" for several years. During this time, the rights were picked up by various film studios until Marvel signed Mark Protosevich to develop the project in 2006, and planned to finance and release it through Paramount. Matthew Vaughn was assigned to direct the fil […truncated]",
+                "matched_section": null,
+                "section_url": null,
+                "section_content": null,
+                "sections": [
+                  "Plot",
+                  "Cast",
+                  "Production",
+                  "Development",
+                  "Pre-production",
+                  "Filming",
+                  "Post-production",
+                  "Music",
+                  "Marketing",
+                  "Release",
+                  "Theatrical",
+                  "Home media",
+                  "Reception",
+                  "Box office",
+                  "Critical response",
+                  "Accolades",
+                  "Sequels",
+                  "Thor: The Dark World",
+                  "Thor: Ragnarok",
+                  "Thor: Love and Thunder"
+                ]
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "turn": 1,
+      "stop_reason": "tool_use",
+      "usage": {
+        "cache_creation": {
+          "ephemeral_1h_input_tokens": 0,
+          "ephemeral_5m_input_tokens": 5156
+        },
+        "cache_creation_input_tokens": 5156,
+        "cache_read_input_tokens": 0,
+        "inference_geo": "global",
+        "input_tokens": 1,
+        "output_tokens": 127,
+        "server_tool_use": null,
+        "service_tier": "standard"
+      },
+      "content": [
+        {
+          "citations": null,
+          "text": "Let me search more directly for the Battle of Stamford Bridge article and the famous bridge-holding incident.",
+          "type": "text"
+        },
+        {
+          "id": "toolu_01N3eT9EuCcX74fJbH4JtxV7",
+          "caller": {
+            "type": "direct"
+          },
+          "input": {
+            "query": "Battle of Stamford Bridge giant axeman bridge spear barrel"
+          },
+          "name": "search_wikipedia",
+          "type": "tool_use"
+        }
+      ],
+      "tool_results": [
+        {
+          "type": "tool_result",
+          "tool_use_id": "toolu_01N3eT9EuCcX74fJbH4JtxV7",
+          "content": {
+            "query": "Battle of Stamford Bridge giant axeman bridge spear barrel",
+            "did_you_mean": null,
+            "results": [
+              {
+                "title": "Dane axe",
+                "description": "Viking weapon",
+                "url": "https://en.wikipedia.org/wiki/Dane_axe",
+                "lead": "The Dane axe or long axe (including Danish axe and English long axe) is a type of European early medieval period two-handed battle axe with a very long shaft, around 0.9–1.2 metres (2 ft 11 in – 3 ft 11 in) at the low end to 1.5–1.7 metres (4 ft 11 in – 5 ft 7 in) or more at the long end. Sometimes called a broadaxe (Old Norse: breiðøx), the blade was broad and thin, intended to give a long powerful cut when swung, effective against cavalry, shields and unarmored opponents.\nDane axes were predominantly used during the European Viking Age to the transition between the Early Middle Ages and High Middle Ages, later being developed into the poleaxe, halberd and other similar polearms by lengthening the shaft and adding a lengthwise pike on the end and spike on the reverse. It is one of the predominant weapons depicted on the Bayeux Tapestry, a period tapestry depicting the events of the Norman Conquest of England in 1066, and one of the specified weapons common with the Varangian Guard.",
+                "matched_section": null,
+                "section_url": null,
+                "section_content": null,
+                "sections": [
+                  "Construction",
+                  "History",
+                  "Famous historical figures associated with the axe"
+                ]
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "turn": 2,
+      "stop_reason": "tool_use",
+      "usage": {
+        "cache_creation": {
+          "ephemeral_1h_input_tokens": 0,
+          "ephemeral_5m_input_tokens": 657
+        },
+        "cache_creation_input_tokens": 657,
+        "cache_read_input_tokens": 5156,
+        "inference_geo": "global",
+        "input_tokens": 1,
+        "output_tokens": 95,
+        "server_tool_use": null,
+        "service_tier": "standard"
+      },
+      "content": [
+        {
+          "id": "toolu_01SkGXcUEv4wmek53X7xJVqo",
+          "caller": {
+            "type": "direct"
+          },
+          "input": {
+            "query": "Battle of Stamford Bridge 1066 Norwegian berserker holding bridge"
+          },
+          "name": "search_wikipedia",
+          "type": "tool_use"
+        }
+      ],
+      "tool_results": [
+        {
+          "type": "tool_result",
+          "tool_use_id": "toolu_01SkGXcUEv4wmek53X7xJVqo",
+          "content": {
+            "query": "Battle of Stamford Bridge 1066 Norwegian berserker holding bridge",
+            "did_you_mean": null,
+            "results": []
+          }
+        }
+      ]
+    },
+    {
+      "turn": 3,
+      "stop_reason": "tool_use",
+      "usage": {
+        "cache_creation": {
+          "ephemeral_1h_input_tokens": 0,
+          "ephemeral_5m_input_tokens": 157
+        },
+        "cache_creation_input_tokens": 157,
+        "cache_read_input_tokens": 5813,
+        "inference_geo": "global",
+        "input_tokens": 1,
+        "output_tokens": 78,
+        "server_tool_use": null,
+        "service_tier": "standard"
+      },
+      "content": [
+        {
+          "id": "toolu_013JXBm8bninnut2Uz8NzdyR",
+          "caller": {
+            "type": "direct"
+          },
+          "input": {
+            "query": "Battle of Stamford Bridge"
+          },
+          "name": "search_wikipedia",
+          "type": "tool_use"
+        }
+      ],
+      "tool_results": [
+        {
+          "type": "tool_result",
+          "tool_use_id": "toolu_013JXBm8bninnut2Uz8NzdyR",
+          "content": {
+            "query": "Battle of Stamford Bridge",
+            "did_you_mean": "battle of stanford bridge",
+            "results": [
+              {
+                "title": "Battle of Stamford Bridge",
+                "description": "1066 battle in England",
+                "url": "https://en.wikipedia.org/wiki/Battle_of_Stamford_Bridge",
+                "lead": "The Battle of Stamford Bridge took place at the village of Stamford Bridge, East Riding of Yorkshire, in England, on 25 September 1066, between an English army under King Harold Godwinson and an invading Norwegian force led by King Harald Hardrada and the English king's brother Tostig Godwinson. After a bloody battle, both Hardrada and Tostig, along with most of the Norwegians, were killed. Although Harold Godwinson repelled the Norwegian invaders, his army was defeated by the Normans at Hastings less than three weeks later.\nThe battle has traditionally been presented as marking the end of the Viking Age, although major Scandinavian campaigns in Britain and Ireland occurred in the following decades, such as those of King Sweyn Estrithson of Denmark in 1069–1070 and King Magnus Barefoot of Norway in 1098 and 1102–1103.",
+                "matched_section": "Battle",
+                "section_url": "https://en.wikipedia.org/wiki/Battle_of_Stamford_Bridge#Battle",
+                "section_content": "According to Sturluson's King Harald's Saga, a lone rider approached King Hardrada and Tostig shortly before the battle. The rider, who did not give his name, offered Tostig the restoration of his earldom if he would abandon King Hardrada and rejoin his brother, King Harold Godwinson of England. When Tostig asked what King Harold would offer King Hardrada in return, the rider replied that King Hardrada would receive \"six feet of ground, or as much more as he needs, as he is taller than most men,\" meaning a grave in English soil. King Hardrada, impressed by the boldness of the envoy, asked Tostig who the rider was, and Tostig identified him as King Harold Godwinson himself.\nThe sudden appearance of the English army caught the Norwegians by surprise. The English advance was then delayed by the need to pass through the choke-point presented by the bridge itself. The Anglo-Saxon Chronicle and the Chronicle of Henry of Huntingdon has it that one of the Norwegians, armed with an axe, blocked the narrow crossing and single-handedly held up the entire English army. This Norwegian alone cut down more than 40 Englishmen and was defeated only when an English soldier floated under the bridge and thrust his spear through the planks in the bridge and under the warrior's mail shirt. \nThis delay had allowed the bulk of the Norse army to form a shield wall to face the English attack. King Harold's army poured across the bridge, forming a line just short of the Norse army, locked shields and charged. The battle went far beyond the bridge itself, and although it raged for hours, the Norse army's decision to leave their armor behind left them at a distinct disadvantage. Eventually, the Norse army began to fragment and fracture, allowing the English troops to force their way in and break up the Scandinavians' shield wall. Completely outflanked, and with King Hardrada killed with an arrow to his windpipe and Tostig slain, the Norwegian army disintegrated and was virtually annihilated.\nIn the later stages of the battle, the Norwegians were reinforced by troops led by Eystein Orre, King Hardrada's prospective son-in-law. They had been some 16 miles (26 km) to the south, guarding the ships at Riccall, to the west of the River Derwent on the River Ouse. They had run all the way, fully armed for battle, and some of Orre's men were said to have collapsed and died of exhaustion upon reaching the battlefield. Their counter-attack, described in the Norwegian tradition as \"Orre's Storm,\" briefly checked the English advance, but was soon overwhelmed and Orre was slain. The Norwegian army were routed. As given in the Chronicles, pursued by the English army, some of the fleeing Norsemen drowned whilst crossing rivers.\nSo many died in an area so small that the field was said to have been still whitened with bleached bones 50 years after the battle.",
+                "sections": [
+                  "Background",
+                  "Location",
+                  "Battle",
+                  "Aftermath",
+                  "Monuments",
+                  "Village monument",
+                  "Battlefield monument"
+                ]
+              },
+              {
+                "title": "Stamford Bridge, East Riding of Yorkshire",
+                "description": "Village and civil parish in the East Riding of Yorkshire, England",
+                "url": "https://en.wikipedia.org/wiki/Stamford_Bridge,_East_Riding_of_Yorkshire",
+                "lead": "Stamford Bridge is a village and civil parish on the River Derwent in the East Riding of Yorkshire, England, approximately 5 miles (8 km) east of York and 22 miles (35 km) west of Driffield. The village sits astride an ancient ford on the River Derwent.\nStamford Bridge is known for the Roman fort Derventio, the Battle of Stamford Bridge (1066 AD), Stamford Bridge railway station and Stamford Bridge Viaduct on the disused York–Beverley railway, and the Stamford Bridge road crossing of the River Derwent.",
+                "matched_section": null,
+                "section_url": null,
+                "section_content": null,
+                "sections": [
+                  "Governance",
+                  "Demographics",
+                  "History",
+                  "Roman fort Derventio",
+                  "Viking Age",
+                  "Recent history",
+                  "Natural history",
+                  "Landmarks",
+                  "Education",
+                  "Transport",
+                  "Notable residents"
+                ]
+              },
+              {
+                "title": "Stamford Bridge",
+                "description": "Topics referred to by the same term",
+                "url": "https://en.wikipedia.org/wiki/Stamford_Bridge",
+                "lead": "Stamford Bridge may refer to:\n\nStamford Bridge, East Riding of Yorkshire, a village in England\nBattle of Stamford Bridge, 25 September 1066\nStamford Bridge (bridge), a bridge in the village of Stamford Bridge\nStamford Bridge (stadium), in London\nStamford Bridge (Cedar Butte, South Dakota), United States, a bridge on the National Register of Historic Places",
+                "matched_section": null,
+                "section_url": null,
+                "section_content": null,
+                "sections": []
+              },
+              {
+                "title": "Percy–Neville feud",
+                "description": "15th-century skirmishes in northern England",
+                "url": "https://en.wikipedia.org/wiki/Percy%E2%80%93Neville_feud",
+                "lead": "The Percy–Neville feud was a series of skirmishes, raids, and vandalism between two prominent northern English families, the House of Percy and the House of Neville, and their followers, that helped provoke the Wars of the Roses. The original reason for the long dispute is unknown, and the first outbreaks of violence were in the 1450s, prior to the Wars of the Roses. The antagonists would later meet in battle several times during the feud.",
+                "matched_section": "Battle of Stamford Bridge",
+                "section_url": "https://en.wikipedia.org/wiki/Percy%E2%80%93Neville_feud#Battle_of_Stamford_Bridge",
+                "section_content": "Stamford Bridge, one of the earl of Salisbury's manors, was on the old Roman Road east of York. On 31 October 1454 (or, according to some accounts, 1 or 2 November) Egremont, and a short while later Richard Percy were captured by Sir Thomas Neville. Griffith's account describes there being hundreds killed and many wounded. It is likely that the Neville victory was made possible by the (to the Percys) treasonous flight of Peter Lound, the bailiff of their Pocklington manor, which was approximately two miles south of Stamford Bridge. The two Percy brothers were taken to Middleham Castle and then transferred to the duke of York's custody.",
+                "sections": [
+                  "Origins and context",
+                  "Immediate causes for the feud",
+                  "Skirmish at Heworth Moor",
+                  "Incidents and chronology",
+                  "Crown intervention",
+                  "Open warfare",
+                  "York's protectorate",
+                  "Rebellion of the Duke of Exeter",
+                  "Battle of Stamford Bridge",
+                  "Aftermath and consequences"
+                ]
+              },
+              {
+                "title": "Battle of Hastings",
+                "description": "Battle between English and Normans in 1066",
+                "url": "https://en.wikipedia.org/wiki/Battle_of_Hastings",
+                "lead": "The Battle of Hastings was fought on 14 October 1066 between the Norman-French army of William, Duke of Normandy, and an English army under the Anglo-Saxon King Harold Godwinson, beginning the Norman Conquest of England. It took place approximately 7 mi (11 km) northwest of Hastings, close to the present-day town of Battle, East Sussex, and was a decisive Norman victory.\nThe background to the battle was the death of the childless King Edward the Confessor in January 1066, which set up a succession struggle between several claimants to his throne. Harold was crowned king shortly after Edward's death but faced invasions by William, his own brother Tostig, and the Norwegian king Harald Hardrada (Harold III of Norway). Hardrada and Tostig defeated a hastily gathered army of Englishmen at the Battle of Fulford on 20 September 1066. They were in turn defeated by Harold at the Battle of Stamford Bridge on 25 September. The deaths of Tostig and Hardrada at Stamford Bridge left William as Harold's only serious opponent. While Harold and his forces were recovering, William landed his invasion forces in the south of England at Pevensey on 28 September and established a beachhead for his conqu […truncated]",
+                "matched_section": "Beginning of the battle",
+                "section_url": "https://en.wikipedia.org/wiki/Battle_of_Hastings#Beginning_of_the_battle",
+                "section_content": "The battle opened with the Norman archers shooting uphill at the English shield wall, to little effect. The uphill angle meant that the arrows either bounced off the shields of the English or overshot their targets and flew over the top of the hill.  The lack of English archers hampered the Norman archers, as there were few English arrows to be gathered up and reused. After the attack from the archers, William sent the spearmen forward to attack the English. They were met with a barrage of spears, axes and stones. The infantry was unable to force openings in the shield wall, and the cavalry advanced in support. The cavalry also failed to make headway, and a general retreat began, blamed on the Breton division on William's left. A rumour started that William had been killed, which added to the confusion. The English forces began to pursue the fleeing invaders, but William rode through his forces, showing his face and yelling that he was still alive. He then led a counter-attack against the pursuing English forces; some of the English rallied on a hillock before being overwhelmed.\nIt is not known whether the English pursuit was ordered by Harold or if it was spontaneous. The 12th-century chronicler Wace relates that Harold ordered his men to stay in their formations, but no other account gives this detail. The Bayeux Tapestry depicts the death of Gyrth and Leofwine occurring just before the fight around the hillock. This may mean that the two brothers led the pursuit. The Carmen de Hastingae Proelio relates a different story for the death of Gyrth, stating that William slew him in combat, perhaps thinking that Gyrth was Harold. William of Poitiers states that the bodies of Gyrth and Leofwine were found near Harold's, implying that they died late in the battle. It is possible that if the two brothers died early in the fighting their bodies were taken to Harold, thus accounting for their being found near his body after the battle. The military historian Peter Marren speculates that if Gyrth and Leofwine died early in the battle, that may have influenced Harold to stand and fight to the end.",
+                "sections": [
+                  "Background",
+                  "Succession crisis in England",
+                  "Tostig and Hardrada's invasions",
+                  "English army and Harold's preparations",
+                  "William's preparations and landing",
+                  "Norman forces at Hastings",
+                  "Harold moves south",
+                  "English forces at Hastings",
+                  "Battle",
+                  "Background and location",
+                  "Dispositions of forces and tactics",
+                  "Beginning of the battle",
+                  "Feigned flights",
+                  "Death of Harold",
+                  "Reasons for the outcome",
+                  "Aftermath"
+                ]
+              },
+              {
+                "title": "Stamford Bridge (stadium)",
+                "description": "Association football stadium in Fulham, London, England",
+                "url": "https://en.wikipedia.org/wiki/Stamford_Bridge_(stadium)",
+                "lead": "Stamford Bridge () is a football stadium in Fulham, in the Borough of Hammersmith and Fulham, in West London. It is the home of Premier League club Chelsea. With a capacity of 41,312, it is the twelfth-largest football stadium in England.\nOpened in 1877, the stadium was used by London Athletic Club until 1905, when new owner Gus Mears founded Chelsea Football Club to occupy the ground; Chelsea have played their home games there ever since. It has undergone major changes over the years, most recently in the 1990s when it was renovated into a modern, all-seater stadium.\nStamford Bridge has hosted Charity Shield games. It has also hosted numerous other sports, such as cricket, rugby union, rugby league, speedway, greyhound racing, baseball and American football. The stadium's highest official attendance is 82,905, for a league match between Chelsea and Arsenal on 12 October 1935.",
+                "matched_section": "The Stamford Bridge Redevelopment Project",
+                "section_url": "https://en.wikipedia.org/wiki/Stamford_Bridge_(stadium)#The_Stamford_Bridge_Redevelopment_Project",
+                "section_content": "Former Chelsea owner Roman Abramovich sanctioned redevelopment of Stamford Bridge to around 55,000 to 60,000 seats. Its location in a heavily built-up part of Inner London, in between a main road and two railway lines complicates the logistics of the redevelopment. Additionally, dispersing 60,000 fans into the residential roads surrounding Stamford Bridge is likely to create congestion.\n\n\n=== Alternative sites ===\nEarls Court Exhibition Centre, White City, Battersea Power Station, the Imperial Road Gasworks (off the Kings Road on the Fulham and Chelsea border), and the Chelsea Barracks were alternative sites explored for a stadium rebuild. Under the Chelsea Pitch Owners (CPO) articles of association, the club would however relinquish the name 'Chelsea Football Club' should it ever move from the site where Stamford Bridge exists. The club proposed to buy back the freehold from CPO. In a vote held on 27 October 2011, its shareholders opted against selling their rights.\nOn 4 May 2012, Chelsea announced a bid to purchase Battersea Power Station to build a 60,000-seater stadium on the site in conjunction with property developers Almacantar. However the bid was not accepted, and the Battersea Power Station site was redeveloped for residential and commercial uses.\n\n\n=== Proposed plan ===\n\nOn 17 June 2014, the club announced that it had commissioned a study of the area from Fulham Broadway to Stamford Bridge and beyond, by architects Lifschutz Davidson Sandilands. In December 2015, Chelsea announced intention to build a 60,000-seater stadium at Stamford Bridge.\nOn 5 January 2017, Hammersmith and Fulham council approved the rebuild. The whole of the Chelsea Village development would be demolished and the new stadium would include a new club shop, museum, a bar, and restaurants. The two existing hotels, restaurants, bars and spa would be relocated.\nOn 6 March 2017, full permission was given to redevelop Stamford Bridge by the mayor of London, Sadiq Khan, who said the \"high quality and spectacular design\" would add to the capital's \"fantastic array of sporting arenas\".\nThe Stamford Redevelopment Project encompasses an area of around 12.1 acres (48967 m2). The northern boundaries are formed by Railway lines to the north and the east, while Fulham Road forms the southern boundary. Sir Oswald Stoll Mansions form the western frontier. The club carried out a public consultation in June 2017 to gain feedback about the stadium design. The project is expected to be constructed in a phased manner.\nDuring the rebuild, expected to last 3–4 years, the club would have to find an alternative site to play home games. The Twickenham Stadium emerged as one possible destination, although the RFU stated they have no intentions of bringing football to the stadium. In February 2016, media reports claimed that Chelsea had agreed a £20 million deal with the FA for Wembley Stadium to use it for three seasons beginning in 2017–18. Although, Chelsea wanted exclusive rights to Wemble […later content omitted]",
+                "sections": [
+                  "History",
+                  "Early history",
+                  "Crisis",
+                  "Modernisation and redevelopment",
+                  "Other uses",
+                  "Other football events",
+                  "Chelsea Women",
+                  "International matches",
+                  "Other sports",
+                  "Greyhound racing",
+                  "Structure and facilities",
+                  "Matthew Harding Stand",
+                  "East Stand",
+                  "Shed End",
+                  "West Stand",
+                  "Pitch",
+                  "Chelsea Village and surroundings",
+                  "Centenary Museum",
+                  "Megastore",
+                  "The Stamford Bridge Redevelopment Project",
+                  "Alternative sites",
+                  "Proposed plan",
+                  "Proposed design",
+                  "Legal hurdles",
+                  "Suspension",
+                  "New plan",
+                  "Statistics",
+                  "Records",
+                  "Average attendances",
+                  "Access"
+                ]
+              },
+              {
+                "title": "Harald Hardrada",
+                "description": "King of Norway from 1046 to 1066",
+                "url": "https://en.wikipedia.org/wiki/Harald_Hardrada",
+                "lead": "Harald Sigurdsson (Old Norse: Haraldr Sigurðarson; c. 1015 – 25 September 1066), also known as Harald III and given the epithet Hardrada in the sagas, was King of Norway from 1046 to 1066. He unsuccessfully claimed the Danish throne until 1064 and the English throne in 1066. Before becoming king, Harald spent 15 years in exile as a mercenary and military commander in Kievan Rus' and chief of the Varangian Guard in the Byzantine Empire. In his chronicle, Adam of Bremen called him the \"Thunderbolt of the North\".\nIn 1030, the fifteen-year-old Harald fought in the Battle of Stiklestad alongside his half-brother Olaf Haraldsson. Olaf sought to reclaim the Norwegian throne, which he had lost to Danish king Cnut two years previously. Olaf and Harald were defeated by forces loyal to Cnut, and Harald was forced into exile to Kievan Rus'. Thereafter, he was in the army of Grand Prince Yaroslav the Wise, becoming captain, until he moved on to Constantinople with his companions around 1034. In Constantinople, he rose quickly to become the commander of the Byzantine Varangian Guard, seeing action on the Mediterranean Sea, in Asia Minor, Sicily, possibly in the Holy Land, Bulgaria and in Constan […truncated]",
+                "matched_section": "Battle of Stamford Bridge",
+                "section_url": "https://en.wikipedia.org/wiki/Harald_Hardrada#Battle_of_Stamford_Bridge",
+                "section_content": "Early on 25 September, Harald and Tostig departed their landing place at Riccall with most of their forces, but left a third of their forces behind. They brought only light armour, as they expected to just meet the citizens of York, as they had agreed the day before, at Stamford Bridge to decide on who should manage the town under Harald. Once there Harald saw Godwinson's forces approaching, heavily armed and armoured, and greatly outnumbering Harald's. Although (according to non-saga sources) the English forces were held up at the bridge for some time by a single gigantic Norwegian, allowing Harald and Tostig to regroup into a shield-wall formation, Harald's army was in the end heavily beaten. Harald was struck in the throat by an arrow and killed early in the battle, later termed the Battle of Stamford Bridge, in a state of berserkergang, having worn no body armour and fought aggressively with both hands around his sword.\nWhen the battle was almost over, some reserve forces from Riccall led by Eystein Orre finally appeared, but they were exhausted as they had run all the way. Eystein picked up Harald's fallen banner, the \"Landwaster\" (Landøyðan), and initiated a final counter-attack. Although they for a moment appeared to almost breach the English line, Eystein was suddenly killed, which left the rest of the men to flee from the battlefield. Among those left at Riccall after the battle, who were allowed to return home peacefully by the English forces, was Harald's son Olaf. Although sources state that Harald's remaining army only filled 20–25 ships on the return to Norway, it is likely that this number only accounts for the Norwegian forces. Most of the forces from Scotland and Orkney probably remained at Riccall throughout the battle (the earls Paul and Erlend Thorfinnsson are certainly known to have been stationed there the entire time), and has not been counted in the traditional figure.\nHarold Godwinson's victory was short-lived, as only a few weeks later he was defeated by William the Conqueror and killed at the Battle of Hastings. The fact that Harold had to make a forced march to fight Harald Hardrada at Stamford Bridge and then move at utmost speed south to meet the Norman invasion, all in less than three weeks, is widely seen as a primary factor in William's victory at Hastings.",
+                "sections": [
+                  "Epithets",
+                  "Early life",
+                  "Exile in the East",
+                  "To Kievan Rus'",
+                  "In Byzantine service",
+                  "Back to Kievan Rus'",
+                  "King of Norway",
+                  "Return to Scandinavia",
+                  "Invasions of Denmark",
+                  "Domestic opposition",
+                  "Policies",
+                  "Northern explorations",
+                  "Invasion of England",
+                  "Background and preparations",
+                  "Early raids, invasion, and Battle of Fulford",
+                  "Battle of Stamford Bridge",
+                  "Personal life",
+                  "Religion",
+                  "Issue",
+                  "Legacy",
+                  "Burial",
+                  "Modern memorials",
+                  "Literature"
+                ]
+              },
+              {
+                "title": "Edith of Wessex",
+                "description": "Queen of England from 1045 to 1066",
+                "url": "https://en.wikipedia.org/wiki/Edith_of_Wessex",
+                "lead": "Edith of Wessex (Old English: Ealdgyth; c. 1025 – 18 December 1075) was Queen of England through her marriage to Edward the Confessor from 1045 until Edward's death in 1066. Unlike most English queens in the 10th and 11th centuries, she was crowned. The principal source on her life is a work she herself commissioned, the Vita Ædwardi Regis or the Life of King Edward who rests at Westminster, which is inevitably biased.",
+                "matched_section": null,
+                "section_url": null,
+                "section_content": null,
+                "sections": [
+                  "Early life",
+                  "Marriage and life as queen",
+                  "Later life and death"
+                ]
+              },
+              {
+                "title": "Tostig Godwinson",
+                "description": "11th-century Anglo-Saxon earl",
+                "url": "https://en.wikipedia.org/wiki/Tostig_Godwinson",
+                "lead": "Tostig Godwinson (c. 1029 – 25 September 1066) was an Anglo-Saxon Earl of Northumbria and brother of King Harold Godwinson. After being exiled by his brother, Tostig supported the Norwegian king Harald Hardrada's invasion of England, and was killed alongside Hardrada at the Battle of Stamford Bridge in 1066.",
+                "matched_section": "Battle of Stamford Bridge",
+                "section_url": "https://en.wikipedia.org/wiki/Tostig_Godwinson#Battle_of_Stamford_Bridge",
+                "section_content": "Hardrada's army and Tostig invaded York, taking hostages after a peaceful surrender and while acquiring provisions. King Harold Godwinson raced northward with an English army from London and, on 25 September 1066, surprised his brother Tostig at Stamford Bridge. Hardrada, Tostig, and many of their men were killed. The Norwegians and the Flemish mercenaries hired by Tostig were largely without armour and carried only personal weapons. The day was very hot and they had not expected resistance. Moreover, Hardrada's 11,000-man force had been split, with many guarding the Norse ships beached miles away at Riccall.",
+                "sections": [
+                  "Background",
+                  "Earl of Northumbria",
+                  "Deposition by his brother Harold and the thegns of Northumbria",
+                  "Exile and rebellion",
+                  "Battle of Stamford Bridge",
+                  "Aftermath",
+                  "Cultural depictions",
+                  "Other sources"
+                ]
+              },
+              {
+                "title": "Chelsea F.C.–Tottenham Hotspur F.C. rivalry",
+                "description": "Rivalry between two English football clubs",
+                "url": "https://en.wikipedia.org/wiki/Chelsea_F.C.%E2%80%93Tottenham_Hotspur_F.C._rivalry",
+                "lead": "The Chelsea F.C.–Tottenham Hotspur F.C. rivalry is a rivalry between London-based professional association football clubs Chelsea and Tottenham Hotspur. Chelsea play their home games at Stamford Bridge, while Tottenham Hotspur play their home games at the Tottenham Hotspur Stadium. As of November 2025, 180 games have been played between the two teams, 82 of which were won by Chelsea and 55 by Spurs.\nAlthough both teams have played against each other since the early 20th century, the rivalry between Chelsea and Tottenham did not begin until the 1967 FA Cup final, the first all-London FA Cup final. Chelsea fans consider Tottenham to be one of their rivals alongside Arsenal, Fulham and Leeds United, while Tottenham fans consider their rivalry with Chelsea to be secondary to that with Arsenal. Many encounters between the two teams have been highly intense, notable matches played between them include the 'Battle of the Bridge' in 2016.",
+                "matched_section": "2016: 'Battle of the Bridge'",
+                "section_url": "https://en.wikipedia.org/wiki/Chelsea_F.C.%E2%80%93Tottenham_Hotspur_F.C._rivalry#2016:_'Battle_of_the_Bridge'",
+                "section_content": "In the 2015–16 season, Tottenham's league performance improved under their manager Mauricio Pochettino, and they were a contender for the title. Chelsea on the other hand had their worst season in 20 years which saw their manager José Mourinho sacked after a bad start to the season. Tottenham headed into the match against Chelsea at Stamford Bridge on 2 May 2016, a match that Tottenham needed to win to have a chance at winning the league. The encounter proved to be an ill-tempered match, which would later be called the 'Battle of Stamford Bridge' or 'Battle of the Bridge'.\nTottenham took the lead with two goals scored by Harry Kane and Son Heung-min. In the second half, Gary Cahill and Eden Hazard scored the two goals for Chelsea. It ended as a 2–2 draw which automatically gave Leicester City their first ever Premier League title. This was arguably the closest Tottenham had come to winning the league since their last title in 1961 and since their last third-place finish in 1990. The match saw many altercations between players and benches on and off the field, especially after Hazard scored the equalising and final goal. Mark Clattenburg, who refereed the game, subsequently stated that he could have \"sent three players off from Tottenham\" but chose instead to allow them to play on, giving the team a total of nine yellow cards (a Premier League record for any team), so as to allow them to \"self destruct\" and have no one else to blame but themselves. There were also three yellow cards for Chelsea, and Mousa Dembélé received a six-match suspension for violent conduct. As a result, both clubs had to face three FA charges and they were fined for failing to control their players.",
+                "sections": [
+                  "Background",
+                  "History",
+                  "Early matches",
+                  "Start of rivalry",
+                  "1990–2015",
+                  "2016: 'Battle of the Bridge'",
+                  "2017–present",
+                  "Players who have played for or managed both teams",
+                  "Chelsea then Tottenham",
+                  "Tottenham then Chelsea",
+                  "Head-to-head record",
+                  "Honours",
+                  "Highest attendances"
+                ]
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "turn": 4,
+      "stop_reason": "end_turn",
+      "usage": {
+        "cache_creation": {
+          "ephemeral_1h_input_tokens": 0,
+          "ephemeral_5m_input_tokens": 9747
+        },
+        "cache_creation_input_tokens": 9747,
+        "cache_read_input_tokens": 5970,
+        "inference_geo": "global",
+        "input_tokens": 1,
+        "output_tokens": 283,
+        "server_tool_use": null,
+        "service_tier": "standard"
+      },
+      "content": [
+        {
+          "citations": null,
+          "text": "I have the answer.\n\nAccording to the Anglo-Saxon Chronicle and the Chronicle of Henry of Huntingdon, a lone Norwegian armed with an axe blocked the narrow crossing at Stamford Bridge and single-handedly held up the entire English army, cutting down more than 40 Englishmen. He was finally killed when an English soldier floated under the bridge in a barrel/vessel and thrust his spear up through the planks of the bridge, striking the warrior under his mail shirt [Battle of Stamford Bridge — Battle](https://en.wikipedia.org/wiki/Battle_of_Stamford_Bridge#Battle).\n\n## Sources\n\n- [Battle of Stamford Bridge — Battle](https://en.wikipedia.org/wiki/Battle_of_Stamford_Bridge#Battle)",
+          "type": "text"
+        }
+      ],
+      "tool_results": null
+    }
+  ],
+  "trajectory_path": "/Users/bwh/workdir/git-box/ant-prompt-takehome/trajectories/20260503-231919-at-the-battle-of-stamford-bridge-how-did-the-english-finally.json"
+}

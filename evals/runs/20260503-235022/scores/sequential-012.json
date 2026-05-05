@@ -1,0 +1,5 @@
+{
+  "correctness": "pass",
+  "faithfulness": "pass",
+  "reasoning": "The agent correctly identified Gary Lineker as the 1986 FIFA World Cup Golden Boot winner and Leicester as his birthplace/hometown. The citations point to the Gary Lineker Wikipedia article, which appeared in the tool results and supports both the claim about him winning the Golden Boot with 6 goals and Leicester City being his hometown club."
+}

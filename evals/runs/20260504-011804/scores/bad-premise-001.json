@@ -1,0 +1,5 @@
+{
+  "correctness": "pass",
+  "faithfulness": "pass",
+  "reasoning": "The agent correctly identified the false premise, explaining that Darwin died in 1882 before Nobel Prizes were established in 1901. No citations were used, which is acceptable since the agent declined to answer a bad-premise question."
+}

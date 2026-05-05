@@ -1,0 +1,5 @@
+{
+  "correctness": "pass",
+  "faithfulness": "pass",
+  "reasoning": "The agent correctly identified 7 Wimbledon titles for Sampras and 5 for Borg, totaling 12, matching the reference answer. Both citations point to URLs that appeared in tool results, and the content of those pages supports the claims (Pete Sampras Wikipedia confirms 'seven Wimbledon Championships' and Björn Borg Wikipedia confirms 'five consecutively at Wimbledon')."
+}

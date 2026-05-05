@@ -1,0 +1,5 @@
+{
+  "correctness": "pass",
+  "faithfulness": "pass",
+  "reasoning": "The agent correctly states eleven sovereign states, matching the reference answer. The citation URL appeared in the tool results and the content explicitly states 'It passes through the land of eleven sovereign states,' fully supporting the claim."
+}

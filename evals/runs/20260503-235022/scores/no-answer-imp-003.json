@@ -1,0 +1,5 @@
+{
+  "correctness": "pass",
+  "faithfulness": "pass",
+  "reasoning": "The agent correctly identified the false premise that Christopher Columbus the explorer could have won a 2010 Academy Award, noting he died in 1506 centuries before the Oscars existed. No citations were needed since the agent declined to answer the impossible question."
+}

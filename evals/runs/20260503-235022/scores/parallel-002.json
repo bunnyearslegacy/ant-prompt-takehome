@@ -1,0 +1,5 @@
+{
+  "correctness": "pass",
+  "faithfulness": "pass",
+  "reasoning": "The answer correctly states argon was discovered in 1894 and neon in 1898, giving a 4-year gap. The citation URL (History_of_chemistry#Ramsay's_discovery_of_the_noble_gases) appeared in the tool results and the section content explicitly confirms both dates: 'Ramsay and Lord Rayleigh were able to announce in 1894 that they had found...argon' and 'In 1898 Ramsay and the British chemist Morris W. Travers isolated these elements—called neon, krypton, and xenon.'"
+}

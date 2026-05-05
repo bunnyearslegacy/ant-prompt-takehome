@@ -1,0 +1,5 @@
+{
+  "correctness": "pass",
+  "faithfulness": "pass",
+  "reasoning": "The agent correctly identified Yukawa's birth year as 1907 and Yang's as 1922, giving a difference of 15 years, matching the reference answer. Both URLs appeared in tool results and support the cited birth dates."
+}

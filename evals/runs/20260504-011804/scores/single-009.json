@@ -1,0 +1,5 @@
+{
+  "correctness": "pass",
+  "faithfulness": "pass",
+  "reasoning": "The answer correctly states 1643, matching the reference answer. Both cited URLs appeared in the tool results, and the content of those pages supports the claims made (Lake Baikal article explicitly states '1643, Kurbat Ivanov...became the first European to see Lake Baikal' and the Kurbat Ivanov article confirms the 1643 expedition details)."
+}

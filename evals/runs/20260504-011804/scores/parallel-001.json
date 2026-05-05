@@ -1,0 +1,5 @@
+{
+  "correctness": "pass",
+  "faithfulness": "pass",
+  "reasoning": "The agent correctly identified both birth years (Dalén: 1869, Zernike: 1888) and calculated the difference as 19 years. Both citations are supported by the tool results, which confirm the birth dates from the respective Wikipedia articles."
+}

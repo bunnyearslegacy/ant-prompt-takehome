@@ -1,0 +1,5 @@
+{
+  "correctness": "pass",
+  "faithfulness": "pass",
+  "reasoning": "The agent correctly identified Ashikaga Yoshimasa as the shogun associated with the origin theory of kintsugi, matching the reference answer. The citation URL (https://en.wikipedia.org/wiki/Kintsugi#History) appeared in the tool results, and the section content explicitly supports the claim made in the answer."
+}

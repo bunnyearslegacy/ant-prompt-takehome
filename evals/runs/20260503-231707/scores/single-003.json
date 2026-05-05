@@ -1,0 +1,5 @@
+{
+  "correctness": "pass",
+  "faithfulness": "pass",
+  "reasoning": "The agent correctly identified 82 fragments, matching the reference answer. The Wikipedia article on the Antikythera mechanism explicitly states it is 'now divided into 82 separate fragments after conservation efforts,' and the agent cited this URL which appeared in the tool results."
+}

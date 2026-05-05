@@ -1,0 +1,5 @@
+{
+  "correctness": "pass",
+  "faithfulness": "pass",
+  "reasoning": "The agent correctly identified Dirk Coster as the Dutch physicist who helped Lise Meitner flee Nazi Germany, matching the reference answer. The Wikipedia article on Lise Meitner explicitly states 'she fled to the Netherlands with the help of Dirk Coster,' and this URL appeared in the tool results and was cited in the answer."
+}

@@ -1,0 +1,5 @@
+{
+  "correctness": "pass",
+  "faithfulness": "pass",
+  "reasoning": "The agent correctly identified 11.2 seconds as the time recorded for both athletes, matching the reference answer. The citation points to the Fanny Blankers-Koen Wikipedia article, which appeared in the tool results and explicitly states 'both received the same time (11.2 seconds)', supporting the claim."
+}

@@ -1,0 +1,5 @@
+{
+  "correctness": "pass",
+  "faithfulness": "pass",
+  "reasoning": "The agent correctly identified the Caspian seal (Pusa caspica) as the only aquatic mammal endemic to the Caspian Sea, matching the reference answer. The citation URL appeared in the tool results and the Wikipedia article content supports the claim."
+}

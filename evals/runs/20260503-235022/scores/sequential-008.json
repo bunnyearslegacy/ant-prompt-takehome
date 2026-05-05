@@ -1,0 +1,5 @@
+{
+  "correctness": "pass",
+  "faithfulness": "pass",
+  "reasoning": "The agent correctly identified Spirited Away as the first hand-drawn, non-English-language film to win Best Animated Feature, and correctly identified Hayao Miyazaki as the director born in Tokyo City. The citation to the Hayao Miyazaki Wikipedia page is supported by the tool results, which confirm 'Born in Tokyo City' in the lead section of the Hayao Miyazaki article."
+}

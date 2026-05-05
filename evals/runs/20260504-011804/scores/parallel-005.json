@@ -1,0 +1,5 @@
+{
+  "correctness": "pass",
+  "faithfulness": "pass",
+  "reasoning": "The agent correctly identified both birth years (Elton John: 1947, Madonna: 1958) and calculated the 11-year difference accurately. Both Wikipedia URLs cited were present in the tool results and support the birth date claims made."
+}

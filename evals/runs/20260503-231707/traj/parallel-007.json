@@ -1,0 +1,1414 @@
+{
+  "question": "Which country has a larger total area, Paraguay or Zimbabwe, and by how many square kilometers?",
+  "answer": "I have both figures now.\n\n## Answer\n\n**Paraguay is larger than Zimbabwe by about 15,993 square kilometers.**\n\n- Paraguay's total area: **406,750 km²** (ranked 59th in the world) [Geography of Paraguay — Statistics](https://en.wikipedia.org/wiki/Geography_of_Paraguay#Statistics)\n- Zimbabwe's total area: **390,757 km²** (ranked 60th in the world) [Geography of Zimbabwe — Area and boundaries](https://en.wikipedia.org/wiki/Geography_of_Zimbabwe#Area_and_boundaries)\n- Difference: 406,750 − 390,757 = **15,993 km²**\n\n## Sources\n\n- https://en.wikipedia.org/wiki/Geography_of_Paraguay#Statistics\n- https://en.wikipedia.org/wiki/Geography_of_Zimbabwe#Area_and_boundaries",
+  "stop_reason": "end_turn",
+  "turns": 6,
+  "model": "claude-opus-4-7",
+  "timestamp": "2026-05-03T23:18:42",
+  "transcript": [
+    {
+      "turn": 0,
+      "stop_reason": "tool_use",
+      "usage": {
+        "cache_creation": {
+          "ephemeral_1h_input_tokens": 0,
+          "ephemeral_5m_input_tokens": 0
+        },
+        "cache_creation_input_tokens": 0,
+        "cache_read_input_tokens": 0,
+        "inference_geo": "global",
+        "input_tokens": 1790,
+        "output_tokens": 146,
+        "server_tool_use": null,
+        "service_tier": "standard"
+      },
+      "content": [
+        {
+          "citations": null,
+          "text": "I'll look up the total areas of both countries.",
+          "type": "text"
+        },
+        {
+          "id": "toolu_01SedxYyw3vVYdRRPACpfEMz",
+          "caller": {
+            "type": "direct"
+          },
+          "input": {
+            "query": "Paraguay total area country"
+          },
+          "name": "search_wikipedia",
+          "type": "tool_use"
+        },
+        {
+          "id": "toolu_01WKaKvghUn2d2JTG2FtqtBs",
+          "caller": {
+            "type": "direct"
+          },
+          "input": {
+            "query": "Zimbabwe total area country"
+          },
+          "name": "search_wikipedia",
+          "type": "tool_use"
+        }
+      ],
+      "tool_results": [
+        {
+          "type": "tool_result",
+          "tool_use_id": "toolu_01SedxYyw3vVYdRRPACpfEMz",
+          "content": {
+            "query": "Paraguay total area country",
+            "did_you_mean": null,
+            "results": [
+              {
+                "title": "List of countries and dependencies by area",
+                "description": null,
+                "url": "https://en.wikipedia.org/wiki/List_of_countries_and_dependencies_by_area",
+                "lead": "This is a list of the world's countries and their dependencies, ranked by total area, including land and water.\nThis list includes entries that are not limited to those in the ISO 3166-1 standard, which covers sovereign states and dependent territories. All 193 member states of the United Nations plus the two observer states are given a rank number. Largely unrecognised states not in ISO 3166-1 are included in the list in ranked order. The areas of such largely unrecognised states are in most cases also included in the areas of the more widely recognised states that claim the same territory; see the notes in the \"Notes\" column for each country for clarification.\nNot included in the list are entities such as the European Union which do not encompass any non-overlapping preclaimed land. \nThis list includes three measurements of area:\n\nTotal area: the sum of land and water areas within international boundaries and coastlines.\nLand area: the aggregate of all land within international boundaries and coastlines, excluding water area.\nInland water area: the sum of the surface areas of all inland water bodies (lakes, reservoirs, and rivers) within international boundaries and coastlines. C […truncated]",
+                "matched_section": "Countries and dependencies by area",
+                "section_url": "https://en.wikipedia.org/wiki/List_of_countries_and_dependencies_by_area#Countries_and_dependencies_by_area",
+                "section_content": "For a list of countries by maritime area see: Exclusive economic zone#Rankings_by_total_maritime_area",
+                "sections": [
+                  "Countries and dependencies by area"
+                ]
+              },
+              {
+                "title": "List of countries by total private wealth",
+                "description": null,
+                "url": "https://en.wikipedia.org/wiki/List_of_countries_by_total_private_wealth",
+                "lead": "National net wealth, also known as national net worth, is the total sum of the value of a country's assets minus its liabilities. It is the total value of net wealth possessed by the residents of a state at a set point in time. Figures in this article only cover household wealth, and exclude government wealth, which may be substantial, as in China, or negative, as in the UK or US, and so do not show total wealth.\nNational net wealth is an important indicator of a nation's ability to take on debt and sustain spending and is influenced not only by real estate prices, equity market prices, exchange rates, liabilities and incidence in a country of the population, but also by human resources, natural resources, and capital and technological advancements, which may create new assets or render others worthless in the future.\nThe most significant component by far among most developed nations is commonly reported as household net wealth or worth, and reflects infrastructure investment. National wealth can fluctuate, as evidenced in the United States after the Great Recession and subsequent economic recovery. During periods of strong equity market growth, the relative national and per capita […truncated]",
+                "matched_section": "Total household wealth by country",
+                "section_url": "https://en.wikipedia.org/wiki/List_of_countries_by_total_private_wealth#Total_household_wealth_by_country",
+                "section_content": "* indicates \"Wealth in country or territory\" or \"Economy of country or territory\" links.",
+                "sections": [
+                  "Total household wealth by country",
+                  "Countries ranking through time",
+                  "Shares of global wealth"
+                ]
+              },
+              {
+                "title": "Paraguay",
+                "description": "Country in South America",
+                "url": "https://en.wikipedia.org/wiki/Paraguay",
+                "lead": "Paraguay (Guarani: Paraguái), officially the Republic of Paraguay, is a landlocked country located in the central region of South America. It borders Bolivia to the northwest and north, Brazil to the northeast and east, and Argentina to the southeast, south, and west. Paraguay has access to the Atlantic Ocean via the Paraná–Paraguay Waterway. The country is governed as a unitary presidential republic composed of a capital district and seventeen departments. Its capital and largest city is Asunción.\nThe indigenous Guaraní had been living in eastern Paraguay for at least a millennium before the arrival of Spanish conquistadores in 1524. The city of Asunción was founded in 1537 as the first capital of the Governorate of the Río de la Plata within the Spanish Empire. During the 17th century, Paraguay was the center of Jesuit missions, where the natives were converted to Christianity and introduced to European culture. After the expulsion of the Jesuits from Spanish territories in 1767, Paraguay increasingly became a peripheral colony. \nFollowing independence from Spain in the early 19th century, Paraguay was ruled by a series of authoritarian governments. This period ended with the dis […truncated]",
+                "matched_section": "Paraguayan War (1864–1870)",
+                "section_url": "https://en.wikipedia.org/wiki/Paraguay#Paraguayan_War_(1864–1870)",
+                "section_content": "On 12 October 1864, despite Paraguayan ultimatums, Brazil (allied with the Argentine Government under General Bartolomé Mitre and the rebellious Uruguayan colorados led by Gen. Venancio Flores) invaded the Republic of Uruguay in order to overthrow the government of that time (which was under the rule of the Blanco Party, an ally of López), thus starting the Paraguayan War.\nThe Paraguayans, led by the Marshal of the Republic Francisco Solano López, retaliated by attacking Mato Grosso on 15 December 1864 and later declared war against Argentina on 23 March 1865. The Blanco Government was toppled and replaced by a Colorado government under General Venancio Flores on 22 February 1865. Afterward, the Argentine Republic, the Empire of Brazil and the Republic of Uruguay signed the Secret Treaty of the Triple Alliance against the Paraguayan Government on 1 May 1865.\nOn 24 May 1866, the Battle of Tuyutí led to the loss of 6,000 men when a Paraguayan attack was repelled by the Allies. It was marked as the bloodiest battle in South America during the war.\nThe Paraguayans put up a ferocious resistance but ultimately lost in 1870 in the Battle of Cerro Corá, where Marshal Solano López refused to surrender and died in action. The real causes of this war, which remains the bloodiest international conflict in the history of The Americas, are still highly debatable.\n\nParaguay lost 25–33% of its territory to Argentina and Brazil, paid an enormous war debt, and sold large amounts of national properties to stabilize its internal budget. The worst consequence of the war was the catastrophic loss of population. At least 50% of Paraguayans died during the conflict, numbers to which it took many decades for the country to return. Of the disaster suffered by the Paraguayans at the outcome of the war, William D. Rubinstein wrote:\n\"The normal estimate is that of a Paraguayan population of somewhere between 450,000 and 900,000, only 220,000 survived the war, of whom only 28,000 were adult males.\"\nDuring the pillaging of Asunción in 1869, the Imperial Brazilian Army packed up and transported the Paraguayan National Archives to Rio de Janeiro. Brazil's records from the war have remained classified. This has made Paraguayan history in the colonial and early national periods difficult to research and study.",
+                "sections": [
+                  "Etymology",
+                  "History",
+                  "Pre-colonial era",
+                  "Colonial era",
+                  "Independence and rule of Rodríguez de Francia",
+                  "Rule of the López family",
+                  "Paraguayan War (1864–1870)",
+                  "20th century",
+                  "Stroessner era, 1954–1989",
+                  "Stroessner's overthrow, post-1989",
+                  "Election of Fernando Lugo",
+                  "Present day",
+                  "Geography",
+                  "Climate",
+                  "Fauna",
+                  "Government and politics",
+                  "Administrative divisions",
+                  "Military",
+                  "Economy",
+                  "Agriculture",
+                  "Industry and manufacturing",
+                  "Social issues of the indigenous",
+                  "Transportation",
+                  "Energy",
+                  "Demographics",
+                  "Largest cities",
+                  "Languages",
+                  "Religion",
+                  "Education",
+                  "Health",
+                  "Culture",
+                  "Media",
+                  "Sports"
+                ]
+              },
+              {
+                "title": "Land use statistics by country",
+                "description": null,
+                "url": "https://en.wikipedia.org/wiki/Land_use_statistics_by_country",
+                "lead": "This article includes the table with land use statistics by country. Countries are ranked by their total cultivated land area, which is the sum of the total arable land area and total area of permanent crops.\nArable land is defined as being cultivated for crops like wheat, maize, and rice, all of which are replanted after each harvest.  Permanent cropland is defined as being cultivated for crops like citrus, coffee, and rubber, which are not replanted after each harvest; this also includes land under flowering shrubs, fruit trees, elm trees, and vines, but excludes land under trees grown for wood or timber. Other lands include any lands not arable nor under permanent crops; this includes permanent meadows and pastures, forests and woodlands, built-on areas, roads, barren land, and so on.\nPercentage figures for arable land, permanent crops land and other lands are all taken from the CIA World Factbook as well as total land area figures (Note: the total area of a country is defined as the sum of total land area and total water area together.)  All other figures, including total cultivated land area, are calculated on the basis of this mentioned dataset.",
+                "matched_section": null,
+                "section_url": null,
+                "section_content": null,
+                "sections": [
+                  "List"
+                ]
+              },
+              {
+                "title": "Paraguayans",
+                "description": "People identified with the country of Paraguay",
+                "url": "https://en.wikipedia.org/wiki/Paraguayans",
+                "lead": "Paraguayans are the citizens of Paraguay.\nThough the majority of Paraguayans reside in Paraguay, significant communities have been established in multiple countries, most noticeably Argentina, Spain, United States, Brazil.",
+                "matched_section": null,
+                "section_url": null,
+                "section_content": null,
+                "sections": [
+                  "History",
+                  "Racial and ethnic groups",
+                  "European or white",
+                  "Indigenous",
+                  "Languages",
+                  "Population",
+                  "Sex",
+                  "Classification"
+                ]
+              },
+              {
+                "title": "Demographics of Paraguay",
+                "description": null,
+                "url": "https://en.wikipedia.org/wiki/Demographics_of_Paraguay",
+                "lead": "Paraguay's population is distributed unevenly through the country. The vast majority of the people live in the eastern region, most within 160 kilometres (99 mi) of Asunción, the capital and largest city, which borders on Argentina to the south and west. The Gran Chaco in the north-west, which accounts for about 60% of Paraguayan territory, is home to less than 4% of the population.\nEthnically, culturally, and socially, Paraguay has one of the most homogeneous populations in South America. About 75% of the people are mestizo (mixed Spanish and Guaraní Native American descent), 20% are Whites, and the rest are small minorities of Indigenous or Afro Paraguayan origin. Little trace is left of the original Guaraní culture except the language, which is spoken by 90% of the population. About 75% of all Paraguayans also speak Spanish. Guaraní and Spanish are official languages.\nParaguay has a history of foreign settlement, especially in the 20th century: Italians (around 40% of the total Paraguayan population is of full or partial Italian descent); Germans (the majority are Mennonites) with long-time Paraguayan dictator Alfredo Stroessner (President, 1954–1989) himself of German ancestry; […truncated]",
+                "matched_section": null,
+                "section_url": null,
+                "section_content": null,
+                "sections": [
+                  "Population size and structure",
+                  "Structure of the population",
+                  "Vital statistics",
+                  "Registered births and deaths",
+                  "Current vital statistics",
+                  "Demographic and Health Surveys",
+                  "Ethnic groups",
+                  "Religion",
+                  "Languages"
+                ]
+              },
+              {
+                "title": "Encarnación, Paraguay",
+                "description": "District and city in Itapúa, Paraguay",
+                "url": "https://en.wikipedia.org/wiki/Encarnaci%C3%B3n,_Paraguay",
+                "lead": "Encarnación (Spanish pronunciation: [eŋkaɾnaˈsjon]) is a district and the capital city of Itapúa Department in Paraguay, located at the south-east of the department, on the right-hand (western) shore of the Paraná River, opposite Posadas, Argentina. The city has an area of 274 km2 \nand a population of 106,842 (2022 Census), and the Greater Encarnacion area has a population of around 200,000. Encarnación is the third-largest city of Paraguay. The city was originally named Nuestra Señora de la Anunciación de Itapúa, and is considered the capital of summer by most of its inhabitants.\nEncarnación is connected to the Argentine city of Posadas by the San Roque González de Santa Cruz Bridge and the International Train. The city is located on Route 1, some 370 km (225 miles) from Asunción, and located on Route 6, some 280 km (175 miles) from Ciudad del Este. Due to its proximity, many Argentines travel to the city. The city is an important financing centre of Paraguay and maintains a commercial relationship with Argentine Posadas.\nThe Teniente Amin Ayub Gonzalez Airport (IATA: ENO, ICAO: SGEN), at coordinates 27°13′23″S 55°50′03″W, is 12 kilometres from the city and is the third most impor […truncated]",
+                "matched_section": null,
+                "section_url": null,
+                "section_content": null,
+                "sections": [
+                  "Demographics",
+                  "History",
+                  "Tourism",
+                  "Geography",
+                  "Climate",
+                  "Consular representations",
+                  "Transportation",
+                  "Religion",
+                  "Places of Worship",
+                  "Gallery",
+                  "Twin towns"
+                ]
+              },
+              {
+                "title": "Geography of Paraguay",
+                "description": null,
+                "url": "https://en.wikipedia.org/wiki/Geography_of_Paraguay",
+                "lead": "Paraguay is a country in South America, bordering Argentina, Bolivia and Brazil. The Paraguay River (Spanish: Río Paraguay) divides the country into strikingly different eastern and western regions. Both the eastern region (officially called Eastern Paraguay, Paraguay Oriental, and known as the Paraneña region) and the western region (officially Western Paraguay, Paraguay Occidental, and known as the Chaco) gently slope toward and are drained into the Paraguay River, which separates and unifies the two regions. With the Paraneña region reaching southward and the Chaco extending to the north, Paraguay straddles the Tropic of Capricorn and experiences both subtropical and tropical climates.",
+                "matched_section": null,
+                "section_url": null,
+                "section_content": null,
+                "sections": [
+                  "Borders",
+                  "Natural regions",
+                  "The Eastern Region: Paraneña",
+                  "The Western Region: Chaco",
+                  "Drainage",
+                  "Climate",
+                  "Examples",
+                  "Environment",
+                  "Statistics",
+                  "Extreme points"
+                ]
+              },
+              {
+                "title": "List of first-level administrative divisions by area",
+                "description": null,
+                "url": "https://en.wikipedia.org/wiki/List_of_first-level_administrative_divisions_by_area",
+                "lead": "This is a list of first-level administrative divisions by area (including surface water) in square kilometres.",
+                "matched_section": "Country subdivisions",
+                "section_url": "https://en.wikipedia.org/wiki/List_of_first-level_administrative_divisions_by_area#Country_subdivisions",
+                "section_content": "=== 1,000,000 km2 (386,100 sq mi) and greater ===\n\n\n=== 500,000–999,999 km2 (193,100–386,100 sq mi) ===\n\n\n=== 400,000–499,999 km2 (154,400–193,100 sq mi) ===\n\n\n=== 300,000–399,999 km2 (115,800–154,400 sq mi) ===\n\n\n=== 200,000–299,999 km2 (77,200–115,800 sq mi) ===\n\n\n=== 150,000–199,999 km2 (57,900–77,200 sq mi) ===\n\n\n=== 100,000–149,999 km2 (38,600–57,900 sq mi) ===\n\n\n=== 70,000–99,999 km2 (27,000–38,600 sq mi) ===",
+                "sections": [
+                  "Country subdivisions",
+                  "1,000,000 km2 (386,100 sq mi) and greater",
+                  "500,000–999,999 km2 (193,100–386,100 sq mi)",
+                  "400,000–499,999 km2 (154,400–193,100 sq mi)",
+                  "300,000–399,999 km2 (115,800–154,400 sq mi)",
+                  "200,000–299,999 km2 (77,200–115,800 sq mi)",
+                  "150,000–199,999 km2 (57,900–77,200 sq mi)",
+                  "100,000–149,999 km2 (38,600–57,900 sq mi)",
+                  "70,000–99,999 km2 (27,000–38,600 sq mi)",
+                  "Summary tables"
+                ]
+              },
+              {
+                "title": "List of political and geographic subdivisions by total area from 100,000 to 1,000,000 square kilometers",
+                "description": null,
+                "url": "https://en.wikipedia.org/wiki/List_of_political_and_geographic_subdivisions_by_total_area_from_100,000_to_1,000,000_square_kilometers",
+                "lead": "This is one of a series of comprehensive lists of continents, countries, and first level administrative country subdivisions such as states, provinces, and territories, as well as certain political and geographic features of substantial area. References for the information provided in this table may be found in the individual articles on each body listed herein. Some divisions are listed twice, with one listing including territory that is excluded in the other for various reasons, including territorial disputes.  There is intentional overlap among the lists in order to maximize ease of use.",
+                "matched_section": null,
+                "section_url": null,
+                "section_content": null,
+                "sections": []
+              }
+            ]
+          }
+        },
+        {
+          "type": "tool_result",
+          "tool_use_id": "toolu_01WKaKvghUn2d2JTG2FtqtBs",
+          "content": {
+            "query": "Zimbabwe total area country",
+            "did_you_mean": null,
+            "results": [
+              {
+                "title": "List of countries and dependencies by area",
+                "description": null,
+                "url": "https://en.wikipedia.org/wiki/List_of_countries_and_dependencies_by_area",
+                "lead": "This is a list of the world's countries and their dependencies, ranked by total area, including land and water.\nThis list includes entries that are not limited to those in the ISO 3166-1 standard, which covers sovereign states and dependent territories. All 193 member states of the United Nations plus the two observer states are given a rank number. Largely unrecognised states not in ISO 3166-1 are included in the list in ranked order. The areas of such largely unrecognised states are in most cases also included in the areas of the more widely recognised states that claim the same territory; see the notes in the \"Notes\" column for each country for clarification.\nNot included in the list are entities such as the European Union which do not encompass any non-overlapping preclaimed land. \nThis list includes three measurements of area:\n\nTotal area: the sum of land and water areas within international boundaries and coastlines.\nLand area: the aggregate of all land within international boundaries and coastlines, excluding water area.\nInland water area: the sum of the surface areas of all inland water bodies (lakes, reservoirs, and rivers) within international boundaries and coastlines. C […truncated]",
+                "matched_section": "Countries and dependencies by area",
+                "section_url": "https://en.wikipedia.org/wiki/List_of_countries_and_dependencies_by_area#Countries_and_dependencies_by_area",
+                "section_content": "For a list of countries by maritime area see: Exclusive economic zone#Rankings_by_total_maritime_area",
+                "sections": [
+                  "Countries and dependencies by area"
+                ]
+              },
+              {
+                "title": "Zimbabwe",
+                "description": "Country in Southeastern Africa",
+                "url": "https://en.wikipedia.org/wiki/Zimbabwe",
+                "lead": "Zimbabwe, officially the Republic of Zimbabwe, is a landlocked country in Southeast Africa, between the Zambezi and Limpopo River, bordered by South Africa to the south, Botswana to the southwest, Zambia to the north, and Mozambique to the east. The capital and largest city is Harare, and the second largest is Bulawayo.\nA country of roughly 16.9 million people as per 2025 estimates, Zimbabwe's largest ethnic group are the Northern Ndebele & Shona, who make up 95% of the population, followed by the other smaller minorities. Zimbabwe has 16 official languages, with English, Shona, and Ndebele the most common. Zimbabwe is a member of the United Nations, the Southern African Development Community, the African Union, and the Common Market for Eastern and Southern Africa.\nThe region was long inhabited by the San, and was settled by Bantu peoples around 2,000 years ago. Beginning in the 11th century the Shona people constructed the city of Great Zimbabwe, which became one of the major African trade centres by the 13th century. From there, the Kingdom of Zimbabwe was established, followed by the Mutapa and Rozvi empires. The British Empire began to consolidate control of the area following […truncated]",
+                "matched_section": null,
+                "section_url": null,
+                "section_content": null,
+                "sections": [
+                  "Etymology",
+                  "History",
+                  "Pre-colonial era",
+                  "Colonial era and Rhodesia (1888–1964)",
+                  "Declaration of independence and civil war (1965–1980)",
+                  "Independence era (1980–present)",
+                  "Geography",
+                  "Geology",
+                  "Climate",
+                  "Biodiversity",
+                  "Government and politics",
+                  "Politics",
+                  "Armed forces",
+                  "Human rights",
+                  "Administrative divisions",
+                  "Sanctions",
+                  "Economy",
+                  "Minerals",
+                  "Agriculture",
+                  "Tourism",
+                  "Water supply and sanitation",
+                  "Science and technology",
+                  "Transportation",
+                  "Demographics",
+                  "Population",
+                  "Ethnic groups",
+                  "Largest cities",
+                  "Languages",
+                  "Religion",
+                  "Health",
+                  "Education",
+                  "Gender equality",
+                  "Culture",
+                  "Arts",
+                  "Cuisine",
+                  "Sports",
+                  "Media",
+                  "National symbols"
+                ]
+              },
+              {
+                "title": "List of countries by total private wealth",
+                "description": null,
+                "url": "https://en.wikipedia.org/wiki/List_of_countries_by_total_private_wealth",
+                "lead": "National net wealth, also known as national net worth, is the total sum of the value of a country's assets minus its liabilities. It is the total value of net wealth possessed by the residents of a state at a set point in time. Figures in this article only cover household wealth, and exclude government wealth, which may be substantial, as in China, or negative, as in the UK or US, and so do not show total wealth.\nNational net wealth is an important indicator of a nation's ability to take on debt and sustain spending and is influenced not only by real estate prices, equity market prices, exchange rates, liabilities and incidence in a country of the population, but also by human resources, natural resources, and capital and technological advancements, which may create new assets or render others worthless in the future.\nThe most significant component by far among most developed nations is commonly reported as household net wealth or worth, and reflects infrastructure investment. National wealth can fluctuate, as evidenced in the United States after the Great Recession and subsequent economic recovery. During periods of strong equity market growth, the relative national and per capita […truncated]",
+                "matched_section": "Total household wealth by country",
+                "section_url": "https://en.wikipedia.org/wiki/List_of_countries_by_total_private_wealth#Total_household_wealth_by_country",
+                "section_content": "* indicates \"Wealth in country or territory\" or \"Economy of country or territory\" links.",
+                "sections": [
+                  "Total household wealth by country",
+                  "Countries ranking through time",
+                  "Shares of global wealth"
+                ]
+              },
+              {
+                "title": "List of first-level administrative divisions by area",
+                "description": null,
+                "url": "https://en.wikipedia.org/wiki/List_of_first-level_administrative_divisions_by_area",
+                "lead": "This is a list of first-level administrative divisions by area (including surface water) in square kilometres.",
+                "matched_section": "Country subdivisions",
+                "section_url": "https://en.wikipedia.org/wiki/List_of_first-level_administrative_divisions_by_area#Country_subdivisions",
+                "section_content": "=== 1,000,000 km2 (386,100 sq mi) and greater ===\n\n\n=== 500,000–999,999 km2 (193,100–386,100 sq mi) ===\n\n\n=== 400,000–499,999 km2 (154,400–193,100 sq mi) ===\n\n\n=== 300,000–399,999 km2 (115,800–154,400 sq mi) ===\n\n\n=== 200,000–299,999 km2 (77,200–115,800 sq mi) ===\n\n\n=== 150,000–199,999 km2 (57,900–77,200 sq mi) ===\n\n\n=== 100,000–149,999 km2 (38,600–57,900 sq mi) ===\n\n\n=== 70,000–99,999 km2 (27,000–38,600 sq mi) ===",
+                "sections": [
+                  "Country subdivisions",
+                  "1,000,000 km2 (386,100 sq mi) and greater",
+                  "500,000–999,999 km2 (193,100–386,100 sq mi)",
+                  "400,000–499,999 km2 (154,400–193,100 sq mi)",
+                  "300,000–399,999 km2 (115,800–154,400 sq mi)",
+                  "200,000–299,999 km2 (77,200–115,800 sq mi)",
+                  "150,000–199,999 km2 (57,900–77,200 sq mi)",
+                  "100,000–149,999 km2 (38,600–57,900 sq mi)",
+                  "70,000–99,999 km2 (27,000–38,600 sq mi)",
+                  "Summary tables"
+                ]
+              },
+              {
+                "title": "Demographics of Zimbabwe",
+                "description": null,
+                "url": "https://en.wikipedia.org/wiki/Demographics_of_Zimbabwe",
+                "lead": "Demographic features of the population of Zimbabwe include population density, ethnicity, education level, health of the populace, economic status, religious affiliations and other aspects of the population.",
+                "matched_section": null,
+                "section_url": null,
+                "section_content": null,
+                "sections": [
+                  "Population",
+                  "Census data",
+                  "Historical data of Southern Rhodesia",
+                  "Current estimates",
+                  "Vital statistics",
+                  "United Nations estimates",
+                  "Demographic and Health Surveys",
+                  "Life expectancy at birth",
+                  "Ethnic groups",
+                  "Languages",
+                  "Religion"
+                ]
+              },
+              {
+                "title": "List of African countries by area",
+                "description": "Area ranking of African countries",
+                "url": "https://en.wikipedia.org/wiki/List_of_African_countries_by_area",
+                "lead": "Below is a list of countries in Africa by area.\nAfrica is the second-largest continent in the world by area and population. Algeria has been the largest country in Africa and the Arab world since the division of the Sudan in 2011. The largest African country in sub-Saharan Africa is the Democratic Republic of the Congo. Located in Central Africa, DR Congo is also the second-largest country on the continent. Also located in Central Africa, Chad is the continent's largest landlocked country. Madagascar is the largest island country in Africa, it is also the second-largest island country in the world, only behind Indonesia.\nSeychelles is the smallest country in Africa overall, with The Gambia being the smallest country on mainland Africa. The continent's smallest landlocked country is Eswatini. Tunisia is the smallest country in Northern Africa.\nThe list does not include the territory of Western Sahara, whose political status is still in dispute between Morocco and the Polisario Front.",
+                "matched_section": null,
+                "section_url": null,
+                "section_content": null,
+                "sections": [
+                  "List"
+                ]
+              },
+              {
+                "title": "List of political and geographic subdivisions by total area from 100,000 to 1,000,000 square kilometers",
+                "description": null,
+                "url": "https://en.wikipedia.org/wiki/List_of_political_and_geographic_subdivisions_by_total_area_from_100,000_to_1,000,000_square_kilometers",
+                "lead": "This is one of a series of comprehensive lists of continents, countries, and first level administrative country subdivisions such as states, provinces, and territories, as well as certain political and geographic features of substantial area. References for the information provided in this table may be found in the individual articles on each body listed herein. Some divisions are listed twice, with one listing including territory that is excluded in the other for various reasons, including territorial disputes.  There is intentional overlap among the lists in order to maximize ease of use.",
+                "matched_section": null,
+                "section_url": null,
+                "section_content": null,
+                "sections": []
+              },
+              {
+                "title": "Geography of Zimbabwe",
+                "description": null,
+                "url": "https://en.wikipedia.org/wiki/Geography_of_Zimbabwe",
+                "lead": "Zimbabwe is a landlocked country in southern Africa lying north of the Tropic of Capricorn. During summer, the whole country experiences warm temperatures as a result of the sun being directly overhead. It straddles an extensive high inland plateau that drops northwards to the Zambezi valley where the border with Zambia is and similarly drops southwards to the Limpopo valley and the border with South Africa.",
+                "matched_section": "Weather hazards in Zimbabwe",
+                "section_url": "https://en.wikipedia.org/wiki/Geography_of_Zimbabwe#Weather_hazards_in_Zimbabwe",
+                "section_content": "Weather hazards are conditions which are unfavorable to people and their activities that result from weather phenomena, and include any naturally occurring weather condition that has the potential to cause harm to people. Most of these cannot be prevented however their effects can be mitigated. Zimbabwe is affected by various weather hazards including droughts, floods, heat wave, lightning and wildfires over the past century. These weather hazards has affected a lot of people in Zimbabwe resulting to a number of deaths and other challenges. Sixteen districts across six provinces Manicaland, Mashonaland Central, Mashonaland West, Mashonaland East, Midlands and Matabeleland North in Zimbabwe have been affected by heavy rains and floods since the 2021/2022 rainy season began in October 2021. Tropical Storm Ana brought heavy rains to Zimbabwe in late-January, causing floods and damage, affecting 845 houses and 51 schools.\n\n\n=== Types of weather hazards that have affected Zimbabwe ===\nThe main weather hazards that have affected Zimbabwe include:\n\nDrought\nFloods\nLightning\nFrost\nHeat wave\nWildfires\n\n\n=== Drought ===\n\nDrought has to do with a period of abnormally dry weather which is caused little or no rainfall producing a lack of water.\n\n\n==== Effects of Drought in Zimbabwe ====\nIn Zimbabwe droughts carry many effects which include factors leading to economic struggles. Inflation rates go up as farmers undergo crop failure and loss of livestock a well as often wildfires. Due to drought the country is faced with serious water shortages as well as outrageous power cuts.\n\n\n==== Mitigation ====\nTo limit the effects of drought the country can make use of cloud seeding, stocking of harvest in GMBs during fruitful years and/or practice irrigation.\nBuilding and servicing dams and rivers that are no longer serving their purpose\n\n\n=== Floods ===\nFlooding refer to an abnormal overflow of a large amount of water beyond its normal limits, especially over what is normally Drylands. These are caused by abnormal rainfall and cyclones.\n\n\n==== Effects of Floods in Zimbabwe ====\nThe primary effects of flooding include loss of life and damage to buildings and other structures, including bridges, sewerage systems, roadways, and canals. Floods also frequently damage power transmission and sometimes power generation. As a common after-effect of severe flooding, Zimbabwe has also faced economic hardship due to a temporary decline in tourism, rebuilding costs, or food shortages leading to price increases.\n\n\n==== Mitigation ====\nIn January 2022 the country's Department of Civil Protection (DCP) set up 394 evacuation centers in Manicaland province to deal with the impact of Cyclone Ana. This was the government's way of limiting the effects of the floods as it was noted that parts of Mutasa and Chimanimani districts were already receiving strong winds and heavy rains associated with the storm. Another way of mitigating the effects of flooding is relocating people before during an […later content omitted]",
+                "sections": [
+                  "Area and boundaries",
+                  "Climate",
+                  "Examples",
+                  "Terrain",
+                  "Extreme points",
+                  "Weather hazards in Zimbabwe",
+                  "Types of weather hazards that have affected Zimbabwe",
+                  "Drought",
+                  "Effects of Drought in Zimbabwe",
+                  "Mitigation",
+                  "Floods",
+                  "Effects of Floods in Zimbabwe",
+                  "Effects of lightning in Zimbabwe",
+                  "Frost",
+                  "Effects of Frost in Zimbabwe"
+                ]
+              },
+              {
+                "title": "Land reform in Zimbabwe",
+                "description": "Reallocation of land belonging to white farmers in Zimbabwe",
+                "url": "https://en.wikipedia.org/wiki/Land_reform_in_Zimbabwe",
+                "lead": "Land reform in Zimbabwe began in 1980 under the Lancaster House Agreement following internationally recognised independence, aiming to redistribute land from white commercial farmers to black subsistence farmers. White farmers controlled a disproportionate share of arable land and dominated the commercial agricultural sector, which accounted for a large share of exports and formal employment. Land hunger was a key issue during the Rhodesian Bush War. The Lancaster House framework, which ended the war, allowed land acquisition on a “willing buyer, willing seller” basis, with the United Kingdom funding half of the cost.\nIn the late 1990s, when British funding ended, the Zimbabwean government led by Robert Mugabe launched a “fast-track” land reform programme, involving the forcible seizure of white-owned farms. The programme was criticised for violence, contested boundaries, inadequate resettlement and compensation, and was followed by a sharp decline in agricultural production and exports. Land reform had a serious negative effect on the Zimbabwean economy during the 2000s. By 2013, almost all white-owned farms had been expropriated. Compulsory acquisition without compensation was fo […truncated]",
+                "matched_section": null,
+                "section_url": null,
+                "section_content": null,
+                "sections": [
+                  "Background",
+                  "Legal situation in Southern Rhodesia",
+                  "European settlement patterns",
+                  "Creation of the Tribal Trust Lands",
+                  "Bush War and Lancaster House",
+                  "Phases of land reform",
+                  "Willing Seller, Willing Buyer",
+                  "Compulsory acquisition",
+                  "Fast-track land reform and violence",
+                  "Aftermath and outcomes",
+                  "Land redistribution",
+                  "Impact on production",
+                  "Tobacco",
+                  "Economic consequences",
+                  "Compensation to displaced farmers"
+                ]
+              },
+              {
+                "title": "Rhodesian Bush War",
+                "description": "1964–1979 conflict in Southern Africa",
+                "url": "https://en.wikipedia.org/wiki/Rhodesian_Bush_War",
+                "lead": "The Rhodesian Bush War, also known as the Rhodesian Civil War, Second Chimurenga and the Zimbabwe War of Independence, was a civil conflict from July 1964 to December 1979 in the unrecognised state of Rhodesia (later the temporary British colony of Zimbabwe-Rhodesia, and now independent Zimbabwe).\nThe conflict pitted three forces against one another: the Rhodesian white minority-led government of Ian Smith (later the Zimbabwe-Rhodesian government of Bishop Abel Muzorewa); militant African guerillas organisations such as the Zimbabwe African National Liberation Army (ZANLA), the military wing of Robert Mugabe's Zimbabwe African National Union (ZANU); and the Zimbabwe People's Revolutionary Army of Joshua Nkomo's Zimbabwe African People's Union (ZAPU).\nThe war and its subsequent Internal Settlement, signed in 1978 by Smith and Muzorewa, led to the implementation of universal suffrage in June 1979 and the end of white minority rule in Rhodesia, which was renamed Zimbabwe Rhodesia under a black majority government. However, this new order failed to win international recognition and the war continued. Neither side achieved a military victory and a compromise was later reached.\nNegotiati […truncated]",
+                "matched_section": "Female Combatants in Zimbabwean Liberation Groups",
+                "section_url": "https://en.wikipedia.org/wiki/Rhodesian_Bush_War#Female_Combatants_in_Zimbabwean_Liberation_Groups",
+                "section_content": "ZANU and ZAPU both recruited women into their armed wings, ZANLA and ZIPRA. Female members held positions in logistics support, transportation, and sometimes combat. Inside both ZANLA and ZIPRA, women occupied new roles considered non-traditional in Zimbabwean life. Of these positions, they mostly occupied support roles, like carrying weapons into Rhodesia. According to ZANLA, 25–30% of its fighting force was female at the time of independence. Female members were promoted to high-ranking positions, with some even taking command over male troops. Within liberation forces, there were better established norms of equality, which gave women more rights and responsibilities than in pre-war Zimbabwean life. This being said, the mistreatment of female members, especially new-recruits, wasn't uncommon.\nHistorians primarily cite the need for manpower as the reason for the recruitment of female fighters. However, the greater equality granted to women in the two liberation groups was also partially caused by the influence of the USSR on ZIPRA, and of China on ZANLA. During the second phase of the war, when these organizations began to receive aid and training from the USSR and China, they adopted Maoist Communism (ZANLA) and Marxist-Leninist Communism (ZIPRA). These ideologies advocated for the liberation of oppressed people, a category that included women, leading to greater acceptance of female members within the liberation moment. The uniforms provided by the USSR and China were identical for women and men, and served to hide the differences between their bodies. Additionally, all individuals addressed one another as comrades, as opposed to with a gendered greeting. These gender neutralizing practices put concerns over social issues on the back burner, and in turn gave women opportunities to occupy new positions.\n\n\n==== Post Independence Consequences ====\nThe involvement of female participants in pro-independence forces created new opportunities for women in Zimbabwean politics post-independence. Their inclusion brought some incremental improvements in the political and social status for Zimbabwean women. These initial changes paved the way for progress later on, like the Legal Age of Majority Act, which gave women the right to hold public and civil offices, and rendered men and women equally eligible for those positions. Additionally, the Zimbabwe Women's Bureau (1978) expanded its operations after 1980 to educate and empower women—particularly in rural areas—through research, publications, and community programs focused on economic, social, and political rights. The war brought about conditions that challenged the gender norms in Zimbabwe's culture, and gave women new options with which to gain power.",
+                "sections": [
+                  "Background",
+                  "Cold War politics",
+                  "Perceptions",
+                  "Belligerents",
+                  "Rhodesian Security Forces",
+                  "African guerrilla forces",
+                  "ZANLA",
+                  "ZIPRA",
+                  "Female Combatants in Zimbabwean Liberation Groups",
+                  "Post Independence Consequences",
+                  "Foreign involvement",
+                  "Pre-war events",
+                  "Civil disobedience (1957–1964)",
+                  "Course of the war",
+                  "First phase (1964–1972)",
+                  "Second phase (1972–1979)",
+                  "Use of biological and chemical weapons",
+                  "Laying of minefields",
+                  "Nyadzonya raid",
+                  "Escalation of the war (1977)",
+                  "Airliners shot down",
+                  "Military pressure",
+                  "Resolution",
+                  "Aftermath",
+                  "Historiography",
+                  "Overview",
+                  "Rhodesian narratives",
+                  "Zimbabwean nationalist discourse",
+                  "Critical analysis"
+                ]
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "turn": 1,
+      "stop_reason": "tool_use",
+      "usage": {
+        "cache_creation": {
+          "ephemeral_1h_input_tokens": 0,
+          "ephemeral_5m_input_tokens": 15561
+        },
+        "cache_creation_input_tokens": 15561,
+        "cache_read_input_tokens": 0,
+        "inference_geo": "global",
+        "input_tokens": 1,
+        "output_tokens": 181,
+        "server_tool_use": null,
+        "service_tier": "standard"
+      },
+      "content": [
+        {
+          "citations": null,
+          "text": "I have the lead summaries but need the specific area figures. Let me search the geography sections directly.",
+          "type": "text"
+        },
+        {
+          "id": "toolu_01RNVjWX4npbr2JvWfh7ssw3",
+          "caller": {
+            "type": "direct"
+          },
+          "input": {
+            "query": "Paraguay geography area 406,752 square kilometers"
+          },
+          "name": "search_wikipedia",
+          "type": "tool_use"
+        },
+        {
+          "id": "toolu_01NaLVziTGRfxcDULvHnNNzB",
+          "caller": {
+            "type": "direct"
+          },
+          "input": {
+            "query": "Zimbabwe geography area 390,757 square kilometers"
+          },
+          "name": "search_wikipedia",
+          "type": "tool_use"
+        }
+      ],
+      "tool_results": [
+        {
+          "type": "tool_result",
+          "tool_use_id": "toolu_01RNVjWX4npbr2JvWfh7ssw3",
+          "content": {
+            "query": "Paraguay geography area 406,752 square kilometers",
+            "did_you_mean": null,
+            "results": [
+              {
+                "title": "List of countries and dependencies by area",
+                "description": null,
+                "url": "https://en.wikipedia.org/wiki/List_of_countries_and_dependencies_by_area",
+                "lead": "This is a list of the world's countries and their dependencies, ranked by total area, including land and water.\nThis list includes entries that are not limited to those in the ISO 3166-1 standard, which covers sovereign states and dependent territories. All 193 member states of the United Nations plus the two observer states are given a rank number. Largely unrecognised states not in ISO 3166-1 are included in the list in ranked order. The areas of such largely unrecognised states are in most cases also included in the areas of the more widely recognised states that claim the same territory; see the notes in the \"Notes\" column for each country for clarification.\nNot included in the list are entities such as the European Union which do not encompass any non-overlapping preclaimed land. \nThis list includes three measurements of area:\n\nTotal area: the sum of land and water areas within international boundaries and coastlines.\nLand area: the aggregate of all land within international boundaries and coastlines, excluding water area.\nInland water area: the sum of the surface areas of all inland water bodies (lakes, reservoirs, and rivers) within international boundaries and coastlines. C […truncated]",
+                "matched_section": "Countries and dependencies by area",
+                "section_url": "https://en.wikipedia.org/wiki/List_of_countries_and_dependencies_by_area#Countries_and_dependencies_by_area",
+                "section_content": "For a list of countries by maritime area see: Exclusive economic zone#Rankings_by_total_maritime_area",
+                "sections": [
+                  "Countries and dependencies by area"
+                ]
+              },
+              {
+                "title": "List of political and geographic subdivisions by total area in excess of 200,000 square kilometers",
+                "description": null,
+                "url": "https://en.wikipedia.org/wiki/List_of_political_and_geographic_subdivisions_by_total_area_in_excess_of_200,000_square_kilometers",
+                "lead": "This is one of a series of comprehensive lists of continents, countries, and first level administrative country subdivisions such as states, provinces, and territories, as well as certain political and geographic features of substantial area. References for the information provided in this table may be found in the individual articles on each body listed herein. Some divisions are listed twice, with one listing including territory that is excluded in the other for various reasons, including territorial disputes.  There is intentional overlap among the lists in order to maximize ease of use.",
+                "matched_section": null,
+                "section_url": null,
+                "section_content": null,
+                "sections": []
+              },
+              {
+                "title": "List of political and geographic subdivisions by total area from 100,000 to 1,000,000 square kilometers",
+                "description": null,
+                "url": "https://en.wikipedia.org/wiki/List_of_political_and_geographic_subdivisions_by_total_area_from_100,000_to_1,000,000_square_kilometers",
+                "lead": "This is one of a series of comprehensive lists of continents, countries, and first level administrative country subdivisions such as states, provinces, and territories, as well as certain political and geographic features of substantial area. References for the information provided in this table may be found in the individual articles on each body listed herein. Some divisions are listed twice, with one listing including territory that is excluded in the other for various reasons, including territorial disputes.  There is intentional overlap among the lists in order to maximize ease of use.",
+                "matched_section": null,
+                "section_url": null,
+                "section_content": null,
+                "sections": []
+              },
+              {
+                "title": "List of political and geographic subdivisions by total area (all)",
+                "description": "Overview of political and geographical subdivisions by area",
+                "url": "https://en.wikipedia.org/wiki/List_of_political_and_geographic_subdivisions_by_total_area_(all)",
+                "lead": "This is one of a series of comprehensive lists of continents, countries, and first level administrative country subdivisions such as states, provinces, and territories, as well as certain political and geographic features of substantial area. References for the information provided in this table may be found in the individual articles on each body listed herein. Some divisions are listed twice, with one listing including territory that is excluded in the other for various reasons, including territorial disputes.  There is intentional overlap among the lists in order to maximize ease of use.",
+                "matched_section": null,
+                "section_url": null,
+                "section_content": null,
+                "sections": []
+              },
+              {
+                "title": "GDP density",
+                "description": "Measure of economic activity per a given unit of area",
+                "url": "https://en.wikipedia.org/wiki/GDP_density",
+                "lead": "GDP density is a measure of economic activity by area. It is expressed as gross domestic product per square kilometer and can be calculated by multiplying GDP per capita of an area by the population density of that area. Amongst other uses it demonstrates the effects of geography on economy.",
+                "matched_section": "GDP per unit area",
+                "section_url": "https://en.wikipedia.org/wiki/GDP_density#GDP_per_unit_area",
+                "section_content": "GDP per unit area refers to the geographical distribution of Gross Domestic Product within a country. It analyzes how economic output is spread across different regions, provinces, states, or territories within a nation. Understanding GDP geographic distribution is essential for policymakers, businesses, and researchers as it provides insights into regional disparities in economic development and helps identify areas that may require targeted interventions or investment. Policymakers can identify economically underperforming regions and may need to implement tailored policies to promote growth and development by analyzing the geographic distribution of GDP. By identifying the areas of concentrated economic activity, it also assists firms in making well-informed decisions regarding the allocation of resources and market prospects. Additionally, trends of urbanization, economic resiliency, and regional growth are studied by scholars using geographic GDP density data.",
+                "sections": [
+                  "GDP density",
+                  "What is GDP density?",
+                  "GDP per capita",
+                  "GDP per unit area",
+                  "Fluctuations in GDP density",
+                  "Effect on poverty levels",
+                  "List of countries by GDP density"
+                ]
+              },
+              {
+                "title": "List of political and geographic subdivisions by total area from 200,000 to 500,000 square kilometers",
+                "description": null,
+                "url": "https://en.wikipedia.org/wiki/List_of_political_and_geographic_subdivisions_by_total_area_from_200,000_to_500,000_square_kilometers",
+                "lead": "This is one of a series of comprehensive lists of continents, countries, and first level administrative country subdivisions such as states, provinces, and territories, as well as certain political and geographic features of substantial area. References for the information provided in this table may be found in the individual articles on each body listed herein. Some divisions are listed twice, with one listing including territory that is excluded in the other for various reasons, including territorial disputes.  There is intentional overlap among the lists in order to maximize ease of use.",
+                "matched_section": null,
+                "section_url": null,
+                "section_content": null,
+                "sections": []
+              }
+            ]
+          }
+        },
+        {
+          "type": "tool_result",
+          "tool_use_id": "toolu_01NaLVziTGRfxcDULvHnNNzB",
+          "content": {
+            "query": "Zimbabwe geography area 390,757 square kilometers",
+            "did_you_mean": null,
+            "results": [
+              {
+                "title": "List of countries and dependencies by area",
+                "description": null,
+                "url": "https://en.wikipedia.org/wiki/List_of_countries_and_dependencies_by_area",
+                "lead": "This is a list of the world's countries and their dependencies, ranked by total area, including land and water.\nThis list includes entries that are not limited to those in the ISO 3166-1 standard, which covers sovereign states and dependent territories. All 193 member states of the United Nations plus the two observer states are given a rank number. Largely unrecognised states not in ISO 3166-1 are included in the list in ranked order. The areas of such largely unrecognised states are in most cases also included in the areas of the more widely recognised states that claim the same territory; see the notes in the \"Notes\" column for each country for clarification.\nNot included in the list are entities such as the European Union which do not encompass any non-overlapping preclaimed land. \nThis list includes three measurements of area:\n\nTotal area: the sum of land and water areas within international boundaries and coastlines.\nLand area: the aggregate of all land within international boundaries and coastlines, excluding water area.\nInland water area: the sum of the surface areas of all inland water bodies (lakes, reservoirs, and rivers) within international boundaries and coastlines. C […truncated]",
+                "matched_section": "Countries and dependencies by area",
+                "section_url": "https://en.wikipedia.org/wiki/List_of_countries_and_dependencies_by_area#Countries_and_dependencies_by_area",
+                "section_content": "For a list of countries by maritime area see: Exclusive economic zone#Rankings_by_total_maritime_area",
+                "sections": [
+                  "Countries and dependencies by area"
+                ]
+              },
+              {
+                "title": "List of political and geographic subdivisions by total area from 100,000 to 1,000,000 square kilometers",
+                "description": null,
+                "url": "https://en.wikipedia.org/wiki/List_of_political_and_geographic_subdivisions_by_total_area_from_100,000_to_1,000,000_square_kilometers",
+                "lead": "This is one of a series of comprehensive lists of continents, countries, and first level administrative country subdivisions such as states, provinces, and territories, as well as certain political and geographic features of substantial area. References for the information provided in this table may be found in the individual articles on each body listed herein. Some divisions are listed twice, with one listing including territory that is excluded in the other for various reasons, including territorial disputes.  There is intentional overlap among the lists in order to maximize ease of use.",
+                "matched_section": null,
+                "section_url": null,
+                "section_content": null,
+                "sections": []
+              },
+              {
+                "title": "List of political and geographic subdivisions by total area in excess of 200,000 square kilometers",
+                "description": null,
+                "url": "https://en.wikipedia.org/wiki/List_of_political_and_geographic_subdivisions_by_total_area_in_excess_of_200,000_square_kilometers",
+                "lead": "This is one of a series of comprehensive lists of continents, countries, and first level administrative country subdivisions such as states, provinces, and territories, as well as certain political and geographic features of substantial area. References for the information provided in this table may be found in the individual articles on each body listed herein. Some divisions are listed twice, with one listing including territory that is excluded in the other for various reasons, including territorial disputes.  There is intentional overlap among the lists in order to maximize ease of use.",
+                "matched_section": null,
+                "section_url": null,
+                "section_content": null,
+                "sections": []
+              },
+              {
+                "title": "List of political and geographic subdivisions by total area (all)",
+                "description": "Overview of political and geographical subdivisions by area",
+                "url": "https://en.wikipedia.org/wiki/List_of_political_and_geographic_subdivisions_by_total_area_(all)",
+                "lead": "This is one of a series of comprehensive lists of continents, countries, and first level administrative country subdivisions such as states, provinces, and territories, as well as certain political and geographic features of substantial area. References for the information provided in this table may be found in the individual articles on each body listed herein. Some divisions are listed twice, with one listing including territory that is excluded in the other for various reasons, including territorial disputes.  There is intentional overlap among the lists in order to maximize ease of use.",
+                "matched_section": null,
+                "section_url": null,
+                "section_content": null,
+                "sections": []
+              },
+              {
+                "title": "List of political and geographic subdivisions by total area from 200,000 to 500,000 square kilometers",
+                "description": null,
+                "url": "https://en.wikipedia.org/wiki/List_of_political_and_geographic_subdivisions_by_total_area_from_200,000_to_500,000_square_kilometers",
+                "lead": "This is one of a series of comprehensive lists of continents, countries, and first level administrative country subdivisions such as states, provinces, and territories, as well as certain political and geographic features of substantial area. References for the information provided in this table may be found in the individual articles on each body listed herein. Some divisions are listed twice, with one listing including territory that is excluded in the other for various reasons, including territorial disputes.  There is intentional overlap among the lists in order to maximize ease of use.",
+                "matched_section": null,
+                "section_url": null,
+                "section_content": null,
+                "sections": []
+              },
+              {
+                "title": "GDP density",
+                "description": "Measure of economic activity per a given unit of area",
+                "url": "https://en.wikipedia.org/wiki/GDP_density",
+                "lead": "GDP density is a measure of economic activity by area. It is expressed as gross domestic product per square kilometer and can be calculated by multiplying GDP per capita of an area by the population density of that area. Amongst other uses it demonstrates the effects of geography on economy.",
+                "matched_section": "GDP per unit area",
+                "section_url": "https://en.wikipedia.org/wiki/GDP_density#GDP_per_unit_area",
+                "section_content": "GDP per unit area refers to the geographical distribution of Gross Domestic Product within a country. It analyzes how economic output is spread across different regions, provinces, states, or territories within a nation. Understanding GDP geographic distribution is essential for policymakers, businesses, and researchers as it provides insights into regional disparities in economic development and helps identify areas that may require targeted interventions or investment. Policymakers can identify economically underperforming regions and may need to implement tailored policies to promote growth and development by analyzing the geographic distribution of GDP. By identifying the areas of concentrated economic activity, it also assists firms in making well-informed decisions regarding the allocation of resources and market prospects. Additionally, trends of urbanization, economic resiliency, and regional growth are studied by scholars using geographic GDP density data.",
+                "sections": [
+                  "GDP density",
+                  "What is GDP density?",
+                  "GDP per capita",
+                  "GDP per unit area",
+                  "Fluctuations in GDP density",
+                  "Effect on poverty levels",
+                  "List of countries by GDP density"
+                ]
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "turn": 2,
+      "stop_reason": "tool_use",
+      "usage": {
+        "cache_creation": {
+          "ephemeral_1h_input_tokens": 0,
+          "ephemeral_5m_input_tokens": 4890
+        },
+        "cache_creation_input_tokens": 4890,
+        "cache_read_input_tokens": 15561,
+        "inference_geo": "global",
+        "input_tokens": 1,
+        "output_tokens": 179,
+        "server_tool_use": null,
+        "service_tier": "standard"
+      },
+      "content": [
+        {
+          "citations": null,
+          "text": "Let me directly target the Geography sections of the country articles.",
+          "type": "text"
+        },
+        {
+          "id": "toolu_01HnonpQ9HMaiyCKH53tkQXb",
+          "caller": {
+            "type": "direct"
+          },
+          "input": {
+            "query": "Paraguay Geography section landlocked Chaco Paraneña area km2"
+          },
+          "name": "search_wikipedia",
+          "type": "tool_use"
+        },
+        {
+          "id": "toolu_01CuSG9tmPo5RcRd2X2dy9UR",
+          "caller": {
+            "type": "direct"
+          },
+          "input": {
+            "query": "Geography of Zimbabwe area boundaries total square kilometres"
+          },
+          "name": "search_wikipedia",
+          "type": "tool_use"
+        }
+      ],
+      "tool_results": [
+        {
+          "type": "tool_result",
+          "tool_use_id": "toolu_01HnonpQ9HMaiyCKH53tkQXb",
+          "content": {
+            "query": "Paraguay Geography section landlocked Chaco Paraneña area km2",
+            "did_you_mean": null,
+            "results": [
+              {
+                "title": "Paraguay",
+                "description": "Country in South America",
+                "url": "https://en.wikipedia.org/wiki/Paraguay",
+                "lead": "Paraguay (Guarani: Paraguái), officially the Republic of Paraguay, is a landlocked country located in the central region of South America. It borders Bolivia to the northwest and north, Brazil to the northeast and east, and Argentina to the southeast, south, and west. Paraguay has access to the Atlantic Ocean via the Paraná–Paraguay Waterway. The country is governed as a unitary presidential republic composed of a capital district and seventeen departments. Its capital and largest city is Asunción.\nThe indigenous Guaraní had been living in eastern Paraguay for at least a millennium before the arrival of Spanish conquistadores in 1524. The city of Asunción was founded in 1537 as the first capital of the Governorate of the Río de la Plata within the Spanish Empire. During the 17th century, Paraguay was the center of Jesuit missions, where the natives were converted to Christianity and introduced to European culture. After the expulsion of the Jesuits from Spanish territories in 1767, Paraguay increasingly became a peripheral colony. \nFollowing independence from Spain in the early 19th century, Paraguay was ruled by a series of authoritarian governments. This period ended with the dis […truncated]",
+                "matched_section": "Paraguayan War (1864–1870)",
+                "section_url": "https://en.wikipedia.org/wiki/Paraguay#Paraguayan_War_(1864–1870)",
+                "section_content": "On 12 October 1864, despite Paraguayan ultimatums, Brazil (allied with the Argentine Government under General Bartolomé Mitre and the rebellious Uruguayan colorados led by Gen. Venancio Flores) invaded the Republic of Uruguay in order to overthrow the government of that time (which was under the rule of the Blanco Party, an ally of López), thus starting the Paraguayan War.\nThe Paraguayans, led by the Marshal of the Republic Francisco Solano López, retaliated by attacking Mato Grosso on 15 December 1864 and later declared war against Argentina on 23 March 1865. The Blanco Government was toppled and replaced by a Colorado government under General Venancio Flores on 22 February 1865. Afterward, the Argentine Republic, the Empire of Brazil and the Republic of Uruguay signed the Secret Treaty of the Triple Alliance against the Paraguayan Government on 1 May 1865.\nOn 24 May 1866, the Battle of Tuyutí led to the loss of 6,000 men when a Paraguayan attack was repelled by the Allies. It was marked as the bloodiest battle in South America during the war.\nThe Paraguayans put up a ferocious resistance but ultimately lost in 1870 in the Battle of Cerro Corá, where Marshal Solano López refused to surrender and died in action. The real causes of this war, which remains the bloodiest international conflict in the history of The Americas, are still highly debatable.\n\nParaguay lost 25–33% of its territory to Argentina and Brazil, paid an enormous war debt, and sold large amounts of national properties to stabilize its internal budget. The worst consequence of the war was the catastrophic loss of population. At least 50% of Paraguayans died during the conflict, numbers to which it took many decades for the country to return. Of the disaster suffered by the Paraguayans at the outcome of the war, William D. Rubinstein wrote:\n\"The normal estimate is that of a Paraguayan population of somewhere between 450,000 and 900,000, only 220,000 survived the war, of whom only 28,000 were adult males.\"\nDuring the pillaging of Asunción in 1869, the Imperial Brazilian Army packed up and transported the Paraguayan National Archives to Rio de Janeiro. Brazil's records from the war have remained classified. This has made Paraguayan history in the colonial and early national periods difficult to research and study.",
+                "sections": [
+                  "Etymology",
+                  "History",
+                  "Pre-colonial era",
+                  "Colonial era",
+                  "Independence and rule of Rodríguez de Francia",
+                  "Rule of the López family",
+                  "Paraguayan War (1864–1870)",
+                  "20th century",
+                  "Stroessner era, 1954–1989",
+                  "Stroessner's overthrow, post-1989",
+                  "Election of Fernando Lugo",
+                  "Present day",
+                  "Geography",
+                  "Climate",
+                  "Fauna",
+                  "Government and politics",
+                  "Administrative divisions",
+                  "Military",
+                  "Economy",
+                  "Agriculture",
+                  "Industry and manufacturing",
+                  "Social issues of the indigenous",
+                  "Transportation",
+                  "Energy",
+                  "Demographics",
+                  "Largest cities",
+                  "Languages",
+                  "Religion",
+                  "Education",
+                  "Health",
+                  "Culture",
+                  "Media",
+                  "Sports"
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "type": "tool_result",
+          "tool_use_id": "toolu_01CuSG9tmPo5RcRd2X2dy9UR",
+          "content": {
+            "query": "Geography of Zimbabwe area boundaries total square kilometres",
+            "did_you_mean": "geography of zimbabwe area boundaries total square kilometers",
+            "results": [
+              {
+                "title": "Geography of Zambia",
+                "description": null,
+                "url": "https://en.wikipedia.org/wiki/Geography_of_Zambia",
+                "lead": "Zambia is a landlocked country located in Southern Africa, to the east of Angola. It has a total area of 752,618 square kilometres (slightly smaller than Turkey), of which 9,220 km2 is water.",
+                "matched_section": "Area and boundaries",
+                "section_url": "https://en.wikipedia.org/wiki/Geography_of_Zambia#Area_and_boundaries",
+                "section_content": "Area\n\nTotal: 752,618 km²\ncountry rank in the world: 38th\nLand: 743,390 km²\nWater: 9,220 km²\nArea comparative\n\nAustralia comparative: slightly smaller than New South Wales\nCanada comparative: slightly less than half the size of Quebec\nUnited Kingdom comparative: slightly more than three times the size of the United Kingdom\nUnited States comparative: slightly less than twice the size of Montana\nEU comparative: slightly less than 1⁠1/2⁠ times the size of Spain\nLand boundaries\n\nTotal: 5,664 km of land boundaries\nBorder countries: Angola for 1,110 km, Democratic Republic of the Congo for 1,930 km, Malawi for 837 km, Mozambique for 419 km, Namibia for 233 km, Tanzania for 338 km, Zimbabwe for 797 km, and Botswana, less than 1 km (0.62 mi).",
+                "sections": [
+                  "Area and boundaries",
+                  "Physical geography",
+                  "Climate",
+                  "Terrain",
+                  "Ecoregions",
+                  "Land use",
+                  "Environment",
+                  "Deforestation",
+                  "Tree cover extent and loss",
+                  "REDD+ reference levels and monitoring",
+                  "Extreme points"
+                ]
+              },
+              {
+                "title": "Geography of Botswana",
+                "description": null,
+                "url": "https://en.wikipedia.org/wiki/Geography_of_Botswana",
+                "lead": "Botswana is a landlocked country located in Southern Africa, north of South Africa.  Botswana occupies an area of 581,730 square kilometres (224,610 mi2), of which 566,730 km2 (218,820 mi2) are land. Botswana has land boundaries of combined length 4,347.15 kilometres (2,701.19 mi), of which the constituent boundaries are shared with Namibia, for 1,544 km (959 mi); South Africa 1,969 km (1,223 mi); Zimbabwe, 834 km (518 mi) and Zambia, 0.15 km (0.093 mi). Much of the population of Botswana is concentrated in the eastern part of the country.\nSunshine totals are high all year round although winter is the sunniest period. The whole country is windy and dusty during the dry season.",
+                "matched_section": "Area data",
+                "section_url": "https://en.wikipedia.org/wiki/Geography_of_Botswana#Area_data",
+                "section_content": "Area\n\nTotal: 581,730 km²\ncountry rank in the world: 48th\nLand: 566,730 km²\nWater: 15,000 km²\nArea comparative\n\nAustralia comparative: approximately ⁠5/7⁠ the size of New South Wales\nCanada comparative: approximately ⁠1/10⁠ smaller than Saskatchewan\nUnited Kingdom comparative: approximately 2⁠2/5⁠ times the size of the United Kingdom\nUnited States comparative: slightly less than twice the size of Arizona\nEU comparative: slightly larger than Metropolitan France",
+                "sections": [
+                  "Area data",
+                  "Geography",
+                  "Climate",
+                  "Natural hazards",
+                  "Environment",
+                  "Tree cover extent and loss",
+                  "International agreements",
+                  "Extreme points"
+                ]
+              },
+              {
+                "title": "Land reform in Zimbabwe",
+                "description": "Reallocation of land belonging to white farmers in Zimbabwe",
+                "url": "https://en.wikipedia.org/wiki/Land_reform_in_Zimbabwe",
+                "lead": "Land reform in Zimbabwe began in 1980 under the Lancaster House Agreement following internationally recognised independence, aiming to redistribute land from white commercial farmers to black subsistence farmers. White farmers controlled a disproportionate share of arable land and dominated the commercial agricultural sector, which accounted for a large share of exports and formal employment. Land hunger was a key issue during the Rhodesian Bush War. The Lancaster House framework, which ended the war, allowed land acquisition on a “willing buyer, willing seller” basis, with the United Kingdom funding half of the cost.\nIn the late 1990s, when British funding ended, the Zimbabwean government led by Robert Mugabe launched a “fast-track” land reform programme, involving the forcible seizure of white-owned farms. The programme was criticised for violence, contested boundaries, inadequate resettlement and compensation, and was followed by a sharp decline in agricultural production and exports. Land reform had a serious negative effect on the Zimbabwean economy during the 2000s. By 2013, almost all white-owned farms had been expropriated. Compulsory acquisition without compensation was fo […truncated]",
+                "matched_section": "Creation of the Tribal Trust Lands",
+                "section_url": "https://en.wikipedia.org/wiki/Land_reform_in_Zimbabwe#Creation_of_the_Tribal_Trust_Lands",
+                "section_content": "[…earlier content omitted] rime white-owned farmland was lying idle. Secondly, the legislation resulted in enforced overuse of the land in the TTLs due to overpopulation there.\n\nThe Southern Rhodesian Land Apportionment Act reserved 49 million acres for white ownership and left 17.7 million acres of land unassigned to either the white preserve or the TTLs. While a survey undertaken by the colony's Land Commission in concert with the British government in 1925 found that the vast majority of black Rhodesians supported some form of geographic segregation, including the reservation of land exclusively for their use, many were disillusioned by the manner in which the legislation was implemented in explicit favour of whites. The overcrowded conditions in the TTLs compelled large numbers of Shona and Ndebele alike to abandon their rural livelihoods and seek wage employment in the cities or on white commercial farms. Those who remained on tracts in the TTLs found themselves having to cope with topsoil depletion due to overuse; large amounts of topsoil were stripped of their vegetation cover and rendered unproductive as a consequence. To control the rate of erosion, colonial authorities introduced voluntary destocking initiatives for livestock. When these met with little success, the destocking programme became mandatory in 1941, forcing all residents of the TTLs to sell or slaughter animals declared surplus. Another 7.2 million acres were also set aside for sale to black farmers, known as the Native Purchase Areas.\nDuring the early 1950s, Southern Rhodesia passed the African Land Husbandry Act, which attempted to reform the communal system in the TTLs by giving black Africans the right to apply for formal title deeds to specific tracts. This legislation proved so unpopular and difficult to enforce that incoming Rhodesian Prime Minister Ian Smith ordered its suspension in the mid-1960s. Smith's administration subsequently recognised the traditional leaders of each chiefdom as the final authority on land allocation in the TTLs.\nFollowing Rhodesia's Unilateral Declaration of Independence, land legislation was again amended with the Rhodesian Land Tenure Act of 1969. The Land Tenure Act upended the Land Apportionment Act of 1930 and was designed to rectify the issue of insufficient land available to the rapidly expanding black population. It reduced the amount of land reserved for white ownership to 45 million acres and reserved another 45 million acres for black ownership, introducing parity in theory; however, the most fertile farmland in Regions I, II, and III continued to be included in the white enclave. Abuses of the system continued to abound; some white farmers took advantage of the legislation to shift their property boundaries into land formerly designated for black settlement, often without notifying the other landowners. A related phenomenon was the existence of black communities, especially those congregated around missions, which were oblivious to the legislation and un […later content omitted]",
+                "sections": [
+                  "Background",
+                  "Legal situation in Southern Rhodesia",
+                  "European settlement patterns",
+                  "Creation of the Tribal Trust Lands",
+                  "Bush War and Lancaster House",
+                  "Phases of land reform",
+                  "Willing Seller, Willing Buyer",
+                  "Compulsory acquisition",
+                  "Fast-track land reform and violence",
+                  "Aftermath and outcomes",
+                  "Land redistribution",
+                  "Impact on production",
+                  "Tobacco",
+                  "Economic consequences",
+                  "Compensation to displaced farmers"
+                ]
+              },
+              {
+                "title": "List of largest empires",
+                "description": null,
+                "url": "https://en.wikipedia.org/wiki/List_of_largest_empires",
+                "lead": "Several empires in human history have been contenders for the largest of all time, depending on definition and mode of measurement. Possible ways of measuring size include area, population, economy, and power. Of these, area is the most commonly used because it has a relatively precise definition and can be feasibly measured with some degree of accuracy; nevertheless, even area is limited in this regard because of the difficulty in defining the boundaries of empires due to things like the indirect nature of imperial control and sparsely inhabited or even uninhabited areas that may nominally have been controlled by an empire but not meaningfully ruled by it.\nEstonian political scientist Rein Taagepera, who published a series of academic articles about the territorial extents of historical empires between 1978 and 1997, and a book in 2024, defined an empire in this context as \"any relatively large sovereign political entity whose components are not sovereign\" and its size as the area over which the empire has some undisputed military and taxation prerogatives. The list is not exhaustive as there is a lack of available data for several empires; for this reason and because of the inher […truncated]",
+                "matched_section": "Largest empires by land area",
+                "section_url": "https://en.wikipedia.org/wiki/List_of_largest_empires#Largest_empires_by_land_area",
+                "section_content": "For context, the land area of the Earth, excluding the continent of Antarctica, is 134,740,000 km2 (52,023,000 sq mi).\n\n\n=== Empires at their greatest extent ===\n\nEmpire size in this list is defined as the dry land area it controlled at the time, which may differ considerably from the area it claimed. For example: in the year 1800, European powers collectively claimed approximately 20% of the Earth's land surface that they did not effectively control. Where estimates vary, entries are sorted by the lowest estimate. Where more than one entry has the same area, they are listed alphabetically.\n\n\n=== Timeline of largest empires to date ===\nThe earliest empire which can with certainty be stated to have been larger than all previous empires was that of Upper and Lower Egypt, which covered ten times the area of the previous largest civilisation around the year 3000 BC.\n\n\n=== Timeline of largest empires at the time ===",
+                "sections": [
+                  "Largest empires by land area",
+                  "Empires at their greatest extent",
+                  "Timeline of largest empires to date",
+                  "Timeline of largest empires at the time",
+                  "Largest empires by share of world population"
+                ]
+              },
+              {
+                "title": "Manicaland Province",
+                "description": "Province in Zimbabwe",
+                "url": "https://en.wikipedia.org/wiki/Manicaland_Province",
+                "lead": "Manicaland is a province in eastern Zimbabwe. After Harare Province, it is the country's second-most populous province, with a population of 2.037 million, as of the 2022 census, making it the third most densely populated province after Harare and Bulawayo provinces. Manicaland was one of five original provinces established in Southern Rhodesia in the early colonial period. The province endowed with country's major tourist attractions, the likes of Mutarazi Falls, Nyanga National Park and Zimbabwe's top three highest peaks. The province is divided into ten administrative subdivisions of seven rural districts and three towns/councils, including the provincial capital, Mutare. The name Manicaland is derived from one of the province's largest ethnic groups, the Manyika, who originate from the area north of the Manicaland province and as well as western Mozambique, who speak a distinct language called ChiManyika in Shona (one of the dialect of the Shona language).\nManicaland is bordered by Mashonaland East Province to the northwest, Midlands Province to the west, Masvingo Province to the southwest, and Mozambique to the east. It has an area of 36,459 square kilometres (14,077 mi2), equ […truncated]",
+                "matched_section": "Geography",
+                "section_url": "https://en.wikipedia.org/wiki/Manicaland_Province#Geography",
+                "section_content": "The province is bordered by Mashonaland East Province to the north, Midlands Province to the west, Masvingo Province to the south and southwest, and the Republic of Mozambique to the east. The provincial capital, Mutare (pop:184,205), lies approximately 265 kilometres (165 mi), by road, southeast of Harare, the capital of Zimbabwe and the largest city in that country.\nThe Eastern Highlands run along the eastern edge of Manicaland. The highlands are made up of several mountain ranges and include Mount Nyangani, Zimbabwe's highest peak. Manicaland has a tropical forest climate.\nThe northern part of Manicaland is drained northwards by tributaries of the Zambezi River, including the Gairezi and the Nyangombe. The central and southern portions of the province are drained southwards by the Save River and its tributaries, including the Odzi River. Some areas along the province's eastern edge, including Honde Valley, Burma Valley, and eastern Chimanimani and Chipinge districts, drain eastwards into the Pungwe and Buzi rivers.",
+                "sections": [
+                  "Etymology",
+                  "Geography",
+                  "Districts",
+                  "Demographics and diversity",
+                  "Spirituality and religion",
+                  "Schools"
+                ]
+              },
+              {
+                "title": "Honde Valley",
+                "description": "Valley in Zimbabwe and Mozambique",
+                "url": "https://en.wikipedia.org/wiki/Honde_Valley",
+                "lead": "The Honde Valley extends from the eastern border of Zimbabwe into Mozambique. The valley is part of the Eastern Highlands. The valley is about 130 kilometres (81 miles) from Mutare, or 110 kilometres (68 miles) from Nyanga. The Nyanga Mountains and the Nyanga National Park form the western boundary of the valley.",
+                "matched_section": "Geography",
+                "section_url": "https://en.wikipedia.org/wiki/Honde_Valley#Geography",
+                "section_content": "=== Climate ===\nThe climate of Honde Valley falls is mostly temperate. From late October to around the end of April it is summer, the weather is hot and humid. Temperatures may rise to 28 ˚C when most of the rainfall is received. From May to the beginning of July, the winter season, the temperatures are Low and they may hover around minimums of 2 ˚C while From September to October during spring, it is hot with maximum temperatures averaging around 25 to 30 ˚C.\nMost of the rain experienced is convective. Orographic rain falls at various times of the year, in addition to the normal convective rain. This area of the country  receives some of the highest rainfall in Zimbabwe due to its location in Region 1 of the country's 5 regions. Region 1 receives the largest amount of rain. As the area is in the highlands, winters tend to be cold but overall, the region has a pleasant climate.\n\n\n=== Topography ===\nThe average altitude of Honde Valley is around 900 m above sea-level compared to its immediate surroundings which rise above 1800 m. This abrupt drop in topography creates the spectacular Mtarazi and adjacent Muchururu Falls.\n\n\n=== Flora ===\nThe 500 square kilometres of the Honde Valley in Zimbabwe are extensively cultivated, often with gravity fed irrigation channels. Extensive use is made of the many smaller tributaries feeding into the Pungwe River in this portion of the Honde Valley.\n\n\n=== Fauna ===\nThe Honde Valley is one of the premier birding destinations in Zimbabwe, offers a wide range of species difficult to find in most other parts of the region, other than in neighbouring Mozambique. This fertile valley lies 850 m above sea level and is one of the major tea producing areas of Zimbabwe.\nSpecials: Anchieta's tchagra, moustached grass-warbler, red-winged warbler, black-winged bishop, red-faced crimsonwing, lesser seedcracker, singing cisticola, twinspot indigobird which parasitizes the red-throated twinspot, scarce swift, pallid honeyguide, green-backed woodpecker, stripe-cheeked greenbul, yellow-streaked greenbul, silvery-cheeked hornbill, white-eared barbet, pale batis, black-throated wattle-eye, variable sunbird, bronzy sunbird, olive sunbird, yellow-bellied waxbill, grey waxbill, blue-spotted wood-dove, black-fronted bush-shrike.\nHabitats: Lowland and riverine forest, marsh, miombo woodland, tea estate, maize lands.\nBirding: There are four main birding areas in the valley, the area around Aberfoyle Club; Gleneagles Nature Reserve above the Club, eastern Highland Tea Estate; and Katiyo Tea Estate some 25 km from Aberfoyle.\n\n\n=== Water resources ===\nThe water supply for the Honde Valley comprises small piped systems and motorised pumps serving small towns, growth points, commercial plantations, service centres and some villages, as well as direct abstractions from the rivers by riparian village communities not connected to developed installations.\nThere are a total of about seven small to medium-sized metered piped water systems at Hauna, Sa […later content omitted]",
+                "sections": [
+                  "Access",
+                  "Geography",
+                  "Climate",
+                  "Topography",
+                  "Flora",
+                  "Fauna",
+                  "Water resources",
+                  "Economy",
+                  "Electricity generation",
+                  "Tea estates",
+                  "Business centers",
+                  "Education",
+                  "Secondary schools",
+                  "Tertiary institutions",
+                  "Hospitals and clinics"
+                ]
+              },
+              {
+                "title": "Masvingo Province",
+                "description": "Province in Masvingo, Zimbabwe",
+                "url": "https://en.wikipedia.org/wiki/Masvingo_Province",
+                "lead": "Masvingo, previously named Victoria,  is a province in southeastern Zimbabwe. It has a population of 1.638 million as of the 2022 census, ranking fifth out of Zimbabwe's ten provinces. Established by the British South Africa Company, it was one of the five original provinces of Southern Rhodesia. In 1982, two years after Zimbabwean independence, it was renamed Masvingo Province. The province is divided into seven districts, including Masvingo District, which contains the provincial capital Masvingo City.\nMasvingo Province is bordered by Matabeleland South Province to the southwest, Midlands Province to the northwest, Manicaland Province to the northeast, and Mozambique to the southeast. It has an area of 56,566 square kilometres (21,840 mi2), equal to 14.48% of the total area of Zimbabwe. It is the third-largest in area of Zimbabwe's provinces, after Matabeleland North and Mashonaland West. A diverse province, the Karanga, a Shona subgroup, form the majority, with communities of Tsonga people in the southeast and Ndebele people in the west. Its economy is largely centred around agriculture and tourism. Masvingo Province is home to the Great Zimbabwe ruins, a World Heritage Site and […truncated]",
+                "matched_section": "Geography",
+                "section_url": "https://en.wikipedia.org/wiki/Masvingo_Province#Geography",
+                "section_content": "Masvingo (formerly Fort Victoria) is the capital of the province. Chiredzi and Triangle are other major towns in the province. Other towns include Mashava and the newly upgraded Mpandawana which used to be a growth point. The province is dominated by the Save, Runde, Mwenezi and Limpopo river systems which all either join or drain directly into the Indian Ocean. Kopjes, grey and bald in the hot sun, dot the countryside with mopane trees, which are drought tolerant and sturdy, found throughout the province.\n\n\n=== Climate ===\nMasvingo province has a tropical savannah climate and is located in the low veld of the country where rainfall is minimal and uncertain. A large part of the southern area of the province is drought prone, set as region 5 in the country's climatic regions. Most parts of the province, therefore, are generally unfit for agriculture, apart from cattle ranching Hippo Valley estates in Chiredzi and Triangle use the water from Lake Kyle for irrigation.",
+                "sections": [
+                  "History",
+                  "Geography",
+                  "Climate",
+                  "Demographics",
+                  "Government",
+                  "Districts",
+                  "Elections",
+                  "Economy",
+                  "Mining",
+                  "Transportation",
+                  "Sports",
+                  "Education",
+                  "Tourism",
+                  "Notable people",
+                  "Image gallery"
+                ]
+              },
+              {
+                "title": "Geography of Saudi Arabia",
+                "description": null,
+                "url": "https://en.wikipedia.org/wiki/Geography_of_Saudi_Arabia",
+                "lead": "Saudi Arabia is a country situated in West Asia, the largest country on the Arabian Peninsula, bordering the Persian Gulf and the Red Sea. Its extensive coastlines provide great leverage on shipping (especially crude oil) through the Persian Gulf and the Suez Canal. The country occupies 80% of the Arabian Peninsula. The Saudi government estimate is at 2,217,949 square kilometres, while other reputable estimates vary between 2,149,690 and 2,240,000 sq. kilometres. Less than 7% of the total area is suitable for cultivation, and in the early 1960s, population distribution varied greatly among the towns of the eastern and western coastal areas, the densely populated interior oases, and the vast, almost empty deserts.",
+                "matched_section": "Boundaries",
+                "section_url": "https://en.wikipedia.org/wiki/Geography_of_Saudi_Arabia#Boundaries",
+                "section_content": "[…earlier content omitted] the southern part of Yemen and follows a mountain ridge for approximately 320 km (200 mi) to the vicinity of Najran. This section of the border with Yemen was demarcated in 1934 and is one of the few clearly defined borders with a neighbouring country. The Saudi border running southeast from Najran, however, is undetermined. The undemarcated border became an issue in the early 1990s, when oil was discovered in the area and Saudi Arabia objected to the commercial exploration by foreign companies on behalf of Yemen. In the summer of 1992, representatives of Saudi Arabia and Yemen met in Geneva to discuss settlement of the border issue.\nTo the north, Saudi Arabia is bounded by Jordan, Iraq, and Kuwait. The northern boundary extends almost 1,400 km (870 mi) from the Gulf of Aqaba on the west to Ras al Khafji on the Persian Gulf. In 1965, Saudi Arabia and Jordan agreed to boundary demarcations involving an exchange of areas of territory. Jordan gained 19 km (12 mi) of land on the Gulf of Aqaba and 6,000 square kilometers of territory in the interior, and 7,000 square kilometers of Jordanian-administered, landlocked territory was ceded to Saudi Arabia.\nIn 1922, Ibn Saud and British officials representing Iraqi interests signed the Treaty of Mohammara which established the boundary between Iraq and the future Saudi Arabia. Later that year, the Uqair Protocol signed by the two parties agreed to the creation of a diamond-shaped Saudi Arabian–Iraqi neutral zone of approximately 7,000 square kilometers, adjacent to the western tip of Kuwait, within which neither Iraq nor Saudi Arabia would build permanent dwellings or installations. The agreement was designed to safeguard water rights in the zone for Bedouin of both countries. In May 1938, Iraq and Saudi Arabia signed an additional agreement regarding the administration of the zone. Forty-three years later, Saudi Arabia and Iraq signed an agreement that defined the border between the two countries and provided for the division of the neutral zone between them. The agreement effectively dissolved this neutral zone.\nThe boundary between Ibn Saud's territories of Najd and the Eastern Province and the British protectorate of Kuwait was first regulated by the Al Uqair Convention in 1922. In an effort to avoid territorial disputes, another diamond-shaped Saudi–Kuwaiti neutral zone of 5,790 square kilometers directly south of Kuwait was established. In 1938 oil was discovered in Kuwait's southern Burqan fields, and both countries contracted with foreign oil companies to perform exploration work in the Divided Zone. After years of discussions, Saudi Arabia and Kuwait reached an agreement in 1965 that divided the zone geographically, with each country administering its half of the zone. The agreement guaranteed that the rights of both parties to the natural resources in the whole zone would continue to be respected after each country had annexed its half of the zone in 1966.\nSaudi Arabia's eastern boundary follows […later content omitted]",
+                "sections": [
+                  "Boundaries",
+                  "Water resources",
+                  "Topography and natural regions",
+                  "Hejaz",
+                  "Tihamah",
+                  "Najd",
+                  "Northern Arabia",
+                  "Eastern Arabia",
+                  "Great deserts",
+                  "Caves",
+                  "Environmental concerns",
+                  "Statistics"
+                ]
+              },
+              {
+                "title": "Leeds",
+                "description": "City in West Yorkshire, England",
+                "url": "https://en.wikipedia.org/wiki/Leeds",
+                "lead": "Leeds is a city in West Yorkshire, England. It is the largest settlement in Yorkshire and the administrative centre of the City of Leeds Metropolitan Borough, which is the second most populous district in the United Kingdom. It is built around the River Aire and is in the eastern foothills of the Pennines. The city was a small manorial borough in the 13th century and a market town in the 16th century. It was awarded its Royal City Charter by King Charles 1st in 1626 and expanded in the 17th and 18th centuries by becoming a major production and trading centre (mainly with wool).\nLeeds developed as a mill town during the Industrial Revolution alongside other surrounding villages and towns in the West Riding of Yorkshire. It was also known for its flax industry, iron foundries, engineering and printing, as well as shopping, with several surviving Victorian era arcades, such as Kirkgate Market. City status was awarded in 1893, and a populous urban centre formed in the following century which absorbed surrounding villages and overtook the population of nearby York.\nThe economy of Leeds is the most diverse of all the UK's main employment centres, has seen the fastest rate of private-sect […truncated]",
+                "matched_section": "Geography",
+                "section_url": "https://en.wikipedia.org/wiki/Leeds#Geography",
+                "section_content": "[…earlier content omitted] section of the Aire Valley in the eastern foothills of the Pennines. The city centre lies at about 206 feet (63 m) above sea level while the district ranges from 1,115 feet (340 m) in the far west on the slopes of Ilkley Moor to about 33 feet (10 m) where the rivers Aire and Wharfe cross the eastern boundary. The centre of Leeds is part of a continuously built-up area extending to Pudsey, Bramley, Horsforth, Alwoodley, Seacroft, Middleton and Morley.\n\nLeeds has the second highest population of any local authority district in the UK (after Birmingham), and the second greatest area of any English metropolitan district (after Doncaster), extending 15 miles (24 km) from east to west, and 13 miles (21 km) from north to south. The northern boundary follows the River Wharfe for several miles but crosses the river to include the part of Otley which lies north of the river. Over 60% of the Leeds district is green belt land and the city centre is less than twenty miles (32 km) from the Yorkshire Dales National Park, which has some of the most spectacular scenery and countryside in the UK. Inner and southern areas of Leeds lie on a layer of coal measure sandstones. To the north parts are built on older sandstone and gritstones and to the east it extends into the magnesian limestone belt. The land use in the central areas of Leeds is overwhelmingly urban.\n\nAttempts to define the exact geographic meaning of Leeds lead to a variety of concepts of its extent, varying by context include the area of the city centre, the urban sprawl, the administrative boundaries, and the functional region.Leeds is much more a generalised concept place name in inverted commas, it is the city, but it is also the commuter villages and the region as well. \nLeeds has a varying extent by context such as the city centre, the built-up sprawl around the centre, administrative boundaries and the travel to work area. The city centre lies in a narrow section of the Aire Valley at about 206 feet (63 m) above sea level. The land use in the central areas of Leeds is overwhelmingly urban. while being less than twenty miles (32 km) from the rural Yorkshire Dales National Park. It is contained within the Leeds Inner Ring Road, formed from parts of the A58 road, A61 road, A64 road, A643 road and the M621 motorway. Briggate, the principal north–south shopping street, is pedestrianised and Queen Victoria Street, a part of the Victoria Quarter, is enclosed under a glass roof. Millennium Square is a significant urban focal point.\nInner and southern areas of Leeds lie on a layer of coal measure sandstones forming the Yorkshire Coalfield. To the north parts are built on older sandstone and gritstones and to the east it extends into the magnesian limestone belt. Outside Leeds centre, there are a number of suburbs and exurbs within the district. Some of Leeds suburbs include Headingley, Harehills and Hunslet, while exurbs include Pudsey, Horsforth and Morley.\nLying in the eastern foothills of the Pennines […later content omitted]",
+                "sections": [
+                  "Toponymy",
+                  "History",
+                  "Economic development",
+                  "Local government",
+                  "Suburban growth",
+                  "Geography",
+                  "Green belt",
+                  "Climate",
+                  "Demography",
+                  "Urban subdivision",
+                  "Metropolitan district",
+                  "Governance",
+                  "Economy",
+                  "Finance",
+                  "Law",
+                  "Leisure and tourism",
+                  "Public sector",
+                  "Trade",
+                  "Landmarks",
+                  "Transport",
+                  "Road",
+                  "Buses",
+                  "Cycling",
+                  "Rail",
+                  "Air",
+                  "Walking",
+                  "Education",
+                  "Museums",
+                  "Universities and colleges",
+                  "Schools",
+                  "Culture and community",
+                  "Art",
+                  "Public art",
+                  "Events",
+                  "Film",
+                  "Literature",
+                  "Parks and open spaces",
+                  "Live music",
+                  "Nightlife",
+                  "Media",
+                  "Sport",
+                  "Teams",
+                  "Religion",
+                  "Public services",
+                  "Notable people",
+                  "Freedom of the City",
+                  "Individuals",
+                  "Military units",
+                  "Organisations and Groups"
+                ]
+              },
+              {
+                "title": "Sebungwe Region",
+                "description": "Region of north-western Zimbabwe",
+                "url": "https://en.wikipedia.org/wiki/Sebungwe_Region",
+                "lead": "The Sebungwe Region is an extensive geographical and historical area in north-western Zimbabwe, covering roughly 17,000 square kilometres (6,600 sq mi). It lies to the south of Lake Kariba and represents the easternmost section of the Kavango–Zambezi Transfrontier Conservation Area (KAZA TFCA), a major cross-border conservation landscape shared by five southern African countries.\nAdministratively, the region stretches across four districts—Binga, Gokwe North, Nyaminyami, and Kariba. Sebungwe is notable for its varied land use patterns, which include protected national parks, safari and wildlife management areas, forestry zones, and communal lands. This mix of environments supports significant wildlife movement, making the region an important ecological corridor within the broader KAZA conservation network.",
+                "matched_section": "The formation of Sebungwe",
+                "section_url": "https://en.wikipedia.org/wiki/Sebungwe_Region#The_formation_of_Sebungwe",
+                "section_content": "Sources differ slightly on the original names of the core areas that formed the Sebungwe Region, but it is generally agreed that Sebungu and Mapfungautsi merged to create it, with some variation in accounts regarding the earlier designation of the territory now known as Gokwe\nAccording to Ngwenya Menelisi, the area was originally designated as Sebungu, established on 15 March 1898. On 2 August 1901, Sebungu and Mapfungautsi areas were amalgamated to form Sebungu-Mapfungautsi (not to be confused with Mapfungautsi State Forest, which was within the greater Mapfungautsi Plateau). This combined area was subsequently abbreviated to Sebungwe on 21 February 1907. A significant portion of Sebungwe was then redesignated as Gokwe on 18 January 1957.\n\nOn the 1909 Congress and colonial maps of Southern Rhodesia, Sebungwe and Mapfungautsi appear as distinct but related landscape names. These names may have been applied before detailed topographic surveying standardized modern landform classifications.\nSebungwe is shown both as a broad territorial area and as a specific point marked Sebungwe BSAP Station (British South African Police Station), within a wider region already recognized as Sebungwe. To the east and south-east, Mapfungautsi is likewise presented as a larger landscape area and a prominent feature labelled Mapfungautsi Mnt (Mountain), suggesting that early cartographers identified the locality by its most visible high ground when viewing from the lowlands.\nLater surveys reinterpreted Mapfungautsi as a vast plateau.\nThe 1909 Congress map suggests part of Mapfungautsi's northwest might have been merged with Subungu (Binga area), forming the new Sebungwe region – without incorporating the entire Mapfungautsi area until later. On this map, Sebungwe is shown between the Gwayi and Sebungwe rivers, bordering Bubi Region. It included what is now the Kavira Forest Area.\nWhen combined, the Gwelo Districts and Urungwe Districts maps show Mapfungautsi, not Sebungwe, bordering Lomagundi Region. This suggests the Sebungwe Region was enlarged later, or the 1901 amalgamation of Sebungu-Mapfungautsi was renamed Sebungwe later than 1909.\nAlthough these sources present different origins and time frames of the name Sebungwe, they complement each other, painting a broader picture of the region's complex history.\nThe 1927 Southern Rhodesia map shows Sebungwe as both a region and a reserve (TTL), with Gokwe center located within Sebungwe. This indicates the extended Sebungwe Region had encompassed Mapfungautsi by then.\nThis map supports the 1901 map by Molyneux A.J.C, suggesting Sebungu-Mapfungautsi was either implemented later or put on hold. The 1901 map clearly shows Sebungu in today's Binga District and Mapfungautsi in today's Gokwe Region.\nIn later days, Sebungwe Region covered a vast area including present-day Binga and parts of Midlands Province, stretching from Kariba in the north to the Ngondoma River and Sanyati River in the south, and according to then Native C […later content omitted]",
+                "sections": [
+                  "History",
+                  "The formation of Sebungwe",
+                  "Administrative issues",
+                  "Current status"
+                ]
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "turn": 3,
+      "stop_reason": "tool_use",
+      "usage": {
+        "cache_creation": {
+          "ephemeral_1h_input_tokens": 0,
+          "ephemeral_5m_input_tokens": 14186
+        },
+        "cache_creation_input_tokens": 14186,
+        "cache_read_input_tokens": 20451,
+        "inference_geo": "global",
+        "input_tokens": 1,
+        "output_tokens": 229,
+        "server_tool_use": null,
+        "service_tier": "standard"
+      },
+      "content": [
+        {
+          "citations": null,
+          "text": "I haven't yet retrieved a specific area number for either Paraguay or Zimbabwe from Wikipedia. Let me target the Geography of Paraguay Statistics section and the Zimbabwe Geography section more directly.",
+          "type": "text"
+        },
+        {
+          "id": "toolu_013x3o3tUsjqPycWKH6sVYUR",
+          "caller": {
+            "type": "direct"
+          },
+          "input": {
+            "query": "\"Geography of Paraguay\" statistics total area land water"
+          },
+          "name": "search_wikipedia",
+          "type": "tool_use"
+        },
+        {
+          "id": "toolu_01L9L8DJunsaz6FdUiQdDQHj",
+          "caller": {
+            "type": "direct"
+          },
+          "input": {
+            "query": "Zimbabwe area 390,757 landlocked country southern Africa"
+          },
+          "name": "search_wikipedia",
+          "type": "tool_use"
+        }
+      ],
+      "tool_results": [
+        {
+          "type": "tool_result",
+          "tool_use_id": "toolu_013x3o3tUsjqPycWKH6sVYUR",
+          "content": {
+            "query": "\"Geography of Paraguay\" statistics total area land water",
+            "did_you_mean": null,
+            "results": [
+              {
+                "title": "Geography of Paraguay",
+                "description": null,
+                "url": "https://en.wikipedia.org/wiki/Geography_of_Paraguay",
+                "lead": "Paraguay is a country in South America, bordering Argentina, Bolivia and Brazil. The Paraguay River (Spanish: Río Paraguay) divides the country into strikingly different eastern and western regions. Both the eastern region (officially called Eastern Paraguay, Paraguay Oriental, and known as the Paraneña region) and the western region (officially Western Paraguay, Paraguay Occidental, and known as the Chaco) gently slope toward and are drained into the Paraguay River, which separates and unifies the two regions. With the Paraneña region reaching southward and the Chaco extending to the north, Paraguay straddles the Tropic of Capricorn and experiences both subtropical and tropical climates.",
+                "matched_section": "Statistics",
+                "section_url": "https://en.wikipedia.org/wiki/Geography_of_Paraguay#Statistics",
+                "section_content": "Geographic coordinates\n\n23°00′S 58°00′W\nArea\n\nTotal: 406,750 square kilometres (157,050 sq mi)\ncountry rank in the world: 59th\nLand: 397,300 square kilometres (153,400 sq mi)\nWater: 9,450 square kilometres (3,650 sq mi)\nArea comparative\n\nAustralia comparative: slightly more than ⁠1/2⁠ the size of New South Wales\nCanada comparative: approximately the size of Newfoundland and Labrador\nUnited Kingdom comparative: approximately ⁠1+2/3⁠ times the size of the United Kingdom\nUnited States comparative: slightly more than twice the size of Nebraska\nEU comparative: slightly more than ⁠4/5⁠ the size of Spain\nLand boundaries\n\nTotal: 3,920 kilometres (2,440 mi)\nBorder countries:\nArgentina: 1,880 kilometres (1,170 mi)\nBolivia: 750 kilometres (470 mi)\nBrazil 1,290 kilometres (800 mi)\nCoastline\n\n0 km (landlocked)\nElevation extremes\n\nLowest point: Junction of Rio Paraguay and Rio Paraná 46 metres (151 ft)\nHighest point: Cerro Peró 842 metres (2,762 ft)\nLand use\n\nArable land: 6%\nPermanent crops: 0%\nPermanent pastures: 55%\nForests and woodland: 32%\nOther: 7% (1993 est.)\nIrrigated land\n\n670 square kilometres (260 sq mi) (1993 est.)",
+                "sections": [
+                  "Borders",
+                  "Natural regions",
+                  "The Eastern Region: Paraneña",
+                  "The Western Region: Chaco",
+                  "Drainage",
+                  "Climate",
+                  "Examples",
+                  "Environment",
+                  "Statistics",
+                  "Extreme points"
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "type": "tool_result",
+          "tool_use_id": "toolu_01L9L8DJunsaz6FdUiQdDQHj",
+          "content": {
+            "query": "Zimbabwe area 390,757 landlocked country southern Africa",
+            "did_you_mean": null,
+            "results": [
+              {
+                "title": "List of countries and dependencies by area",
+                "description": null,
+                "url": "https://en.wikipedia.org/wiki/List_of_countries_and_dependencies_by_area",
+                "lead": "This is a list of the world's countries and their dependencies, ranked by total area, including land and water.\nThis list includes entries that are not limited to those in the ISO 3166-1 standard, which covers sovereign states and dependent territories. All 193 member states of the United Nations plus the two observer states are given a rank number. Largely unrecognised states not in ISO 3166-1 are included in the list in ranked order. The areas of such largely unrecognised states are in most cases also included in the areas of the more widely recognised states that claim the same territory; see the notes in the \"Notes\" column for each country for clarification.\nNot included in the list are entities such as the European Union which do not encompass any non-overlapping preclaimed land. \nThis list includes three measurements of area:\n\nTotal area: the sum of land and water areas within international boundaries and coastlines.\nLand area: the aggregate of all land within international boundaries and coastlines, excluding water area.\nInland water area: the sum of the surface areas of all inland water bodies (lakes, reservoirs, and rivers) within international boundaries and coastlines. C […truncated]",
+                "matched_section": "Countries and dependencies by area",
+                "section_url": "https://en.wikipedia.org/wiki/List_of_countries_and_dependencies_by_area#Countries_and_dependencies_by_area",
+                "section_content": "For a list of countries by maritime area see: Exclusive economic zone#Rankings_by_total_maritime_area",
+                "sections": [
+                  "Countries and dependencies by area"
+                ]
+              },
+              {
+                "title": "Zimbabwe",
+                "description": "Country in Southeastern Africa",
+                "url": "https://en.wikipedia.org/wiki/Zimbabwe",
+                "lead": "Zimbabwe, officially the Republic of Zimbabwe, is a landlocked country in Southeast Africa, between the Zambezi and Limpopo River, bordered by South Africa to the south, Botswana to the southwest, Zambia to the north, and Mozambique to the east. The capital and largest city is Harare, and the second largest is Bulawayo.\nA country of roughly 16.9 million people as per 2025 estimates, Zimbabwe's largest ethnic group are the Northern Ndebele & Shona, who make up 95% of the population, followed by the other smaller minorities. Zimbabwe has 16 official languages, with English, Shona, and Ndebele the most common. Zimbabwe is a member of the United Nations, the Southern African Development Community, the African Union, and the Common Market for Eastern and Southern Africa.\nThe region was long inhabited by the San, and was settled by Bantu peoples around 2,000 years ago. Beginning in the 11th century the Shona people constructed the city of Great Zimbabwe, which became one of the major African trade centres by the 13th century. From there, the Kingdom of Zimbabwe was established, followed by the Mutapa and Rozvi empires. The British Empire began to consolidate control of the area following […truncated]",
+                "matched_section": null,
+                "section_url": null,
+                "section_content": null,
+                "sections": [
+                  "Etymology",
+                  "History",
+                  "Pre-colonial era",
+                  "Colonial era and Rhodesia (1888–1964)",
+                  "Declaration of independence and civil war (1965–1980)",
+                  "Independence era (1980–present)",
+                  "Geography",
+                  "Geology",
+                  "Climate",
+                  "Biodiversity",
+                  "Government and politics",
+                  "Politics",
+                  "Armed forces",
+                  "Human rights",
+                  "Administrative divisions",
+                  "Sanctions",
+                  "Economy",
+                  "Minerals",
+                  "Agriculture",
+                  "Tourism",
+                  "Water supply and sanitation",
+                  "Science and technology",
+                  "Transportation",
+                  "Demographics",
+                  "Population",
+                  "Ethnic groups",
+                  "Largest cities",
+                  "Languages",
+                  "Religion",
+                  "Health",
+                  "Education",
+                  "Gender equality",
+                  "Culture",
+                  "Arts",
+                  "Cuisine",
+                  "Sports",
+                  "Media",
+                  "National symbols"
+                ]
+              },
+              {
+                "title": "Landlocked country",
+                "description": "Country with no ocean coastline",
+                "url": "https://en.wikipedia.org/wiki/Landlocked_country",
+                "lead": "A landlocked country is a country that has no coastlines on the world ocean. As of 2026, there are 44 landlocked countries, two of them doubly landlocked due to being surrounded by other landlocked nations (Liechtenstein and Uzbekistan), and three landlocked de facto states in the world, South Ossetia, Kosovo and Transnistria. Kazakhstan is the world's largest landlocked country by area, Kyrgyzstan is the farthest landlocked country from any ocean, and Ethiopia is the world's most populous landlocked country.\nGenerally, being landlocked creates political and economic disadvantages that having access to international waters would avoid. For this reason, nations large and small throughout history have fought to gain access to open waters, even at great expense in wealth, bloodshed, and political capital.\nThe economic disadvantages of being landlocked can be alleviated or aggravated depending on degree of development, surrounding trade routes and freedom of trade, commonality of language, and other considerations. Some landlocked countries in Europe are affluent, such as Andorra, Austria, Liechtenstein, Luxembourg, San Marino, Switzerland, and Vatican City. With the exception of Luxem […truncated]",
+                "matched_section": "List of landlocked countries and landlocked de facto states",
+                "section_url": "https://en.wikipedia.org/wiki/Landlocked_country#List_of_landlocked_countries_and_landlocked_de_facto_states",
+                "section_content": "North America and Oceania have no landlocked countries.\n\nNotes:\n\na  Has a coastline on the inland saltwater Caspian Sea\nb  De facto state\nc  Landlocked by a single country\nd  Doubly landlocked country\n\n\n=== Groupings ===\nThe landlocked countries and de facto states can be grouped in contiguous groups as follows:\n\nEastern, Middle, and Western African cluster (10): Burkina Faso, Burundi, the Central African Republic, Chad, Ethiopia, Mali, Niger, Rwanda, South Sudan, and Uganda\nEastern, Southern, and Western European cluster (9): Austria, Czechia, Hungary, Kosovo, Liechtenstein, North Macedonia, Serbia, Slovakia, and Switzerland\nCentral and Southern Asian cluster (6): Afghanistan, Kazakhstan, Kyrgyzstan, Tajikistan, Turkmenistan, and Uzbekistan\nEastern and Southern African cluster (4): Botswana, Malawi, Zambia, and Zimbabwe\nEastern European group (2): Moldova and Transnistria (de facto state)\nSouth American group (2): Bolivia and Paraguay\nWestern Asian group (2): Armenia and Azerbaijan\nThe United Nations created a dedicated a specific Direction  to implement working programs for the Least Developed Countries, Landlocked Developing Countries and Small Island Developing States\nNotes:\n\nIf it were not for the 40 km (25 mi) of coastline at Moanda, DR Congo would join the two African clusters into one, making it the biggest contiguous cluster in the world instead.\nThe Central and Southern Asian cluster and the Western Asian group can be considered contiguous, joined by the landlocked Caspian Sea. Mongolia is almost a part of this cluster too, being separated from Kazakhstan by only 30 km (19 mi), across Chinese or Russian territory.\nBefore the annexation of Sikkim by India, the Himalayan states of Bhutan, Nepal, and Sikkim formed their own Southern Asian group.\n\n\n=== \"Single\" landlocked countries ===\nThere are the following 12 \"single\" landlocked countries (each of them borders no other landlocked country):\n\nAsia (4): Bhutan, Laos, Mongolia, and Nepal\nEurope (6): Andorra, Belarus, Luxembourg, Moldova, San Marino, and Vatican City (the Holy See)\nAfrica (2): Eswatini and Lesotho",
+                "sections": [
+                  "History",
+                  "Significance",
+                  "Actions to avoid being landlocked",
+                  "Trade agreements",
+                  "Political repercussions",
+                  "By degree",
+                  "Landlocked by a single country",
+                  "Landlocked by two countries",
+                  "Doubly landlocked",
+                  "List of landlocked countries and landlocked de facto states",
+                  "Groupings",
+                  "\"Single\" landlocked countries",
+                  "Landlocked countries by continent"
+                ]
+              },
+              {
+                "title": "Geography of Zimbabwe",
+                "description": null,
+                "url": "https://en.wikipedia.org/wiki/Geography_of_Zimbabwe",
+                "lead": "Zimbabwe is a landlocked country in southern Africa lying north of the Tropic of Capricorn. During summer, the whole country experiences warm temperatures as a result of the sun being directly overhead. It straddles an extensive high inland plateau that drops northwards to the Zambezi valley where the border with Zambia is and similarly drops southwards to the Limpopo valley and the border with South Africa.",
+                "matched_section": "Weather hazards in Zimbabwe",
+                "section_url": "https://en.wikipedia.org/wiki/Geography_of_Zimbabwe#Weather_hazards_in_Zimbabwe",
+                "section_content": "Weather hazards are conditions which are unfavorable to people and their activities that result from weather phenomena, and include any naturally occurring weather condition that has the potential to cause harm to people. Most of these cannot be prevented however their effects can be mitigated. Zimbabwe is affected by various weather hazards including droughts, floods, heat wave, lightning and wildfires over the past century. These weather hazards has affected a lot of people in Zimbabwe resulting to a number of deaths and other challenges. Sixteen districts across six provinces Manicaland, Mashonaland Central, Mashonaland West, Mashonaland East, Midlands and Matabeleland North in Zimbabwe have been affected by heavy rains and floods since the 2021/2022 rainy season began in October 2021. Tropical Storm Ana brought heavy rains to Zimbabwe in late-January, causing floods and damage, affecting 845 houses and 51 schools.\n\n\n=== Types of weather hazards that have affected Zimbabwe ===\nThe main weather hazards that have affected Zimbabwe include:\n\nDrought\nFloods\nLightning\nFrost\nHeat wave\nWildfires\n\n\n=== Drought ===\n\nDrought has to do with a period of abnormally dry weather which is caused little or no rainfall producing a lack of water.\n\n\n==== Effects of Drought in Zimbabwe ====\nIn Zimbabwe droughts carry many effects which include factors leading to economic struggles. Inflation rates go up as farmers undergo crop failure and loss of livestock a well as often wildfires. Due to drought the country is faced with serious water shortages as well as outrageous power cuts.\n\n\n==== Mitigation ====\nTo limit the effects of drought the country can make use of cloud seeding, stocking of harvest in GMBs during fruitful years and/or practice irrigation.\nBuilding and servicing dams and rivers that are no longer serving their purpose\n\n\n=== Floods ===\nFlooding refer to an abnormal overflow of a large amount of water beyond its normal limits, especially over what is normally Drylands. These are caused by abnormal rainfall and cyclones.\n\n\n==== Effects of Floods in Zimbabwe ====\nThe primary effects of flooding include loss of life and damage to buildings and other structures, including bridges, sewerage systems, roadways, and canals. Floods also frequently damage power transmission and sometimes power generation. As a common after-effect of severe flooding, Zimbabwe has also faced economic hardship due to a temporary decline in tourism, rebuilding costs, or food shortages leading to price increases.\n\n\n==== Mitigation ====\nIn January 2022 the country's Department of Civil Protection (DCP) set up 394 evacuation centers in Manicaland province to deal with the impact of Cyclone Ana. This was the government's way of limiting the effects of the floods as it was noted that parts of Mutasa and Chimanimani districts were already receiving strong winds and heavy rains associated with the storm. Another way of mitigating the effects of flooding is relocating people before during an […later content omitted]",
+                "sections": [
+                  "Area and boundaries",
+                  "Climate",
+                  "Examples",
+                  "Terrain",
+                  "Extreme points",
+                  "Weather hazards in Zimbabwe",
+                  "Types of weather hazards that have affected Zimbabwe",
+                  "Drought",
+                  "Effects of Drought in Zimbabwe",
+                  "Mitigation",
+                  "Floods",
+                  "Effects of Floods in Zimbabwe",
+                  "Effects of lightning in Zimbabwe",
+                  "Frost",
+                  "Effects of Frost in Zimbabwe"
+                ]
+              },
+              {
+                "title": "List of political and geographic subdivisions by total area from 100,000 to 1,000,000 square kilometers",
+                "description": null,
+                "url": "https://en.wikipedia.org/wiki/List_of_political_and_geographic_subdivisions_by_total_area_from_100,000_to_1,000,000_square_kilometers",
+                "lead": "This is one of a series of comprehensive lists of continents, countries, and first level administrative country subdivisions such as states, provinces, and territories, as well as certain political and geographic features of substantial area. References for the information provided in this table may be found in the individual articles on each body listed herein. Some divisions are listed twice, with one listing including territory that is excluded in the other for various reasons, including territorial disputes.  There is intentional overlap among the lists in order to maximize ease of use.",
+                "matched_section": null,
+                "section_url": null,
+                "section_content": null,
+                "sections": []
+              },
+              {
+                "title": "List of political and geographic subdivisions by total area in excess of 200,000 square kilometers",
+                "description": null,
+                "url": "https://en.wikipedia.org/wiki/List_of_political_and_geographic_subdivisions_by_total_area_in_excess_of_200,000_square_kilometers",
+                "lead": "This is one of a series of comprehensive lists of continents, countries, and first level administrative country subdivisions such as states, provinces, and territories, as well as certain political and geographic features of substantial area. References for the information provided in this table may be found in the individual articles on each body listed herein. Some divisions are listed twice, with one listing including territory that is excluded in the other for various reasons, including territorial disputes.  There is intentional overlap among the lists in order to maximize ease of use.",
+                "matched_section": null,
+                "section_url": null,
+                "section_content": null,
+                "sections": []
+              },
+              {
+                "title": "List of political and geographic subdivisions by total area (all)",
+                "description": "Overview of political and geographical subdivisions by area",
+                "url": "https://en.wikipedia.org/wiki/List_of_political_and_geographic_subdivisions_by_total_area_(all)",
+                "lead": "This is one of a series of comprehensive lists of continents, countries, and first level administrative country subdivisions such as states, provinces, and territories, as well as certain political and geographic features of substantial area. References for the information provided in this table may be found in the individual articles on each body listed herein. Some divisions are listed twice, with one listing including territory that is excluded in the other for various reasons, including territorial disputes.  There is intentional overlap among the lists in order to maximize ease of use.",
+                "matched_section": null,
+                "section_url": null,
+                "section_content": null,
+                "sections": []
+              },
+              {
+                "title": "List of political and geographic subdivisions by total area from 200,000 to 500,000 square kilometers",
+                "description": null,
+                "url": "https://en.wikipedia.org/wiki/List_of_political_and_geographic_subdivisions_by_total_area_from_200,000_to_500,000_square_kilometers",
+                "lead": "This is one of a series of comprehensive lists of continents, countries, and first level administrative country subdivisions such as states, provinces, and territories, as well as certain political and geographic features of substantial area. References for the information provided in this table may be found in the individual articles on each body listed herein. Some divisions are listed twice, with one listing including territory that is excluded in the other for various reasons, including territorial disputes.  There is intentional overlap among the lists in order to maximize ease of use.",
+                "matched_section": null,
+                "section_url": null,
+                "section_content": null,
+                "sections": []
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "turn": 4,
+      "stop_reason": "tool_use",
+      "usage": {
+        "cache_creation": {
+          "ephemeral_1h_input_tokens": 0,
+          "ephemeral_5m_input_tokens": 7016
+        },
+        "cache_creation_input_tokens": 7016,
+        "cache_read_input_tokens": 34637,
+        "inference_geo": "global",
+        "input_tokens": 1,
+        "output_tokens": 149,
+        "server_tool_use": null,
+        "service_tier": "standard"
+      },
+      "content": [
+        {
+          "citations": null,
+          "text": "I have Paraguay's total area: 406,750 km². Now I need Zimbabwe's area from the \"Area and boundaries\" section of Geography of Zimbabwe.",
+          "type": "text"
+        },
+        {
+          "id": "toolu_01Ef2eCNXVP3gFa7GAcH6DRc",
+          "caller": {
+            "type": "direct"
+          },
+          "input": {
+            "query": "\"Geography of Zimbabwe\" \"Area and boundaries\" total land water km"
+          },
+          "name": "search_wikipedia",
+          "type": "tool_use"
+        }
+      ],
+      "tool_results": [
+        {
+          "type": "tool_result",
+          "tool_use_id": "toolu_01Ef2eCNXVP3gFa7GAcH6DRc",
+          "content": {
+            "query": "\"Geography of Zimbabwe\" \"Area and boundaries\" total land water km",
+            "did_you_mean": null,
+            "results": [
+              {
+                "title": "Geography of Zimbabwe",
+                "description": null,
+                "url": "https://en.wikipedia.org/wiki/Geography_of_Zimbabwe",
+                "lead": "Zimbabwe is a landlocked country in southern Africa lying north of the Tropic of Capricorn. During summer, the whole country experiences warm temperatures as a result of the sun being directly overhead. It straddles an extensive high inland plateau that drops northwards to the Zambezi valley where the border with Zambia is and similarly drops southwards to the Limpopo valley and the border with South Africa.",
+                "matched_section": "Area and boundaries",
+                "section_url": "https://en.wikipedia.org/wiki/Geography_of_Zimbabwe#Area_and_boundaries",
+                "section_content": "Area\n\nTotal: 390,757 km²\ncountry rank in the world: 60th\nLand: 386,850 km²\nWater: 3,910 km²\nArea comparative\n\nAustralia comparative: slightly less than half the size of New South Wales\nCanada comparative: slightly smaller than Newfoundland and Labrador\nUnited Kingdom comparative: approximately ⁠3/5⁠ larger than the United Kingdom\nUnited States comparative: slightly larger than Montana\nEU comparative: approximately ⁠1/10⁠ larger than Germany\nLand boundaries\n\nThe country has borders with Botswana (813 km), Mozambique 1,231 km, South Africa (225 km), Zambia  797 km and almost meets Namibia at its westernmost point.",
+                "sections": [
+                  "Area and boundaries",
+                  "Climate",
+                  "Examples",
+                  "Terrain",
+                  "Extreme points",
+                  "Weather hazards in Zimbabwe",
+                  "Types of weather hazards that have affected Zimbabwe",
+                  "Drought",
+                  "Effects of Drought in Zimbabwe",
+                  "Mitigation",
+                  "Floods",
+                  "Effects of Floods in Zimbabwe",
+                  "Effects of lightning in Zimbabwe",
+                  "Frost",
+                  "Effects of Frost in Zimbabwe"
+                ]
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "turn": 5,
+      "stop_reason": "end_turn",
+      "usage": {
+        "cache_creation": {
+          "ephemeral_1h_input_tokens": 0,
+          "ephemeral_5m_input_tokens": 915
+        },
+        "cache_creation_input_tokens": 915,
+        "cache_read_input_tokens": 41653,
+        "inference_geo": "global",
+        "input_tokens": 1,
+        "output_tokens": 326,
+        "server_tool_use": null,
+        "service_tier": "standard"
+      },
+      "content": [
+        {
+          "citations": null,
+          "text": "I have both figures now.\n\n## Answer\n\n**Paraguay is larger than Zimbabwe by about 15,993 square kilometers.**\n\n- Paraguay's total area: **406,750 km²** (ranked 59th in the world) [Geography of Paraguay — Statistics](https://en.wikipedia.org/wiki/Geography_of_Paraguay#Statistics)\n- Zimbabwe's total area: **390,757 km²** (ranked 60th in the world) [Geography of Zimbabwe — Area and boundaries](https://en.wikipedia.org/wiki/Geography_of_Zimbabwe#Area_and_boundaries)\n- Difference: 406,750 − 390,757 = **15,993 km²**\n\n## Sources\n\n- https://en.wikipedia.org/wiki/Geography_of_Paraguay#Statistics\n- https://en.wikipedia.org/wiki/Geography_of_Zimbabwe#Area_and_boundaries",
+          "type": "text"
+        }
+      ],
+      "tool_results": null
+    }
+  ],
+  "trajectory_path": "/Users/bwh/workdir/git-box/ant-prompt-takehome/trajectories/20260503-231842-which-country-has-a-larger-total-area-paraguay-or-zimbabwe-a.json"
+}

@@ -1,0 +1,239 @@
+{
+  "question": "In what Chinese province was the experimental physicist born whose 1956 cobalt-60 experiment confirmed the parity-violation theory for which Lee and Yang won the 1957 Nobel Prize in Physics?",
+  "answer": "Chien-Shiung Wu was born in Liuhe, Taicang, in **Jiangsu province**, China.\n\n## Answer\n\nThe experimental physicist was **Chien-Shiung Wu**, who conducted the famous Wu experiment in 1956 using cobalt-60 to confirm parity violation — a discovery that led to Tsung-Dao Lee and Chen-Ning Yang winning the 1957 Nobel Prize in Physics. She was born in the town of Liuhe, Taicang, in **Jiangsu province**, China, on May 31, 1912. [Chien-Shiung Wu — Early life](https://en.wikipedia.org/wiki/Chien-Shiung_Wu#Early_life)\n\n## Sources\n- [Chien-Shiung Wu — Early life](https://en.wikipedia.org/wiki/Chien-Shiung_Wu#Early_life)",
+  "stop_reason": "end_turn",
+  "turns": 3,
+  "search_calls": 2,
+  "model": "claude-opus-4-7",
+  "timestamp": "2026-05-04T22:00:52",
+  "transcript": [
+    {
+      "turn": 0,
+      "stop_reason": "tool_use",
+      "usage": {
+        "cache_creation": {
+          "ephemeral_1h_input_tokens": 0,
+          "ephemeral_5m_input_tokens": 0
+        },
+        "cache_creation_input_tokens": 0,
+        "cache_read_input_tokens": 2380,
+        "inference_geo": "global",
+        "input_tokens": 509,
+        "output_tokens": 143,
+        "server_tool_use": null,
+        "service_tier": "standard"
+      },
+      "content": [
+        {
+          "citations": null,
+          "text": "I need to find the experimental physicist who conducted the 1956 cobalt-60 experiment confirming parity violation. This is Chien-Shiung Wu.",
+          "type": "text"
+        },
+        {
+          "id": "toolu_01TTF2oK8KrWwyGZjDcYdH3k",
+          "caller": {
+            "type": "direct"
+          },
+          "input": {
+            "query": "Chien-Shiung Wu physicist birthplace Jiangsu"
+          },
+          "name": "search_wikipedia",
+          "type": "tool_use"
+        }
+      ],
+      "tool_results": [
+        {
+          "type": "tool_result",
+          "tool_use_id": "toolu_01TTF2oK8KrWwyGZjDcYdH3k",
+          "content": {
+            "query": "Chien-Shiung Wu physicist birthplace Jiangsu",
+            "did_you_mean": null,
+            "results": [
+              {
+                "title": "Meanings of minor-planet names: 2001–3000",
+                "description": null,
+                "url": "https://en.wikipedia.org/wiki/Meanings_of_minor-planet_names:_2001%E2%80%933000",
+                "lead": "As minor planet discoveries are confirmed, they are given a permanent number by the IAU's Minor Planet Center (MPC), and the discoverers can then submit names for them, following the IAU's naming conventions. The list below concerns those minor planets in the specified number-range that have received names, and explains the meanings of those names.\nOfficial naming citations of newly named small Solar System bodies are approved and published in a bulletin by IAU's Working Group for Small Bodies Nomenclature (WGSBN). Before May 2021, citations were published in MPC's Minor Planet Circulars for many decades. Recent citations can also be found on the JPL Small-Body Database (SBDB). Until his death in 2016, German astronomer Lutz D. Schmadel compiled these citations into the Dictionary of Minor Planet Names (DMP) and regularly updated the collection.\nBased on Paul Herget's The Names of the Minor Planets, Schmadel also researched the unclear origin of numerous asteroids, most of which had been named prior to World War II.  This article incorporates text from this source, which is in the public domain: SBDB New namings may only be added to this list below after official publication as the […truncated]",
+                "matched_section": null,
+                "section_url": null,
+                "section_content": null,
+                "sections": [
+                  "2001–2100",
+                  "2101–2200",
+                  "2201–2300",
+                  "2301–2400",
+                  "2401–2500",
+                  "2501–2600",
+                  "2601–2700",
+                  "2701–2800",
+                  "2801–2900",
+                  "2901–3000"
+                ]
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "turn": 1,
+      "stop_reason": "tool_use",
+      "usage": {
+        "cache_creation": {
+          "ephemeral_1h_input_tokens": 0,
+          "ephemeral_5m_input_tokens": 1280
+        },
+        "cache_creation_input_tokens": 1280,
+        "cache_read_input_tokens": 2380,
+        "inference_geo": "global",
+        "input_tokens": 1,
+        "output_tokens": 84,
+        "server_tool_use": null,
+        "service_tier": "standard"
+      },
+      "content": [
+        {
+          "id": "toolu_01V9roAqJKRUJZBEjbDvgxog",
+          "caller": {
+            "type": "direct"
+          },
+          "input": {
+            "query": "Chien-Shiung Wu early life Liuhe"
+          },
+          "name": "search_wikipedia",
+          "type": "tool_use"
+        }
+      ],
+      "tool_results": [
+        {
+          "type": "tool_result",
+          "tool_use_id": "toolu_01V9roAqJKRUJZBEjbDvgxog",
+          "content": {
+            "query": "Chien-Shiung Wu early life Liuhe",
+            "did_you_mean": "chien shiung wu early life light",
+            "results": [
+              {
+                "title": "Chien-Shiung Wu",
+                "description": "Chinese-American physicist (1912–1997)",
+                "url": "https://en.wikipedia.org/wiki/Chien-Shiung_Wu",
+                "lead": "Chien-Shiung Wu (Chinese: 吳健雄; pinyin: Wú Jiànxióng; May 31, 1912 – February 16, 1997) was a Chinese-American particle and experimental physicist who made significant contributions in the fields of nuclear and particle physics. Wu worked on the Manhattan Project, where she helped develop the process for separating uranium into uranium-235 and uranium-238 isotopes by gaseous diffusion. She is best known for conducting the Wu experiment, which proved that parity is not conserved. This discovery resulted in her colleagues Tsung-Dao Lee and Chen-Ning Yang winning the 1957 Nobel Prize in Physics, while Wu herself was awarded the inaugural Wolf Prize in Physics in 1978. Her expertise in experimental physics evoked comparisons to Marie Curie. Her nicknames include the \"First Lady of Physics\", the \"Chinese Marie Curie\" and the \"Queen of Nuclear Research\".",
+                "matched_section": "Early life",
+                "section_url": "https://en.wikipedia.org/wiki/Chien-Shiung_Wu#Early_life",
+                "section_content": "Chien-Shiung Wu was born in the town of Liuhe, Taicang, in Jiangsu province, China, on May 31, 1912. She was the second of three children of Wu Zhong-Yi (吳仲裔) and Fan Fu-Hua (樊復華). The family custom was that children of this generation had Chien as the first character (generation name) of their forename, followed by the characters in the phrase Ying-Shiung-Hao-Jie, which means \"heroes and outstanding figures\". Accordingly, she had an older brother, Chien-Ying, and a younger brother, Chien-Hao.\nWu's father, Zhong-Yi, encouraged her interests in science, creating an environment where she was surrounded by books, magazines, and newspapers. Wu's mother was a teacher who valued education for both sexes. Zhong-Yi was an engineer and a social progressive. He participated in the 1913 Second Revolution while in Shanghai and moved to Liuhe after its failure. He then became a local leader who headed a militia that hunted local bandits. He also established the Ming De School for girls with himself as principal.",
+                "sections": [
+                  "Early life",
+                  "Education",
+                  "Early physics career",
+                  "Berkeley",
+                  "World War II and the Manhattan Project",
+                  "Famous early experiments and academic leading career",
+                  "Chinese Civil War and permanent residency",
+                  "Establishing beta decay",
+                  "Parity experiment",
+                  "Weak force and conserved vector current",
+                  "Later years and social advocacy",
+                  "Final years and legacy",
+                  "Honors, awards, and distinctions"
+                ]
+              },
+              {
+                "title": "Zhejiang University",
+                "description": "Public university in Hangzhou, Zhejiang, China",
+                "url": "https://en.wikipedia.org/wiki/Zhejiang_University",
+                "lead": "Zhejiang University (ZJU) is a public research university in Hangzhou, Zhejiang, China. It is affiliated with the Ministry of Education. The university is part of Project 211, Project 985, and Double First-Class Construction.\nThe university was established as National Third Chung Shan University in 1927, in memory of Sun Yat-sen, and soon renamed as National Chekiang University (NCKU) in 1928. During the presidency of Chu Kochen from 1936 to 1949, the university retreated to Guizhou in Western China during the Second Sino-Japanese War, before it moved back to Hangzhou in 1946.\nAfter the Communist Revolution, the university was re-organized as an engineering-specialized university in 1952. In 1998, Zhejiang Medical University, Hangzhou University and Zhejiang Agricultural University, which were derived from former departments of ZJU, merged and formed the present-day ZJU as a comprehensive university. The university joined the C9 League in 1998. Notable alumni of the university include Chinese premier Li Qiang, entrepreneurs Duan Yongping and Colin Huang, and DeepSeek founder Liang Wenfeng.\nThe university maintains 7 faculties with 37 colleges and schools, offering about 140 undergr […truncated]",
+                "matched_section": "Faculty of Agriculture, Life and Environment Science",
+                "section_url": "https://en.wikipedia.org/wiki/Zhejiang_University#Faculty_of_Agriculture,_Life_and_Environment_Science",
+                "section_content": "The Faculty of Agriculture, Life and Environment Science (FALE) consists of most departments of Zhejiang Agricultural University before the 1998 merger. In the fourth round of CUSR, among the subjects that the faculty offers, Agricultural Engineering,  Horticulture, Agricultural Resources and environment, and Plant protection wer rated A+, Environmental Science and Engineering, and Pharmacy were rated A, Food Science and engineering,  Crop Science, Animal Science were rated A-. It has the most subjects rated A-/A/A+ across all faculties at the university.\n\nCollege of Life Sciences\nCollege of Biosystem Engineering and Food Science\nCollege of Environmental and Resource Sciences\nCollege of Agriculture and Biotechnology\nCollege of Animal Sciences",
+                "sections": [
+                  "History",
+                  "1897–1914: college-preparatory school",
+                  "1928–1949: national university",
+                  "1949–1976: Mao Zedong era",
+                  "1976 to present",
+                  "Campuses",
+                  "Current campuses",
+                  "Zijingang Campus",
+                  "Yuquan Campus",
+                  "Xixi Campus",
+                  "Huajiachi Campus",
+                  "Zhijiang Campus",
+                  "Zhoushan Campus",
+                  "Haining International Campus",
+                  "Ningbo Campus",
+                  "Off-campus research Centers",
+                  "Historical and proposed campuses",
+                  "Wartime Campuses",
+                  "Former Hubin Campus",
+                  "University identity and culture",
+                  "Motto",
+                  "Anthem",
+                  "Mascot, logo and flag",
+                  "Quotes of Chu Kochen",
+                  "Administration and organization",
+                  "Governance",
+                  "Administrative departments",
+                  "Academic Structure",
+                  "Faculty of Arts and Humanities",
+                  "Faculty of Social Sciences",
+                  "Faculty of Science",
+                  "Faculty of Engineering",
+                  "Faculty of Information",
+                  "Faculty of Agriculture, Life and Environment Science",
+                  "Faculty of Medicine",
+                  "Finances",
+                  "Academics",
+                  "Teaching and learning",
+                  "Qiushi College",
+                  "Chu Kochen Honors College",
+                  "International Campus",
+                  "Research",
+                  "Library system",
+                  "Rankings and reputation",
+                  "General rankings",
+                  "Research performance",
+                  "Subjects rankings",
+                  "ESI",
+                  "USNWR",
+                  "China's MOE Evaluation",
+                  "Graduate Employability",
+                  "Student life",
+                  "Student body",
+                  "CC98 forum",
+                  "Notable people",
+                  "Alumni",
+                  "Faculty"
+                ]
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "turn": 2,
+      "stop_reason": "end_turn",
+      "usage": {
+        "cache_creation": {
+          "ephemeral_1h_input_tokens": 0,
+          "ephemeral_5m_input_tokens": 2526
+        },
+        "cache_creation_input_tokens": 2526,
+        "cache_read_input_tokens": 3660,
+        "inference_geo": "global",
+        "input_tokens": 1,
+        "output_tokens": 302,
+        "server_tool_use": null,
+        "service_tier": "standard"
+      },
+      "content": [
+        {
+          "citations": null,
+          "text": "Chien-Shiung Wu was born in Liuhe, Taicang, in **Jiangsu province**, China.\n\n## Answer\n\nThe experimental physicist was **Chien-Shiung Wu**, who conducted the famous Wu experiment in 1956 using cobalt-60 to confirm parity violation — a discovery that led to Tsung-Dao Lee and Chen-Ning Yang winning the 1957 Nobel Prize in Physics. She was born in the town of Liuhe, Taicang, in **Jiangsu province**, China, on May 31, 1912. [Chien-Shiung Wu — Early life](https://en.wikipedia.org/wiki/Chien-Shiung_Wu#Early_life)\n\n## Sources\n- [Chien-Shiung Wu — Early life](https://en.wikipedia.org/wiki/Chien-Shiung_Wu#Early_life)",
+          "type": "text"
+        }
+      ],
+      "tool_results": null
+    }
+  ],
+  "trajectory_path": "/Users/bwh/workdir/git-box/ant-prompt-takehome/trajectories/20260504-220052-in-what-chinese-province-was-the-experimental-physicist-born.json"
+}

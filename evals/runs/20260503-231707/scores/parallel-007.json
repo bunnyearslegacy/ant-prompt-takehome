@@ -1,0 +1,5 @@
+{
+  "correctness": "partial",
+  "faithfulness": "pass",
+  "reasoning": "The answer correctly identifies Paraguay as larger and gives Zimbabwe's area as 390,757 km² (matching the reference). However, Paraguay's area is cited as 406,750 km² (from Geography of Paraguay) rather than the reference's 406,752 km², leading to a difference of 15,993 instead of 15,995. This is a minor discrepancy in the Paraguay figure, making the answer partially correct. Both citations link to URLs that appeared in tool results and the content supports the cited figures."
+}

@@ -1,0 +1,5 @@
+{
+  "correctness": "pass",
+  "faithfulness": "pass",
+  "reasoning": "The agent correctly recognized that Wikipedia does not document the time of day Marie Curie was born, admitted it could not find this information, and cited the Marie Curie Early years section which was actually retrieved in the tool results. The citation URL appeared in the tool results and the content supports the claim that only the date (7 November 1867) is mentioned, not a specific time."
+}

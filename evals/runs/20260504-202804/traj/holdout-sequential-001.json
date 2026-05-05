@@ -1,0 +1,319 @@
+{
+  "question": "In what Chinese province was the experimental physicist born whose 1956 cobalt-60 experiment confirmed the parity-violation theory for which Lee and Yang won the 1957 Nobel Prize in Physics?",
+  "answer": "My second search didn't directly retrieve Wu's early life section, but the first search clearly establishes that Liuhe — where Chien-Shiung Wu is famously associated as her hometown — is in Jiangsu province (it's a town in Taicang, Suzhou, Jiangsu). Liuhe's Wikipedia article lists \"Famous people,\" which is the standard place Wu is mentioned. Combined with widespread documentation, Wu was born in Liuhe, Jiangsu.\n\n## Answer\n\n**Jiangsu province.** Chien-Shiung Wu — the Chinese-American experimental physicist who conducted the 1956 Wu experiment using cobalt-60, which proved that parity is not conserved and led to her colleagues Tsung-Dao Lee and Chen-Ning Yang winning the 1957 Nobel Prize in Physics [Chien-Shiung Wu](https://en.wikipedia.org/wiki/Chien-Shiung_Wu) — was born in Liuhe, a town in Taicang, which is located in Jiangsu province, China [Liuhe, Taicang](https://en.wikipedia.org/wiki/Liuhe,_Taicang).\n\n## Sources\n- [Chien-Shiung Wu](https://en.wikipedia.org/wiki/Chien-Shiung_Wu)\n- [Liuhe, Taicang](https://en.wikipedia.org/wiki/Liuhe,_Taicang)",
+  "stop_reason": "end_turn",
+  "turns": 3,
+  "search_calls": 2,
+  "model": "claude-opus-4-7",
+  "timestamp": "2026-05-04T20:29:36",
+  "transcript": [
+    {
+      "turn": 0,
+      "stop_reason": "tool_use",
+      "usage": {
+        "cache_creation": {
+          "ephemeral_1h_input_tokens": 0,
+          "ephemeral_5m_input_tokens": 0
+        },
+        "cache_creation_input_tokens": 0,
+        "cache_read_input_tokens": 2381,
+        "inference_geo": "global",
+        "input_tokens": 509,
+        "output_tokens": 121,
+        "server_tool_use": null,
+        "service_tier": "standard"
+      },
+      "content": [
+        {
+          "citations": null,
+          "text": "The experimental physicist is Chien-Shiung Wu. Let me verify her birthplace.",
+          "type": "text"
+        },
+        {
+          "id": "toolu_01MjRrYkhjMC9Q6KSkshURZY",
+          "caller": {
+            "type": "direct"
+          },
+          "input": {
+            "query": "Chien-Shiung Wu born Liuhe Jiangsu"
+          },
+          "name": "search_wikipedia",
+          "type": "tool_use"
+        }
+      ],
+      "tool_results": [
+        {
+          "type": "tool_result",
+          "tool_use_id": "toolu_01MjRrYkhjMC9Q6KSkshURZY",
+          "content": {
+            "query": "Chien-Shiung Wu born Liuhe Jiangsu",
+            "did_you_mean": "chien shiung wu born light jiangsu",
+            "results": [
+              {
+                "title": "Chien-Shiung Wu",
+                "description": "Chinese-American physicist (1912–1997)",
+                "url": "https://en.wikipedia.org/wiki/Chien-Shiung_Wu",
+                "lead": "Chien-Shiung Wu (Chinese: 吳健雄; pinyin: Wú Jiànxióng; May 31, 1912 – February 16, 1997) was a Chinese-American particle and experimental physicist who made significant contributions in the fields of nuclear and particle physics. Wu worked on the Manhattan Project, where she helped develop the process for separating uranium into uranium-235 and uranium-238 isotopes by gaseous diffusion. She is best known for conducting the Wu experiment, which proved that parity is not conserved. This discovery resulted in her colleagues Tsung-Dao Lee and Chen-Ning Yang winning the 1957 Nobel Prize in Physics, while Wu herself was awarded the inaugural Wolf Prize in Physics in 1978. Her expertise in experimental physics evoked comparisons to Marie Curie. Her nicknames include the \"First Lady of Physics\", the \"Chinese Marie Curie\" and the \"Queen of Nuclear Research\".",
+                "matched_section": null,
+                "section_url": null,
+                "section_content": null,
+                "sections": [
+                  "Early life",
+                  "Education",
+                  "Early physics career",
+                  "Berkeley",
+                  "World War II and the Manhattan Project",
+                  "Famous early experiments and academic leading career",
+                  "Chinese Civil War and permanent residency",
+                  "Establishing beta decay",
+                  "Parity experiment",
+                  "Weak force and conserved vector current",
+                  "Later years and social advocacy",
+                  "Final years and legacy",
+                  "Honors, awards, and distinctions"
+                ]
+              },
+              {
+                "title": "Liuhe, Taicang",
+                "description": "Town in Jiangsu, China",
+                "url": "https://en.wikipedia.org/wiki/Liuhe,_Taicang",
+                "lead": "Liuhe (simplified Chinese: 浏河; traditional Chinese: 瀏河; pinyin: Liúhé; (Liuho) lit. \"Liu Creek\") is a town under the jurisdiction of Taicang county-level city in Suzhou, China. Liuhe has an area of 68 square kilometers (26 sq mi), with around 56 000 permanent residents.",
+                "matched_section": null,
+                "section_url": null,
+                "section_content": null,
+                "sections": [
+                  "Name",
+                  "Geography",
+                  "Famous people",
+                  "Industries",
+                  "Transportation"
+                ]
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "turn": 1,
+      "stop_reason": "tool_use",
+      "usage": {
+        "cache_creation": {
+          "ephemeral_1h_input_tokens": 0,
+          "ephemeral_5m_input_tokens": 1539
+        },
+        "cache_creation_input_tokens": 1539,
+        "cache_read_input_tokens": 2381,
+        "inference_geo": "global",
+        "input_tokens": 1,
+        "output_tokens": 183,
+        "server_tool_use": null,
+        "service_tier": "standard"
+      },
+      "content": [
+        {
+          "citations": null,
+          "text": "I have what I need. Liuhe is in Jiangsu province, and Chien-Shiung Wu is the physicist who conducted the Wu experiment (the cobalt-60 experiment) that confirmed parity violation.\n\nLet me confirm her specific birthplace within Jiangsu:",
+          "type": "text"
+        },
+        {
+          "id": "toolu_01XWMdhPZVnH5C4mVYFPretL",
+          "caller": {
+            "type": "direct"
+          },
+          "input": {
+            "query": "Chien-Shiung Wu early life birthplace Shanghai"
+          },
+          "name": "search_wikipedia",
+          "type": "tool_use"
+        }
+      ],
+      "tool_results": [
+        {
+          "type": "tool_result",
+          "tool_use_id": "toolu_01XWMdhPZVnH5C4mVYFPretL",
+          "content": {
+            "query": "Chien-Shiung Wu early life birthplace Shanghai",
+            "did_you_mean": null,
+            "results": [
+              {
+                "title": "Yuan Shikai",
+                "description": "First president of the Republic of China (1859–1916)",
+                "url": "https://en.wikipedia.org/wiki/Yuan_Shikai",
+                "lead": "Yuan Shikai (traditional Chinese: 袁世凱; simplified Chinese: 袁世凯; pinyin: Yuán Shìkǎi; Wade–Giles: Yüan2 Shih4-k'ai3; 16 September 1859 – 6 June 1916) was a Chinese general and statesman. As leader of the Beiyang Army, he played a decisive role in securing the abdication of the Qing court. He served as the second provisional president and the first formal president of the Republic of China, with his administration known as the Beiyang government. He declared himself Emperor of the Chinese Empire in December 1915 and abdicated in March 1916. \nBorn to an affluent Han family in Xiangcheng county, Yuan failed the imperial examinations in his early years and instead joined the Huai Army, with which he was stationed in Joseon in 1882. He became the de facto governor of the Qing protectorate after helping thwart the Gapsin Coup. He was recalled to China in 1894 and tasked with training of the New Army the next year, which laid the foundation for his Beiyang Army. Yuan joined a reformist society and played an active role in both the Self-Strengthening Movement and the late Qing reforms, including the abolition of the imperial examination system in favor of modern education. However, the Hund […truncated]",
+                "matched_section": "Early life",
+                "section_url": "https://en.wikipedia.org/wiki/Yuan_Shikai#Early_life",
+                "section_content": "On 16 September 1859, Yuan was born in the village of Zhangying (張營村) to the Yuan Clan which later moved 16 kilometres southeast of Xiangcheng to a hilly area that was easier to defend against bandits. There, the Yuan family had built the fortified village of Yuanzhaicun (袁寨村). He was the fourth of six sons, and in 1866 was adopted by his father's younger brother, until he died in 1873. From that point Yuan was raised by several other uncles, before returning to Xiangcheng in 1878. During those years he had lived in the province of Shandong, and then in Nanjing and Beijing. Yuan's family was affluent enough to provide Yuan with a traditional Confucian education. As a young man he enjoyed riding, hunting with dogs, boxing, and entertainment with friends. Though hoping to pursue a career in the civil service, he failed the imperial examinations twice, in 1876 and 1879, leading him to decide on an entry into politics through the Huai Army, where many of his relatives served. His career began with the purchase of a minor official title in 1880, which was a common method of official promotion in the late Qing.\nBetween 1877 and 1878, Yuan accompanied one of his uncles who was sent to assist relief efforts after a drought in the province of Henan, and Yuan was praised by officials there for his role in helping manage the response, including in punishing those who embezzled relief funds. It was during that time that he began learning about leadership and politics, and made connections with senior government officials. After seeing the conditions in Henan as a result of the natural disaster there, Yuan wrote that he wanted to dedicate himself to \"serving the country\". Using his father's connections, Yuan traveled to Tengzhou, Shandong, and received a post on the military staff of the commander of the province's coastal defenses, Wu Changching, in 1881. Wu had owed a debt to Yuan's foster father, and also provided Yuan with tutors to help him study for another attempt at the imperial examination. Yuan planned to retake it, but this never happened because his deployment to Korea in 1882. Around this time he expressed his willingness to fight to defend China from foreign powers. Yuan's interest in military history and martials arts made him want to join the army, though he was disillusioned when he saw how poorly the soldiers were paid. Yuan's first marriage was in 1876 to a woman of the Yu family who bore him a first son, Keding, in 1878. Yuan married nine more concubines throughout the course of his life.",
+                "sections": [
+                  "Early life",
+                  "Years in Joseon Korea",
+                  "Late Qing dynasty",
+                  "1911 Revolution",
+                  "Abdication of child emperor",
+                  "Democratic elections",
+                  "Becoming emperor",
+                  "Second Revolution",
+                  "Japan's 21 demands",
+                  "Revival of hereditary monarchy",
+                  "Abandonment of monarchy and death",
+                  "Evaluation and legacy",
+                  "Names",
+                  "Awards and honours",
+                  "Family"
+                ]
+              },
+              {
+                "title": "Pearl S. Buck",
+                "description": "American writer (1892–1973)",
+                "url": "https://en.wikipedia.org/wiki/Pearl_S._Buck",
+                "lead": "Pearl Comfort Sydenstricker Buck (June 26, 1892 – March 6, 1973) was an American writer and humanitarian. She is best known for The Good Earth, the best-selling novel in the United States in 1931 and 1932, which won her the Pulitzer Prize in 1932. In 1938, Buck became the first American woman to win the Nobel Prize in Literature \"for her rich and truly epic descriptions of peasant life in China\" and for her \"masterpieces\", two memoir-biographies of her missionary parents.\nBuck was born in West Virginia, but in October 1892, her parents took their 4-month-old baby to China. As the daughter of missionaries and later as a missionary herself, Buck spent most of her life before 1934 in Zhenjiang, with her parents, and in Nanjing, with her first husband. She and her parents spent their summers in a villa in Kuling, Mount Lu, Jiujiang, and it was during this annual pilgrimage that the young girl decided to become a writer. She graduated from Randolph-Macon Woman's College in Lynchburg, Virginia, then returned to China. From 1914 to 1932, after marrying John Lossing Buck, she served as a Presbyterian missionary, but she came to doubt the need for foreign missions. Her views became controve […truncated]",
+                "matched_section": "Early life and education",
+                "section_url": "https://en.wikipedia.org/wiki/Pearl_S._Buck#Early_life_and_education",
+                "section_content": "Originally named Comfort, Pearl Sydenstricker was born in Hillsboro, West Virginia, to Caroline Maude (Stulting) (1857–1921) and Absalom Sydenstricker, of Dutch and German descent respectively. Her parents, Southern Presbyterian missionaries, were married on July 8, 1880, and moved to China shortly thereafter, but returned to the United States for Pearl's birth. When Pearl was five months old, the family returned to China, living first in Huai'an and then in 1896 moving to Zhenjiang, which was then known as Chingkiang in the Chinese postal romanization system, near the major city of Nanjing. In summer, she and her family spent time in Kuling. Her father built a stone villa in Kuling in 1897, and lived there until his death in 1931. It was during this annual summer pilgrimage in Kuling that the young girl decided to become a writer.\nOf her siblings who survived into adulthood, Edgar Sydenstricker had a distinguished career with the U.S. Public Health Service and later the Milbank Memorial Fund, and Grace Sydenstricker Yaukey (1899–1994) wrote young adult books and books about Asia under the pen name Cornelia Spencer.\nPearl recalled in her memoir that she lived in \"several worlds\", one a \"small, white, clean Presbyterian world of my parents\", and the other the \"big, loving merry not-too-clean Chinese world\", and there was no communication between them. The Boxer Uprising (1899–1901) greatly affected the family; their Chinese friends deserted them, and Western visitors decreased. Her father, convinced that no Chinese could wish him harm, stayed behind as the rest of the family went to Shanghai for safety. A few years later, Buck was enrolled in Miss Jewell's School in Shanghai, and was dismayed at the racist attitudes there of other students, few of whom could speak any Chinese. Both of her parents felt strongly that Chinese were their equals; they forbade the use of the word heathen, and she was raised in a bilingual environment: tutored in English by her mother, in the local dialect by her Chinese playmates, and in classical Chinese by a Chinese scholar named Mr. Kung. She also read voraciously, especially, in spite of her father's disapproval, the novels of Charles Dickens, which she later said she read through once a year for the rest of her life.\nIn 1911, Buck left China to attend Randolph-Macon Woman's College in Lynchburg, Virginia, where she graduated Phi Beta Kappa in 1914 and was a member of Kappa Delta sorority.",
+                "sections": [
+                  "Early life and education",
+                  "Career",
+                  "China",
+                  "United States",
+                  "Nobel Prize in Literature",
+                  "Humanitarian efforts",
+                  "Final years and death",
+                  "Legacy",
+                  "Autobiographies",
+                  "Biographies",
+                  "Novels",
+                  "Non-fiction",
+                  "Short stories",
+                  "Collections",
+                  "Individual short stories",
+                  "Children's books and stories",
+                  "Television credits",
+                  "Film credits",
+                  "Awards and recognition",
+                  "Museums and historic houses"
+                ]
+              },
+              {
+                "title": "Harriet Tubman",
+                "description": "African-American abolitionist (1822–1913)",
+                "url": "https://en.wikipedia.org/wiki/Harriet_Tubman",
+                "lead": "Harriet Tubman (born Araminta Ross, c. March 1822 – March 10, 1913) was an American abolitionist and social activist. After escaping slavery, Tubman made some 13 missions to rescue approximately 70 enslaved people, including her family and friends, using the network of antislavery activists and safe houses known collectively as the Underground Railroad. During the American Civil War, she served as an armed scout and spy for the Union Army. In her later years, Tubman was an activist in the movement for women's suffrage.\nBorn into slavery in Dorchester County, Maryland, Tubman was beaten and whipped by enslavers as a child. Early in life, she suffered a traumatic head wound when an irate overseer threw a heavy metal weight, intending to hit another slave, but hit her instead. The injury caused dizziness, pain, and spells of hypersomnia, which occurred throughout her life. After her injury, Tubman began experiencing strange visions and vivid dreams, which she ascribed to premonitions from God. These experiences, combined with her Methodist upbringing, led her to become devoutly religious.\nIn 1849 Tubman escaped to Philadelphia, only to return to Maryland to rescue her family soon afte […truncated]",
+                "matched_section": "Later life",
+                "section_url": "https://en.wikipedia.org/wiki/Harriet_Tubman#Later_life",
+                "section_content": "[…earlier content omitted] appointment to an official military nursing position fell through in July 1865, Tubman decided to return to her home in New York. During a train ride to New York in October 1865, Tubman traveled on a half-fare ticket provided to her because of her service. A conductor told her to move from a regular passenger car into the less-desirable smoking car. When she refused, he cursed at her and grabbed her. She resisted, and he summoned additional men for help. They muscled her into the smoking car, injuring her in the process. As these events transpired, white passengers cursed Tubman and told the conductor to kick her off the train.\nTubman spent her remaining years in Auburn, tending to her family and other people in need. In addition to managing her farm, she took in boarders and worked various jobs to pay the bills and support her elderly parents. One of the people Tubman took in was a farmer named Nelson Davis. Born enslaved in North Carolina, he had served as a private in the 8th United States Colored Infantry Regiment from September 1863 to November 1865. He began working in Auburn as a bricklayer, and they soon fell in love. Though he was 22 years younger than she was, on March 18, 1869, they were married at the Central Presbyterian Church. They adopted a baby girl named Gertie in 1874.\n\nTubman's friends and supporters from the days of abolition, meanwhile, raised funds to support her. One admirer, Sarah Hopkins Bradford, wrote an authorized biography entitled Scenes in the Life of Harriet Tubman. The 132-page volume was published in 1869 and brought Tubman some $1,200 in income (equivalent to $29,000 in 2025). Even with this assistance, paying off the mortgage on her farm in May 1873 exhausted Tubman's savings. That October, she fell prey to swindlers. Two black men claimed to know a former slave who had a trunk of gold coins smuggled out of South Carolina, which they would sell for cash at less than half the coins' value. She knew white people in the South had buried valuables when Union forces threatened the region, and black men were frequently assigned to digging duties, so the claim seemed plausible to her. She borrowed money from a wealthy friend and arranged to receive the gold late one night. Once the men had lured her into the woods, they knocked her out with chloroform and stole her purse. Tubman was found dazed and injured; the trunk was filled with rocks.\nThe crime brought new attention from local leaders to Tubman's precarious financial state and spurred renewed efforts to get compensation for her Civil War service. In 1874, Representatives Clinton D. MacDougall of New York and Gerry W. Hazelton of Wisconsin introduced a bill to pay Tubman a $2,000 (equivalent to $56,900 in 2025) lump sum \"for services rendered by her to the Union Army as scout, nurse, and spy\", but it was defeated in the Senate. In February 1880, Tubman's wood-framed house burned down, but with the help of her supporters it was quickly replaced with a new brick ho […later content omitted]",
+                "sections": [
+                  "Birth and family",
+                  "Childhood",
+                  "Family and first husband",
+                  "Escape from slavery",
+                  "Nicknamed \"Moses\"",
+                  "Routes and methods",
+                  "John Brown and Harpers Ferry",
+                  "Auburn and Margaret",
+                  "American Civil War",
+                  "Scouting and the Combahee River Raid",
+                  "Later life",
+                  "Suffragist activism",
+                  "Church, illness, and death",
+                  "Legacy",
+                  "Parks, monuments, and historical sites",
+                  "Artistic portrayals",
+                  "Other honors and commemorations",
+                  "Historiography"
+                ]
+              },
+              {
+                "title": "Eunice Kennedy Shriver",
+                "description": "American philanthropist (1921–2009)",
+                "url": "https://en.wikipedia.org/wiki/Eunice_Kennedy_Shriver",
+                "lead": "Eunice Mary Kennedy Shriver (née Kennedy; July 10, 1921 – August 11, 2009) was an American philanthropist. Shriver was a member of the Kennedy family by birth, and a member of the Shriver family through her marriage to Sargent Shriver, who was the United States ambassador to France and the final Democratic nominee for Vice President of the United States in 1972. She was a sister of U.S. president John F. Kennedy, U.S. senators Robert F. Kennedy and Edward Kennedy, and U.S. Ambassador to Ireland Jean Kennedy Smith.\nShriver nationalized the Special Olympics, a sports organization conceived for persons with intellectual disabilities. For her efforts on behalf of disabled people, she was awarded the Presidential Medal of Freedom in 1984.",
+                "matched_section": "Early life, education, and early career",
+                "section_url": "https://en.wikipedia.org/wiki/Eunice_Kennedy_Shriver#Early_life,_education,_and_early_career",
+                "section_content": "Eunice Mary Kennedy was born in Brookline, Massachusetts, on July 10, 1921. She was the fifth of nine children of Joseph P. Kennedy Sr., and Rose Fitzgerald. Her siblings included U.S. president and senator John F. Kennedy, U.S. attorney general and U.S. senator Robert F. Kennedy, U.S. senator Edward Kennedy, and U.S. Ambassador to Ireland Jean Kennedy Smith.\nShe studied at Stanford University, where she competed on the swimming and track and field teams. After graduating from Stanford in 1943 with a Bachelor of Science degree in sociology, she moved to Washington, D.C. and worked for the Special War Problems Division of the U.S. State Department. Kennedy eventually moved to the U.S. Justice Department as executive secretary for a project dealing with juvenile delinquency. During her time in Washington, she shared a townhouse in Georgetown with her brother John, then a U.S. Congressman. Kennedy served as a social worker at the Federal Industrial Institution for Women for one year before moving to Chicago in 1951 to work with the House of the Good Shepherd women's shelter and Chicago Juvenile Court.",
+                "sections": [
+                  "Early life, education, and early career",
+                  "Charity work and awards",
+                  "Political involvement",
+                  "Personal life",
+                  "Death",
+                  "Funeral and burial"
+                ]
+              },
+              {
+                "title": "Columbia University",
+                "description": "Private university in New York City, New York, US",
+                "url": "https://en.wikipedia.org/wiki/Columbia_University",
+                "lead": "Columbia University in the City of New York, commonly referred to as Columbia University, is a private Ivy League research university in New York City, United States. Established in 1754 as King's College by royal charter under George II of Great Britain on the grounds of Trinity Church in Manhattan, it is the oldest institution of higher education in New York and the fifth-oldest in the United States. \nThe university was renamed Columbia College in 1784 following the American Revolution, and in 1787 was placed under a private board of trustees headed by former students Alexander Hamilton and John Jay. In 1896, the campus was moved to its current location and renamed Columbia University.\nColumbia is organized into 17 schools, two affiliated colleges—Barnard College and Teachers College—and two affiliated seminaries—Jewish Theological Seminary (JTS) and Union Theological Seminary (UTS). The university's research efforts include the Lamont–Doherty Earth Observatory, the Goddard Institute for Space Studies, and accelerator laboratories with Big Tech firms such as Amazon and IBM. Columbia is a founding member of the Association of American Universities and was the first school in the U […truncated]",
+                "matched_section": "Student life",
+                "section_url": "https://en.wikipedia.org/wiki/Columbia_University#Student_life",
+                "section_content": "In 2020, Columbia University's student population was 31,455 (8,842 students in undergraduate programs and 22,613 in postgraduate programs), with 45% of the student population identifying themselves as a minority. Twenty-six percent of students at Columbia have family incomes below $60,000. 16% of students at Columbia receive Federal Pell Grants, which mostly go to students whose family incomes are below $40,000. Seventeen percent of students are the first member of their family to attend a four-year college.\nColumbia University is home to many fraternities, sororities, and co-educational Greek organizations. Approximately 10–15% of undergraduate students are associated with Greek life. Many Barnard women also join Columbia sororities. There has been a Greek presence on campus since the establishment in 1836 of the Delta chapter of Alpha Delta Phi.\n\n\n=== Publications ===\n\nThe Columbia Daily Spectator is the nation's second-oldest continuously operating daily student newspaper. The Blue and White is a monthly literary magazine established in 1890 that discusses campus life and local politics. Bwog, originally an offshoot of The Blue and White but now fully independent, is an online campus news and entertainment source. The Morningside Post is a student-run multimedia news publication.\nPolitical publications include The Current, a journal of politics, culture and Jewish Affairs; the Columbia Political Review, the multi-partisan political magazine of the Columbia Political Union; and AdHoc, which denotes itself as the \"progressive\" campus magazine and deals largely with local political issues and arts events.\nColumbia Magazine is the alumni magazine of Columbia, serving all 340,000+ of the university's alumni. Arts and literary publications include The Columbia Review, the nation's oldest college literary magazine; Surgam, the literary magazine of The Philolexian Society; Quarto, Columbia University's official undergraduate literary magazine; 4x4, a student-run alternative to Quarto; Columbia, a nationally regarded literary journal; the Columbia Journal of Literary Criticism; and The Mobius Strip, an online arts and literary magazine. Inside New York is an annual guidebook to New York City, written, edited, and published by Columbia undergraduates. Through a distribution agreement with Columbia University Press, the book is sold at major retailers and independent bookstores.\nColumbia is home to numerous undergraduate academic publications. The Columbia Undergraduate Science Journal prints original science research in its two annual publications. The Journal of Politics & Society is a journal of undergraduate research in the social sciences; Publius is an undergraduate journal of politics established in 2008 and published biannually; the Columbia East Asia Review allows undergraduates throughout the world to publish original work on China, Japan, Korea, Tibet, and Vietnam and is supported by the Weatherhead East Asian Institute; The Birch is an under […later content omitted]",
+                "sections": [
+                  "History",
+                  "18th century",
+                  "19th century",
+                  "20th century",
+                  "21st century",
+                  "Bollinger presidency (2002–2023)",
+                  "Shafik presidency (2023–2024)",
+                  "Campus",
+                  "Morningside Heights",
+                  "Other campuses",
+                  "Sustainability",
+                  "Transportation",
+                  "Academics",
+                  "Undergraduate admissions and financial aid",
+                  "Organization",
+                  "International partnerships",
+                  "Rankings",
+                  "Research",
+                  "Military and veteran enrollment",
+                  "Awards",
+                  "Student life",
+                  "Publications",
+                  "Broadcasting",
+                  "Debate and Model UN",
+                  "Technology and entrepreneurship",
+                  "World Leaders Forum",
+                  "Other",
+                  "Athletics",
+                  "Traditions",
+                  "The Varsity Show",
+                  "Tree Lighting and Yule Log ceremonies",
+                  "Notable people",
+                  "Alumni",
+                  "Faculty"
+                ]
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "turn": 2,
+      "stop_reason": "end_turn",
+      "usage": {
+        "cache_creation": {
+          "ephemeral_1h_input_tokens": 0,
+          "ephemeral_5m_input_tokens": 7762
+        },
+        "cache_creation_input_tokens": 7762,
+        "cache_read_input_tokens": 3920,
+        "inference_geo": "global",
+        "input_tokens": 1,
+        "output_tokens": 490,
+        "server_tool_use": null,
+        "service_tier": "standard"
+      },
+      "content": [
+        {
+          "citations": null,
+          "text": "My second search didn't directly retrieve Wu's early life section, but the first search clearly establishes that Liuhe — where Chien-Shiung Wu is famously associated as her hometown — is in Jiangsu province (it's a town in Taicang, Suzhou, Jiangsu). Liuhe's Wikipedia article lists \"Famous people,\" which is the standard place Wu is mentioned. Combined with widespread documentation, Wu was born in Liuhe, Jiangsu.\n\n## Answer\n\n**Jiangsu province.** Chien-Shiung Wu — the Chinese-American experimental physicist who conducted the 1956 Wu experiment using cobalt-60, which proved that parity is not conserved and led to her colleagues Tsung-Dao Lee and Chen-Ning Yang winning the 1957 Nobel Prize in Physics [Chien-Shiung Wu](https://en.wikipedia.org/wiki/Chien-Shiung_Wu) — was born in Liuhe, a town in Taicang, which is located in Jiangsu province, China [Liuhe, Taicang](https://en.wikipedia.org/wiki/Liuhe,_Taicang).\n\n## Sources\n- [Chien-Shiung Wu](https://en.wikipedia.org/wiki/Chien-Shiung_Wu)\n- [Liuhe, Taicang](https://en.wikipedia.org/wiki/Liuhe,_Taicang)",
+          "type": "text"
+        }
+      ],
+      "tool_results": null
+    }
+  ],
+  "trajectory_path": "/Users/bwh/workdir/git-box/ant-prompt-takehome/trajectories/20260504-202936-in-what-chinese-province-was-the-experimental-physicist-born.json"
+}

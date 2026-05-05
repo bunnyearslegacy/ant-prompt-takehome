@@ -1,0 +1,174 @@
+{
+  "question": "According to legend, what color did Empress Matilda and her companions reportedly wear to camouflage themselves during her escape from Oxford Castle?",
+  "answer": "According to legend, Empress Matilda and her companions reportedly wore **white** to camouflage themselves against the snow during her escape from Oxford Castle. The chronicler Henry of Huntingdon embellished accounts of the escape with the detail of the escapees' white cloaks, conditions described as featuring thick snow and a frozen river [Siege of Oxford (1142) — Matilda's escape](https://en.wikipedia.org/wiki/Siege_of_Oxford_(1142)#Matilda's_escape). Matilda is said to have escaped \"by dressing in white as a form of camouflage against the snow-covered ground, and fleeing across the frozen Castle Mill Stream\" [Robert D'Oyly (Osney)](https://en.wikipedia.org/wiki/Robert_D%27Oyly_(Osney)).\n\n## Sources\n- https://en.wikipedia.org/wiki/Siege_of_Oxford_(1142)#Matilda's_escape\n- https://en.wikipedia.org/wiki/Robert_D%27Oyly_(Osney)",
+  "stop_reason": "end_turn",
+  "turns": 2,
+  "search_calls": 1,
+  "model": "claude-opus-4-7",
+  "timestamp": "2026-05-04T01:22:55",
+  "transcript": [
+    {
+      "turn": 0,
+      "stop_reason": "tool_use",
+      "usage": {
+        "cache_creation": {
+          "ephemeral_1h_input_tokens": 0,
+          "ephemeral_5m_input_tokens": 0
+        },
+        "cache_creation_input_tokens": 0,
+        "cache_read_input_tokens": 2165,
+        "inference_geo": "global",
+        "input_tokens": 484,
+        "output_tokens": 86,
+        "server_tool_use": null,
+        "service_tier": "standard"
+      },
+      "content": [
+        {
+          "id": "toolu_016SRxAHEsmus88FHMD4xvH5",
+          "caller": {
+            "type": "direct"
+          },
+          "input": {
+            "query": "Empress Matilda escape Oxford Castle camouflage"
+          },
+          "name": "search_wikipedia",
+          "type": "tool_use"
+        }
+      ],
+      "tool_results": [
+        {
+          "type": "tool_result",
+          "tool_use_id": "toolu_016SRxAHEsmus88FHMD4xvH5",
+          "content": {
+            "query": "Empress Matilda escape Oxford Castle camouflage",
+            "did_you_mean": null,
+            "results": [
+              {
+                "title": "Empress Matilda",
+                "description": "Holy Roman Empress from 1114 to 1125; claimant to the English throne",
+                "url": "https://en.wikipedia.org/wiki/Empress_Matilda",
+                "lead": "Empress Matilda (c. 7 February 1102 – 10 September 1167), also known as Empress Maud, was Holy Roman Empress as the consort of Emperor Henry V from 1110 until his death in 1125, and was subsequently a claimant to the English throne during the civil war known as the Anarchy. Following the death of her father, King Henry I of England, she asserted her right to the English throne as his only surviving legitimate child and styled herself Lady of the English. However, her cousin Stephen of Blois was crowned king in her place. \nMatilda was the only daughter and eldest child of Henry I, king of England and ruler of Normandy, by his first wife Matilda of Scotland, to survive to adulthood. As a child, she went to Germany where she was married to the future Henry V. She travelled with the emperor to Italy in 1116, was controversially crowned empress in St Peter's Basilica, and acted as the imperial regent in Italy. Matilda and Henry V had no children, and when he died in 1125, the imperial crown was claimed by his rival Lothair of Supplinburg.\nMatilda's brother, William Adelin, died in the White Ship disaster of 1120, leaving Matilda's father and realm facing a potential succession crisis. U […truncated]",
+                "matched_section": "Matilda as ruler",
+                "section_url": "https://en.wikipedia.org/wiki/Empress_Matilda#Matilda_as_ruler",
+                "section_content": "[…earlier content omitted] diminished under the Normans: at most their queens ruled temporarily as regents on their husbands' behalf when they were away travelling, rather than in their own right. On her return from Germany to Normandy and Anjou, Matilda styled herself as empress and the daughter of King Henry. As an imperatrix, 'empress', her status was elevated in medieval social and political thought above all men in England and France. On arrival in England, her charters' seal displayed the inscription Mathildis dei gratia Romanorum Regina, 'Matilda by the grace of God, Queen of the Romans'. Matilda's enthroned portrait on her circular seal distinguished her from elite English contemporaries, both women – whose seals were usually oval with standing portraits – and men, whose seals were usually equestrian portraits. The seal did not depict her on horseback, however, as a male ruler would have been. During the civil war for England, her status was uncertain; these unique distinctions were intended to overawe her subjects. Matilda also remained Henrici regis filia, 'daughter of King Henry', a status that emphasised her claim to the crown was hereditary and derived from her male kin, being the only legitimate offspring of King Henry and Queen Matilda. It further advertised her mixed Anglo-Saxon and Norman descent and her claim as her royal father's sole heir in a century in which feudal tenancies were increasingly passed on by heredity and primogeniture.\nIn contrast with her rival Stephen and his wife Matilda of Boulogne — styled respectively rex Anglorum, 'King of the English' and regina Anglorum, 'Queen of the English' — Empress Matilda employed the title domina Anglorum. Several interpretations of the title (Latin: domina, lit. 'mistress'), are possible. Domina, is the feminine equivalent of the title dominus, the meaning of which ranged from head of a household to an imperial title and translated as \"master\" or \"lord\". Whereas the Old English: cwen, lit. 'queen' carried the implication of a king's wife only, the Old English: hlaefdige, lit. 'lady' was used of a woman exercising temporal powers in her own right, as had Æthelflæd of Mercia. Notably, Matilda's husband Geoffrey never adopted the equivalent dominus Anglorum. Initially between 1139 and 1141 Matilda referred to herself as acting as a feme sole, \"a woman [acting] alone\", highlighting her autonomy and independence from her spouse. Additionally, it was also conventional that newly elected kings use dominus until their coronation as rex, 'king', the interval being counted as an interregnum. Since she was never crowned at Westminster, during the rest of the war she appears to have used this title rather than that of the queen of England, although some contemporaries referred to her by the royal title. In spring and summer 1141, as Matilda was de facto queen regnant, some royal charters including titles of lands granted to Glastonbury Abbey and Reading Abbey described her as regina Anglorum, while another mentions […later content omitted]",
+                "sections": [
+                  "Early life",
+                  "Holy Roman Empire",
+                  "Marriage and coronation",
+                  "Widowhood",
+                  "Succession crisis",
+                  "Return to Normandy",
+                  "Marriage to Geoffrey of Anjou",
+                  "Disputes",
+                  "Road to war",
+                  "Revolt",
+                  "Civil war",
+                  "Initial moves",
+                  "Battle of Lincoln",
+                  "Rout of Winchester and the Siege of Oxford",
+                  "Stalemate",
+                  "Conclusion of the war",
+                  "Later life",
+                  "Death",
+                  "Matilda as ruler",
+                  "Government, law and court",
+                  "Relations with the Church",
+                  "Legacy",
+                  "Historiography",
+                  "Popular culture",
+                  "Family tree"
+                ]
+              },
+              {
+                "title": "Siege of Oxford (1142)",
+                "description": "1142 siege during the Anarchy",
+                "url": "https://en.wikipedia.org/wiki/Siege_of_Oxford_(1142)",
+                "lead": "The siege of Oxford took place during the Anarchy, a period of civil war following the death of Henry I of England without a male heir, in 1142. Fought between his nephew, Stephen of Blois, and his daughter, the Empress Matilda (or Maud), who had recently been expelled from her base in Westminster and chosen the City of Oxford as her new headquarters. Oxford by now was effectively a regional capital and important in its own right. It was a well-defended city with both rivers and walls protecting it, and was also strategically important as it was at a crossroads between the north, south-east and west of England, and also not far from London.\nBy now the civil war was at its height, yet neither party was able to get an edge on the other: both had suffered swings of fate in the last few years which had alternately put them ahead, and then behind, their rival. Stephen, for instance, had been captured by Matilda's army in 1141, but later in the year, Matilda's half-brother and chief military commander, Robert, Earl of Gloucester was captured by Stephen's army. Likewise, Matilda had been recognised as \"Lady of the English\" but had not long afterwards been run out of London.\nStephen believ […truncated]",
+                "matched_section": "Matilda's escape",
+                "section_url": "https://en.wikipedia.org/wiki/Siege_of_Oxford_(1142)#Matilda's_escape",
+                "section_content": "For the second time in the war, Stephen almost succeeded in capturing Matilda, but for the second time also, failed in the attempt. After three months' siege, supplies and provisions within Oxford Castle had become dangerously low, and, suggests Castor, \"trapped inside a burned and blackened city, Matilda and her small garrison were cold, starving and almost bereft of hope.\" Matilda – thanks to the \"ingenuity\" of her garrison, says David Crouch and accompanied by four knights – escaped from St George's Tower one night in early December. She managed this, says J. O Prestwich, because, due to the duration of the siege, elements within Stephen's army had \"deserted and others grew slack\". Matilda took advantage of the weakened siege; she may have been assisted by treason within Stephen's army. If not treachery, says Davis, then certainly carelessness. In any case, he goes on, it prevented Stephen from achieving his primary aim: to win the war in one fell swoop. Matilda's escape to Wallingford contributed to her reputation for luck, which was seen as verging on the miraculous. The contemporary chronicler of the Gesta Stephani – who was highly partisan to Stephen—wrote how:I have never read of another woman so luckily rescued from so many mortal foes and from the threat of dangers so great: the truth being that she went from the castle of Arundel uninjured through the midst of her enemies; she escaped unscathed from the midst of the Londoners when they were assailing her, and her only, in mighty wrath; then stole away alone, in wondrous fashion, from the rout of Winchester, when almost all her men were cut off; and then, when she left besieged Oxford, she came away safe and sound? Matilda's escape was, true to her reputation, embroidered by contemporaries, who asked many questions as to how she had managed it. The chroniclers tried to answer them, embellishing as they did. It was the last, and probably most dramatic event of Matilda's career, a career punctuated with dramatic events. It is also the final chapter in William of Malmesbury’s Historiae Novellae; he was the first to suppose that she escaped by way of a postern gate and walked to Abingdon. The Anglo-Saxon Chronicle—itself relying heavily on Malmesbury —adds the possibility that she had descended from the walls by rope. The Gesta Stephani adds that not only was there thick snow but the river had frozen. Henry of Huntingdon then garnishes the whole with the escapees' white cloaks. Edmund King has suggested that many of these explanations can be traced to other, often mythological or biblical events that would have been a point of reference for ecclesiastical chroniclers. They suggested that she had climbed down a rope out of her window (but, says King, \"this was the manner of St Paul's escape from his enemies at Damascus\"), that she had walked on water to cross Castle Mill Stream (\"but this sounds more like the Israelites crossing the Red Sea than the traversing of an established thoroughfare\" […later content omitted]",
+                "sections": [
+                  "Background",
+                  "Oxford",
+                  "The siege",
+                  "Matilda's escape",
+                  "Aftermath"
+                ]
+              },
+              {
+                "title": "Oxford Castle",
+                "description": "Partly ruined castle in Oxford in Oxfordshire, England",
+                "url": "https://en.wikipedia.org/wiki/Oxford_Castle",
+                "lead": "Oxford Castle is a large, partly ruined medieval castle on the western side of central Oxford in Oxfordshire, England. Most of the original moated, wooden motte and bailey castle was replaced in stone in the late 12th or early 13th century and the castle played an important role in the conflict of the Anarchy. In the 14th century the military value of the castle diminished and the site became used primarily for county administration and as a prison. The surviving rectangular St George's Tower is now believed to pre-date the remainder of the castle and be a watch tower associated with the original Saxon west gate of the city.\nMost of the castle was destroyed in the English Civil War and by the 18th century the remaining buildings had become Oxford's local prison. A new prison complex was built on the site from 1785 onwards and expanded in 1876; this became HM Prison Oxford.\nThe prison closed in 1996 and was redeveloped as a hotel and visitor attraction. The medieval remains of the castle including the motte, St George's Tower and crypt, are Grade I listed buildings and a Scheduled Monument.",
+                "matched_section": null,
+                "section_url": null,
+                "section_content": null,
+                "sections": [
+                  "History",
+                  "Construction",
+                  "Role in the Anarchy and Barons War",
+                  "14th–17th centuries",
+                  "Role as prison",
+                  "Today"
+                ]
+              },
+              {
+                "title": "Robert D'Oyly (Osney)",
+                "description": "Anglo-Norman nobleman",
+                "url": "https://en.wikipedia.org/wiki/Robert_D%27Oyly_(Osney)",
+                "lead": "Robert D'Oyly was a 12th-century English nobleman, son of Nigel D'Oyly, and nephew of Robert D'Oyly, founder of Oxford Castle.\nRobert married Edith Forne, daughter of Lord Greystoke, who had been King Henry I of England's concubine, in 1120. The marriage also meant Robert became Lord of the Manor of Cleydon.\nIn 1129, he was persuaded by his wife to build the Church of St Mary, in the Isle of Osney, near Oxford Castle, for the use of Augustine Monks—this was to become Osney Abbey.\nBy 1141 Robert had inherited his father's position of Lord of Oxford Castle and Baron Hocknorton and it was he that declared his support for Empress Matilda against King Stephen, giving her protection in Oxford between 1141 and the winter of 1142. It is because of this action that Stephen came to Oxford and besieged the castle for three months, burning the city down in the process. Matilda supposedly escaped by dressing in white as a form of camouflage against the snow-covered ground, and fleeing across the frozen Castle Mill Stream. It is likely that Robert died shortly after this as governorship of the castle changed hands, though whether his death was at the hands of the King is not known.\nRobert and Ed […truncated]",
+                "matched_section": null,
+                "section_url": null,
+                "section_content": null,
+                "sections": []
+              },
+              {
+                "title": "Castle Mill Stream",
+                "description": "Stream in Oxfordshire, England",
+                "url": "https://en.wikipedia.org/wiki/Castle_Mill_Stream",
+                "lead": "Castle Mill Stream is a 5.5-kilometre (3.4 mi) long backwater of the River Thames in the west of Oxford, England.  It has its own secondary backwater, known as the Wareham Stream, that is 0.5 kilometres (0.31 mi) long.",
+                "matched_section": "Castle Mill Stream",
+                "section_url": "https://en.wikipedia.org/wiki/Castle_Mill_Stream#Castle_Mill_Stream",
+                "section_content": "The Castle Mill Stream leaves the main course of the River Thames at the south end of Port Meadow, immediately upstream of Medley Footbridge, split by the northern part of Fiddler's Island to the west. It flows between Port Meadow to the north and Cripley Meadow (largely allotments) to the south. It then passes under the Cherwell Valley railway line and turns south, alongside the southern end of the Oxford Canal and the railway tracks, across which is the Castle Mill graduate housing development of the University of Oxford.\nFurther south, the Isis Lock gives access to the Oxford Canal, and the short Sheepwash Channel leads west under the railway tracks to the main stream of the Thames. The stream then flows past the vestigial remains of Rewley Abbey before reaching Upper Fisher Row, where the Wareham Stream leaves the main channel. \nThe stream then flows under a series of bridges: Hythe Bridge (on Hythe Bridge Street), Pacey's Bridge (on Park End Street}, Quaking Bridge (between St Thomas' Street and Tidmarsh Lane), and Swan Bridge (on Paradise Street and once known as Castle Bridge), outside the original medieval city walls of Oxford, near Oxford Castle. It is then re-joined by the Wareham Stream and continues under Oxpens Road and rejoins the Thames immediately upstream of the Gasworks Bridge.",
+                "sections": [
+                  "Course",
+                  "Castle Mill Stream",
+                  "Wareham Stream",
+                  "History",
+                  "Gallery"
+                ]
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "turn": 1,
+      "stop_reason": "end_turn",
+      "usage": {
+        "cache_creation": {
+          "ephemeral_1h_input_tokens": 0,
+          "ephemeral_5m_input_tokens": 5808
+        },
+        "cache_creation_input_tokens": 5808,
+        "cache_read_input_tokens": 2165,
+        "inference_geo": "global",
+        "input_tokens": 1,
+        "output_tokens": 364,
+        "server_tool_use": null,
+        "service_tier": "standard"
+      },
+      "content": [
+        {
+          "citations": null,
+          "text": "According to legend, Empress Matilda and her companions reportedly wore **white** to camouflage themselves against the snow during her escape from Oxford Castle. The chronicler Henry of Huntingdon embellished accounts of the escape with the detail of the escapees' white cloaks, conditions described as featuring thick snow and a frozen river [Siege of Oxford (1142) — Matilda's escape](https://en.wikipedia.org/wiki/Siege_of_Oxford_(1142)#Matilda's_escape). Matilda is said to have escaped \"by dressing in white as a form of camouflage against the snow-covered ground, and fleeing across the frozen Castle Mill Stream\" [Robert D'Oyly (Osney)](https://en.wikipedia.org/wiki/Robert_D%27Oyly_(Osney)).\n\n## Sources\n- https://en.wikipedia.org/wiki/Siege_of_Oxford_(1142)#Matilda's_escape\n- https://en.wikipedia.org/wiki/Robert_D%27Oyly_(Osney)",
+          "type": "text"
+        }
+      ],
+      "tool_results": null
+    }
+  ],
+  "trajectory_path": "/Users/bwh/workdir/git-box/ant-prompt-takehome/trajectories/20260504-012255-according-to-legend-what-color-did-empress-matilda-and-her-c.json"
+}

@@ -1,0 +1,5 @@
+{
+  "correctness": "pass",
+  "faithfulness": "pass",
+  "reasoning": "The agent correctly identified Pat Barker as the author who won the Booker Prize for The Ghost Road (third volume of the Regeneration Trilogy) and that she was born in Thornaby-on-Tees. Both citations appear in the tool results, and the Pat Barker Wikipedia section content directly supports the birthplace claim."
+}

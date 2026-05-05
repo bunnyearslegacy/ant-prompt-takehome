@@ -1,0 +1,15 @@
+{
+  "run_id": "20260503-231349",
+  "cases": [
+    {
+      "id": "single-001",
+      "pattern": "single-hop",
+      "topic": "science",
+      "question": "In what year did Johann August Ephraim Goeze first describe tardigrades, calling them 'Kleiner Wasserbär'?",
+      "correctness": "pass",
+      "faithfulness": "pass",
+      "turns": 2,
+      "reasoning": "The answer correctly states 1773 as the year Goeze first described tardigrades, matching the reference answer. Both cited URLs appeared in the tool results and support the claims made."
+    }
+  ]
+}

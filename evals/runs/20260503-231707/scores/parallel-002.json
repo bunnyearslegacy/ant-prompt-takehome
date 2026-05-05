@@ -1,0 +1,5 @@
+{
+  "correctness": "partial",
+  "faithfulness": "pass",
+  "reasoning": "The agent correctly identifies oganesson as first synthesized in 2002 and tennessine's isotopes as first synthesized in 2009, giving an answer of ~7 years apart. However, the reference answer uses 2010 as tennessine's synthesis year (the official announcement date), making the gap 8 years. The agent's answer of 7 years is based on the 2009 synthesis date from Wikipedia's 'Isotopes of tennessine' article, which is technically accurate but differs from the reference answer's convention of using 2010. The citations are all valid and supported by the tool results."
+}

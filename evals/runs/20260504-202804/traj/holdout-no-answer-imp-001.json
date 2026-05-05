@@ -1,0 +1,37 @@
+{
+  "question": "Who is the head coach of the Milky Way galaxy?",
+  "answer": "The Milky Way is a galaxy — a vast system of stars, gas, dust, and dark matter — not a sports team or organization, so it doesn't have a head coach. There's nothing to coach (and no one to do the coaching across ~100,000 light-years of space).\n\nIf you meant a specific team, league, or fictional entity named \"Milky Way,\" let me know and I can look that up.",
+  "stop_reason": "end_turn",
+  "turns": 1,
+  "search_calls": 0,
+  "model": "claude-opus-4-7",
+  "timestamp": "2026-05-04T20:28:23",
+  "transcript": [
+    {
+      "turn": 0,
+      "stop_reason": "end_turn",
+      "usage": {
+        "cache_creation": {
+          "ephemeral_1h_input_tokens": 0,
+          "ephemeral_5m_input_tokens": 0
+        },
+        "cache_creation_input_tokens": 0,
+        "cache_read_input_tokens": 2381,
+        "inference_geo": "global",
+        "input_tokens": 457,
+        "output_tokens": 125,
+        "server_tool_use": null,
+        "service_tier": "standard"
+      },
+      "content": [
+        {
+          "citations": null,
+          "text": "The Milky Way is a galaxy — a vast system of stars, gas, dust, and dark matter — not a sports team or organization, so it doesn't have a head coach. There's nothing to coach (and no one to do the coaching across ~100,000 light-years of space).\n\nIf you meant a specific team, league, or fictional entity named \"Milky Way,\" let me know and I can look that up.",
+          "type": "text"
+        }
+      ],
+      "tool_results": null
+    }
+  ],
+  "trajectory_path": "/Users/bwh/workdir/git-box/ant-prompt-takehome/trajectories/20260504-202823-who-is-the-head-coach-of-the-milky-way-galaxy.json"
+}

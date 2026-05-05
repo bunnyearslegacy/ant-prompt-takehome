@@ -1,0 +1,314 @@
+{
+  "question": "How many sovereign states does the Earth's Equator pass through over land?",
+  "answer": "The Equator passes through the land of **eleven sovereign states**. [Equator — Equatorial countries and territories](https://en.wikipedia.org/wiki/Equator#Equatorial_countries_and_territories)\n\nIt additionally passes through the territorial seas of three more countries (Maldives, Kiribati, and the United States via Baker Island), but not their land. [Equator — Equatorial countries and territories](https://en.wikipedia.org/wiki/Equator#Equatorial_countries_and_territories)\n\nNote: Despite its name, Equatorial Guinea is not one of these eleven — the Equator passes only through its territorial waters (just north of Annobón island), not its land. [Equator — Equatorial countries and territories](https://en.wikipedia.org/wiki/Equator#Equatorial_countries_and_territories)\n\n## Sources\n- https://en.wikipedia.org/wiki/Equator#Equatorial_countries_and_territories",
+  "stop_reason": "end_turn",
+  "turns": 2,
+  "search_calls": 1,
+  "model": "claude-opus-4-7",
+  "timestamp": "2026-05-03T23:52:18",
+  "transcript": [
+    {
+      "turn": 0,
+      "stop_reason": "tool_use",
+      "usage": {
+        "cache_creation": {
+          "ephemeral_1h_input_tokens": 0,
+          "ephemeral_5m_input_tokens": 0
+        },
+        "cache_creation_input_tokens": 0,
+        "cache_read_input_tokens": 0,
+        "inference_geo": "global",
+        "input_tokens": 1884,
+        "output_tokens": 79,
+        "server_tool_use": null,
+        "service_tier": "standard"
+      },
+      "content": [
+        {
+          "id": "toolu_01X8ViVnK6Zmyqspiiy2qpuW",
+          "caller": {
+            "type": "direct"
+          },
+          "input": {
+            "query": "Equator sovereign states countries passes through"
+          },
+          "name": "search_wikipedia",
+          "type": "tool_use"
+        }
+      ],
+      "tool_results": [
+        {
+          "type": "tool_result",
+          "tool_use_id": "toolu_01X8ViVnK6Zmyqspiiy2qpuW",
+          "content": {
+            "query": "Equator sovereign states countries passes through",
+            "did_you_mean": null,
+            "results": [
+              {
+                "title": "Equator",
+                "description": "Imaginary line halfway between Earth's North and South poles",
+                "url": "https://en.wikipedia.org/wiki/Equator",
+                "lead": "The equator is the circle of latitude that divides Earth into the Northern and Southern Hemispheres. It is an imaginary line located at 0 degrees latitude, about 21,639 nautical miles (40,075 kilometres; 24,902 miles) in circumference, halfway between the North and South Poles. The term can also be used for any other celestial body that is roughly spherical.\nIn spatial (3D) geometry, as applied in astronomy, the equator of a rotating spheroid (such as a planet) is the parallel (circle of latitude) at which latitude is defined to be 0°. It is an imaginary line on the spheroid, equidistant from its poles, dividing it into northern and southern hemispheres. In other words, it is the intersection of the spheroid with the plane perpendicular to its axis of rotation and midway between its geographical poles.\nOn and near the equator (on Earth), noontime sunlight appears almost directly overhead (no more than about 23° from the zenith) every day, year-round. Consequently, the equator has a rather stable daytime temperature throughout the year. On the equinoxes (approximately 20 March and 23 September) the subsolar point crosses Earth's equator at a shallow angle, sunlight shines perpendicu […truncated]",
+                "matched_section": "Equatorial countries and territories",
+                "section_url": "https://en.wikipedia.org/wiki/Equator#Equatorial_countries_and_territories",
+                "section_content": "The equator passes over approximately 8714 km of land (21.7%) and 31,361 km of sea (78.3%). It passes through the land of eleven sovereign states. Indonesia is the country straddling the greatest length of the equatorial line across both land and sea. Starting at the Prime Meridian and heading eastwards, the equator passes through:\n\nThe equator also passes through the territorial seas of three countries: Maldives (south of Gaafu Dhaalu Atoll), Kiribati (south of Buariki Island), and the United States (south of Baker Island).\nDespite its name, no part of Equatorial Guinea lies on the equator. However, its island of Annobón is 155 km (96 mi) south of the equator, and the rest of the country lies to the north. France (Mayotte, Réunion), Norway (Bouvet Island), and the United Kingdom (British Antarctic Territory, British Indian Ocean Territory, Falkland Islands, Pitcairn Islands, Saint Helena, Ascension and Tristan da Cunha, South Georgia and the South Sandwich Islands) are the other three Northern Hemisphere-based countries which have territories in the Southern Hemisphere.",
+                "sections": [
+                  "Etymology",
+                  "Overview",
+                  "Geodesy",
+                  "Precise location",
+                  "Exact length",
+                  "Equatorial countries and territories",
+                  "Equatorial seasons and climate",
+                  "Line-crossing ceremonies"
+                ]
+              },
+              {
+                "title": "Western Hemisphere",
+                "description": "Half of Earth west of the Prime Meridian",
+                "url": "https://en.wikipedia.org/wiki/Western_Hemisphere",
+                "lead": "The Western Hemisphere is the half of the planet Earth that lies west of the Prime Meridian and east of the 180th meridian. The other half is called the Eastern Hemisphere. In the United States, the term \"Western Hemisphere\" is often used as a metonym for the Americas, even though geographically, the hemisphere also includes parts of other continents.",
+                "matched_section": "Sovereign states in both hemispheres",
+                "section_url": "https://en.wikipedia.org/wiki/Western_Hemisphere#Sovereign_states_in_both_hemispheres",
+                "section_content": "Below is a list of the sovereign states in both the Western and Eastern hemispheres on the IERS Reference Meridian, in order from north to south:\n\n Denmark, due to the entirety of Greenland and the Faroe Islands. Denmark proper lies entirely within the Eastern Hemisphere.\n Norway, due only to Jan Mayen. Mainland Norway, Svalbard and Bouvet Island lie entirely within the Eastern Hemisphere.\n United Kingdom, passing through Greenwich, London. Most of the country lies within the Western Hemisphere, as do most of its Overseas Territories.\n The Netherlands has overseas islands that lie entirely within the Western Hemisphere, while mainland Netherlands lies entirely within the Eastern Hemisphere.\n France, passing through Puynormand (Gironde). About 1/3 of the country, including cities like Nantes or Bordeaux, as well as the overseas regions of Guadeloupe, Martinique, and French Guiana lie within the Western Hemisphere.\n Spain, passing through Castellón de la Plana (Valencian Community). Most of Spain, including the capital Madrid, the Canary Islands and the southern half of its Mediterranean territorial waters, lies within the Western Hemisphere. Spanish, Moroccan and Algerian Mediterranean waters are the only part of the Mediterranean Sea located in the Western Hemisphere.\n Algeria, passing through Stidia. About 1/4 of the country, including Oran, Algeria's second-largest city, lies within the Western Hemisphere.\n Mali, passing through the municipal area of Gao. Most of Mali, including the capital Bamako, lies within the Western Hemisphere.\n Burkina Faso, passing through Lalgaye. Most of the country, including the capital Ouagadougou, lies within the Western Hemisphere.\n Ghana, passing through Tema. Most of Ghana, including the capital Accra, lies within the Western Hemisphere.\n Togo, passing near Tami (Tône Prefecture in Savanes Region).\nBelow is a list of additional sovereign states which are in both the Western and Eastern hemispheres along the 180th meridian, in order from north to south. (France is not listed below due to its inclusion above, though the meridian does pass Wallis and Futuna.) With the exception of the United States (due to Wake Island, Guam and the Northern Mariana Islands), all of them are located on just one side of the International Date Line, which curves around them.\n\n Russia, passing through Chukotka Autonomous Okrug. Its portion lying east of the 180th meridian is the only part of the country lying in the Western Hemisphere.\n United States, passing through the Aleutian Islands (Alaska). Except for the portion of Aleutian Islands and waters lying west of the 180th meridian, Guam, the Northern Mariana Islands, and Wake Island, most of the country lies east of the 180th meridian.\n Kiribati, passing close to Arorae. The country has both the Equator and the 180th meridian (antimeridian) crossing through its territory. It is the only country located in four hemispheres.\n Tuvalu, passing close to its capital, Funafuti.\n Fiji, pass […later content omitted]",
+                "sections": [
+                  "Geography",
+                  "Other definitions",
+                  "Sovereign states in both hemispheres",
+                  "Countries, dependencies and other territories in the Western Hemisphere"
+                ]
+              },
+              {
+                "title": "Circles of latitude between the Equator and the 5th parallel north",
+                "description": "Circles of latitude",
+                "url": "https://en.wikipedia.org/wiki/Circles_of_latitude_between_the_Equator_and_the_5th_parallel_north",
+                "lead": "Following are whole degree circles of latitude between the Equator and the 5th parallel north:",
+                "matched_section": null,
+                "section_url": null,
+                "section_content": null,
+                "sections": [
+                  "1st parallel north",
+                  "Around the world",
+                  "2nd parallel north",
+                  "3rd parallel north",
+                  "4th parallel north",
+                  "5th parallel north"
+                ]
+              },
+              {
+                "title": "Eastern Hemisphere",
+                "description": "Half of Earth which lies east of the prime meridian",
+                "url": "https://en.wikipedia.org/wiki/Eastern_Hemisphere",
+                "lead": "The Eastern Hemisphere is the half of the planet Earth which is east of the prime meridian (which crosses Greenwich, London, United Kingdom) and west of the antimeridian (which crosses the Pacific Ocean and relatively little land from pole to pole). It is also used to refer to Afro-Eurasia (Africa and Eurasia) and Australia, in contrast with the Western Hemisphere, which includes mainly North and South America. The Eastern Hemisphere may also be called the \"Oriental Hemisphere\", and may in addition be used in a cultural or geopolitical sense as a synonym for the European term, \"Old World.\"",
+                "matched_section": "Sovereign states in both hemispheres",
+                "section_url": "https://en.wikipedia.org/wiki/Eastern_Hemisphere#Sovereign_states_in_both_hemispheres",
+                "section_content": "Below is a list of the sovereign states in both the Western and Eastern hemispheres on the IERS Reference Meridian, in order from north to south:\n\n Denmark, due to the entirety of Greenland and the Faroe Islands. Denmark proper lies entirely within the Eastern Hemisphere.\n Norway, due only to Jan Mayen. Mainland Norway, Svalbard and Bouvet Island lie entirely within the Eastern Hemisphere.\n United Kingdom, passing through Greenwich, London. Most of the country lies within the Western Hemisphere, as well as most of its Overseas Territories.\n The Netherlands has overseas islands that lie entirely within the Western Hemisphere, while mainland Netherlands lies entirely within the Eastern Hemisphere.\n France, passing through Puynormand (Gironde). About 1/3 of the country, including cities like Nantes or Bordeaux, as well as the overseas regions of Guadeloupe, Martinique, and French Guiana lie within the Western Hemisphere.\n Spain, passing through Castellón de la Plana (Valencian Community). Most of Spain, including the capital Madrid, the Canary Islands and the southern half of its Mediterranean territorial waters, lies within the Western Hemisphere. Spanish, British (Gibraltar) Moroccan and Algerian Mediterranean waters are the only part of the Mediterranean Sea located in the Western Hemisphere.\n Algeria, passing through Stidia. About 1/4 of the country, including Oran, Algeria's second-largest city, lies within the Western Hemisphere.\n Mali, passing through the municipal area of Gao. Most of Mali, including the capital Bamako, lies within the Western Hemisphere.\n Burkina Faso, passing through Lalgaye. Most of the country, including the capital Ouagadougou, lies within the Western Hemisphere.\n Ghana, passing through Tema. Most of Ghana, including the capital Accra, lies within the Western Hemisphere.\n Togo, passing near Tami (Tône Prefecture in Savanes Region).\nBelow is a list of additional sovereign states which are in both the Western and Eastern hemispheres along the 180th meridian, in order from north to south. (France is not listed below due to its inclusion above, though the meridian does pass Wallis and Futuna.) With the exception of the United States (due to Wake Island, Guam and the Northern Mariana Islands), all of them are located on just one side of the International Date Line, which curves around them.\n\n Russia, passing through Chukotka Autonomous Okrug. Its portion lying east of the 180th meridian is the only part of the country lying in the Western Hemisphere.\n United States, passing through the Aleutian Islands (Alaska) beside Asian Russia. Except for the portion of Aleutian Islands and waters lying west of the 180th meridian, Guam, the Northern Mariana Islands, and Wake Island, most of the country lies east of the 180th meridian.\n Kiribati, passing close to Arorae. The country has both the Equator and the 180th meridian (antimeridian) crossing through its territory. It is the only country located in four hemispheres.\n Tuvalu, passin […later content omitted]",
+                "sections": [
+                  "Geography",
+                  "Sovereign states in both hemispheres",
+                  "Demographics"
+                ]
+              },
+              {
+                "title": "Circles of latitude between the 30th parallel north and the 35th parallel north",
+                "description": "Circles of latitude",
+                "url": "https://en.wikipedia.org/wiki/Circles_of_latitude_between_the_30th_parallel_north_and_the_35th_parallel_north",
+                "lead": "Following are circles of latitude between the 30th parallel north and the 35th parallel north:",
+                "matched_section": null,
+                "section_url": null,
+                "section_content": null,
+                "sections": [
+                  "31st parallel north",
+                  "Around the world",
+                  "32nd parallel north",
+                  "33rd parallel north",
+                  "34th parallel north",
+                  "35th parallel north"
+                ]
+              },
+              {
+                "title": "Kiribati",
+                "description": "Island country in the central Pacific",
+                "url": "https://en.wikipedia.org/wiki/Kiribati",
+                "lead": "Kiribati, officially the Republic of Kiribati, is an archipelagic country in the Micronesia sub-region of Oceania in the central Pacific Ocean. The state comprises 32 atolls and other islands and one remote raised coral island, Banaba. Its total land area is 811 km2 (313 sq mi) dispersed over 3,441,810 km2 (1,328,890 sq mi) of ocean. The spread of the country's islands, from Banaba in the west to Kiritimati in the east straddles the equator and the 180th meridian. The International Date Line goes around Kiribati and swings far to the east, almost reaching 150°W. This brings Kiribati's easternmost islands, the southern Line Islands south of Hawaii, into the same day as the Gilbert Islands and places them in the most advanced time zone on Earth: UTC+14.\nThe permanent population of Kiribati is just over 119,000 as of the 2020 census, and more than half live on Tarawa. There is also a significant number of I‑Kiribati forming a diaspora, the largest of which still growing via emigration is probably in New Zealand; historically, diasporic communities were created through over-population resettlement in the Solomon Islands on Ghizo and Wagina, and through intermarriage in the United Kingd […truncated]",
+                "matched_section": null,
+                "section_url": null,
+                "section_content": null,
+                "sections": [
+                  "Etymology and pronunciation",
+                  "History",
+                  "Early history",
+                  "Colonial era",
+                  "Independence",
+                  "Politics",
+                  "Foreign relations",
+                  "Peace Corps",
+                  "Law enforcement and military",
+                  "Administrative divisions",
+                  "Geography",
+                  "Environmental issues",
+                  "Climate",
+                  "Ecology",
+                  "Economy",
+                  "Ornamental fish",
+                  "Transport",
+                  "Communications and media",
+                  "Demographics",
+                  "Ethnicity",
+                  "Languages",
+                  "Religion",
+                  "Health",
+                  "Education",
+                  "Culture",
+                  "Music",
+                  "Dance",
+                  "Cuisine",
+                  "Sport",
+                  "Outside perspectives",
+                  "General information"
+                ]
+              },
+              {
+                "title": "Ghana",
+                "description": "Country in West Africa",
+                "url": "https://en.wikipedia.org/wiki/Ghana",
+                "lead": "Ghana (  GAH-nə), officially the Republic of Ghana, is a country in West Africa. It is situated with the Gulf of Guinea and the Atlantic Ocean to the south, and shares borders with Côte d'Ivoire to the west, Burkina Faso to the north, and Togo to the east. Ghana covers an area of 239,567 km2 (92,497 sq mi), spanning diverse ecologies, from coastal savannas to tropical rainforests. With over 35 million inhabitants, Ghana is ranked thirteenth-most populous country in Africa, and the second-most populous country in West Africa. The capital and largest city is Accra.\nThe earliest kingdoms to emerge in Ghana were Bonoman in the south and the Kingdom of Dagbon in the north, with Bonoman existing in the area during the 11th century. The Asante Empire and other Akan kingdoms in the south emerged over the centuries. Beginning in the 15th century, the Portuguese Empire, followed by other European powers, contested the area for trading rights, until the British ultimately established control of the coast by the 19th century. Following more than a century of colonial resistance, the later borders of the country took shape, encompassing four separate British colonial territories: Gold Coast, As […truncated]",
+                "matched_section": null,
+                "section_url": null,
+                "section_content": null,
+                "sections": [
+                  "Etymology",
+                  "Empire of Ghana",
+                  "Adoption in precolonial scholarship",
+                  "National acceptance and symbolic meaning",
+                  "History",
+                  "Medieval kingdoms",
+                  "European contact and colonialism",
+                  "Transition to independence",
+                  "Operation Cold Chop and aftermath",
+                  "Geography",
+                  "Climate",
+                  "Relief and regions",
+                  "Hydrology",
+                  "Extremities",
+                  "Politics",
+                  "Foreign relations",
+                  "Military",
+                  "Law enforcement",
+                  "Human rights",
+                  "Economy",
+                  "Science and technology",
+                  "Tourism",
+                  "Demographics",
+                  "Languages",
+                  "Religion",
+                  "Universal health care and life expectancy",
+                  "Education",
+                  "Culture",
+                  "Food and drink",
+                  "Literature",
+                  "Clothing",
+                  "Music and dance",
+                  "Media",
+                  "Architecture",
+                  "Sports"
+                ]
+              },
+              {
+                "title": "Equatorial Guinea",
+                "description": "Country in Central Africa",
+                "url": "https://en.wikipedia.org/wiki/Equatorial_Guinea",
+                "lead": "Equatorial Guinea, officially the Republic of Equatorial Guinea, is a country on the west coast of Central Africa. It has an area of 28,000 square kilometres (11,000 sq mi). Formerly the colony of Spanish Guinea, its post-independence name refers to its location both near the Equator and in the African region of Guinea. As of 2025, the country has a population of 1,853,559, over 85% of whom are members of the Fang people, the country's dominant ethnic group. The Bubi people, indigenous to Bioko, are the second largest group at approximately 6.5% of the population. Its capital is Ciudad de la Paz, replacing former capital Malabo in 2026, while its largest city is Bata.\nDespite its name, the Equator does not pass through the mainland of Equatorial Guinea. However, its southernmost territory, Annobón, lies about 1.4° south of the Equator, meaning the equator runs just north of the island and passes through the country’s territorial waters.\nEquatorial Guinea consists of two parts. The mainland region, Río Muni, is bordered by Cameroon to the north and Gabon to the south and east. It has the majority of the population and is the location of Bata, Equatorial Guinea's largest city, and Ci […truncated]",
+                "matched_section": null,
+                "section_url": null,
+                "section_content": null,
+                "sections": [
+                  "History",
+                  "First European contact and Portuguese rule (1472–1778)",
+                  "Early Spanish rule and lease to Britain (1778–1844)",
+                  "Late 19th century (1844–1900)",
+                  "Early 20th century (1900–1945)",
+                  "Final years of Spanish rule (1945–1968)",
+                  "Independence under Macías (1968–1979)",
+                  "Obiang (1979–present)",
+                  "Government and politics",
+                  "Armed forces",
+                  "Geography",
+                  "Climate",
+                  "Ecology",
+                  "Wildlife",
+                  "Administrative divisions",
+                  "Economy",
+                  "Transportation",
+                  "Demographics",
+                  "Languages",
+                  "Religion",
+                  "Health",
+                  "Education",
+                  "Culture",
+                  "Tourism",
+                  "Media and communications",
+                  "Music",
+                  "Cinema",
+                  "Sports"
+                ]
+              },
+              {
+                "title": "23rd meridian east",
+                "description": "Line of longitude",
+                "url": "https://en.wikipedia.org/wiki/23rd_meridian_east",
+                "lead": "The meridian 23° east of Greenwich is a line of longitude that extends from the North Pole across the Arctic Ocean, the Atlantic Ocean, Europe, Africa, the Indian Ocean, the Southern Ocean, and Antarctica to the South Pole.\nThe 23rd meridian east forms a great circle with the 157th meridian west.",
+                "matched_section": null,
+                "section_url": null,
+                "section_content": null,
+                "sections": [
+                  "From Pole to Pole",
+                  "Meridian 22.5° East"
+                ]
+              },
+              {
+                "title": "22nd meridian east",
+                "description": "Line of longitude",
+                "url": "https://en.wikipedia.org/wiki/22nd_meridian_east",
+                "lead": "The meridian 22° east of Greenwich is a line of longitude that extends from the North Pole across the Arctic Ocean, the Atlantic Ocean, Europe, Africa, the Indian Ocean, the Southern Ocean, and Antarctica to the South Pole.\nThe 22nd meridian east forms a great ellipse with the 158th meridian west.\nPart of the border between Angola and Zambia is defined by the meridian.",
+                "matched_section": null,
+                "section_url": null,
+                "section_content": null,
+                "sections": [
+                  "From Pole to Pole",
+                  "Meridian 22.5° East"
+                ]
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "turn": 1,
+      "stop_reason": "end_turn",
+      "usage": {
+        "cache_creation": {
+          "ephemeral_1h_input_tokens": 0,
+          "ephemeral_5m_input_tokens": 9075
+        },
+        "cache_creation_input_tokens": 9075,
+        "cache_read_input_tokens": 0,
+        "inference_geo": "global",
+        "input_tokens": 1,
+        "output_tokens": 318,
+        "server_tool_use": null,
+        "service_tier": "standard"
+      },
+      "content": [
+        {
+          "citations": null,
+          "text": "The Equator passes through the land of **eleven sovereign states**. [Equator — Equatorial countries and territories](https://en.wikipedia.org/wiki/Equator#Equatorial_countries_and_territories)\n\nIt additionally passes through the territorial seas of three more countries (Maldives, Kiribati, and the United States via Baker Island), but not their land. [Equator — Equatorial countries and territories](https://en.wikipedia.org/wiki/Equator#Equatorial_countries_and_territories)\n\nNote: Despite its name, Equatorial Guinea is not one of these eleven — the Equator passes only through its territorial waters (just north of Annobón island), not its land. [Equator — Equatorial countries and territories](https://en.wikipedia.org/wiki/Equator#Equatorial_countries_and_territories)\n\n## Sources\n- https://en.wikipedia.org/wiki/Equator#Equatorial_countries_and_territories",
+          "type": "text"
+        }
+      ],
+      "tool_results": null
+    }
+  ],
+  "trajectory_path": "/Users/bwh/workdir/git-box/ant-prompt-takehome/trajectories/20260503-235218-how-many-sovereign-states-does-the-earth-s-equator-pass-thro.json"
+}

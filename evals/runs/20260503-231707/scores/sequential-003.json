@@ -1,0 +1,5 @@
+{
+  "correctness": "pass",
+  "faithfulness": "pass",
+  "reasoning": "The agent correctly identified Halley's Comet as the comet returning in 2061, Edmond Halley as the astronomer it's named after, and James Bradley as his successor as Astronomer Royal in 1742. Both citations are supported by the tool results: the Edmond Halley Wikipedia article confirms he was the second Astronomer Royal, and the James Bradley Wikipedia article confirms he succeeded Halley in 1742 as the third Astronomer Royal."
+}

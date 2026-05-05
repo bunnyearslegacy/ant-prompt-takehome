@@ -1,0 +1,5 @@
+{
+  "correctness": "partial",
+  "faithfulness": "pass",
+  "reasoning": "The agent provided the correct answer (445 m difference, with 1,470 m for Lake Tanganyika and 1,025 m for the Caspian Sea) but explicitly stated it could not verify these figures from its retrieved content and declined to assert them confidently. This is technically a no-answer-undocumented situation where the agent admitted it couldn't find the specific values in the returned content, which is partially correct behavior, but the agent did mention the commonly cited values. The citations used point to URLs that appeared in tool results, so faithfulness passes."
+}

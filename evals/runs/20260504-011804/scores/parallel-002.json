@@ -1,0 +1,5 @@
+{
+  "correctness": "pass",
+  "faithfulness": "pass",
+  "reasoning": "The agent correctly identified argon was discovered in 1894 and neon in 1898, giving a 4-year difference matching the reference answer. Both cited URLs appeared in the tool results, and the content supports the claims: Argon#History confirms 1894 isolation, and the Neon Wikipedia page confirms 1898 discovery."
+}

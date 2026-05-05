@@ -1,0 +1,5 @@
+{
+  "correctness": "pass",
+  "faithfulness": "pass",
+  "reasoning": "The agent correctly calculated 247 × 13 = 3,211 without using any search calls, matching the reference answer. No citations were needed for this arithmetic problem."
+}

@@ -1,0 +1,5 @@
+{
+  "correctness": "pass",
+  "faithfulness": "pass",
+  "reasoning": "The agent correctly identified how the Norwegian warrior was killed (an English soldier floated under the bridge and thrust his spear through the planks, striking under the warrior's mail shirt), which matches the reference answer. The cited URL (Battle of Stamford Bridge#Battle) appeared in the tool results and the section content directly supports the claim."
+}

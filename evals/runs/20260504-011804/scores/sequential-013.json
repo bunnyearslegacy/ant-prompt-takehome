@@ -1,0 +1,5 @@
+{
+  "correctness": "no-answer-undocumented",
+  "faithfulness": "pass",
+  "reasoning": "The agent correctly admitted it could not find explicit documentation of Pierre Curie's birth city from the Wikipedia content retrieved by its tools, rather than fabricating an answer. The tool results indeed never explicitly state Pierre Curie was born in Paris (they only mention his birth date). The agent appropriately declined to assert the city. Since no citations were used to support factual claims about the birth city, faithfulness is pass by default."
+}

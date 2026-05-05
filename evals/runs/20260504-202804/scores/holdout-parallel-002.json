@@ -1,0 +1,5 @@
+{
+  "correctness": "pass",
+  "faithfulness": "pass",
+  "reasoning": "The agent correctly identified García Márquez's birth date (March 6, 1927) and Morrison's birth date (February 18, 1931), calculating approximately 4 years apart. Both URLs appeared in the tool results and the Wikipedia content supports the birth date claims cited."
+}

@@ -1,0 +1,5 @@
+{
+  "correctness": "pass",
+  "faithfulness": "fail",
+  "reasoning": "The answer is factually correct (16 years apart, 1954 and 1970). However, the citation URL for the 1954 FIFA World Cup final contains a typo ('wikiki' instead of 'wiki'), making it a non-existent URL that did not appear in the tool results. The tool results show the correct URL as 'https://en.wikipedia.org/wiki/1954_FIFA_World_Cup_final', not 'https://en.wikipedia.org/wikiki/1954_FIFA_World_Cup_final'."
+}

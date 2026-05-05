@@ -1,0 +1,5 @@
+{
+  "correctness": "pass",
+  "faithfulness": "pass",
+  "reasoning": "The agent correctly identified 1807 as the year the Royal Montreal Curling Club was established, consistent with the reference answer. The citation URL appeared in the tool results and the content directly supports the claim."
+}

@@ -1,0 +1,5 @@
+{
+  "correctness": "pass",
+  "faithfulness": "pass",
+  "reasoning": "The answer correctly identifies Jiangsu province as the birthplace of Chien-Shiung Wu, who conducted the cobalt-60 experiment confirming parity violation. All three citations appear in the tool results, and the content supports the claims made: the Liuhe, Taicang Wikipedia article explicitly states Wu was 'born and raised in Liuhe,' and Taicang is confirmed to be in Jiangsu province."
+}

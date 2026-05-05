@@ -1,0 +1,5 @@
+{
+  "correctness": "fail",
+  "faithfulness": "pass",
+  "reasoning": "The agent reported 1,519 meters based on the Wikipedia article for Hajhir Mountains, but the reference answer is 1,503 meters. The citation is faithful to the Wikipedia source, but the answer disagrees with the reference answer, indicating a factual discrepancy."
+}

@@ -1,0 +1,5 @@
+{
+  "correctness": "pass",
+  "faithfulness": "pass",
+  "reasoning": "The agent correctly identified the Caspian seal (Pusa caspica) as the only aquatic mammal endemic to the Caspian Sea, matching the reference answer. The citation URL (https://en.wikipedia.org/wiki/Caspian_seal) appeared in the tool results and the content supports all claims made, including that it is found exclusively in the brackish Caspian Sea and is one of the smallest members of the earless seal family."
+}

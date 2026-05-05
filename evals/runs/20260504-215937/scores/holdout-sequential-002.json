@@ -1,0 +1,5 @@
+{
+  "correctness": "pass",
+  "faithfulness": "pass",
+  "reasoning": "The agent correctly identified roentgenium (element 111) as named after Wilhelm Röntgen, and correctly determined he was born in Lennep, now part of Remscheid in North Rhine-Westphalia. The citations are supported by the tool results: the Wilhelm Röntgen Wikipedia article confirms the element naming, and the Remscheid-Lennep station article confirms Lennep is in Remscheid, North Rhine-Westphalia."
+}

@@ -1,0 +1,1098 @@
+{
+  "question": "How many points did Jim Thorpe score to win the decathlon at the 1912 Stockholm Olympics — an Olympic record that stood for nearly two decades?",
+  "answer": "",
+  "stop_reason": "tool_use",
+  "turns": 6,
+  "model": "claude-opus-4-7",
+  "timestamp": "2026-05-03T23:19:37",
+  "transcript": [
+    {
+      "turn": 0,
+      "stop_reason": "tool_use",
+      "usage": {
+        "cache_creation": {
+          "ephemeral_1h_input_tokens": 0,
+          "ephemeral_5m_input_tokens": 0
+        },
+        "cache_creation_input_tokens": 0,
+        "cache_read_input_tokens": 0,
+        "inference_geo": "global",
+        "input_tokens": 1809,
+        "output_tokens": 131,
+        "server_tool_use": null,
+        "service_tier": "standard"
+      },
+      "content": [
+        {
+          "citations": null,
+          "text": "I'll search for information about Jim Thorpe's decathlon performance at the 1912 Stockholm Olympics.",
+          "type": "text"
+        },
+        {
+          "id": "toolu_019PCTU9qdhQdgTt2udpaAkM",
+          "caller": {
+            "type": "direct"
+          },
+          "input": {
+            "query": "Jim Thorpe decathlon 1912 Stockholm Olympics points"
+          },
+          "name": "search_wikipedia",
+          "type": "tool_use"
+        }
+      ],
+      "tool_results": [
+        {
+          "type": "tool_result",
+          "tool_use_id": "toolu_019PCTU9qdhQdgTt2udpaAkM",
+          "content": {
+            "query": "Jim Thorpe decathlon 1912 Stockholm Olympics points",
+            "did_you_mean": null,
+            "results": [
+              {
+                "title": "Jim Thorpe",
+                "description": "American athlete (1887–1953)",
+                "url": "https://en.wikipedia.org/wiki/Jim_Thorpe",
+                "lead": "James Francis Thorpe (Meskwaki: Wa-Tho-Huk; May 22 or 28, 1887 – March 28, 1953) was an American athlete who won Olympic gold medals and played professional football, baseball, and basketball. A citizen of the Sac and Fox Nation, he was the first Native American to win a gold medal for the United States in the Olympics. Considered one of the most versatile athletes of modern sports, Thorpe won two Olympic gold medals in the 1912 Summer Olympics (one in classic pentathlon and the other in decathlon).\nThorpe lost his Olympic titles after it was found he had been paid for playing two seasons of semi-professional baseball before competing in the Olympics, thus violating the contemporary amateurism rules. In 1983, 30 years after his death, the International Olympic Committee (IOC) restored Thorpe's Olympic medals with replicas, after ruling that the decision to strip him of his medals fell outside of the required 30 days. Official IOC records still listed Thorpe as co-champion in decathlon and pentathlon until 2022, when it was decided to restore him as the sole champion in both events.\nThorpe grew up in the Sac and Fox Nation in Indian Territory (what is now the U.S. state of Oklahoma) […truncated]",
+                "matched_section": "Jim Thorpe, Pennsylvania",
+                "section_url": "https://en.wikipedia.org/wiki/Jim_Thorpe#Jim_Thorpe,_Pennsylvania",
+                "section_content": "Thorpe's body was initially intended to be buried in the Garden Grove Cemetery in Oklahoma. A committee raised $2,500 to have his body transported from California to Shawnee. On April 12, 1953, on a farm in Oklahoma, Sac and Fox Thunder clan members, along with indigenous members of Thorpe's family, met to carry out a traditional Sac burial ceremony. During this ceremony, Thorpe's third wife, Patricia, accompanied by law enforcement, interrupted it, and Thorpe's body was removed. Following this, a funeral for Thorpe was held at St. Benedict's Catholic Church in Shawnee, Oklahoma. Afterwards, his body lay in state at Fairview Cemetery. Shawnee residents began a fundraising effort to erect a memorial for Thorpe at the town's athletic park. Local officials had asked state legislators for funding, but a bill that included $25,000 for their proposal was vetoed by Governor Johnston Murray.\nMeanwhile, Thorpe's third wife, unbeknownst to the rest of his family, took Thorpe's body and had it shipped to Pennsylvania when she heard that the small Pennsylvania towns of Mauch Chunk and East Mauch Chunk were seeking to attract business. She made a deal with officials which, according to Thorpe's son Jack, was made by the widowed Patricia for monetary considerations. This deal was made in May 1954, a year after Thorpe had died. The towns \"bought\" Thorpe's remains, which were interred there in 1957, erected a monument to him at the grave, merged, and renamed the newly united town in his honor as Jim Thorpe, Pennsylvania. Thorpe had never been there. The monument site contains his tomb, two statues of him in athletic poses, and historical markers recounting his life story.\nIn June 2010, Jack Thorpe filed a federal lawsuit against the borough of Jim Thorpe, seeking to have his father's remains returned to his homeland and re-interred near other family members in Oklahoma. Citing the Native American Graves Protection and Repatriation Act (NAGPRA), Jack was arguing to bring his father's remains to the reservation in Oklahoma, to be buried near those of his father, sisters and brother, a mile from the place he was born. He claimed that the agreement between his stepmother and Jim Thorpe, Pennsylvania, borough officials was made against the wishes of other family members, who want him buried in Native American land. Jack Thorpe died at 73 on February 22, 2011.\nIn April 2013, U.S. District Judge Richard Caputo ruled that Jim Thorpe borough amounts to a museum under the NAGPRA and therefore is bound by that law. A lawyer for Bill and Richard Thorpe said the men would pursue the legal process to have their father's remains returned to Sac and Fox land in central Oklahoma. On October 23, 2014, the United States Court of Appeals for the Third Circuit reversed Judge Caputo's ruling. The appeals court held that Jim Thorpe borough is not a \"museum\", as that term is used in NAGPRA, and that the plaintiffs therefore could not invoke that federal statute to seek reinterment of T […later content omitted]",
+                "sections": [
+                  "Early life",
+                  "Amateur career",
+                  "College career",
+                  "Olympic career",
+                  "All-Around champion",
+                  "Olympic medal controversy",
+                  "Professional career",
+                  "Baseball",
+                  "Football",
+                  "Basketball",
+                  "Honors and achievements",
+                  "Halls of fame",
+                  "Track and field",
+                  "College",
+                  "Media",
+                  "Marriage and family",
+                  "Later life, film career, and death",
+                  "Victim of racism",
+                  "Legacy",
+                  "Olympic awards reinstated",
+                  "Honors",
+                  "Jim Thorpe, Pennsylvania",
+                  "Jim Thorpe Marathon",
+                  "Inline citations"
+                ]
+              },
+              {
+                "title": "Decathlon",
+                "description": "Athletic track and field competition consisting of ten events",
+                "url": "https://en.wikipedia.org/wiki/Decathlon",
+                "lead": "The decathlon is a combined event in athletics consisting of 10 track and field events. The word was formed in analogy to the word \"pentathlon\", from Greek δέκα (déka 'ten') and ἆθλον (áthlon 'contest, prize'). Events are held over two consecutive days and the winners are determined by the combined performance in all. Performance is judged not by the position achieved but rather on a points system in each event. The decathlon is contested mainly by male athletes, while female athletes typically compete in the heptathlon.\nTraditionally, the title of \"World's Greatest Athlete\" has been given to the person who wins the decathlon. This began when Gustav V of Sweden told Jim Thorpe, \"Sir, you are the world's greatest athlete\" after Thorpe won the decathlon at the Stockholm Olympics in 1912.\nThe event is similar to the pentathlon held at the ancient Greek Olympics, and also similar to a competition called an \"all-around\", which was contested at the United States amateur championships in 1884. Another all-around was held at the 1904 Summer Olympics. The modern decathlon first appeared at the 1912 Games.\nIn modern athletics, the 10 events are: 100 metres, 400 metres, 1500 metres, 110 metre […truncated]",
+                "matched_section": "Men's decathlon",
+                "section_url": "https://en.wikipedia.org/wiki/Decathlon#Men's_decathlon",
+                "section_content": "The vast majority of international and top-level men's decathlons are divided into a two-day competition, with the track and field events held in the order below. Traditionally, all decathletes who finish the event, rather than just the winner or medal-winning athletes, do a round of honour together after the competition. The current world record holder is Kevin Mayer from France with 9126 points which he set on 16 September 2018, in Talence, France.",
+                "sections": [
+                  "Historical background",
+                  "Format",
+                  "Men's decathlon",
+                  "Women's decathlon",
+                  "One hour",
+                  "Masters athletics",
+                  "Points system",
+                  "Benchmarks",
+                  "Calculator",
+                  "Records",
+                  "Decathlon bests",
+                  "Men",
+                  "Women",
+                  "All-time top 25 men",
+                  "All-time top 25 women",
+                  "Competitions",
+                  "Olympic medalists",
+                  "World Championships medalists",
+                  "Continental competitions",
+                  "Other",
+                  "World leading scores",
+                  "National records",
+                  "Under-20 records",
+                  "Decathlon under-20 bests",
+                  "Other multiple event contests",
+                  "Explanatory notes"
+                ]
+              },
+              {
+                "title": "1912 Summer Olympics",
+                "description": "Multi-sport event in Stockholm, Sweden",
+                "url": "https://en.wikipedia.org/wiki/1912_Summer_Olympics",
+                "lead": "The 1912 Summer Olympics (Swedish: Olympiska sommarspelen 1912), officially known as the Games of the V Olympiad (Swedish: Den V olympiadens spel) and commonly known as Stockholm 1912, were an international multi-sport event held in Stockholm, Sweden, between 6 July and 22 July 1912. The opening ceremony was held on 6 July. They were the only Summer Olympics to be held in the 1910s as the 1916 Summer Olympics in Berlin were cancelled due to World War I.\nTwenty-eight nations and 2,408 competitors, including 48 women, competed in 102 events in 14 sports. With the exception of tennis (starting on 5 May) and football and shooting (both starting on 29 June), the games were held within a month with an official opening on 6 July. It was the last Olympics to issue solid gold medals and, with Japan's debut, the first time an official team from an Asian nation participated. Stockholm was the only bid for the games, and was selected in 1909.\nThe games were the first to have art competitions, women's diving, women's swimming, and the first to feature both the decathlon and the new pentathlon, both won by the American Jim Thorpe. Electric timing was introduced in athletics, while the host count […truncated]",
+                "matched_section": null,
+                "section_url": null,
+                "section_content": null,
+                "sections": [
+                  "Host selection",
+                  "Organization",
+                  "Venues",
+                  "Opening ceremony",
+                  "Events",
+                  "Athletics",
+                  "Cycling",
+                  "Diving",
+                  "Equestrian",
+                  "Fencing",
+                  "Football",
+                  "Gymnastics",
+                  "Modern pentathlon",
+                  "Rowing",
+                  "Sailing",
+                  "Shooting",
+                  "Swimming",
+                  "Tennis",
+                  "Tug of war",
+                  "Water polo",
+                  "Wrestling",
+                  "Art competitions",
+                  "Demonstration sports",
+                  "Participating nations",
+                  "Number of athletes by National Olympic Committees",
+                  "Medal count"
+                ]
+              },
+              {
+                "title": "Combined events at the Olympics",
+                "description": "Athletics events at the Olympics with scores based on multiple events",
+                "url": "https://en.wikipedia.org/wiki/Combined_events_at_the_Olympics",
+                "lead": "Combined events at the Summer Olympics have been contested in several formats at the multi-sport event. There are two combined track and field events in the current Olympic athletics programme: a men's decathlon (100 metres, long jump, shot put, high jump, 400 metres, 110 metres hurdles, discus throw, pole vault, javelin throw, and 1500 metres) and a women's heptathlon (100 metres hurdles, high jump, shot put, 200 metres, long jump, javelin throw, and 800 metres).\nThe first men's events came at the 1904 Summer Olympics: a triathlon had long jump, shot put, and 100-yard dash events, while an all-around championship saw athletes compete over ten events, forming the basis for the decathlon. No combined events were held at the subsequent games, but the 1912 Summer Olympics saw the introduction of the modern decathlon event and also a men's pentathlon (which lasted for three games). The first women's event came in 1964 in the form of the women's pentathlon. This was amended to include two more events, becoming the heptathlon at the 1984 Summer Olympics, reflecting the development of women's sport.\nThe Olympic record in the decathlon is 9018 points, set by Canadian athlete Damian Warner […truncated]",
+                "matched_section": "Men's decathlon",
+                "section_url": "https://en.wikipedia.org/wiki/Combined_events_at_the_Olympics#Men's_decathlon",
+                "section_content": "==== Multiple medalists ====\n\n\n==== Medals by country ====\n\nnb  The German total includes teams both competing as Germany and the United Team of Germany, but not East or West Germany.",
+                "sections": [
+                  "Medal summary",
+                  "Men's decathlon",
+                  "Multiple medalists",
+                  "Medals by country",
+                  "Women's heptathlon",
+                  "Defunct events",
+                  "Men's all-around",
+                  "Men's triathlon",
+                  "Men's pentathlon",
+                  "Women's pentathlon",
+                  "Intercalated Games"
+                ]
+              },
+              {
+                "title": "Athletics at the 1912 Summer Olympics – Men's decathlon",
+                "description": null,
+                "url": "https://en.wikipedia.org/wiki/Athletics_at_the_1912_Summer_Olympics_%E2%80%93_Men%27s_decathlon",
+                "lead": "The men's decathlon was a track and field athletics event held as part of the athletics at the 1912 Summer Olympics programme. The competition was held from Saturday, July 13, 1912, to Monday, July 15, 1912. It was the first time the decathlon, which had been introduced in 1911, was held at the Olympics; a different ten-event competition, the all-around, had been contested in St. Louis in 1904. Twenty-nine decathletes from twelve nations competed. NOCs could enter up to 12 athletes.",
+                "matched_section": null,
+                "section_url": null,
+                "section_content": null,
+                "sections": [
+                  "Results",
+                  "100 metres",
+                  "Long jump",
+                  "Shot put",
+                  "High jump",
+                  "400 metres",
+                  "Discus throw",
+                  "110 metre hurdles",
+                  "Pole vault",
+                  "Javelin throw",
+                  "1500 metres"
+                ]
+              },
+              {
+                "title": "Athletics at the 1912 Summer Olympics",
+                "description": null,
+                "url": "https://en.wikipedia.org/wiki/Athletics_at_the_1912_Summer_Olympics",
+                "lead": "These are the results of athletics competition at the 1912 Summer Olympics. 30 events were contested, all for men only.\nThe athletics programme grew by four events since the 1908 Summer Olympics. The 5000 and 10,000 metre races were introduced, as the 5 mile event was eliminated. The 400 metre hurdle event made a brief disappearance, making the 1912 Olympics the only time that event was not held since its introduction in 1900. The 4 × 100 and 4 × 400 relays replaced the medley relay while the team race was shortened from 3 miles to 3000 metres. The decathlon, which had been held in 1904 but not in 1908, returned to the programme. Steeplechasing was eliminated, while racewalking was cut from 2 events to 1 with the 10 kilometre replacing the 10 mile and the 3500 metre eliminated. The pentathlon was introduced (as well as the separate sport modern pentathlon). The 1908 experiments of the Greek-style discus and the restricted javelin were replaced with two-handed throwing, for the shot put, discus, and javelin. Cross-country events, both for the individual and the team, were introduced. The competitions were held from Saturday, July 6, 1912, to Monday, July 15, 1912.",
+                "matched_section": null,
+                "section_url": null,
+                "section_content": null,
+                "sections": [
+                  "Medal summary",
+                  "Medal table",
+                  "Participating nations"
+                ]
+              },
+              {
+                "title": "Hugo Wieslander",
+                "description": "Swedish track and field athlete",
+                "url": "https://en.wikipedia.org/wiki/Hugo_Wieslander",
+                "lead": "Karl Hugo Wieslander (11 June 1889 – 24 May 1976) was a Swedish athlete. He set the inaugural world record in the pentathlon in Gothenburg in 1911 with a score of 5516 points. The following year, he finished second in the decathlon at the 1912 Summer Olympics in Stockholm, 688 points behind Jim Thorpe. In 1913, after it was discovered that Thorpe had played semi-professional baseball for a minor league team, Thorpe was disqualified for not being an amateur. Wieslander was declared the winner of the 1912 Olympics event and awarded the gold medal, which he refused to accept. In 1982, Thorpe was reinstated by the IOC with Hugo Wieslander as joint winners of the 1912 Olympic decathlon. The IOC announced 15 July 2022 that Thorpe's gold medal had been reinstated and Wieslander, whose family had considered Thorpe the rightful winner, became the silver medalist.\nWieslander competed in the long jump, discus throw, shot put and two types of javelin throw at the 1908 Olympics. He completed only the freestyle javelin throw event, in which he placed fifth. At the 1912 Olympics, besides his decathlon achievement, he finished seventh in the pentathlon. Nationally Wieslander won four Swedish title […truncated]",
+                "matched_section": null,
+                "section_url": null,
+                "section_content": null,
+                "sections": []
+              },
+              {
+                "title": "Sweden at the 1912 Summer Olympics",
+                "description": null,
+                "url": "https://en.wikipedia.org/wiki/Sweden_at_the_1912_Summer_Olympics",
+                "lead": "Sweden was the host nation for the 1912 Summer Olympics in Stockholm. This was the nation's fourth appearance at the Olympics, after debuting in 1896. 444 competitors, 421 men and 23 women, took part in 95 events in 16 sports.",
+                "matched_section": null,
+                "section_url": null,
+                "section_content": null,
+                "sections": [
+                  "Medalists",
+                  "Athletics",
+                  "Cycling",
+                  "Road cycling",
+                  "Diving",
+                  "Equestrian",
+                  "Fencing",
+                  "Football",
+                  "Gymnastics",
+                  "Modern pentathlon",
+                  "Rowing",
+                  "Sailing",
+                  "Shooting",
+                  "Swimming",
+                  "Tennis",
+                  "Tug of war",
+                  "Water polo",
+                  "Wrestling"
+                ]
+              },
+              {
+                "title": "History of the United States at the Olympics",
+                "description": null,
+                "url": "https://en.wikipedia.org/wiki/History_of_the_United_States_at_the_Olympics",
+                "lead": "The United States has participated in nearly every modern Olympic Games since 1896 and has won more medals than any other nation. American athletes have competed in both the Summer and Winter Games, with U.S. Olympic history shaped by periods of athletic dominance, wartime interruptions, and political boycotts.",
+                "matched_section": "Early Olympics (1896–1912)",
+                "section_url": "https://en.wikipedia.org/wiki/History_of_the_United_States_at_the_Olympics#Early_Olympics_(1896–1912)",
+                "section_content": "[…earlier content omitted] .S. topped the gold medal tally, edging out Greece's 10 golds.\nJames Connolly became the first modern Olympic champion by winning the triple jump, and Thomas Burke won three gold medals in various track events, assuming the title of the most successful athlete of the 1896 Games. Robert Garrett won two gold medals in the discus throw and shot put events, demonstrating American strength in athletics.\n\nAt the 1900 Paris Olympics, the U.S. team featured 75 athletes, a significant increase compared to 1896, but still considerably less than the French hosts, who fielded 720 competitors. The most notable of all American participants was Margaret Abbott, who became the first female American Olympic champion by winning the women's golf event. The vast majority of American medals were won in the sport of athletics, where U.S. athletes clinched 16 golds and 39 medals overall. Alvin Kraenzlein made significant contributions, winning four gold medals in track and field events. Ray Ewry won three gold medals in standing jumps (standing high jump, standing long jump, and standing triple jump) and Walter Tewksbury won two gold medals (400m hurdles and 200m hurdles) and a silver medal (60m). Team USA won only 8 medals outside of athletics, four of them in golf. Overall, France dominated the medal standings, winning 29 gold and 112 total medals. The United States ranked second with 19 and 48, respectively, showing great efficiency, despite having significantly fewer athletes.\n\nThe 1904 Summer Olympics in St. Louis, Missouri coincided with the Louisiana Purchase Exposition, a world's fair, and marked the first time the Olympic Games were held outside Europe. Due to travel costs and logistical challenges, only 12 countries participated, and the United States accounted for 523 of the 630 athletes. This advantage helped the host win 239 medals (78 gold), the most medals earned by any country at one Olympic Games.\nNotable performers included Archie Hahn, who won three gold medals in sprint events (60m, 100m, and 200m); James Lightbody, who won three gold medals in middle-distance events (800m, 1500m, and 2590m steeplechase); and Ray Ewry, who won three gold medals in standing jumps (high jump, long jump, and triple jump). Harry Hillman capturing multiple gold medals in various track and field events.\nContinuing their track and field dominance, Team USA showcased formidable talent at the 1908 London Olympics. Notable athletes such as Ray Ewry (who won three gold medals in standing jumps), John Taylor (gold in 400m), and Mel Sheppard (gold in 800m and 1500m) contributed to the USA's success in athletics. Athletes such as Mel Sheppard emerged as stars, claiming multiple gold medals and solidifying America's status as a powerhouse in athletics. One of the most famous moments involving an American athlete at the 1908 Olympics was during the marathon race. Italian runner Dorando Pietri collapsed near the finish line due to exhaustion and was helped across the line by officia […later content omitted]",
+                "sections": [
+                  "Early Olympics (1896–1912)",
+                  "Interwar period (1920–1936)",
+                  "Cold War era (1948–1992)"
+                ]
+              },
+              {
+                "title": "Athletics at the 1912 Summer Olympics – Men's pentathlon",
+                "description": null,
+                "url": "https://en.wikipedia.org/wiki/Athletics_at_the_1912_Summer_Olympics_%E2%80%93_Men%27s_pentathlon",
+                "lead": "The men's pentathlon was a track and field athletics event held as part of the Athletics at the 1912 Summer Olympics programme.  It was the first time the event was held. Twenty-six athletes from 11 nations competed. NOCs could enter up to 12 athletes. Jim Thorpe's gold medal was the first ever won by an Indigenous American athlete in Olympic history.",
+                "matched_section": null,
+                "section_url": null,
+                "section_content": null,
+                "sections": [
+                  "Results",
+                  "Long jump",
+                  "Javelin throw",
+                  "200 metres",
+                  "Discus throw",
+                  "1500 metres"
+                ]
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "turn": 1,
+      "stop_reason": "tool_use",
+      "usage": {
+        "cache_creation": {
+          "ephemeral_1h_input_tokens": 0,
+          "ephemeral_5m_input_tokens": 9608
+        },
+        "cache_creation_input_tokens": 9608,
+        "cache_read_input_tokens": 0,
+        "inference_geo": "global",
+        "input_tokens": 1,
+        "output_tokens": 147,
+        "server_tool_use": null,
+        "service_tier": "standard"
+      },
+      "content": [
+        {
+          "citations": null,
+          "text": "From Hugo Wieslander's article, I know Thorpe finished 688 points ahead of Wieslander. But I need Thorpe's exact total. Let me search more specifically.",
+          "type": "text"
+        },
+        {
+          "id": "toolu_018QojZ5Y4XfvkZGEyvEf8vK",
+          "caller": {
+            "type": "direct"
+          },
+          "input": {
+            "query": "Jim Thorpe 8413 points decathlon Olympic record"
+          },
+          "name": "search_wikipedia",
+          "type": "tool_use"
+        }
+      ],
+      "tool_results": [
+        {
+          "type": "tool_result",
+          "tool_use_id": "toolu_018QojZ5Y4XfvkZGEyvEf8vK",
+          "content": {
+            "query": "Jim Thorpe 8413 points decathlon Olympic record",
+            "did_you_mean": "jim thorpe 84th point decathlon olympic record",
+            "results": []
+          }
+        }
+      ]
+    },
+    {
+      "turn": 2,
+      "stop_reason": "tool_use",
+      "usage": {
+        "cache_creation": {
+          "ephemeral_1h_input_tokens": 0,
+          "ephemeral_5m_input_tokens": 220
+        },
+        "cache_creation_input_tokens": 220,
+        "cache_read_input_tokens": 9608,
+        "inference_geo": "global",
+        "input_tokens": 1,
+        "output_tokens": 83,
+        "server_tool_use": null,
+        "service_tier": "standard"
+      },
+      "content": [
+        {
+          "id": "toolu_01PSPYhiFrc4HtwPGfBStWE4",
+          "caller": {
+            "type": "direct"
+          },
+          "input": {
+            "query": "Thorpe decathlon score 1912 results total points"
+          },
+          "name": "search_wikipedia",
+          "type": "tool_use"
+        }
+      ],
+      "tool_results": [
+        {
+          "type": "tool_result",
+          "tool_use_id": "toolu_01PSPYhiFrc4HtwPGfBStWE4",
+          "content": {
+            "query": "Thorpe decathlon score 1912 results total points",
+            "did_you_mean": null,
+            "results": [
+              {
+                "title": "Decathlon",
+                "description": "Athletic track and field competition consisting of ten events",
+                "url": "https://en.wikipedia.org/wiki/Decathlon",
+                "lead": "The decathlon is a combined event in athletics consisting of 10 track and field events. The word was formed in analogy to the word \"pentathlon\", from Greek δέκα (déka 'ten') and ἆθλον (áthlon 'contest, prize'). Events are held over two consecutive days and the winners are determined by the combined performance in all. Performance is judged not by the position achieved but rather on a points system in each event. The decathlon is contested mainly by male athletes, while female athletes typically compete in the heptathlon.\nTraditionally, the title of \"World's Greatest Athlete\" has been given to the person who wins the decathlon. This began when Gustav V of Sweden told Jim Thorpe, \"Sir, you are the world's greatest athlete\" after Thorpe won the decathlon at the Stockholm Olympics in 1912.\nThe event is similar to the pentathlon held at the ancient Greek Olympics, and also similar to a competition called an \"all-around\", which was contested at the United States amateur championships in 1884. Another all-around was held at the 1904 Summer Olympics. The modern decathlon first appeared at the 1912 Games.\nIn modern athletics, the 10 events are: 100 metres, 400 metres, 1500 metres, 110 metre […truncated]",
+                "matched_section": "Men's decathlon",
+                "section_url": "https://en.wikipedia.org/wiki/Decathlon#Men's_decathlon",
+                "section_content": "The vast majority of international and top-level men's decathlons are divided into a two-day competition, with the track and field events held in the order below. Traditionally, all decathletes who finish the event, rather than just the winner or medal-winning athletes, do a round of honour together after the competition. The current world record holder is Kevin Mayer from France with 9126 points which he set on 16 September 2018, in Talence, France.",
+                "sections": [
+                  "Historical background",
+                  "Format",
+                  "Men's decathlon",
+                  "Women's decathlon",
+                  "One hour",
+                  "Masters athletics",
+                  "Points system",
+                  "Benchmarks",
+                  "Calculator",
+                  "Records",
+                  "Decathlon bests",
+                  "Men",
+                  "Women",
+                  "All-time top 25 men",
+                  "All-time top 25 women",
+                  "Competitions",
+                  "Olympic medalists",
+                  "World Championships medalists",
+                  "Continental competitions",
+                  "Other",
+                  "World leading scores",
+                  "National records",
+                  "Under-20 records",
+                  "Decathlon under-20 bests",
+                  "Other multiple event contests",
+                  "Explanatory notes"
+                ]
+              },
+              {
+                "title": "Jim Thorpe",
+                "description": "American athlete (1887–1953)",
+                "url": "https://en.wikipedia.org/wiki/Jim_Thorpe",
+                "lead": "James Francis Thorpe (Meskwaki: Wa-Tho-Huk; May 22 or 28, 1887 – March 28, 1953) was an American athlete who won Olympic gold medals and played professional football, baseball, and basketball. A citizen of the Sac and Fox Nation, he was the first Native American to win a gold medal for the United States in the Olympics. Considered one of the most versatile athletes of modern sports, Thorpe won two Olympic gold medals in the 1912 Summer Olympics (one in classic pentathlon and the other in decathlon).\nThorpe lost his Olympic titles after it was found he had been paid for playing two seasons of semi-professional baseball before competing in the Olympics, thus violating the contemporary amateurism rules. In 1983, 30 years after his death, the International Olympic Committee (IOC) restored Thorpe's Olympic medals with replicas, after ruling that the decision to strip him of his medals fell outside of the required 30 days. Official IOC records still listed Thorpe as co-champion in decathlon and pentathlon until 2022, when it was decided to restore him as the sole champion in both events.\nThorpe grew up in the Sac and Fox Nation in Indian Territory (what is now the U.S. state of Oklahoma) […truncated]",
+                "matched_section": "Jim Thorpe, Pennsylvania",
+                "section_url": "https://en.wikipedia.org/wiki/Jim_Thorpe#Jim_Thorpe,_Pennsylvania",
+                "section_content": "Thorpe's body was initially intended to be buried in the Garden Grove Cemetery in Oklahoma. A committee raised $2,500 to have his body transported from California to Shawnee. On April 12, 1953, on a farm in Oklahoma, Sac and Fox Thunder clan members, along with indigenous members of Thorpe's family, met to carry out a traditional Sac burial ceremony. During this ceremony, Thorpe's third wife, Patricia, accompanied by law enforcement, interrupted it, and Thorpe's body was removed. Following this, a funeral for Thorpe was held at St. Benedict's Catholic Church in Shawnee, Oklahoma. Afterwards, his body lay in state at Fairview Cemetery. Shawnee residents began a fundraising effort to erect a memorial for Thorpe at the town's athletic park. Local officials had asked state legislators for funding, but a bill that included $25,000 for their proposal was vetoed by Governor Johnston Murray.\nMeanwhile, Thorpe's third wife, unbeknownst to the rest of his family, took Thorpe's body and had it shipped to Pennsylvania when she heard that the small Pennsylvania towns of Mauch Chunk and East Mauch Chunk were seeking to attract business. She made a deal with officials which, according to Thorpe's son Jack, was made by the widowed Patricia for monetary considerations. This deal was made in May 1954, a year after Thorpe had died. The towns \"bought\" Thorpe's remains, which were interred there in 1957, erected a monument to him at the grave, merged, and renamed the newly united town in his honor as Jim Thorpe, Pennsylvania. Thorpe had never been there. The monument site contains his tomb, two statues of him in athletic poses, and historical markers recounting his life story.\nIn June 2010, Jack Thorpe filed a federal lawsuit against the borough of Jim Thorpe, seeking to have his father's remains returned to his homeland and re-interred near other family members in Oklahoma. Citing the Native American Graves Protection and Repatriation Act (NAGPRA), Jack was arguing to bring his father's remains to the reservation in Oklahoma, to be buried near those of his father, sisters and brother, a mile from the place he was born. He claimed that the agreement between his stepmother and Jim Thorpe, Pennsylvania, borough officials was made against the wishes of other family members, who want him buried in Native American land. Jack Thorpe died at 73 on February 22, 2011.\nIn April 2013, U.S. District Judge Richard Caputo ruled that Jim Thorpe borough amounts to a museum under the NAGPRA and therefore is bound by that law. A lawyer for Bill and Richard Thorpe said the men would pursue the legal process to have their father's remains returned to Sac and Fox land in central Oklahoma. On October 23, 2014, the United States Court of Appeals for the Third Circuit reversed Judge Caputo's ruling. The appeals court held that Jim Thorpe borough is not a \"museum\", as that term is used in NAGPRA, and that the plaintiffs therefore could not invoke that federal statute to seek reinterment of T […later content omitted]",
+                "sections": [
+                  "Early life",
+                  "Amateur career",
+                  "College career",
+                  "Olympic career",
+                  "All-Around champion",
+                  "Olympic medal controversy",
+                  "Professional career",
+                  "Baseball",
+                  "Football",
+                  "Basketball",
+                  "Honors and achievements",
+                  "Halls of fame",
+                  "Track and field",
+                  "College",
+                  "Media",
+                  "Marriage and family",
+                  "Later life, film career, and death",
+                  "Victim of racism",
+                  "Legacy",
+                  "Olympic awards reinstated",
+                  "Honors",
+                  "Jim Thorpe, Pennsylvania",
+                  "Jim Thorpe Marathon",
+                  "Inline citations"
+                ]
+              },
+              {
+                "title": "Athletics at the 1912 Summer Olympics – Men's decathlon",
+                "description": null,
+                "url": "https://en.wikipedia.org/wiki/Athletics_at_the_1912_Summer_Olympics_%E2%80%93_Men%27s_decathlon",
+                "lead": "The men's decathlon was a track and field athletics event held as part of the athletics at the 1912 Summer Olympics programme. The competition was held from Saturday, July 13, 1912, to Monday, July 15, 1912. It was the first time the decathlon, which had been introduced in 1911, was held at the Olympics; a different ten-event competition, the all-around, had been contested in St. Louis in 1904. Twenty-nine decathletes from twelve nations competed. NOCs could enter up to 12 athletes.",
+                "matched_section": "Results",
+                "section_url": "https://en.wikipedia.org/wiki/Athletics_at_the_1912_Summer_Olympics_%E2%80%93_Men%27s_decathlon#Results",
+                "section_content": "Jim Thorpe's gold medal was stripped by the International Olympic Committee in 1913, after the IOC learned that Thorpe had taken expense money for playing baseball, violating contemporary Olympic amateurism rules, before the 1912 Games. This moved everyone else up in the rankings. In 1982, the IOC was convinced that the disqualification had been improper, as no protest against Thorpe's eligibility had been brought within the required 30 days, and reinstated Thorpe's medals. This made Thorpe and Hugo Wieslander co-champions. In 2022, the IOC decided to display Thorpe as the sole gold medal winner after the Swedish Olympic Committee and Wieslander's surviving family members declared Thorpe should be acknowledged as the sole Olympic champion.\nAvery Brundage, president of the IOC from 1952 to 1972, competed in the decathlon finishing in 16th place. Brundage did not start in the last two events of the competition.\n\n\n=== 100 metres ===\n\n\n=== Long jump ===\n\n\n=== Shot put ===\n\n\n=== High jump ===\n6 of the 29 starters did not appear for the fourth event.\n\n\n=== 400 metres ===\n5 more athletes, including the 6th-placed Nilsson, retired after the high jump and did not appear for the fifth event.  This brought the number of non-finishers up to 11, leaving 18 to continue the competition.\n\n\n=== Discus throw ===\nPhilbrook scored over 1000 points in the event by breaking the previous Olympic record (listed as 41.46 metres in the 1912 official report, though actually only 40.89 set by Martin Sheridan in 1908). Since the discus throw event had been held 2 days prior to the decathlon and Armas Taipale had far exceeded the old record, Philbrook's mark was not a new record. It did vault him from 5th place to 2nd following the 6th event, however.\n\n\n=== 110 metre hurdles ===\n\n\n=== Pole vault ===\nTwo more athletes dropped out, leaving 16 left out of the original 29.\n\n\n=== Javelin throw ===\nOnly 14 athletes, fewer than half of the original 29, began the penultimate event.\n\n\n=== 1500 metres ===",
+                "sections": [
+                  "Results",
+                  "100 metres",
+                  "Long jump",
+                  "Shot put",
+                  "High jump",
+                  "400 metres",
+                  "Discus throw",
+                  "110 metre hurdles",
+                  "Pole vault",
+                  "Javelin throw",
+                  "1500 metres"
+                ]
+              },
+              {
+                "title": "Combined events at the Olympics",
+                "description": "Athletics events at the Olympics with scores based on multiple events",
+                "url": "https://en.wikipedia.org/wiki/Combined_events_at_the_Olympics",
+                "lead": "Combined events at the Summer Olympics have been contested in several formats at the multi-sport event. There are two combined track and field events in the current Olympic athletics programme: a men's decathlon (100 metres, long jump, shot put, high jump, 400 metres, 110 metres hurdles, discus throw, pole vault, javelin throw, and 1500 metres) and a women's heptathlon (100 metres hurdles, high jump, shot put, 200 metres, long jump, javelin throw, and 800 metres).\nThe first men's events came at the 1904 Summer Olympics: a triathlon had long jump, shot put, and 100-yard dash events, while an all-around championship saw athletes compete over ten events, forming the basis for the decathlon. No combined events were held at the subsequent games, but the 1912 Summer Olympics saw the introduction of the modern decathlon event and also a men's pentathlon (which lasted for three games). The first women's event came in 1964 in the form of the women's pentathlon. This was amended to include two more events, becoming the heptathlon at the 1984 Summer Olympics, reflecting the development of women's sport.\nThe Olympic record in the decathlon is 9018 points, set by Canadian athlete Damian Warner […truncated]",
+                "matched_section": "Men's decathlon",
+                "section_url": "https://en.wikipedia.org/wiki/Combined_events_at_the_Olympics#Men's_decathlon",
+                "section_content": "==== Multiple medalists ====\n\n\n==== Medals by country ====\n\nnb  The German total includes teams both competing as Germany and the United Team of Germany, but not East or West Germany.",
+                "sections": [
+                  "Medal summary",
+                  "Men's decathlon",
+                  "Multiple medalists",
+                  "Medals by country",
+                  "Women's heptathlon",
+                  "Defunct events",
+                  "Men's all-around",
+                  "Men's triathlon",
+                  "Men's pentathlon",
+                  "Women's pentathlon",
+                  "Intercalated Games"
+                ]
+              },
+              {
+                "title": "Athletics at the 1912 Summer Olympics – Men's pentathlon",
+                "description": null,
+                "url": "https://en.wikipedia.org/wiki/Athletics_at_the_1912_Summer_Olympics_%E2%80%93_Men%27s_pentathlon",
+                "lead": "The men's pentathlon was a track and field athletics event held as part of the Athletics at the 1912 Summer Olympics programme.  It was the first time the event was held. Twenty-six athletes from 11 nations competed. NOCs could enter up to 12 athletes. Jim Thorpe's gold medal was the first ever won by an Indigenous American athlete in Olympic history.",
+                "matched_section": "Results",
+                "section_url": "https://en.wikipedia.org/wiki/Athletics_at_the_1912_Summer_Olympics_%E2%80%93_Men%27s_pentathlon#Results",
+                "section_content": "Thorpe's gold medal was stripped by the International Olympic Committee in 1913, after the IOC learned that Thorpe had taken expense money for playing baseball, violating contemporary Olympic amateurism rules, before the 1912 Games. This moved everyone else up in the rankings. In 1982, the IOC was convinced that the disqualification had been improper, as no protest against Thorpe's eligibility had been brought within the required 30 days and reinstated Thorpe's medals, but without demoting the other athletes. This made Thorpe and Bie co-champions. In 2022, in consultation with surviving members of Bie's family, the IOC reinstated Thorpe as the sole winner of the event, as all his competitors had always wanted.\nThe placings for each discipline, used to calculate the points awarded against each athlete, were recalculated discounting Thorpe in 1913. Thorpe's reinstatement in 1982 was as co-holder of his positions in each discipline, leaving the revised points against the other athletes unchanged. The points were not recalculated again when Thorpe was reinstated as sole gold medallist in 2022, because the extra point that would have been debited against Donahue would have placed him below Lukeman and required the medals to be redistributed; this was considered inappropriate, as Donahue initially finished ahead of Lukeman before Thorpe's disqualification.\n\n\n=== Long jump ===\n\n\n=== Javelin throw ===\n\n\n=== 200 metres ===\nHalt and Waitzer both dropped out of the running, not finishing the 200 metres.  After the event was over, only the top 12 athletes advanced to the fourth event, with everyone else eliminated.  Scores were recalculated after the eliminations.\n\n\n=== Discus throw ===\nOnly the top 6 athletes after the discus throw advanced to the final event.  Since at the time there was a tie for 6th (before the points were recalculated after Jim Thorpe's disqualification), both of the 6th-place athletes moved on, making 7 competitors in the 1500 metres.  Scores were not recalculated after the second cut.\n\n\n=== 1500 metres ===\nThe tie between Donahue and Lukeman was broken by calculating each athlete's score on the decathlon table, originally deciding between a bronze medal and fourth place.  Donahue won, 3475.865 points to 3396.975 points, to take the bronze medal.  Thorpe's disqualification in 1913 resulted in Bie being awarded the gold medal, while Donahue and Lukeman moved up to silver and bronze, respectively.  When Thorpe's results were reinstated 70 years later, his gold medal status was returned while the other three athletes kept their upgraded placings—resulting in two gold medalists. In 2022, the IOC declared Thorpe as the sole winner of the gold medal, and named Bie a co-winner of silver alongside Donahue.",
+                "sections": [
+                  "Results",
+                  "Long jump",
+                  "Javelin throw",
+                  "200 metres",
+                  "Discus throw",
+                  "1500 metres"
+                ]
+              },
+              {
+                "title": "Athletics at the 1912 Summer Olympics",
+                "description": null,
+                "url": "https://en.wikipedia.org/wiki/Athletics_at_the_1912_Summer_Olympics",
+                "lead": "These are the results of athletics competition at the 1912 Summer Olympics. 30 events were contested, all for men only.\nThe athletics programme grew by four events since the 1908 Summer Olympics. The 5000 and 10,000 metre races were introduced, as the 5 mile event was eliminated. The 400 metre hurdle event made a brief disappearance, making the 1912 Olympics the only time that event was not held since its introduction in 1900. The 4 × 100 and 4 × 400 relays replaced the medley relay while the team race was shortened from 3 miles to 3000 metres. The decathlon, which had been held in 1904 but not in 1908, returned to the programme. Steeplechasing was eliminated, while racewalking was cut from 2 events to 1 with the 10 kilometre replacing the 10 mile and the 3500 metre eliminated. The pentathlon was introduced (as well as the separate sport modern pentathlon). The 1908 experiments of the Greek-style discus and the restricted javelin were replaced with two-handed throwing, for the shot put, discus, and javelin. Cross-country events, both for the individual and the team, were introduced. The competitions were held from Saturday, July 6, 1912, to Monday, July 15, 1912.",
+                "matched_section": null,
+                "section_url": null,
+                "section_content": null,
+                "sections": [
+                  "Medal summary",
+                  "Medal table",
+                  "Participating nations"
+                ]
+              },
+              {
+                "title": "1912 Army Cadets football team",
+                "description": "American college football season",
+                "url": "https://en.wikipedia.org/wiki/1912_Army_Cadets_football_team",
+                "lead": "The 1912 Army Cadets football team was an American football team that represented the United States Military Academy as an independent during the 1912 college football season. Under head coach Ernest Graves Sr., the Cadets compiled a 5–3 record and outscored opponents by a total of 108 to 59. The Cadets lost to a one-loss Yale team, a strong Carlisle Indians team led by 1912 decathlon gold medalist Jim Thorpe, and to Navy in the annual Army–Navy Game.\nDwight D. Eisenhower, later the 34th president of the United States, played at the halfback position before suffering a career-ending injury in a game against Tufts. Three players started all eight games for Army: Leland Hobbs at halfback; Vernon Prichard at quarterback; and Vern Scott Purnell at center. Other notable players on the team included Omar Bradley, who was chairman of the Joint Chiefs of Staff during the Korean War; Robert Neyland, later the long-time head football coach at the University of Tennessee; Geoffrey Keyes, Leland Devore, William M. Hoge, and Louis A. Merrilat.",
+                "matched_section": null,
+                "section_url": null,
+                "section_content": null,
+                "sections": [
+                  "Schedule",
+                  "Eisenhower's role",
+                  "Season overview",
+                  "Preseason",
+                  "Stevens",
+                  "Rutgers",
+                  "Yale",
+                  "Colgate",
+                  "Carlisle",
+                  "Tufts",
+                  "Syracuse",
+                  "Army–Navy Game",
+                  "Personnel",
+                  "Players",
+                  "Staff"
+                ]
+              },
+              {
+                "title": "Sweden at the 1912 Summer Olympics",
+                "description": null,
+                "url": "https://en.wikipedia.org/wiki/Sweden_at_the_1912_Summer_Olympics",
+                "lead": "Sweden was the host nation for the 1912 Summer Olympics in Stockholm. This was the nation's fourth appearance at the Olympics, after debuting in 1896. 444 competitors, 421 men and 23 women, took part in 95 events in 16 sports.",
+                "matched_section": null,
+                "section_url": null,
+                "section_content": null,
+                "sections": [
+                  "Medalists",
+                  "Athletics",
+                  "Cycling",
+                  "Road cycling",
+                  "Diving",
+                  "Equestrian",
+                  "Fencing",
+                  "Football",
+                  "Gymnastics",
+                  "Modern pentathlon",
+                  "Rowing",
+                  "Sailing",
+                  "Shooting",
+                  "Swimming",
+                  "Tennis",
+                  "Tug of war",
+                  "Water polo",
+                  "Wrestling"
+                ]
+              },
+              {
+                "title": "Norway at the 1912 Summer Olympics",
+                "description": "Sporting event delegation",
+                "url": "https://en.wikipedia.org/wiki/Norway_at_the_1912_Summer_Olympics",
+                "lead": "Norway competed at the 1912 Summer Olympics in Stockholm, Sweden. 190 competitors, 188 men and 2 women, took part in 58 events in 14 sports.",
+                "matched_section": null,
+                "section_url": null,
+                "section_content": null,
+                "sections": [
+                  "Medalists",
+                  "Aquatics",
+                  "Diving",
+                  "Swimming",
+                  "Athletics",
+                  "Cycling",
+                  "Road cycling",
+                  "Equestrian",
+                  "Fencing",
+                  "Football",
+                  "Gymnastics",
+                  "Artistic",
+                  "Modern pentathlon",
+                  "Rowing",
+                  "Sailing",
+                  "Shooting",
+                  "Tennis",
+                  "Wrestling",
+                  "Greco-Roman"
+                ]
+              },
+              {
+                "title": "Pentathlon",
+                "description": "Combined sporting event of five contests",
+                "url": "https://en.wikipedia.org/wiki/Pentathlon",
+                "lead": "A pentathlon is a contest featuring five events. The name is derived from Greek: combining the words pente (five) and -athlon (competition) (Greek: πένταθλον). The first pentathlon was documented in Ancient Greece and was part of the Ancient Olympic Games. Five events were contested over one day for the Ancient Olympic pentathlon, starting with the long jump, javelin throwing, and discus throwing, followed by the stadion (a short foot race) and wrestling. Pentathletes were considered to be among the most skilled athletes, and their training was often part of military service—each of the five events in the pentathlon was thought to be useful in war or battle.\nWith the revival of the Olympic Games in the modern era, the pentathlon returned in two formats. The athletics pentathlon was a modern variation on the original events, with a competition over five track and field events. The modern pentathlon, invented by Pierre de Coubertin (father of the Modern Olympics), was a variation on the military aspect of the Ancient pentathlon. It focused on the skills required by a late-19th-century soldier, with competitions in shooting, swimming, fencing, equestrianism, and cross country running. […truncated]",
+                "matched_section": null,
+                "section_url": null,
+                "section_content": null,
+                "sections": [
+                  "History",
+                  "Ancient Olympics",
+                  "Modern Olympics",
+                  "Styles",
+                  "Ancient pentathlon",
+                  "Modern pentathlon",
+                  "Athletics pentathlons",
+                  "Classic pentathlon",
+                  "Indoor pentathlon",
+                  "Paralympic pentathlon",
+                  "Military events",
+                  "Military and naval pentathlon",
+                  "Aeronautical pentathlon"
+                ]
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "turn": 3,
+      "stop_reason": "tool_use",
+      "usage": {
+        "cache_creation": {
+          "ephemeral_1h_input_tokens": 0,
+          "ephemeral_5m_input_tokens": 8482
+        },
+        "cache_creation_input_tokens": 8482,
+        "cache_read_input_tokens": 9828,
+        "inference_geo": "global",
+        "input_tokens": 1,
+        "output_tokens": 138,
+        "server_tool_use": null,
+        "service_tier": "standard"
+      },
+      "content": [
+        {
+          "citations": null,
+          "text": "I haven't found Thorpe's exact total points yet. Let me search the Jim Thorpe Olympic career section.",
+          "type": "text"
+        },
+        {
+          "id": "toolu_01ASJXsKEJ5ZxcLzd35qhrrp",
+          "caller": {
+            "type": "direct"
+          },
+          "input": {
+            "query": "Jim Thorpe Olympic career Stockholm gold medal pentathlon decathlon performance"
+          },
+          "name": "search_wikipedia",
+          "type": "tool_use"
+        }
+      ],
+      "tool_results": [
+        {
+          "type": "tool_result",
+          "tool_use_id": "toolu_01ASJXsKEJ5ZxcLzd35qhrrp",
+          "content": {
+            "query": "Jim Thorpe Olympic career Stockholm gold medal pentathlon decathlon performance",
+            "did_you_mean": null,
+            "results": [
+              {
+                "title": "United States at the Olympics",
+                "description": "Sporting event delegation",
+                "url": "https://en.wikipedia.org/wiki/United_States_at_the_Olympics",
+                "lead": "The United States of America has sent athletes to every celebration of the modern Olympic Games with the exception of the 1980 Summer Olympics, during which it led a boycott in protest of the Soviet Union's invasion of Afghanistan. The United States Olympic & Paralympic Committee (USOPC) is the National Olympic Committee for the United States.\nThe United States have been the host nation for the modern Olympics on eight occasions.  The 2028 Summer Olympics will be held in Los Angeles, upping the tally to nine.\nAmerican athletes have won a total of 2,765 medals (1,105 of them gold) at the Summer Olympic Games, and another 363 (126 of them gold) at the Winter Olympic Games, making the United States the most prolific medal-winning nation in the history of the Olympics. The U.S. has placed first in the Summer Olympic medal table 19 times out of 30 Summer Olympics and 29 appearances (having boycotted in 1980), but has had less success in the Winter Olympics, placing first once in 24 participations.\nThe United States Olympic contingent is the only Olympic contingent in the world to receive no government funding; neither training and development costs nor prize money are provided by the U. […truncated]",
+                "matched_section": "Financial support for U.S. Olympic and Paralympic athletes",
+                "section_url": "https://en.wikipedia.org/wiki/United_States_at_the_Olympics#Financial_support_for_U.S._Olympic_and_Paralympic_athletes",
+                "section_content": "In 2025, the United States Olympic and Paralympic Committee (USOPC) announced a historic $100 million donation from Ross Stevens, founder of Stone Ridge Holdings Group (a New York City–based asset management firm specializing in alternative investments, with over $20 billion in assets under management). The gift, the largest in the USOPC's history, provides long-term financial support for future Olympic and Paralympic athletes, addressing the financial burdens they face due to intense training schedules that limit career opportunities. Starting with the 2026 Milan Games through 2032, each participating athlete will receive $200,000 in financial benefits per Olympic appearance. The first half of this amount will be accessible 20 years after participation or upon turning 45 (whichever comes later), with the remainder given to families upon the athlete's death. The donation is intended to provide financial security and a springboard for post-Olympic careers. Many U.S. athletes face significant financial hardships due to limited national support compared to their international counterparts. Unlike many other countries, the U.S. government does not fund its Olympic program, so athletes rely almost entirely on sponsorships and media deals (which generate roughly 75–80% of revenue) plus fundraising (contributing an additional 10–20%). This funding model leaves many Olympians struggling financially during their careers—and even into retirement. In 2024, USOPF president Christine Walshe noted that 57% of U.S. athletes earn $50,000 or less annually. \"You don't want athletes being destitute when they finish a long, storied career\", USOPF chair Geoff Yang said, describing the donation as \"transformational\".",
+                "sections": [
+                  "Hosted Games",
+                  "Unsuccessful bids",
+                  "Relinquished hosting rights",
+                  "Medal tables",
+                  "Best results",
+                  "Best results in non-medaling sports",
+                  "Flagbearers",
+                  "History",
+                  "Recent period (1994–present)",
+                  "Amateurism and professionalism",
+                  "Prize money",
+                  "Financial support for U.S. Olympic and Paralympic athletes",
+                  "Doping",
+                  "Disqualified medalists"
+                ]
+              },
+              {
+                "title": "Amateur Athletic Union",
+                "description": "American nonprofit athletic organization",
+                "url": "https://en.wikipedia.org/wiki/Amateur_Athletic_Union",
+                "lead": "The Amateur Athletic Union (AAU) is an amateur sports organization based in the United States. A multi-sport organization, the AAU is dedicated exclusively to the promotion and development of amateur sports and physical fitness programs. It has more than 900,000 members nationwide, including more than 100,000 volunteers. The philosophy of the AAU is \"Sports for All, Forever.\"\nThe AAU was founded on January 21, 1888, by James E. Sullivan and William Buckingham Curtis with the goal of creating common standards in amateur sport.  Since then, most national championships for youth athletes in the United States have taken place under AAU leadership. From its founding as a publicly supported organization, the AAU has represented U.S. sports within the various international sports federations.  In the late 1800s to the early 1900s, Spalding Athletic Library of the Spalding Company published the Official Rules of the AAU.\nThe AAU formerly worked closely with what is now today the United States Olympic & Paralympic Committee to prepare U.S. athletes for both the Summer and Winter Olympic Games, helping in the qualification of athletes to form the national team. As part of this, the AAU Junio […truncated]",
+                "matched_section": "AAU Junior Olympic Games",
+                "section_url": "https://en.wikipedia.org/wiki/Amateur_Athletic_Union#AAU_Junior_Olympic_Games",
+                "section_content": "The AAU Junior Olympic Games is the largest multi-sport event for youth in the United States. It has become the showcase event of the AAU Sports Program.\nThe Games originated from ‘telegraphic' state track and field competitions. National Champions were determined through telephone and/or mail entries instead of head-to-head competition. In 1949, the AAU conducted its first ‘live' national meet in Cleveland, Ohio—giving birth to the AAU Youth Sports Program.\nAs the popularity of the AAU Youth Sports Program increased, the AAU leaders decided to conduct two national championships simultaneously. The idea came to fruition when Vice President Hubert H. Humphrey proclaimed the first AAU Junior Olympic Games open on August 21, 1967 in downtown Washington, D.C., at the Departmental Auditorium on Constitution Avenue. Five hundred twenty-three athletes competed in the inaugural AAU Junior Olympic Games in Washington, D.C. in 1967. National champions were determined in swimming and track and field. Eighteen AAU records in swimming and three in track and field were established.\nSince its beginning in Washington, D.C. in 1967, the AAU Junior Olympic Games have been conducted in 19 states and 31 cities across the United States. The Games popularity has exploded from the original 523 athletes to more than 18,000 participants representing all 50 states and several United States territories.\nThe AAU Junior Olympic Games has been honored with Champions of Economic Impact in Sports Tourism Awards from Sports Destination Management in 2017, 2018, 2019, 2021, 2022 and 2023.",
+                "sections": [
+                  "History",
+                  "Women barred",
+                  "Ice hockey breaks away",
+                  "Break-up",
+                  "Headquarters",
+                  "Programs",
+                  "Sports offered",
+                  "AAU Junior Olympic Games",
+                  "AAU Junior National Volleyball Championships",
+                  "AAU Cares",
+                  "AAU Urban Initiative",
+                  "AAU College Hockey",
+                  "AAU James E. Sullivan Award",
+                  "Masters Track and Field",
+                  "Documentary films",
+                  "Criticism"
+                ]
+              },
+              {
+                "title": "Pop Warner",
+                "description": "American college football coach (1871–1954)",
+                "url": "https://en.wikipedia.org/wiki/Pop_Warner",
+                "lead": "Glenn Scobey Warner (April 5, 1871 – September 7, 1954), most commonly known as Pop Warner, was an American college football coach at various institutions who is responsible for several key aspects of the modern game. Included among his innovations are the single and double wing formations (precursors of the modern spread and shotgun formations), the three point stance and the body blocking technique. Fellow pioneer coach Amos Alonzo Stagg called Warner \"one of the excellent creators\". He was inducted as a coach into the College Football Hall of Fame as part of its inaugural class in 1951. He also contributed to a junior football program which became known as Pop Warner Little Scholars, a popular youth American football organization.\nIn the early 1900s, he created a premier football program at the Carlisle Indian Industrial School—a federally-funded, off-reservation American Indian boarding school. He also coached teams to four national championships: Pittsburgh in 1915, 1916, and 1918 and Stanford in 1926. In all, he was head coach at the University of Georgia (1895–1896), Iowa Agricultural College and Model Farm (1895–1899), Cornell University (1897–1898 and 1904–1906), Carlisle […truncated]",
+                "matched_section": "Playing career",
+                "section_url": "https://en.wikipedia.org/wiki/Pop_Warner#Playing_career",
+                "section_content": "On Warner's train ride to Ithaca, where Cornell is located, he met Carl Johanson, then Cornell's football coach, who was impressed by Warner's weight (200 pounds). Johanson practically ordered Warner to attend practice. This happened even though Warner admitted that he had never handled a real football. Despite his commitment to football, at the time Warner's true passion was baseball. During one of his first practices at Cornell he badly injured his shoulder and never played serious baseball again. Warner also participated in track and field and was the school's heavyweight boxing champion for two years.\n\n\n===== Football =====\n\nDuring his three years at Cornell, Warner played as a guard on the football team. Even though he graduated in the spring of 1894, he returned as a post-graduate and was named captain of the 1894 team, which had a 6–4–1 record.\nDue to the then-tradition of alumni coming back to assist their undergraduate teams in rivalry games, Cornell's coach Marshall Newell left for several weeks to assist Harvard in its rivalry game with Yale. As a captain, Warner was put in charge during the coach's absence. It was during this time that Warner came up with his first original play: Three backs who normally protected the rusher would fake a run to one side, while the quarterback kept the ball and would hand it to the runner, who now had an open field to run through on the other side. During the first in-game execution of the play, Warner carried the ball and was able to run clear for 25 yards. However, as Warner was a guard and not a runner, he was incorrectly holding the ball, and fumbled upon being tackled.",
+                "sections": [
+                  "Early years",
+                  "Student years at Cornell",
+                  "Playing career",
+                  "Football",
+                  "Coaching career",
+                  "Iowa State, Georgia and Cornell",
+                  "Iowa State",
+                  "Georgia",
+                  "Cornell",
+                  "Return to Cornell",
+                  "Carlisle",
+                  "Back to Carlisle",
+                  "Pittsburgh",
+                  "Stanford",
+                  "Temple",
+                  "San Jose State",
+                  "Personal life and death",
+                  "Coaching legacy",
+                  "Innovation",
+                  "Coaching tree",
+                  "Head coaching record"
+                ]
+              },
+              {
+                "title": "Avery Brundage",
+                "description": "President of the IOC from 1952 to 1972",
+                "url": "https://en.wikipedia.org/wiki/Avery_Brundage",
+                "lead": "Avery Brundage (; September 28, 1887 – May 8, 1975) was the fifth president of the International Olympic Committee, serving from 1952 to 1972, the only American and first non-European to attain that position. Brundage is remembered as a zealous advocate of amateurism and for his involvement with the 1936 and 1972 Summer Olympics, both held in Germany.\nBrundage was born in Detroit in 1887 to a working-class family. When he was five years old, his father moved his family to Chicago and subsequently abandoned his wife and children. Raised mostly by relatives, Brundage attended the University of Illinois Urbana-Champaign to study engineering and became a track star. He competed in the 1912 Summer Olympics, where he participated in the pentathlon and decathlon, but did not win any medals; both events were won by teammate Jim Thorpe. He won national championships in track three times between 1914 and 1918 and founded his own construction business. He earned his wealth from this company and from investments, and never accepted pay for his involvement in sports.\nFollowing his retirement from athletics, Brundage became a sports administrator and rose rapidly through the ranks in United Stat […truncated]",
+                "matched_section": "Olympic administration; challenges to leadership",
+                "section_url": "https://en.wikipedia.org/wiki/Avery_Brundage#Olympic_administration;_challenges_to_leadership",
+                "section_content": "Unpaid as IOC president, even for his expenses, Brundage sometimes spent $50,000 per year to finance his role. In 1960, the IOC had almost no funds. Brundage and the IOC had considered the potential of television revenue as early as the Melbourne Games of 1956, but had been slow to address the issue, with the result that television rights for the 1960 Games were in the hands of the Rome organizing committee; the IOC received only 5% of the $60,000 rights fee. Accounts submitted by the Rome organizers showed they lost money on the Olympics; the IOC would have received a portion of the profits, and had no money to offer the sports federations who wanted a percentage of the proceeds. In future years, the sale of television rights became a major source of revenue for the IOC, rising to $10 million by the 1968 Summer Olympics in Mexico City, and $1.2 billion, long after Brundage's death, at Athens in 2004. Brundage was concerned about the increasing revenue, warning IOC members in 1967, \"The moment we handle money, even if we only distribute it, there will be trouble ...\"\nNOC representatives had met with Brundage and the IOC executive board from time to time, but many NOC representatives felt that Brundage was taking no action in response to concerns expressed by the NOC attendees. In the early 1960s, many NOCs, led by Italian IOC member Giulio Onesti, sought to bypass Brundage and the IOC by forming a Permanent General Assembly of National Olympic Committees (PGA-NOC), which Brundage strongly opposed and the IOC refused to recognize. The PGA-NOC from 1965 demanded a share of television revenue; it also desired that the ISFs, not the IOC, set policy on amateurism.\n\nBrundage had been initially elected in 1952 for an eight-year term; he was re-elected unanimously in 1960 for an additional four years. Despite talk that he would be opposed by Exeter, Brundage's 1952 rival nominated him for the new term. Brundage was re-elected in 1964 by an announced unanimous vote, though Guttmann records that Brundage actually only narrowly turned back a challenge by Exeter. As Brundage's term as president neared its end in 1968, some IOC members, who saw him as hidebound, or just too old at 81 to effectively lead the organization, sought his ouster. Nevertheless, he was easily re-elected at the IOC session in Mexico City that year, though he pledged not to seek another four-year term, but to retire in 1972. Ireland's Lord Killanin was elected first vice-president. Killanin, seen (correctly) as Brundage's likely successor, was more sympathetic to the concerns of the NOCs, and attended PGA-NOC meetings. Brundage did not recognize the PGA-NOC, but did establish joint IOC-NOC committees to address NOC concerns. Although the PGA-NOC did not gain Olympic recognition, it remained a significant outside organization through Brundage's presidency, and according to Guttmann, \"Brundage won a less than total victory and Onesti suffered a far from complete defeat. The I.O.C. had bec […later content omitted]",
+                "sections": [
+                  "Early life and athletic career",
+                  "Sports administrator",
+                  "Rise to leadership",
+                  "1936 Olympics",
+                  "Fighting a boycott",
+                  "Berlin",
+                  "Road to the IOC presidency",
+                  "IOC president (1952–1972)",
+                  "Amateurism",
+                  "National participation controversies",
+                  "Germany",
+                  "Soviet Union",
+                  "China and Taiwan",
+                  "South Africa and Rhodesia",
+                  "Olympic administration; challenges to leadership",
+                  "Political demonstration at Mexico City",
+                  "Munich 1972",
+                  "Retirement and death",
+                  "Personal life and business career",
+                  "Relationships",
+                  "Construction executive",
+                  "Art collector and benefactor",
+                  "Legacy"
+                ]
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "turn": 4,
+      "stop_reason": "tool_use",
+      "usage": {
+        "cache_creation": {
+          "ephemeral_1h_input_tokens": 0,
+          "ephemeral_5m_input_tokens": 5725
+        },
+        "cache_creation_input_tokens": 5725,
+        "cache_read_input_tokens": 18310,
+        "inference_geo": "global",
+        "input_tokens": 1,
+        "output_tokens": 118,
+        "server_tool_use": null,
+        "service_tier": "standard"
+      },
+      "content": [
+        {
+          "citations": null,
+          "text": "Let me search Jim Thorpe's Olympic career section directly.",
+          "type": "text"
+        },
+        {
+          "id": "toolu_01YTtGLv1roNg6rnPPFrYBQH",
+          "caller": {
+            "type": "direct"
+          },
+          "input": {
+            "query": "Jim Thorpe Olympic career 8412 decathlon record world greatest athlete"
+          },
+          "name": "search_wikipedia",
+          "type": "tool_use"
+        }
+      ],
+      "tool_results": [
+        {
+          "type": "tool_result",
+          "tool_use_id": "toolu_01YTtGLv1roNg6rnPPFrYBQH",
+          "content": {
+            "query": "Jim Thorpe Olympic career 8412 decathlon record world greatest athlete",
+            "did_you_mean": null,
+            "results": []
+          }
+        }
+      ]
+    },
+    {
+      "turn": 5,
+      "stop_reason": "tool_use",
+      "usage": {
+        "cache_creation": {
+          "ephemeral_1h_input_tokens": 0,
+          "ephemeral_5m_input_tokens": 180
+        },
+        "cache_creation_input_tokens": 180,
+        "cache_read_input_tokens": 24035,
+        "inference_geo": "global",
+        "input_tokens": 1,
+        "output_tokens": 92,
+        "server_tool_use": null,
+        "service_tier": "standard"
+      },
+      "content": [
+        {
+          "id": "toolu_01AhXRVsKLta9mFVwoJJF2UM",
+          "caller": {
+            "type": "direct"
+          },
+          "input": {
+            "query": "\"Jim Thorpe\" decathlon \"8,412\" OR \"8412\" points"
+          },
+          "name": "search_wikipedia",
+          "type": "tool_use"
+        }
+      ],
+      "tool_results": [
+        {
+          "type": "tool_result",
+          "tool_use_id": "toolu_01AhXRVsKLta9mFVwoJJF2UM",
+          "content": {
+            "query": "\"Jim Thorpe\" decathlon \"8,412\" OR \"8412\" points",
+            "did_you_mean": null,
+            "results": [
+              {
+                "title": "Athletics at the 1912 Summer Olympics",
+                "description": null,
+                "url": "https://en.wikipedia.org/wiki/Athletics_at_the_1912_Summer_Olympics",
+                "lead": "These are the results of athletics competition at the 1912 Summer Olympics. 30 events were contested, all for men only.\nThe athletics programme grew by four events since the 1908 Summer Olympics. The 5000 and 10,000 metre races were introduced, as the 5 mile event was eliminated. The 400 metre hurdle event made a brief disappearance, making the 1912 Olympics the only time that event was not held since its introduction in 1900. The 4 × 100 and 4 × 400 relays replaced the medley relay while the team race was shortened from 3 miles to 3000 metres. The decathlon, which had been held in 1904 but not in 1908, returned to the programme. Steeplechasing was eliminated, while racewalking was cut from 2 events to 1 with the 10 kilometre replacing the 10 mile and the 3500 metre eliminated. The pentathlon was introduced (as well as the separate sport modern pentathlon). The 1908 experiments of the Greek-style discus and the restricted javelin were replaced with two-handed throwing, for the shot put, discus, and javelin. Cross-country events, both for the individual and the team, were introduced. The competitions were held from Saturday, July 6, 1912, to Monday, July 15, 1912.",
+                "matched_section": null,
+                "section_url": null,
+                "section_content": null,
+                "sections": [
+                  "Medal summary",
+                  "Medal table",
+                  "Participating nations"
+                ]
+              },
+              {
+                "title": "Athletics at the 1912 Summer Olympics – Men's decathlon",
+                "description": null,
+                "url": "https://en.wikipedia.org/wiki/Athletics_at_the_1912_Summer_Olympics_%E2%80%93_Men%27s_decathlon",
+                "lead": "The men's decathlon was a track and field athletics event held as part of the athletics at the 1912 Summer Olympics programme. The competition was held from Saturday, July 13, 1912, to Monday, July 15, 1912. It was the first time the decathlon, which had been introduced in 1911, was held at the Olympics; a different ten-event competition, the all-around, had been contested in St. Louis in 1904. Twenty-nine decathletes from twelve nations competed. NOCs could enter up to 12 athletes.",
+                "matched_section": null,
+                "section_url": null,
+                "section_content": null,
+                "sections": [
+                  "Results",
+                  "100 metres",
+                  "Long jump",
+                  "Shot put",
+                  "High jump",
+                  "400 metres",
+                  "Discus throw",
+                  "110 metre hurdles",
+                  "Pole vault",
+                  "Javelin throw",
+                  "1500 metres"
+                ]
+              },
+              {
+                "title": "Jim Thorpe",
+                "description": "American athlete (1887–1953)",
+                "url": "https://en.wikipedia.org/wiki/Jim_Thorpe",
+                "lead": "James Francis Thorpe (Meskwaki: Wa-Tho-Huk; May 22 or 28, 1887 – March 28, 1953) was an American athlete who won Olympic gold medals and played professional football, baseball, and basketball. A citizen of the Sac and Fox Nation, he was the first Native American to win a gold medal for the United States in the Olympics. Considered one of the most versatile athletes of modern sports, Thorpe won two Olympic gold medals in the 1912 Summer Olympics (one in classic pentathlon and the other in decathlon).\nThorpe lost his Olympic titles after it was found he had been paid for playing two seasons of semi-professional baseball before competing in the Olympics, thus violating the contemporary amateurism rules. In 1983, 30 years after his death, the International Olympic Committee (IOC) restored Thorpe's Olympic medals with replicas, after ruling that the decision to strip him of his medals fell outside of the required 30 days. Official IOC records still listed Thorpe as co-champion in decathlon and pentathlon until 2022, when it was decided to restore him as the sole champion in both events.\nThorpe grew up in the Sac and Fox Nation in Indian Territory (what is now the U.S. state of Oklahoma) […truncated]",
+                "matched_section": "Jim Thorpe, Pennsylvania",
+                "section_url": "https://en.wikipedia.org/wiki/Jim_Thorpe#Jim_Thorpe,_Pennsylvania",
+                "section_content": "Thorpe's body was initially intended to be buried in the Garden Grove Cemetery in Oklahoma. A committee raised $2,500 to have his body transported from California to Shawnee. On April 12, 1953, on a farm in Oklahoma, Sac and Fox Thunder clan members, along with indigenous members of Thorpe's family, met to carry out a traditional Sac burial ceremony. During this ceremony, Thorpe's third wife, Patricia, accompanied by law enforcement, interrupted it, and Thorpe's body was removed. Following this, a funeral for Thorpe was held at St. Benedict's Catholic Church in Shawnee, Oklahoma. Afterwards, his body lay in state at Fairview Cemetery. Shawnee residents began a fundraising effort to erect a memorial for Thorpe at the town's athletic park. Local officials had asked state legislators for funding, but a bill that included $25,000 for their proposal was vetoed by Governor Johnston Murray.\nMeanwhile, Thorpe's third wife, unbeknownst to the rest of his family, took Thorpe's body and had it shipped to Pennsylvania when she heard that the small Pennsylvania towns of Mauch Chunk and East Mauch Chunk were seeking to attract business. She made a deal with officials which, according to Thorpe's son Jack, was made by the widowed Patricia for monetary considerations. This deal was made in May 1954, a year after Thorpe had died. The towns \"bought\" Thorpe's remains, which were interred there in 1957, erected a monument to him at the grave, merged, and renamed the newly united town in his honor as Jim Thorpe, Pennsylvania. Thorpe had never been there. The monument site contains his tomb, two statues of him in athletic poses, and historical markers recounting his life story.\nIn June 2010, Jack Thorpe filed a federal lawsuit against the borough of Jim Thorpe, seeking to have his father's remains returned to his homeland and re-interred near other family members in Oklahoma. Citing the Native American Graves Protection and Repatriation Act (NAGPRA), Jack was arguing to bring his father's remains to the reservation in Oklahoma, to be buried near those of his father, sisters and brother, a mile from the place he was born. He claimed that the agreement between his stepmother and Jim Thorpe, Pennsylvania, borough officials was made against the wishes of other family members, who want him buried in Native American land. Jack Thorpe died at 73 on February 22, 2011.\nIn April 2013, U.S. District Judge Richard Caputo ruled that Jim Thorpe borough amounts to a museum under the NAGPRA and therefore is bound by that law. A lawyer for Bill and Richard Thorpe said the men would pursue the legal process to have their father's remains returned to Sac and Fox land in central Oklahoma. On October 23, 2014, the United States Court of Appeals for the Third Circuit reversed Judge Caputo's ruling. The appeals court held that Jim Thorpe borough is not a \"museum\", as that term is used in NAGPRA, and that the plaintiffs therefore could not invoke that federal statute to seek reinterment of T […later content omitted]",
+                "sections": [
+                  "Early life",
+                  "Amateur career",
+                  "College career",
+                  "Olympic career",
+                  "All-Around champion",
+                  "Olympic medal controversy",
+                  "Professional career",
+                  "Baseball",
+                  "Football",
+                  "Basketball",
+                  "Honors and achievements",
+                  "Halls of fame",
+                  "Track and field",
+                  "College",
+                  "Media",
+                  "Marriage and family",
+                  "Later life, film career, and death",
+                  "Victim of racism",
+                  "Legacy",
+                  "Olympic awards reinstated",
+                  "Honors",
+                  "Jim Thorpe, Pennsylvania",
+                  "Jim Thorpe Marathon",
+                  "Inline citations"
+                ]
+              },
+              {
+                "title": "Combined events at the Olympics",
+                "description": "Athletics events at the Olympics with scores based on multiple events",
+                "url": "https://en.wikipedia.org/wiki/Combined_events_at_the_Olympics",
+                "lead": "Combined events at the Summer Olympics have been contested in several formats at the multi-sport event. There are two combined track and field events in the current Olympic athletics programme: a men's decathlon (100 metres, long jump, shot put, high jump, 400 metres, 110 metres hurdles, discus throw, pole vault, javelin throw, and 1500 metres) and a women's heptathlon (100 metres hurdles, high jump, shot put, 200 metres, long jump, javelin throw, and 800 metres).\nThe first men's events came at the 1904 Summer Olympics: a triathlon had long jump, shot put, and 100-yard dash events, while an all-around championship saw athletes compete over ten events, forming the basis for the decathlon. No combined events were held at the subsequent games, but the 1912 Summer Olympics saw the introduction of the modern decathlon event and also a men's pentathlon (which lasted for three games). The first women's event came in 1964 in the form of the women's pentathlon. This was amended to include two more events, becoming the heptathlon at the 1984 Summer Olympics, reflecting the development of women's sport.\nThe Olympic record in the decathlon is 9018 points, set by Canadian athlete Damian Warner […truncated]",
+                "matched_section": "Men's decathlon",
+                "section_url": "https://en.wikipedia.org/wiki/Combined_events_at_the_Olympics#Men's_decathlon",
+                "section_content": "==== Multiple medalists ====\n\n\n==== Medals by country ====\n\nnb  The German total includes teams both competing as Germany and the United Team of Germany, but not East or West Germany.",
+                "sections": [
+                  "Medal summary",
+                  "Men's decathlon",
+                  "Multiple medalists",
+                  "Medals by country",
+                  "Women's heptathlon",
+                  "Defunct events",
+                  "Men's all-around",
+                  "Men's triathlon",
+                  "Men's pentathlon",
+                  "Women's pentathlon",
+                  "Intercalated Games"
+                ]
+              },
+              {
+                "title": "Paavo Yrjölä",
+                "description": "Finnish decathlete",
+                "url": "https://en.wikipedia.org/wiki/Paavo_Yrj%C3%B6l%C3%A4",
+                "lead": "Paavo Ilmari Yrjölä (18 June 1902 in Hämeenkyrö – 11 February 1980 in Vilppula), also known as the Bear of Hämeenkyrö (Hämeenkyrön karhu), was a Finnish track and field athlete who won the gold medal in the decathlon at the 1928 Summer Olympics. He also competed in shot put and high jump at the same Games, and in decathlon in 1924 and 1932, but less successfully.\nIn the 1928 Olympics, he had to rerun the 100 m hurdles as the fourth hurdle was placed incorrectly in the first run.\nFinland took the top two spots in the decathlon that year with Yrjölä taking the gold (with a world record) and Akilles Järvinen the silver.\nIn his years of competing, Yrjölä set three officially ratified world records: 7820 points in 1926 (6460 according to the current scoring tables and with standard manual timing corrections of 0.24 seconds for 100 metres and 110 metre hurdles, 0.14 seconds for 400 metres and nothing for 1500 metres), 7995 points in 1927 (6586) and 8053 in the 1928 Summer Olympics (6587). Yrjölä was the first decathlete to score higher than Jim Thorpe at the 1912 Summer Olympics. Thorpe's performance wasn't officially recognized as a record due to his semi-professional status. Yrjölä set […truncated]",
+                "matched_section": null,
+                "section_url": null,
+                "section_content": null,
+                "sections": [
+                  "Major achievements",
+                  "Records"
+                ]
+              },
+              {
+                "title": "Decathlon",
+                "description": "Athletic track and field competition consisting of ten events",
+                "url": "https://en.wikipedia.org/wiki/Decathlon",
+                "lead": "The decathlon is a combined event in athletics consisting of 10 track and field events. The word was formed in analogy to the word \"pentathlon\", from Greek δέκα (déka 'ten') and ἆθλον (áthlon 'contest, prize'). Events are held over two consecutive days and the winners are determined by the combined performance in all. Performance is judged not by the position achieved but rather on a points system in each event. The decathlon is contested mainly by male athletes, while female athletes typically compete in the heptathlon.\nTraditionally, the title of \"World's Greatest Athlete\" has been given to the person who wins the decathlon. This began when Gustav V of Sweden told Jim Thorpe, \"Sir, you are the world's greatest athlete\" after Thorpe won the decathlon at the Stockholm Olympics in 1912.\nThe event is similar to the pentathlon held at the ancient Greek Olympics, and also similar to a competition called an \"all-around\", which was contested at the United States amateur championships in 1884. Another all-around was held at the 1904 Summer Olympics. The modern decathlon first appeared at the 1912 Games.\nIn modern athletics, the 10 events are: 100 metres, 400 metres, 1500 metres, 110 metre […truncated]",
+                "matched_section": "Men's decathlon",
+                "section_url": "https://en.wikipedia.org/wiki/Decathlon#Men's_decathlon",
+                "section_content": "The vast majority of international and top-level men's decathlons are divided into a two-day competition, with the track and field events held in the order below. Traditionally, all decathletes who finish the event, rather than just the winner or medal-winning athletes, do a round of honour together after the competition. The current world record holder is Kevin Mayer from France with 9126 points which he set on 16 September 2018, in Talence, France.",
+                "sections": [
+                  "Historical background",
+                  "Format",
+                  "Men's decathlon",
+                  "Women's decathlon",
+                  "One hour",
+                  "Masters athletics",
+                  "Points system",
+                  "Benchmarks",
+                  "Calculator",
+                  "Records",
+                  "Decathlon bests",
+                  "Men",
+                  "Women",
+                  "All-time top 25 men",
+                  "All-time top 25 women",
+                  "Competitions",
+                  "Olympic medalists",
+                  "World Championships medalists",
+                  "Continental competitions",
+                  "Other",
+                  "World leading scores",
+                  "National records",
+                  "Under-20 records",
+                  "Decathlon under-20 bests",
+                  "Other multiple event contests",
+                  "Explanatory notes"
+                ]
+              },
+              {
+                "title": "Thorpe Cup",
+                "description": null,
+                "url": "https://en.wikipedia.org/wiki/Thorpe_Cup",
+                "lead": "The Thorpe Cup is an annual international decathlon and heptathlon meeting between the United States and Germany.\nThe competition was first held in 1993 in Aachen. The 2009 and 2010 events were staged at the Georg-Gaßmann-Stadion in Marburg. The meeting is named after the famous Olympian Jim Thorpe.\nTom Pappas holds the meeting record with 8569 points scored at the 2009 event.",
+                "matched_section": null,
+                "section_url": null,
+                "section_content": null,
+                "sections": []
+              },
+              {
+                "title": "Hugo Wieslander",
+                "description": "Swedish track and field athlete",
+                "url": "https://en.wikipedia.org/wiki/Hugo_Wieslander",
+                "lead": "Karl Hugo Wieslander (11 June 1889 – 24 May 1976) was a Swedish athlete. He set the inaugural world record in the pentathlon in Gothenburg in 1911 with a score of 5516 points. The following year, he finished second in the decathlon at the 1912 Summer Olympics in Stockholm, 688 points behind Jim Thorpe. In 1913, after it was discovered that Thorpe had played semi-professional baseball for a minor league team, Thorpe was disqualified for not being an amateur. Wieslander was declared the winner of the 1912 Olympics event and awarded the gold medal, which he refused to accept. In 1982, Thorpe was reinstated by the IOC with Hugo Wieslander as joint winners of the 1912 Olympic decathlon. The IOC announced 15 July 2022 that Thorpe's gold medal had been reinstated and Wieslander, whose family had considered Thorpe the rightful winner, became the silver medalist.\nWieslander competed in the long jump, discus throw, shot put and two types of javelin throw at the 1908 Olympics. He completed only the freestyle javelin throw event, in which he placed fifth. At the 1912 Olympics, besides his decathlon achievement, he finished seventh in the pentathlon. Nationally Wieslander won four Swedish title […truncated]",
+                "matched_section": null,
+                "section_url": null,
+                "section_content": null,
+                "sections": []
+              },
+              {
+                "title": "United States at the 1912 Summer Olympics",
+                "description": "Sporting event delegation",
+                "url": "https://en.wikipedia.org/wiki/United_States_at_the_1912_Summer_Olympics",
+                "lead": "The United States competed at the 1912 Summer Olympics in Stockholm, Sweden. 174 competitors, took part in 68 events in 11 sports. Out of the 174 athletes who had participated, 64 won medals (including those on the teams whose medals are only counted once).",
+                "matched_section": null,
+                "section_url": null,
+                "section_content": null,
+                "sections": [
+                  "Medalists",
+                  "Aquatics",
+                  "Diving",
+                  "Swimming",
+                  "Athletics",
+                  "Cycling",
+                  "Road cycling",
+                  "Equestrian",
+                  "Fencing",
+                  "Modern pentathlon",
+                  "Shooting",
+                  "Tennis",
+                  "Wrestling",
+                  "Greco-Roman",
+                  "Art competitions"
+                ]
+              },
+              {
+                "title": "Trey Hardee",
+                "description": "American track and field athlete",
+                "url": "https://en.wikipedia.org/wiki/Trey_Hardee",
+                "lead": "James Edward \"Trey\" Hardee III (born February 7, 1984) is a retired American track and field athlete who specialized in the combined events. He is a former NCAA Champion, a two-time World Outdoor Champion, a member of the United States 2008 Olympic team, and the silver medalist in the decathlon at the London 2012 Olympics.",
+                "matched_section": null,
+                "section_url": null,
+                "section_content": null,
+                "sections": [
+                  "High school and college career",
+                  "Professional career",
+                  "Personal bests",
+                  "Outdoor",
+                  "Indoor",
+                  "Honors and awards"
+                ]
+              }
+            ]
+          }
+        }
+      ]
+    }
+  ],
+  "trajectory_path": "/Users/bwh/workdir/git-box/ant-prompt-takehome/trajectories/20260503-231937-how-many-points-did-jim-thorpe-score-to-win-the-decathlon-at.json"
+}

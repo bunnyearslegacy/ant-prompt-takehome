@@ -1,0 +1,5 @@
+{
+  "correctness": "pass",
+  "faithfulness": "pass",
+  "reasoning": "The agent correctly identified Tigran Petrosian as the champion who held the title from 1963-1969, lost to Spassky, who was then defeated by Fischer in 1972. The birthplace in Tbilisi, Georgian SSR (present-day Georgia) is confirmed by the Wikipedia source on Petrosian's Early life section, and all cited URLs appeared in the tool results."
+}

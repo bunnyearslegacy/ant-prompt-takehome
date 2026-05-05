@@ -1,0 +1,36 @@
+{
+  "question": "What is the capital city of Mars?",
+  "answer": "Mars doesn't have a capital city — it's a planet with no permanent human inhabitants, government, or settlements. As of now, no humans have ever set foot on Mars; only robotic missions (rovers, landers, and orbiters) have explored it.\n\nSo there's nothing to look up on Wikipedia here — the premise of the question doesn't match reality. If you were thinking of a fictional Mars capital from a book, film, or video game (for example, the *Mars trilogy* by Kim Stanley Robinson, *The Expanse*, or *Total Recall*), let me know which setting you mean and I can look that up.",
+  "stop_reason": "end_turn",
+  "turns": 1,
+  "model": "claude-opus-4-7",
+  "timestamp": "2026-05-03T23:17:29",
+  "transcript": [
+    {
+      "turn": 0,
+      "stop_reason": "end_turn",
+      "usage": {
+        "cache_creation": {
+          "ephemeral_1h_input_tokens": 0,
+          "ephemeral_5m_input_tokens": 0
+        },
+        "cache_creation_input_tokens": 0,
+        "cache_read_input_tokens": 0,
+        "inference_geo": "global",
+        "input_tokens": 1767,
+        "output_tokens": 202,
+        "server_tool_use": null,
+        "service_tier": "standard"
+      },
+      "content": [
+        {
+          "citations": null,
+          "text": "Mars doesn't have a capital city — it's a planet with no permanent human inhabitants, government, or settlements. As of now, no humans have ever set foot on Mars; only robotic missions (rovers, landers, and orbiters) have explored it.\n\nSo there's nothing to look up on Wikipedia here — the premise of the question doesn't match reality. If you were thinking of a fictional Mars capital from a book, film, or video game (for example, the *Mars trilogy* by Kim Stanley Robinson, *The Expanse*, or *Total Recall*), let me know which setting you mean and I can look that up.",
+          "type": "text"
+        }
+      ],
+      "tool_results": null
+    }
+  ],
+  "trajectory_path": "/Users/bwh/workdir/git-box/ant-prompt-takehome/trajectories/20260503-231729-what-is-the-capital-city-of-mars.json"
+}

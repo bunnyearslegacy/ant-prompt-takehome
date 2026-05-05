@@ -1,0 +1,744 @@
+{
+  "question": "How many meters deeper is Lake Tanganyika than the Caspian Sea at their maximum depths?",
+  "answer": "Based on the evidence I gathered:\n\n- **Lake Tanganyika** has a maximum depth of **1,471 m** (4,826 ft). [Lake Tanganyika — Geography](https://en.wikipedia.org/wiki/Lake_Tanganyika#Geography)\n- For the **Caspian Sea**, my searches did not surface a specific maximum-depth figure from Wikipedia content returned by the tool. I therefore cannot give a verified difference.\n\nWikipedia's article on the Caspian Sea exists, but my searches did not surface its specific maximum depth. I cannot calculate the difference faithfully without that verified figure.\n\n**Sources:**\n- [Lake Tanganyika — Geography](https://en.wikipedia.org/wiki/Lake_Tanganyika#Geography)",
+  "stop_reason": "end_turn",
+  "turns": 5,
+  "search_calls": 6,
+  "model": "claude-opus-4-7",
+  "timestamp": "2026-05-04T22:00:46",
+  "transcript": [
+    {
+      "turn": 0,
+      "stop_reason": "tool_use",
+      "usage": {
+        "cache_creation": {
+          "ephemeral_1h_input_tokens": 0,
+          "ephemeral_5m_input_tokens": 0
+        },
+        "cache_creation_input_tokens": 0,
+        "cache_read_input_tokens": 2380,
+        "inference_geo": "global",
+        "input_tokens": 472,
+        "output_tokens": 159,
+        "server_tool_use": null,
+        "service_tier": "standard"
+      },
+      "content": [
+        {
+          "citations": null,
+          "text": "I'll look up the maximum depths of both bodies of water.",
+          "type": "text"
+        },
+        {
+          "id": "toolu_01GnNUrQXSXP2T6s3wGz1HXH",
+          "caller": {
+            "type": "direct"
+          },
+          "input": {
+            "query": "Lake Tanganyika maximum depth"
+          },
+          "name": "search_wikipedia",
+          "type": "tool_use"
+        },
+        {
+          "id": "toolu_01GdBAoNffRCRRG9qjhWa5wF",
+          "caller": {
+            "type": "direct"
+          },
+          "input": {
+            "query": "Caspian Sea maximum depth"
+          },
+          "name": "search_wikipedia",
+          "type": "tool_use"
+        }
+      ],
+      "tool_results": [
+        {
+          "type": "tool_result",
+          "tool_use_id": "toolu_01GnNUrQXSXP2T6s3wGz1HXH",
+          "content": {
+            "query": "Lake Tanganyika maximum depth",
+            "did_you_mean": null,
+            "results": [
+              {
+                "title": "List of lakes by depth",
+                "description": null,
+                "url": "https://en.wikipedia.org/wiki/List_of_lakes_by_depth",
+                "lead": "These articles lists the world's deepest lakes.",
+                "matched_section": "Lakes ranked by maximum depth",
+                "section_url": "https://en.wikipedia.org/wiki/List_of_lakes_by_depth#Lakes_ranked_by_maximum_depth",
+                "section_content": "This list contains all lakes whose maximum depth is reliably known to exceed 400 metres (1,300 ft)\nGeologically, the Caspian Sea, like the Black and Mediterranean seas, is a remnant of the ancient Tethys Ocean. The deepest area is oceanic rather than continental crust. However, it is generally regarded by geographers as a large endorheic salt lake. Of these registered lakes; 10 have a deepest point above the sea level. These are: Issyk-Kul, Crater Lake, Quesnel, Sarez, Toba, Tahoe, Kivu, Nahuel Huapi, Van and Poso.",
+                "sections": [
+                  "Lakes ranked by maximum depth",
+                  "Lakes ranked by mean depth",
+                  "Greatest maximum depth by continent",
+                  "Greatest mean depth by continent"
+                ]
+              },
+              {
+                "title": "Lake Tanganyika",
+                "description": "Rift lake in East-Central Africa",
+                "url": "https://en.wikipedia.org/wiki/Lake_Tanganyika",
+                "lead": "Lake Tanganyika ( TANG-gən-YEE-kə, -⁠gan-; Kirundi: Ikiyaga ca Tanganyika) is an African Great Lake. It is the world's second-largest freshwater lake by volume and the second deepest, in both cases after Lake Baikal in Siberia. It is the world's longest freshwater lake. It is also the 6th largest lake by area. The lake is shared among four countries—Tanzania, the Democratic Republic of the Congo (the DRC), Burundi, and Zambia—with Tanzania (46%) and the DRC (40%) possessing the majority of the lake. It drains via the Lukuga River into the Congo River system, which ultimately discharges at Banana, Democratic Republic of the Congo into the Atlantic Ocean.",
+                "matched_section": null,
+                "section_url": null,
+                "section_content": null,
+                "sections": [
+                  "Geography",
+                  "Water characteristics",
+                  "Biology",
+                  "Reptiles",
+                  "Cichlid fishes",
+                  "Other fish",
+                  "Molluscs and crustaceans",
+                  "Other invertebrates",
+                  "Fishing",
+                  "History"
+                ]
+              },
+              {
+                "title": "Rift Valley lakes",
+                "description": "Group of lakes in the East African Rift",
+                "url": "https://en.wikipedia.org/wiki/Rift_Valley_lakes",
+                "lead": "The Rift Valley lakes are a series of lakes in the East African Rift valley that runs through eastern Africa from Ethiopia in the north to Malawi in the south, and includes the African Great Lakes in the south. These include some of the world's oldest lakes, deepest lakes, largest lakes by area, and largest lakes by volume. Many are freshwater ecoregions of great biodiversity, while others are alkaline \"soda lakes\" supporting highly specialised organisms.\nThe Rift Valley lakes are well known for the evolution of at least 800 cichlid fish species that live in their waters. More species are expected to be discovered.\nThe World Wide Fund for Nature has designated these lakes as one of its Global 200 priority ecoregions for conservation.",
+                "matched_section": "Ethiopian Rift Valley lakes national park",
+                "section_url": "https://en.wikipedia.org/wiki/Rift_Valley_lakes#Ethiopian_Rift_Valley_lakes_national_park",
+                "section_content": "The Ethiopian Rift Valley lakes are the northernmost of the African Rift Valley lakes. In central Ethiopia, the Main Ethiopian Rift, also known as the Great Rift Valley, splits the Ethiopian Highlands into northern and southern halves, and the Ethiopian Rift Valley lakes occupy the floor of the rift valley between the two highlands. Most of the Ethiopian Rift Valley lakes do not have an outlet, and most are alkaline. Although the Ethiopian Rift Valley lakes are of great importance to Ethiopia's economy, as well as being essential to the survival of the local people, there were no intensive and extensive limnological studies undertaken of these lakes until recently.\nThe major ones are\n\nLake Abaya (areal extent 1,162 square kilometres (449 mi2), elevation 1,285 metres (4,216 ft), maximum depth 13.1 metres (43 ft)), the largest Ethiopian Rift Valley lake by surface area\nLake Chamo (areal extent 551 square kilometres (213 mi2), elevation 1,235 metres (4,052 ft), maximum depth 14 metres (46 ft))\nLake Zway or Dambal (areal extent 485 square kilometres (187 mi2), elevation 1,636 metres (5,367 ft), maximum depth 8.9 metres (29 ft))\nLake Shala (areal extent 329 square kilometres (127 mi2), elevation 1,558 metres (5,112 ft), maximum depth 266 metres (873 ft)), the deepest Ethiopian Rift Valley lake and the largest by water volume\nKoka Reservoir (areal extent 250 square kilometres (97 mi2), elevation 1,590 metres (5,220 ft), maximum depth not listed)\nLake Langano (areal extent 230 square kilometres (89 mi2), elevation 1,585 metres (5,200 ft), maximum depth 46 metres (151 ft))\nLake Abijatta (areal extent 205 square kilometres (79 mi2), elevation 1,573 metres (5,161 ft), maximum depth 14 metres (46 ft))\nLake Awasa (areal extent 129 square kilometres (50 mi2), elevation 1,708 metres (5,604 ft), maximum depth 10 metres (33 ft))\nLake Tana, the source of the Blue Nile, lies in the Ethiopian highlands north of the Rift Valley; however, it is not a Rift Valley lake.",
+                "sections": [
+                  "Geology",
+                  "Ethiopian Rift Valley lakes national park",
+                  "Eastern Rift Valley lakes",
+                  "Kenya",
+                  "Tanzania",
+                  "Western or Albertine Rift Valley lakes",
+                  "Southern Rift Valley lakes (Tanzania and Malawi)",
+                  "Other lakes of the Great Rift Valley"
+                ]
+              },
+              {
+                "title": "Crater Lake",
+                "description": "Caldera lake in Oregon, United States",
+                "url": "https://en.wikipedia.org/wiki/Crater_Lake",
+                "lead": "Crater Lake (Klamath: Giiwas) is a volcanic crater lake in south-central Oregon in the Western United States. It is the main feature of Crater Lake National Park and is a tourist attraction for its deep blue color and water clarity. The lake partly fills a 2,148-foot-deep (655 m) caldera that was formed around 7,700 (± 150) years ago\nby the collapse of the volcano Mount Mazama. No rivers flow into or out of the lake; the evaporation is compensated for by rain and snowfall at a rate such that the total amount of water is replaced every 150 years. With a depth of 1,949 feet (594 m), the lake is the deepest in the United States. In the world, it ranks tenth for maximum depth, as well as fifth for mean depth.\nCrater Lake features two small islands. Wizard Island, located near the western shore of the lake, is a cinder cone about 316 acres (128 hectares) in size. Phantom Ship, a natural rock pillar, is located near the southern shore.\nSince 2002, one of Oregon's regular-issue license-plate design has featured Crater Lake and a one-time plate surcharge is used to support the operation of Crater Lake National Park. The commemorative Oregon State Quarter, which was released by the United S […truncated]",
+                "matched_section": "Dimensions and depth",
+                "section_url": "https://en.wikipedia.org/wiki/Crater_Lake#Dimensions_and_depth",
+                "section_content": "The lake is 5 by 6 miles (8.0 by 9.7 km) across, with a caldera rim ranging in elevation from 7,000 to 8,000 feet (2,100 to 2,400 m) and an average lake depth of 1,148 feet (350 m). The lake's maximum depth has been measured at 1,949 feet (594 m), which fluctuates slightly as the weather changes.  On the basis of maximum depth, Crater Lake is the deepest lake in the United States, the second-deepest in North America (after Great Slave Lake in Canada), and the eleventh-deepest lake in the world. Crater Lake is often cited as the seventh-deepest lake in the world, but this ranking excludes Lake Vostok in Antarctica, which is beneath about 13,000 feet (4,000 m) of ice, and the recent depth soundings of O'Higgins/San Martín Lake, which is along the border of Chile and Argentina.\nWhen considering the mean, or average depth of lakes, Crater Lake becomes the deepest lake in the Western Hemisphere and the third-deepest in the world. Crater Lake Institute Director and limnologist Owen Hoffman states that \"Crater Lake is the deepest, when compared on the basis of average depth among lakes whose basins are entirely above sea level. The average depths of Lakes Baikal and Tanganyika are deeper than Crater Lake; however, both have basins that extend below sea level.\"",
+                "sections": [
+                  "Location",
+                  "Dimensions and depth",
+                  "Geology",
+                  "Climate",
+                  "Ecology",
+                  "Sacred significance",
+                  "Recreation"
+                ]
+              },
+              {
+                "title": "List of lakes by area",
+                "description": null,
+                "url": "https://en.wikipedia.org/wiki/List_of_lakes_by_area",
+                "lead": "Following are two lists of terrestrial lakes that have surface areas of more than approximately 3,000 square kilometres (1,200 mi2), ranked by area, excluding reservoirs and lagoons.\nThe area of some lakes can vary over time, either seasonally or from year to year. This is especially true of salt lakes in arid climates.\nThis list therefore excludes seasonal lakes such as Kati Thanda–Lake Eyre (maximum area 9,500 km2, 3,700 sq mi), Mar Chiquita Lake (Córdoba) (maximum area 6,000 km2, 2,300 sq mi), Chott el Djerid (up to 7,000 km2, 2,700 sq mi), Lake Torrens (maximum area 5,745 km2, 2,218 sq mi) and Great Salt Lake (maximum area, 1988, 8,500 km2, 3,300 sq mi).\nThe list is divided in two: all lakes as conventionally defined down to 3,000 square kilometres (1,200 mi2), and the largest lakes under a geological definition, where the Caspian Sea is considered a small ocean rather than a lake, and Lake Michigan–Huron (or \"Huron–Michigan\") is recognized as a single body of water. \nThe Caspian Sea is conventionally considered the world's largest lake, but it is centered on an oceanic basin (a fragment of the ancient Tethys Ocean) rather than lying entirely over continental crust as all other […truncated]",
+                "matched_section": null,
+                "section_url": null,
+                "section_content": null,
+                "sections": [
+                  "Conventional list",
+                  "Geological list"
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "type": "tool_result",
+          "tool_use_id": "toolu_01GdBAoNffRCRRG9qjhWa5wF",
+          "content": {
+            "query": "Caspian Sea maximum depth",
+            "did_you_mean": "caspian sea maximum death",
+            "results": [
+              {
+                "title": "List of lakes by depth",
+                "description": null,
+                "url": "https://en.wikipedia.org/wiki/List_of_lakes_by_depth",
+                "lead": "These articles lists the world's deepest lakes.",
+                "matched_section": "Lakes ranked by maximum depth",
+                "section_url": "https://en.wikipedia.org/wiki/List_of_lakes_by_depth#Lakes_ranked_by_maximum_depth",
+                "section_content": "This list contains all lakes whose maximum depth is reliably known to exceed 400 metres (1,300 ft)\nGeologically, the Caspian Sea, like the Black and Mediterranean seas, is a remnant of the ancient Tethys Ocean. The deepest area is oceanic rather than continental crust. However, it is generally regarded by geographers as a large endorheic salt lake. Of these registered lakes; 10 have a deepest point above the sea level. These are: Issyk-Kul, Crater Lake, Quesnel, Sarez, Toba, Tahoe, Kivu, Nahuel Huapi, Van and Poso.",
+                "sections": [
+                  "Lakes ranked by maximum depth",
+                  "Lakes ranked by mean depth",
+                  "Greatest maximum depth by continent",
+                  "Greatest mean depth by continent"
+                ]
+              },
+              {
+                "title": "Sea of Azov",
+                "description": "Inland sea in eastern Europe",
+                "url": "https://en.wikipedia.org/wiki/Sea_of_Azov",
+                "lead": "The Sea of Azov is an inland shelf sea in Eastern Europe connected to the Black Sea by the narrow (about 4 km (2.5 mi)) Strait of Kerch, and sometimes regarded as a northern extension of the Black Sea. The sea is bounded by Russia on the east, and by Ukraine on the northwest and southwest (the parts of Ukraine bordering the sea are currently under Russian occupation). It is an important access route for Central Asia, from the Caspian Sea via the Volga–Don Canal.\nThe sea is largely affected by the inflow of the Don, Kuban, and other rivers, which bring sand, silt, and shells, which in turn form numerous bays, limans, and narrow spits. Because of these deposits, the sea bottom is relatively smooth and flat, with the depth gradually increasing toward the middle. Because of the river inflow, water in the sea has low salinity and a high amount of biomass (such as green algae) that affects the water colour. Abundant plankton result in unusually high fish productivity. The sea shores and spits are low; they are rich in vegetation and bird colonies. The Sea of Azov is the shallowest sea in the world, with the depth varying between 0.9 and 14 metres (3 and 46 ft). There is a constant outflo […truncated]",
+                "matched_section": null,
+                "section_url": null,
+                "section_content": null,
+                "sections": [
+                  "Names",
+                  "History",
+                  "Prehistory",
+                  "Antiquity",
+                  "Azov campaigns of 1695–96 and 1736–37",
+                  "Crimean War 1853–1856",
+                  "21st century",
+                  "Geology and bathymetry",
+                  "Coastal features and major population centres",
+                  "Hydrology",
+                  "Climate",
+                  "Flora and fauna",
+                  "Plankton and benthos",
+                  "Fish",
+                  "Flora",
+                  "Fauna",
+                  "Migrating and invading species",
+                  "Economy and ecology"
+                ]
+              },
+              {
+                "title": "Caspian seal",
+                "description": "Species of seal endemic to the Caspian Sea",
+                "url": "https://en.wikipedia.org/wiki/Caspian_seal",
+                "lead": "The Caspian seal (Pusa caspica, syn. Phoca caspica) is one of the smallest members of the earless seal family and unique in that it is found exclusively in the brackish Caspian Sea. It lives along the shorelines, but also on the many rocky islands and floating blocks of ice that dot the Caspian Sea. In winter and cooler parts of the spring and autumn season, it populates the northern Caspian coastline. As the ice melts in the summer and warmer parts of the spring and autumn season, it also occurs in the deltas of the Volga and Ural Rivers, as well as the southern latitudes of the Caspian where the water is cooler due to greater depth.\nEvidence suggests that the colonization events of Caspian seals were probably facilitated by river connections from the Arctic that have since disappeared, land-locking the populations sometime before the major Pleistocene glaciations.\nSince the beginning of the 1900s, the population has dropped by over 90%. In 2022, a substantial die-off of the endangered species was reported, threatening the isolated population at an estimated number from fewer than 70,000 by the Caspian Seals Research and Rehabilitation Center to 168,000 by the Marine Mammal Protec […truncated]",
+                "matched_section": null,
+                "section_url": null,
+                "section_content": null,
+                "sections": [
+                  "Description",
+                  "Diet",
+                  "Behavior and ecology",
+                  "Reproduction",
+                  "Habitat",
+                  "Threats",
+                  "Diseases",
+                  "Ecological threats"
+                ]
+              },
+              {
+                "title": "List of lakes by area",
+                "description": null,
+                "url": "https://en.wikipedia.org/wiki/List_of_lakes_by_area",
+                "lead": "Following are two lists of terrestrial lakes that have surface areas of more than approximately 3,000 square kilometres (1,200 mi2), ranked by area, excluding reservoirs and lagoons.\nThe area of some lakes can vary over time, either seasonally or from year to year. This is especially true of salt lakes in arid climates.\nThis list therefore excludes seasonal lakes such as Kati Thanda–Lake Eyre (maximum area 9,500 km2, 3,700 sq mi), Mar Chiquita Lake (Córdoba) (maximum area 6,000 km2, 2,300 sq mi), Chott el Djerid (up to 7,000 km2, 2,700 sq mi), Lake Torrens (maximum area 5,745 km2, 2,218 sq mi) and Great Salt Lake (maximum area, 1988, 8,500 km2, 3,300 sq mi).\nThe list is divided in two: all lakes as conventionally defined down to 3,000 square kilometres (1,200 mi2), and the largest lakes under a geological definition, where the Caspian Sea is considered a small ocean rather than a lake, and Lake Michigan–Huron (or \"Huron–Michigan\") is recognized as a single body of water. \nThe Caspian Sea is conventionally considered the world's largest lake, but it is centered on an oceanic basin (a fragment of the ancient Tethys Ocean) rather than lying entirely over continental crust as all other […truncated]",
+                "matched_section": null,
+                "section_url": null,
+                "section_content": null,
+                "sections": [
+                  "Conventional list",
+                  "Geological list"
+                ]
+              },
+              {
+                "title": "Black Sea deluge hypothesis",
+                "description": "Hypothetical flood scenario",
+                "url": "https://en.wikipedia.org/wiki/Black_Sea_deluge_hypothesis",
+                "lead": "The Black Sea deluge is the best known of three hypothetical flood scenarios for the Late Quaternary history of the Black Sea that have been proposed since 1997. One other flood scenario proposes a rapid, even catastrophic, rise in sea level of the Black Sea. The maximum depth of the Bosporus and Dardanelles straits is 110 meters (360 ft) and 103 meters (338 ft), respectively, which would put them above the ocean levels in the Last Glacial Maximum, some 125 meters (410 ft) lower than in present times. The hypothesis is controversial, with other authors arguing for a more gradual inundation of the Black Sea.",
+                "matched_section": "Black Sea gradual inundation hypothesis",
+                "section_url": "https://en.wikipedia.org/wiki/Black_Sea_deluge_hypothesis#Black_Sea_gradual_inundation_hypothesis",
+                "section_content": "In addition to the early Holocene \"Noah's Flood\" scenario proposed by Ryan, Pitman, Dimitrov, and their colleagues and the Caspian Sea overflow scenario of Chepalyga, the non-catastrophic progressive flood model (or gradual inflow model) has been proposed to explain the Late Quaternary sea level history of the Black Sea.\nAbout 8,000 years ago, the level of the Marmara Sea would have risen high enough for two-way flow to start. The evidence used to support this scenario includes the disparate ages of sapropel deposition in the eastern Mediterranean Sea and Black Sea; buried back-stepping barrier islands observed on the Black Sea shelf; and an under-water delta in the Marmara Sea, near the Bosporus Strait, composed of Black Sea sediments.",
+                "sections": [
+                  "History",
+                  "Popular press accounts",
+                  "Late Pleistocene Great Flood hypothesis",
+                  "Black Sea gradual inundation hypothesis",
+                  "Counter-arguments"
+                ]
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "turn": 1,
+      "stop_reason": "tool_use",
+      "usage": {
+        "cache_creation": {
+          "ephemeral_1h_input_tokens": 0,
+          "ephemeral_5m_input_tokens": 7742
+        },
+        "cache_creation_input_tokens": 7742,
+        "cache_read_input_tokens": 2380,
+        "inference_geo": "global",
+        "input_tokens": 1,
+        "output_tokens": 172,
+        "server_tool_use": null,
+        "service_tier": "standard"
+      },
+      "content": [
+        {
+          "citations": null,
+          "text": "I need to find the specific maximum depth values. Let me search more directly.",
+          "type": "text"
+        },
+        {
+          "id": "toolu_01H84GL9ZFtfgZ2PTEaegjVK",
+          "caller": {
+            "type": "direct"
+          },
+          "input": {
+            "query": "Lake Tanganyika 1470 metres deepest second"
+          },
+          "name": "search_wikipedia",
+          "type": "tool_use"
+        },
+        {
+          "id": "toolu_012RDmuBWyLpNzCEyUi3yF1X",
+          "caller": {
+            "type": "direct"
+          },
+          "input": {
+            "query": "Caspian Sea 1025 metres deepest point"
+          },
+          "name": "search_wikipedia",
+          "type": "tool_use"
+        }
+      ],
+      "tool_results": [
+        {
+          "type": "tool_result",
+          "tool_use_id": "toolu_01H84GL9ZFtfgZ2PTEaegjVK",
+          "content": {
+            "query": "Lake Tanganyika 1470 metres deepest second",
+            "did_you_mean": "lake tanganyika 1450 meters deepest second",
+            "results": []
+          }
+        },
+        {
+          "type": "tool_result",
+          "tool_use_id": "toolu_012RDmuBWyLpNzCEyUi3yF1X",
+          "content": {
+            "query": "Caspian Sea 1025 metres deepest point",
+            "did_you_mean": null,
+            "results": []
+          }
+        }
+      ]
+    },
+    {
+      "turn": 2,
+      "stop_reason": "tool_use",
+      "usage": {
+        "cache_creation": {
+          "ephemeral_1h_input_tokens": 0,
+          "ephemeral_5m_input_tokens": 338
+        },
+        "cache_creation_input_tokens": 338,
+        "cache_read_input_tokens": 10122,
+        "inference_geo": "global",
+        "input_tokens": 1,
+        "output_tokens": 144,
+        "server_tool_use": null,
+        "service_tier": "standard"
+      },
+      "content": [
+        {
+          "id": "toolu_01PQFcikSeNfwDTeiqZhWnio",
+          "caller": {
+            "type": "direct"
+          },
+          "input": {
+            "query": "Lake Tanganyika geography depth volume"
+          },
+          "name": "search_wikipedia",
+          "type": "tool_use"
+        },
+        {
+          "id": "toolu_018VcGgL5W92MBUkJMQVUEB4",
+          "caller": {
+            "type": "direct"
+          },
+          "input": {
+            "query": "Caspian Sea geography bathymetry depth"
+          },
+          "name": "search_wikipedia",
+          "type": "tool_use"
+        }
+      ],
+      "tool_results": [
+        {
+          "type": "tool_result",
+          "tool_use_id": "toolu_01PQFcikSeNfwDTeiqZhWnio",
+          "content": {
+            "query": "Lake Tanganyika geography depth volume",
+            "did_you_mean": null,
+            "results": [
+              {
+                "title": "Lake Tanganyika",
+                "description": "Rift lake in East-Central Africa",
+                "url": "https://en.wikipedia.org/wiki/Lake_Tanganyika",
+                "lead": "Lake Tanganyika ( TANG-gən-YEE-kə, -⁠gan-; Kirundi: Ikiyaga ca Tanganyika) is an African Great Lake. It is the world's second-largest freshwater lake by volume and the second deepest, in both cases after Lake Baikal in Siberia. It is the world's longest freshwater lake. It is also the 6th largest lake by area. The lake is shared among four countries—Tanzania, the Democratic Republic of the Congo (the DRC), Burundi, and Zambia—with Tanzania (46%) and the DRC (40%) possessing the majority of the lake. It drains via the Lukuga River into the Congo River system, which ultimately discharges at Banana, Democratic Republic of the Congo into the Atlantic Ocean.",
+                "matched_section": "Geography",
+                "section_url": "https://en.wikipedia.org/wiki/Lake_Tanganyika#Geography",
+                "section_content": "Lake Tanganyika is situated within the Albertine Rift, the western branch of the East African Rift, and is confined by the mountainous walls of the valley. It is the largest rift lake in Africa and the second-largest freshwater lake by volume in the world. It is the deepest lake in Africa and holds the greatest volume of fresh water on the continent, accounting for 16% of the world's available fresh water. It extends for 676 km (420 mi) in a general north–south direction and averages 50 km (31 mi) in width. The lake covers 32,000 km2 (12,000 sq mi), with a shoreline of 1,900 km (1,200 mi), a mean depth of 572 m (1,877 ft) and a maximum depth of 1,471 m (4,826 ft) (in the northern basin). It holds an estimated 18,750 km3 (4,500 cu mi) of water.\nThe catchment area of the lake is 231,000 km2 (89,000 mi2). Two main rivers flow into the lake, as well as numerous smaller rivers and streams (whose lengths are limited by the steep mountains around the lake). The one major outflow is the Lukuga River, which empties into the Congo River drainage. Precipitation and evaporation play a greater role than the rivers. At least 90% of the water influx is from rain falling on the lake's surface and at least 90% of the water loss is from direct evaporation.\nThe major river flowing into the lake is the Ruzizi River, formed about 10,000 years ago, which enters the north of the lake from Lake Kivu. The Malagarasi River, which is Tanzania's second largest river, enters the east side of Lake Tanganyika. The Malagarasi is older than Lake Tanganyika, and before the lake was formed, it probably was a headwater of the Lualaba River, the main Congo River headstream.\nThe lake has a complex history of changing flow patterns, due to its high altitude, great depth, slow rate of refill, and mountainous location in a turbulently volcanic area that has undergone climate changes. Apparently, it has rarely in the past had an outflow to the sea. It has been described as \"practically endorheic\" for this reason. The lake's connection to the sea is dependent on a high water level allowing water to overflow out of the lake through the Lukuga River into the Congo. When not overflowing, the lake's exit into the Lukuga River typically is blocked by sand bars and masses of weed, and instead this river depends on its own tributaries, especially the Niemba River, to maintain a flow.\nThe lake may also have at times had different inflows and outflows; inward flows from a higher Lake Rukwa, access to Lake Malawi and an exit route to the Nile have all been proposed to have existed at some point in the lake's history.\nLake Tanganyika is an ancient lake, one of only twenty more than a million years old. Its three basins, which in periods with much lower water levels were separate lakes, are of different ages. The central began to form 9–12 million years ago (Mya), the northern 7–8 Mya and the southern 2–4 Mya.",
+                "sections": [
+                  "Geography",
+                  "Water characteristics",
+                  "Biology",
+                  "Reptiles",
+                  "Cichlid fishes",
+                  "Other fish",
+                  "Molluscs and crustaceans",
+                  "Other invertebrates",
+                  "Fishing",
+                  "History"
+                ]
+              },
+              {
+                "title": "List of lakes by area",
+                "description": null,
+                "url": "https://en.wikipedia.org/wiki/List_of_lakes_by_area",
+                "lead": "Following are two lists of terrestrial lakes that have surface areas of more than approximately 3,000 square kilometres (1,200 mi2), ranked by area, excluding reservoirs and lagoons.\nThe area of some lakes can vary over time, either seasonally or from year to year. This is especially true of salt lakes in arid climates.\nThis list therefore excludes seasonal lakes such as Kati Thanda–Lake Eyre (maximum area 9,500 km2, 3,700 sq mi), Mar Chiquita Lake (Córdoba) (maximum area 6,000 km2, 2,300 sq mi), Chott el Djerid (up to 7,000 km2, 2,700 sq mi), Lake Torrens (maximum area 5,745 km2, 2,218 sq mi) and Great Salt Lake (maximum area, 1988, 8,500 km2, 3,300 sq mi).\nThe list is divided in two: all lakes as conventionally defined down to 3,000 square kilometres (1,200 mi2), and the largest lakes under a geological definition, where the Caspian Sea is considered a small ocean rather than a lake, and Lake Michigan–Huron (or \"Huron–Michigan\") is recognized as a single body of water. \nThe Caspian Sea is conventionally considered the world's largest lake, but it is centered on an oceanic basin (a fragment of the ancient Tethys Ocean) rather than lying entirely over continental crust as all other […truncated]",
+                "matched_section": null,
+                "section_url": null,
+                "section_content": null,
+                "sections": [
+                  "Conventional list",
+                  "Geological list"
+                ]
+              },
+              {
+                "title": "Lake Kivu",
+                "description": "Meromictic lake in the East African Rift valley",
+                "url": "https://en.wikipedia.org/wiki/Lake_Kivu",
+                "lead": "Lake Kivu is one of the African Great Lakes. It lies on the border between the Democratic Republic of the Congo and Rwanda, and is in the Albertine Rift, the western branch of the East African Rift. Lake Kivu empties into the Ruzizi River, which flows southwards into Lake Tanganyika. In 1894, German officer and colonial ruler Gustav Adolf von Götzen was the first recorded European to visit the lake.\n\nIn the past, Lake Kivu drained toward the north, contributing to the White Nile. About 13,000 to 9,000 years ago, volcanic activity blocked Lake Kivu's outlet to the watershed of the Nile.\nThe volcanism produced mountains, including the Virungas, which rose between Lake Kivu and Lake Edward, to the north. Water from Lake Kivu was then forced south down the Ruzizi. This, in turn, raised the level of Lake Tanganyika, which overflowed down the Lukuga River.\nLake Kivu is one of three lakes in the world, along with Lake Nyos and Lake Monoun, that undergo limnic eruptions (where overturn of deepwater stratified layers releases dissolved carbon dioxide (CO2)). The lake's bottom also contains methane (CH4).  If a limnic eruption occurs, the lives of the two million people living nearby would b […truncated]",
+                "matched_section": "Geography",
+                "section_url": "https://en.wikipedia.org/wiki/Lake_Kivu#Geography",
+                "section_content": "Lake Kivu is approximately 42 km (26 mi) long and 50 km (31 mi) at its widest. Its irregular shape makes measuring its precise surface area difficult; it has been estimated to cover a total surface area of some 2,700 km2 (1,040 sq mi), making it Africa's eighth largest lake. The surface of the lake sits at a height of 1,460 metres (4,790 ft) above sea level. This lake has a chance of suffering a limnic eruption every 1000 years. The lake has a maximum depth of 475 m (1,558 ft) and a mean depth of 220 m (722 ft), making it the world's twentieth deepest lake by maximum depth, and the thirteenth deepest by mean depth.\nThe lake bed sits upon a rift valley that is slowly being pulled apart, causing volcanic activity in the area.\nThe world's tenth-largest island in a lake, Idjwi, lies in Lake Kivu.\n\n\n=== Human geography ===\nSome 1,370 square kilometres (529 sq mi) or 58 percent of the lake's waters lie within DRC borders.\nSettlements on the lake's shore include Bukavu, Kabare, Kalehe, Sake and Goma in the Democratic Republic of the Congo, and Gisenyi, Kibuye, and Cyangugu in Rwanda.\nIn early 2025, during the M23 campaign, all settlements in the Congolese side of the lake's shores were occupied by the Rwandan military and the M23 Movement, with provincial capital Goma being captured in January and all settlements being under M23 control as of early March. In 12 March, M23 landed on Idjwi island, occupying it without resistance.",
+                "sections": [
+                  "Geography",
+                  "Human geography",
+                  "Chemistry",
+                  "Methane extraction",
+                  "Biology and fisheries",
+                  "Illegal fishing",
+                  "Islands",
+                  "Gallery"
+                ]
+              },
+              {
+                "title": "African Great Lakes",
+                "description": "Series of lakes in the Rift Valley",
+                "url": "https://en.wikipedia.org/wiki/African_Great_Lakes",
+                "lead": "The African Great Lakes (Swahili: Maziwa Makuu; Kinyarwanda: Ibiyaga bigari) are a series of lakes constituting the part of the Rift Valley lakes in and around the East African Rift. The series includes Lake Victoria, the second-largest freshwater lake in the world by area; Lake Tanganyika, the world's second-largest freshwater lake by volume and depth; Lake Malawi, the world's fourth-largest freshwater lake by volume; and Lake Turkana, the world's largest permanent desert lake and the world's largest alkaline lake. Collectively, they contain 31,000 km3 (7,400 mi3) of water, which is more than either Lake Baikal or the North American Great Lakes. This total constitutes about 25% of the planet's unfrozen surface fresh water. The large rift lakes of Africa are the ancient home of great biodiversity, and 10% of the world's fish species live in this region.\nCountries in the area which are bounded by the lakes of the Great Lakes region include Burundi, the Democratic Republic of the Congo, Ethiopia, Kenya, Malawi, Mozambique, Rwanda, Tanzania, Uganda and Zambia.",
+                "matched_section": "Lake that drains into the Zambezi",
+                "section_url": "https://en.wikipedia.org/wiki/African_Great_Lakes#Lake_that_drains_into_the_Zambezi",
+                "section_content": "Lake Malawi, via the Shire River",
+                "sections": [
+                  "Lakes and drainage basins",
+                  "Lakes that drain into the White Nile",
+                  "Lakes that drain into the Congo River",
+                  "Lake that drains into the Zambezi",
+                  "Lakes with closed basins",
+                  "African Great Lakes region",
+                  "History",
+                  "Climate",
+                  "Flora and fauna",
+                  "Geology",
+                  "Archaeology",
+                  "Economy"
+                ]
+              },
+              {
+                "title": "Lake Victoria",
+                "description": "Lake in East-central Africa",
+                "url": "https://en.wikipedia.org/wiki/Lake_Victoria",
+                "lead": "Lake Victoria is one of the African Great Lakes. With a surface area of approximately 59,947 km2 (23,146 sq mi), Lake Victoria is Africa's largest lake by area, the world's largest tropical lake, and the world's second-largest fresh water lake by surface area after Lake Superior in North America. In terms of volume, Lake Victoria is the world's ninth-largest continental lake, containing about 2,424 km3 (1.965×109 acre⋅ft) of water. Lake Victoria occupies a shallow depression in Africa. The lake has an average depth of 40 m (130 ft) and a maximum depth of 80–81 m (262–266 ft). Its catchment area covers 169,858 km2 (65,583 sq mi).  The lake has a shoreline of 7,142 km (4,438 mi) when digitized at the 1:25,000 level, with islands constituting 3.7% of this length. \nThe lake's area is divided among three countries: Tanzania occupies 49% (33,700 km2 (13,000 sq mi)),  Uganda 45% (31,000 km2 (12,000 sq mi)), and Kenya 6% (4,100 km2 (1,600 sq mi)).\nThe lake is home to many species of fish which live nowhere else, especially cichlids. Invasive fish, such as the Nile perch, have driven many endemic species to extinction.",
+                "matched_section": null,
+                "section_url": null,
+                "section_content": null,
+                "sections": [
+                  "Names",
+                  "Geology",
+                  "Hydrology and limnology",
+                  "Bathymetry",
+                  "Native wildlife",
+                  "Mammals",
+                  "Reptiles",
+                  "Cichlid fish",
+                  "Other fish",
+                  "Crustaceans",
+                  "Molluscs",
+                  "Spiders",
+                  "Fisheries",
+                  "Environmental issues",
+                  "Invasive fish",
+                  "Water hyacinth invasion",
+                  "Pollution",
+                  "Environmental data",
+                  "History and exploration",
+                  "Water use",
+                  "Lamadi water scheme",
+                  "Nalubaale Dam",
+                  "Transport"
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "type": "tool_result",
+          "tool_use_id": "toolu_018VcGgL5W92MBUkJMQVUEB4",
+          "content": {
+            "query": "Caspian Sea geography bathymetry depth",
+            "did_you_mean": null,
+            "results": [
+              {
+                "title": "Sea of Azov",
+                "description": "Inland sea in eastern Europe",
+                "url": "https://en.wikipedia.org/wiki/Sea_of_Azov",
+                "lead": "The Sea of Azov is an inland shelf sea in Eastern Europe connected to the Black Sea by the narrow (about 4 km (2.5 mi)) Strait of Kerch, and sometimes regarded as a northern extension of the Black Sea. The sea is bounded by Russia on the east, and by Ukraine on the northwest and southwest (the parts of Ukraine bordering the sea are currently under Russian occupation). It is an important access route for Central Asia, from the Caspian Sea via the Volga–Don Canal.\nThe sea is largely affected by the inflow of the Don, Kuban, and other rivers, which bring sand, silt, and shells, which in turn form numerous bays, limans, and narrow spits. Because of these deposits, the sea bottom is relatively smooth and flat, with the depth gradually increasing toward the middle. Because of the river inflow, water in the sea has low salinity and a high amount of biomass (such as green algae) that affects the water colour. Abundant plankton result in unusually high fish productivity. The sea shores and spits are low; they are rich in vegetation and bird colonies. The Sea of Azov is the shallowest sea in the world, with the depth varying between 0.9 and 14 metres (3 and 46 ft). There is a constant outflo […truncated]",
+                "matched_section": "Geology and bathymetry",
+                "section_url": "https://en.wikipedia.org/wiki/Sea_of_Azov#Geology_and_bathymetry",
+                "section_content": "The International Hydrographic Organization defines the limit of the Sea of Azov in the Kertch Strait  [sic] as \"The limit of the Black Sea\", which is itself defined as \"A line joining Cape Takil and Cape Panaghia (45°02'N)\".\nThe sea is considered an internal sea of Russia and Ukraine, and its use is governed by an agreement between these countries ratified in 2003.\nThe sea is 360 kilometres (220 mi) long and 180 kilometres (110 mi) wide and has an area of 39,000 square kilometres (15,000 sq mi); it is the smallest sea within the countries of the former Soviet Union. The main rivers flowing into it are the Don and Kuban; they ensure that the waters of the sea have comparatively low salinity and are almost fresh in places, and also bring in huge volumes of silt and sand. Accumulation of sand and shells results in a smooth and low coastline, as well as in numerous spits and sandbanks.\nThe Sea of Azov is the shallowest sea in the world with an average depth of 7 metres (23 ft) and maximum depth of 14 metres (46 ft); in the bays, where silt has built up, the average depth is about 1 metre (3 ft). The sea bottom is also relatively flat with the depth gradually increasing from the coast to the centre. The Sea of Azov is an internal sea with passage to the Atlantic Ocean going through the Black, Marmara, Aegean and Mediterranean seas. It is connected to the Black Sea by the Strait of Kerch, which at its narrowest has a width of 4 kilometres (2.5 mi) and a maximum depth of 15 metres (49 ft). The narrowness of the Kerch Strait limits the water exchange with the Black Sea. As a result, the salinity of the Sea of Azov is low; in the open sea it is 10–12 on the Practical Salinity Scale (PSS), about one third of the salinity of the oceans; it is even lower (2–7 (PSS)) in the Taganrog Bay at the northeast end of the Sea. The long-term variations of salinity on the PSS are low, and are mostly caused by changes in humidity and precipitation.\nAlthough more than 20 rivers flow into the sea, mostly from the north, two of them, the Don and Kuban rivers, account for more than 90% of water inflow. The contribution of the Don is about twice that of the Kuban. The Kuban delta is located at the southeast, on the east side of the Kerch Strait. It is over 100 km long and covers a vast flooded area with numerous channels. Because of the spread, the delta has low contrast in satellite images, and is hardly visible in the map. The Don flows from the north into the large Taganrog Bay. The depth there varies between 2 and 9 metres, while the maximum depth is observed in the middle of the sea.\nTypical values of the annual inflow and outflow of water to the sea, averaged over the period from 1923 to 1985, are as follows: river inflow 38.6 km3, precipitation 15.5 km3, evaporation 34.6 km3, inflow from the Black Sea 36–38 km3, outflow 53–55 km3. Thus, about 17 km3 of fresh water is outflowing from the Azov Sea to the Black Sea. The depth of Azov Sea is decreasing, mostly due to the […later content omitted]",
+                "sections": [
+                  "Names",
+                  "History",
+                  "Prehistory",
+                  "Antiquity",
+                  "Azov campaigns of 1695–96 and 1736–37",
+                  "Crimean War 1853–1856",
+                  "21st century",
+                  "Geology and bathymetry",
+                  "Coastal features and major population centres",
+                  "Hydrology",
+                  "Climate",
+                  "Flora and fauna",
+                  "Plankton and benthos",
+                  "Fish",
+                  "Flora",
+                  "Fauna",
+                  "Migrating and invading species",
+                  "Economy and ecology"
+                ]
+              },
+              {
+                "title": "Sea of Marmara",
+                "description": "Sea between the Mediterranean and Black seas",
+                "url": "https://en.wikipedia.org/wiki/Sea_of_Marmara",
+                "lead": "The Sea of Marmara, also known as the Sea of Marmora, the Marmara Sea or Propontis /prəˈpɒntɪs/ (ancient Greek: Προποντίς /pro.ponˈdis/), is a small inland sea entirely within the borders of Turkey. It links the Black Sea and the Aegean Sea via the Bosporus and Dardanelles straits, separating Turkey's European and Asian sides. It has an area of 11,350 km2 (4,380 sq mi), and its dimensions are 280 km × 80 km (174 mi × 50 mi), considered as the smallest sea in the world. Its greatest depth is 1,370 m (4,490 ft).",
+                "matched_section": "Geography and hydrology",
+                "section_url": "https://en.wikipedia.org/wiki/Sea_of_Marmara#Geography_and_hydrology",
+                "section_content": "The International Hydrographic Organization defines the limits of the Sea of Marmara as follows:\n\nOn the West. The Dardanelles limit of the Aegean Sea [A line joining Kum Kale (26°11'E) and Cape Helles].\nOn the Northeast. A line joining Cape Rumili with Cape Anatoli (41°13′N).\nThe sea's south coast is heavily indented and includes the Gulf of İzmit (Turkish: İzmit Körfezi), the Gulf of Gemlik (Turkish: Gemlik Körfezi), the Gulf of Bandırma (Turkish: Bandırma Körfezi), and the Gulf of Erdek (Turkish: Erdek Körfezi).\n\nThe surface salinity of the Marmara averages about 22 parts per thousand, which is slightly more than that of the Black Sea, but only about two-thirds that of most oceans. The water is much more saline at the bottom of the sea, averaging a salinity of around 38 parts per thousand, similar to that of the Mediterranean Sea. This high-density saline water does not migrate to the surface as is also the case with the Black Sea. Water from the Susurluk, Biga (Granicus), and Gönen Rivers also reduces the salinity of the sea, though with less effect than on the Black Sea. With little land in Thrace draining southward, almost all of these rivers flow from Anatolia.\n\n\n=== Islands ===\nThere are two main groups of islands in the Sea of Marmara. To the north lie the Princes' Islands, an archipelago made up of the inhabited islands of Kınaliada, Burgazada, Heybeliada, Büyükada and Sedef Adası and several uninhabited islands including Sivriada, Yassıada, Kaşıkadası and Tavşanadası. The inhabited islands are readily accessible by ferry from both the European and Asian shores of İstanbul and the entire archipelago forms part of the conurbation.\nTo the south lie the Marmara Islands, an archipelago made up of the eponymous Marmara Island and three other inhabited islands – Avşa, Paşalimanı and Ekinlik – as well as of seventeen largely uninhabited islands including the prison island of Imralı whose most famous prisoner, since 1999, has been the PKK leader Abdullah Öcalan. These islands lie within Balıkesir province and are most readily accessible from Tekirdağ in Thrace or Erdek on the southern shore of the Sea of Marmara. In high summer additional ferries travel to Avşa and Marmara Islands from the centre of İstanbul to facilitate a growing tourist trade.\nThere are also a few individual islands elsewhere in the Sea of Marmara, such as Koç Adası, off Tuzla, which is privately owned by the Koç family of industrialists.",
+                "sections": [
+                  "Name",
+                  "Mythology",
+                  "Geography and hydrology",
+                  "Islands",
+                  "Environmental challenges",
+                  "Towns and cities",
+                  "Gallery"
+                ]
+              },
+              {
+                "title": "Sea",
+                "description": "Large body of salt water",
+                "url": "https://en.wikipedia.org/wiki/Sea",
+                "lead": "A sea is a large body of salt water. There are particular seas and the sea. The sea commonly refers to the ocean, the interconnected body of seawaters that spans most of Earth. Particular seas are either marginal seas, second-order sections of the oceanic sea (e.g. the Mediterranean Sea), or certain large, nearly landlocked bodies of water.\nThe salinity of water bodies varies widely, being lower near the surface and the mouths of large rivers and higher in the depths of the ocean; however, the relative proportions of dissolved salts vary little across the oceans. The most abundant solid dissolved in seawater is sodium chloride. The water also contains salts of magnesium, calcium, potassium, and mercury, among other elements, some in minute concentrations. A wide variety of organisms, including bacteria, protists, algae, plants, fungi, and animals live in various marine habitats and ecosystems throughout the seas. These range vertically from the sunlit surface and shoreline to the great depths and pressures of the cold, dark abyssal zone, and in latitude from the cold waters under polar ice caps to the warm waters of coral reefs in tropical regions. Many of the major groups of organ […truncated]",
+                "matched_section": "Sea level",
+                "section_url": "https://en.wikipedia.org/wiki/Sea#Sea_level",
+                "section_content": "Over most of geologic time, the sea level has been higher than it is today. The main factor affecting sea level over time is the result of changes in the oceanic crust, with a downward trend expected to continue in the very long term. At the Last Glacial Maximum, some 20,000 years ago, the sea level was about 125 metres (410 ft) lower than in present times (2025).\nFor at least the last 100 years, sea level has been rising at an average rate of about 1.8 millimetres (0.071 in) per year. Most of this rise can be attributed to an increase in the temperature of the sea due to climate change, and the resulting slight thermal expansion of the upper 500 metres (1,600 ft) of water. Additional contributions, as much as one quarter of the total, come from water sources on land, such as melting snow and glaciers and extraction of groundwater for irrigation and other agricultural and human needs.",
+                "sections": [
+                  "Definition",
+                  "Physical science",
+                  "Seawater",
+                  "Salinity",
+                  "Temperature",
+                  "pH value",
+                  "Oxygen concentration",
+                  "Light",
+                  "Sea level",
+                  "Waves",
+                  "Tsunami",
+                  "Currents",
+                  "Tides",
+                  "Ocean basins",
+                  "Coasts",
+                  "Water cycle",
+                  "Carbon cycle",
+                  "Life in the sea",
+                  "Marine habitats",
+                  "Algae and plants",
+                  "Animals and other marine life",
+                  "Humans and the sea",
+                  "History of navigation and exploration",
+                  "History of oceanography and deep sea exploration",
+                  "Law",
+                  "War",
+                  "Travel",
+                  "Trade",
+                  "Food",
+                  "Aquaculture",
+                  "Leisure",
+                  "Industry",
+                  "Power generation",
+                  "Extractive industries",
+                  "Fresh water production",
+                  "Indigenous sea peoples",
+                  "In culture",
+                  "Environmental issues",
+                  "Marine pollution"
+                ]
+              },
+              {
+                "title": "Aral Sea",
+                "description": "Lake in Kazakhstan and Uzbekistan",
+                "url": "https://en.wikipedia.org/wiki/Aral_Sea",
+                "lead": "The Aral Sea was an endorheic salt lake lying between Kazakhstan to its north and Uzbekistan to its south, which began shrinking in the 1960s and had largely dried up into desert by 2007. It was in the Aktobe and Kyzylorda regions of Kazakhstan and the Karakalpakstan autonomous region of Uzbekistan. The name roughly translates from Mongolic and Turkic languages to \"Sea of Islands\", a reference to the large number of islands (over 1,100) that once dotted its waters. The Aral Sea drainage basin encompasses Uzbekistan and parts of Afghanistan, Iran, Kazakhstan, Kyrgyzstan, Tajikistan, and Turkmenistan.\nFormerly the third-largest lake in the world with an area of 68,000 km2 (26,300 sq mi), the Aral Sea began shrinking in the 1960s after the rivers that fed it were diverted by Soviet irrigation projects. By 2007, it had declined to 10% of its original size, splitting into four lakes: the North Aral Sea, the eastern and western basins of the once far larger South Aral Sea, and the smaller intermediate Barsakelmes Lake. By 2009, the southeastern lake had disappeared and the southwestern lake had retreated to a thin strip at the western edge of the former southern sea. In subsequent years […truncated]",
+                "matched_section": "Aral Sea Basin Programme – 2",
+                "section_url": "https://en.wikipedia.org/wiki/Aral_Sea#Aral_Sea_Basin_Programme_–_2",
+                "section_content": "On 6 October 2002, the Heads of States met again to revise the ASBP program.  ASBP-2 was in place from 2003 to 2010. The main purpose of the ASBP-2 was to set up projects that covered a vast amount of environmental, socioeconomic and water management issues. The ASBP-2 was financed by organization such as the UNDP, World Bank, USAID, Asian Development Bank, and the governments of Switzerland, Japan, Finland, Norway and others.  Over 2 billion US Dollars was provided by the IFAS country members to the program.",
+                "sections": [
+                  "Formation",
+                  "Ecology",
+                  "Native fish",
+                  "Introduced fish",
+                  "Invertebrates",
+                  "History",
+                  "Naval",
+                  "Irrigation canals",
+                  "Impact on environment, economy, and public health",
+                  "Biology",
+                  "Vulnerable populations",
+                  "Solutions",
+                  "Proposed environmental solutions",
+                  "Restoration strategies",
+                  "ASBP-1",
+                  "ASBP: Phase Two",
+                  "ASBP: Phase Three",
+                  "Aral Sea Basin Programme – 2",
+                  "Aral Sea Basin Programme – 3",
+                  "ASBP-3: Direction One",
+                  "ASBP-3: Direction Two",
+                  "ASBP-3: Direction Three",
+                  "ASBP-3: Direction Four",
+                  "Technology",
+                  "North Aral Sea restoration work",
+                  "Future of South Aral Sea",
+                  "Institutional bodies",
+                  "Vozrozhdeniya Island",
+                  "Oil and gas exploration"
+                ]
+              },
+              {
+                "title": "Dead Sea",
+                "description": "Salt lake in the Levant",
+                "url": "https://en.wikipedia.org/wiki/Dead_Sea",
+                "lead": "The Dead Sea (Arabic: اَلْبَحْر الْمَيِّت, romanized: al-Baḥr al-Mayyit; or اَلْبَحْر الْمَيْت, al-Baḥr al-Mayt; Hebrew: יַם הַמֶּלַח, romanized: Yam hamMelaḥ), also known by other names, is a landlocked salt lake bordered by Jordan to the east, the West Bank to the west and Israel to the southwest. It lies in the endorheic basin of the Jordan Rift Valley, and its main tributary is the Jordan River.\nAs of 2025, the lake's surface is 439.78 metres (1,443 ft) below sea level, making its shores the lowest land-based elevation on Earth. It is 304 m (997 ft) deep, the deepest hypersaline lake in the world. With a salinity of 342 g/kg, or 34.2% (in 2011), it is one of the world's saltiest bodies of water, 9.6 times as salty as the ocean—and has a density of 1.24 kg/litre, which makes swimming similar to floating. This salinity makes for a harsh environment in which plants and animals cannot flourish, hence its name. The Dead Sea's main, northern basin is 50 kilometres (31 mi) long and 15 kilometres (9 mi) wide at its widest point.\nThe Dead Sea has attracted visitors from around the Mediterranean basin for thousands of years. It was one of the world's first health resorts, and it has been […truncated]",
+                "matched_section": "Link to the Red Sea",
+                "section_url": "https://en.wikipedia.org/wiki/Dead_Sea#Link_to_the_Red_Sea",
+                "section_content": "In May 2009 at the World Economic Forum, Jordan introduced plans for a \"Jordan National Red Sea Development Project\" (JRSP). This is a plan to convey seawater from the Red Sea near Aqaba to the Dead Sea. Water would be desalinated along the route to provide fresh water to Jordan, with the brine discharge sent to the Dead Sea for replenishment. Israel has expressed its support and will likely benefit from some of the water delivery to its Negev region.\nAt a regional conference in July 2009, officials expressed concern about the declining water levels. Some suggested industrial activities around the Dead Sea might need to be reduced. Others advised environmental measures to restore conditions such as increasing the volume of flow from the Jordan River to replenish the Dead Sea. Currently, only sewage and effluent from fish ponds run in the river's channel. Experts also stressed the need for strict conservation efforts. They said agriculture should not be expanded, sustainable support capabilities should be incorporated into the area and pollution sources should be reduced.\nIn October 2009, the Jordanians accelerated plans to extract around 300 million cubic metres (11 billion cubic feet) of water per year from the Red Sea, desalinate it for use as fresh water and send the waste water to the Dead Sea by tunnel, despite concerns about inadequate time to assess the potential environmental impact. According to Jordan's minister for water, General Maysoun Zu'bi, this project could be considered as the first phase of the Red Sea–Dead Sea Water Conveyance.\nIn December 2013, Israel, Jordan and the Palestinian Authority signed an agreement for laying a water pipeline to link the Red Sea with the Dead Sea. The pipeline would be 180 km (110 mi) long and is estimated to take up to five years to complete. In January 2015 it was reported that the level of water was dropping by 1 m (3.3 ft) a year.\nOn 27 November 2016, the Jordanian government shortlisted five consortia to implement the project. Jordan's ministry of Water and Irrigation said that the $100 million first phase of the project would begin construction in the first quarter of 2018, and would be completed by 2021. The project was officially abandoned in June 2021, having never broken ground.",
+                "sections": [
+                  "Names",
+                  "Geography",
+                  "Geology",
+                  "Formation theories",
+                  "Sedom Lagoon",
+                  "Salt deposits",
+                  "Lake formation",
+                  "Lake salinity",
+                  "Salt mounts formation",
+                  "Climate",
+                  "Chemistry",
+                  "Putative therapies",
+                  "Life forms",
+                  "Human settlement",
+                  "Human history",
+                  "Biblical period",
+                  "Hellenistic and Roman period",
+                  "Byzantine period",
+                  "Medieval period",
+                  "Modern times",
+                  "Tourism and leisure",
+                  "British Mandate period",
+                  "Israel",
+                  "Jordan",
+                  "Palestine (West Bank)",
+                  "Chemical industry",
+                  "West Bank",
+                  "Extraction",
+                  "Recession and environmental concerns",
+                  "Receding shoreline",
+                  "Sinkholes and their impact",
+                  "Link to the Red Sea"
+                ]
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "turn": 3,
+      "stop_reason": "tool_use",
+      "usage": {
+        "cache_creation": {
+          "ephemeral_1h_input_tokens": 0,
+          "ephemeral_5m_input_tokens": 12083
+        },
+        "cache_creation_input_tokens": 12083,
+        "cache_read_input_tokens": 10460,
+        "inference_geo": "global",
+        "input_tokens": 1,
+        "output_tokens": 124,
+        "server_tool_use": null,
+        "service_tier": "standard"
+      },
+      "content": [
+        {
+          "citations": null,
+          "text": "I have Lake Tanganyika's max depth: 1,471 m. Now I need the Caspian Sea's. Let me search directly.",
+          "type": "text"
+        },
+        {
+          "id": "toolu_01DfA18ZvNYP3zZmvra9AwGi",
+          "caller": {
+            "type": "direct"
+          },
+          "input": {
+            "query": "Caspian Sea largest inland body water"
+          },
+          "name": "search_wikipedia",
+          "type": "tool_use"
+        }
+      ],
+      "tool_results": [
+        {
+          "type": "tool_result",
+          "tool_use_id": "toolu_01DfA18ZvNYP3zZmvra9AwGi",
+          "content": "Search budget exhausted (6/6 search_wikipedia calls used). You must answer the question with the evidence you have already gathered. If your evidence is insufficient to give a confident, fully-cited answer, say what you don't know rather than fabricating. Do NOT issue further search calls — they will return this same message."
+        }
+      ]
+    },
+    {
+      "turn": 4,
+      "stop_reason": "end_turn",
+      "usage": {
+        "cache_creation": {
+          "ephemeral_1h_input_tokens": 0,
+          "ephemeral_5m_input_tokens": 12318
+        },
+        "cache_creation_input_tokens": 12318,
+        "cache_read_input_tokens": 10460,
+        "inference_geo": "global",
+        "input_tokens": 1,
+        "output_tokens": 273,
+        "server_tool_use": null,
+        "service_tier": "standard"
+      },
+      "content": [
+        {
+          "citations": null,
+          "text": "Based on the evidence I gathered:\n\n- **Lake Tanganyika** has a maximum depth of **1,471 m** (4,826 ft). [Lake Tanganyika — Geography](https://en.wikipedia.org/wiki/Lake_Tanganyika#Geography)\n- For the **Caspian Sea**, my searches did not surface a specific maximum-depth figure from Wikipedia content returned by the tool. I therefore cannot give a verified difference.\n\nWikipedia's article on the Caspian Sea exists, but my searches did not surface its specific maximum depth. I cannot calculate the difference faithfully without that verified figure.\n\n**Sources:**\n- [Lake Tanganyika — Geography](https://en.wikipedia.org/wiki/Lake_Tanganyika#Geography)",
+          "type": "text"
+        }
+      ],
+      "tool_results": null
+    }
+  ],
+  "trajectory_path": "/Users/bwh/workdir/git-box/ant-prompt-takehome/trajectories/20260504-220046-how-many-meters-deeper-is-lake-tanganyika-than-the-caspian-s.json"
+}

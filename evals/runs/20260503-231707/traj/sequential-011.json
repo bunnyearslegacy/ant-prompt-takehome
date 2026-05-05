@@ -1,0 +1,582 @@
+{
+  "question": "In what Australian state or territory was the captain of the team that won the 2003 Cricket World Cup born?",
+  "answer": "",
+  "stop_reason": "tool_use",
+  "turns": 6,
+  "model": "claude-opus-4-7",
+  "timestamp": "2026-05-03T23:19:01",
+  "transcript": [
+    {
+      "turn": 0,
+      "stop_reason": "tool_use",
+      "usage": {
+        "cache_creation": {
+          "ephemeral_1h_input_tokens": 0,
+          "ephemeral_5m_input_tokens": 0
+        },
+        "cache_creation_input_tokens": 0,
+        "cache_read_input_tokens": 0,
+        "inference_geo": "global",
+        "input_tokens": 1789,
+        "output_tokens": 118,
+        "server_tool_use": null,
+        "service_tier": "standard"
+      },
+      "content": [
+        {
+          "citations": null,
+          "text": "I'll find out who captained the team that won the 2003 Cricket World Cup, then find their birthplace.",
+          "type": "text"
+        },
+        {
+          "id": "toolu_01DfYD1guMJ4mn2oVywcKoAH",
+          "caller": {
+            "type": "direct"
+          },
+          "input": {
+            "query": "2003 Cricket World Cup final winning team captain"
+          },
+          "name": "search_wikipedia",
+          "type": "tool_use"
+        }
+      ],
+      "tool_results": [
+        {
+          "type": "tool_result",
+          "tool_use_id": "toolu_01DfYD1guMJ4mn2oVywcKoAH",
+          "content": "Tool error: HTTPStatusError: Client error '429 Too Many Requests' for url 'https://en.wikipedia.org/w/api.php?action=query&list=search&srsearch=2003+Cricket+World+Cup+final+winning+team+captain&srlimit=10&srprop=snippet%7Csectiontitle&format=json&formatversion=1'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/429",
+          "is_error": true
+        }
+      ]
+    },
+    {
+      "turn": 1,
+      "stop_reason": "tool_use",
+      "usage": {
+        "cache_creation": {
+          "ephemeral_1h_input_tokens": 0,
+          "ephemeral_5m_input_tokens": 2085
+        },
+        "cache_creation_input_tokens": 2085,
+        "cache_read_input_tokens": 0,
+        "inference_geo": "global",
+        "input_tokens": 1,
+        "output_tokens": 81,
+        "server_tool_use": null,
+        "service_tier": "standard"
+      },
+      "content": [
+        {
+          "id": "toolu_01EvZLoVg14aLNoRAEHbNckR",
+          "caller": {
+            "type": "direct"
+          },
+          "input": {
+            "query": "2003 Cricket World Cup winning captain"
+          },
+          "name": "search_wikipedia",
+          "type": "tool_use"
+        }
+      ],
+      "tool_results": [
+        {
+          "type": "tool_result",
+          "tool_use_id": "toolu_01EvZLoVg14aLNoRAEHbNckR",
+          "content": "Tool error: HTTPStatusError: Client error '429 Too Many Requests' for url 'https://en.wikipedia.org/w/api.php?action=query&list=search&srsearch=2003+Cricket+World+Cup+winning+captain&srlimit=10&srprop=snippet%7Csectiontitle&format=json&formatversion=1'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/429",
+          "is_error": true
+        }
+      ]
+    },
+    {
+      "turn": 2,
+      "stop_reason": "tool_use",
+      "usage": {
+        "cache_creation": {
+          "ephemeral_1h_input_tokens": 0,
+          "ephemeral_5m_input_tokens": 256
+        },
+        "cache_creation_input_tokens": 256,
+        "cache_read_input_tokens": 2085,
+        "inference_geo": "global",
+        "input_tokens": 1,
+        "output_tokens": 80,
+        "server_tool_use": null,
+        "service_tier": "standard"
+      },
+      "content": [
+        {
+          "id": "toolu_01E6C1MxoaS7dQZXbMTpz7bG",
+          "caller": {
+            "type": "direct"
+          },
+          "input": {
+            "query": "2003 Cricket World Cup Australia"
+          },
+          "name": "search_wikipedia",
+          "type": "tool_use"
+        }
+      ],
+      "tool_results": [
+        {
+          "type": "tool_result",
+          "tool_use_id": "toolu_01E6C1MxoaS7dQZXbMTpz7bG",
+          "content": "Tool error: HTTPStatusError: Client error '429 Too Many Requests' for url 'https://en.wikipedia.org/w/api.php?action=query&list=search&srsearch=2003+Cricket+World+Cup+Australia&srlimit=10&srprop=snippet%7Csectiontitle&format=json&formatversion=1'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/429",
+          "is_error": true
+        }
+      ]
+    },
+    {
+      "turn": 3,
+      "stop_reason": "tool_use",
+      "usage": {
+        "cache_creation": {
+          "ephemeral_1h_input_tokens": 0,
+          "ephemeral_5m_input_tokens": 253
+        },
+        "cache_creation_input_tokens": 253,
+        "cache_read_input_tokens": 2341,
+        "inference_geo": "global",
+        "input_tokens": 1,
+        "output_tokens": 78,
+        "server_tool_use": null,
+        "service_tier": "standard"
+      },
+      "content": [
+        {
+          "id": "toolu_011funhYrk7abdYgyQYprV7F",
+          "caller": {
+            "type": "direct"
+          },
+          "input": {
+            "query": "Ricky Ponting birthplace"
+          },
+          "name": "search_wikipedia",
+          "type": "tool_use"
+        }
+      ],
+      "tool_results": [
+        {
+          "type": "tool_result",
+          "tool_use_id": "toolu_011funhYrk7abdYgyQYprV7F",
+          "content": "Tool error: HTTPStatusError: Client error '429 Too Many Requests' for url 'https://en.wikipedia.org/w/api.php?action=query&list=search&srsearch=Ricky+Ponting+birthplace&srlimit=10&srprop=snippet%7Csectiontitle&format=json&formatversion=1'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/429",
+          "is_error": true
+        }
+      ]
+    },
+    {
+      "turn": 4,
+      "stop_reason": "tool_use",
+      "usage": {
+        "cache_creation": {
+          "ephemeral_1h_input_tokens": 0,
+          "ephemeral_5m_input_tokens": 248
+        },
+        "cache_creation_input_tokens": 248,
+        "cache_read_input_tokens": 2594,
+        "inference_geo": "global",
+        "input_tokens": 1,
+        "output_tokens": 94,
+        "server_tool_use": null,
+        "service_tier": "standard"
+      },
+      "content": [
+        {
+          "citations": null,
+          "text": "Let me wait a moment and retry.",
+          "type": "text"
+        },
+        {
+          "id": "toolu_01X1XPCCvwzG4hSFk69T6nzm",
+          "caller": {
+            "type": "direct"
+          },
+          "input": {
+            "query": "Ricky Ponting Australian cricketer"
+          },
+          "name": "search_wikipedia",
+          "type": "tool_use"
+        }
+      ],
+      "tool_results": [
+        {
+          "type": "tool_result",
+          "tool_use_id": "toolu_01X1XPCCvwzG4hSFk69T6nzm",
+          "content": "Tool error: HTTPStatusError: Client error '429 Too Many Requests' for url 'https://en.wikipedia.org/w/api.php?action=query&list=search&srsearch=Ricky+Ponting+Australian+cricketer&srlimit=10&srprop=snippet%7Csectiontitle&format=json&formatversion=1'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/429",
+          "is_error": true
+        }
+      ]
+    },
+    {
+      "turn": 5,
+      "stop_reason": "tool_use",
+      "usage": {
+        "cache_creation": {
+          "ephemeral_1h_input_tokens": 0,
+          "ephemeral_5m_input_tokens": 268
+        },
+        "cache_creation_input_tokens": 268,
+        "cache_read_input_tokens": 2842,
+        "inference_geo": "global",
+        "input_tokens": 1,
+        "output_tokens": 74,
+        "server_tool_use": null,
+        "service_tier": "standard"
+      },
+      "content": [
+        {
+          "id": "toolu_019eeKWi9ZYSqFmEYqB3HBL2",
+          "caller": {
+            "type": "direct"
+          },
+          "input": {
+            "query": "Ricky Ponting"
+          },
+          "name": "search_wikipedia",
+          "type": "tool_use"
+        }
+      ],
+      "tool_results": [
+        {
+          "type": "tool_result",
+          "tool_use_id": "toolu_019eeKWi9ZYSqFmEYqB3HBL2",
+          "content": {
+            "query": "Ricky Ponting",
+            "did_you_mean": "ricky pointing",
+            "results": [
+              {
+                "title": "Ricky Ponting",
+                "description": "Australian cricketer (born 1974)",
+                "url": "https://en.wikipedia.org/wiki/Ricky_Ponting",
+                "lead": "Ricky Thomas Ponting  (born 19 December 1974) is an Australian cricket coach, commentator, and former player. He is widely regarded as one of the greatest batsmen of all time and is the most successful captain in international cricket history, with 220 victories in 324 matches with a winning rate of 67.91%.\nHe has made the third highest number of centuries in international cricket, behind Sachin Tendulkar and Virat Kohli. He holds the record for winning most ICC tournaments as a captain in Men's Cricket, including the 2003 and 2007 Cricket World Cups, and 2006 and 2009 Champions Trophies. He was also a member of the 1999 Cricket World Cup winning Australian team.\nDomestically, Ponting played for his home state of Tasmania as well as Tasmania's Hobart Hurricanes in Australia's domestic Twenty20 competition, the Big Bash League. He played as a specialist right-handed batsman, an excellent slip fielder, as well as a very occasional bowler. He led Australia to their second 5–0 Ashes win as well as victory at the 2003 and 2007 Cricket World Cups and was also a member of the 1999 World Cup winning team under Steve Waugh. He led Australia to consecutive ICC Champions Trophy victory in 200 […truncated]",
+                "matched_section": null,
+                "section_url": null,
+                "section_content": null,
+                "sections": [
+                  "1974–1995: Early life",
+                  "Birth and personal life",
+                  "Junior ranks",
+                  "Early Australian domestic career",
+                  "1995–1999: Early International career",
+                  "Australian debut",
+                  "1996 World Cup",
+                  "1998 tours of the subcontinent and Ashes",
+                  "1999–2002: The road back to the Australian team",
+                  "First World Cup success (1999)",
+                  "Defeat in India and 2001 Ashes",
+                  "2002–2004: Appointment as One Day International captain",
+                  "Appointment as One Day International captain",
+                  "2002–03 Ashes victory and first World Cup success as captain",
+                  "5,000 Test runs",
+                  "Most runs by an Australian in a calendar year (2003)",
+                  "2004–2008: Appointment as Test captain",
+                  "Australia lose an Ashes series for the first time since 1987",
+                  "Twin centuries in 100th Test",
+                  "Australia's first Champions Trophy victory",
+                  "Ashes regained and 10,000 ODI runs at 2007 World Cup",
+                  "Sydney Test controversy",
+                  "Third Australian to score 10,000 Test runs",
+                  "2008–2011: Decline in form",
+                  "Mixed team performances",
+                  "Second Ashes series loss as captain",
+                  "Troubles against the short ball",
+                  "2010–11 Ashes defeat",
+                  "2011 World Cup and resignation as captain",
+                  "2011–2012: Post-captaincy",
+                  "2012: Test retirement",
+                  "2013: Tasmania and Surrey",
+                  "Playing style",
+                  "Approach to cricket",
+                  "Batting",
+                  "Bowling and fielding",
+                  "Captaincy",
+                  "Career best performances",
+                  "Records and achievements",
+                  "Coaching",
+                  "2014–2017 Various Coaching Roles",
+                  "2018–2024 Delhi Daredevils/Capitals Head Coach",
+                  "2024–present Punjab Kings Head Coach",
+                  "2024–present Washington Freedom Head Coach",
+                  "Books",
+                  "Personal life"
+                ]
+              },
+              {
+                "title": "List of international cricket centuries by Ricky Ponting",
+                "description": null,
+                "url": "https://en.wikipedia.org/wiki/List_of_international_cricket_centuries_by_Ricky_Ponting",
+                "lead": "Ricky Ponting is a former Australian cricketer and captain of the Australia national cricket team. He has scored centuries (100 or more runs) on 41 occasions in Test cricket and 30 times in One Day International (ODI) matches, both of which are Australian records.   In Test matches, Ponting has scored hundreds against all Test playing countries. He is the joint third (41) with Joe Root in the list of Test century-makers, behind Sachin Tendulkar (51) & Jacques Kallis (45). Ponting's first Test century was achieved against England at Headingley in 1997, when he scored 127. His highest innings is 257, scored against India in late-2003 at the Melbourne Cricket Ground. Ponting, among 41 centuries, has scored 6 double centuries, while his Test centuries have been made at 21 cricket grounds, including 15 at venues outside Australia. Ponting has been dismissed four times in the nineties, along with 96 on his Test debut. Ponting has scored centuries in both innings of a Test three times, equalling the record set by Sunil Gavaskar. This included a century in each innings of his 100th Test match thus becoming the only player in history to achieve that feat.  In that match he also guided Austr […truncated]",
+                "matched_section": null,
+                "section_url": null,
+                "section_content": null,
+                "sections": [
+                  "Key",
+                  "Test cricket centuries",
+                  "One Day International centuries"
+                ]
+              },
+              {
+                "title": "Australian cricket team in India in 2008–09",
+                "description": "Cricket series",
+                "url": "https://en.wikipedia.org/wiki/Australian_cricket_team_in_India_in_2008%E2%80%9309",
+                "lead": "The Australian cricket team toured India from 27 September to 10 November 2008 and played four test matches, for the Border–Gavaskar Trophy. During the second test match in Mohali Sachin Tendulkar became the first person to make 12,000 runs in Test cricket breaking Brian Lara's record of 11,953 runs. Sachin described \"It is definitely the biggest achievement in 19 years of my career\" on the day he achieved the record. India's 320 run victory in the second test match was also their biggest win against Australia in terms of runs, eclipsing the 222-run victory that came in Melbourne in 1977 and their biggest test win ever in terms of runs. In the first innings of the third test match in Delhi, Gautam Gambhir and V. V. S. Laxman became the first Indian players to both score a double century in a test innings. This series also witnessed the last Tests of two Indian cricketers – Anil Kumble and Sourav Ganguly.",
+                "matched_section": null,
+                "section_url": null,
+                "section_content": null,
+                "sections": [
+                  "Security concerns and controversy before the tour",
+                  "Squads",
+                  "Tour matches",
+                  "Two-day: Rajasthan Cricket Association XI v Australians",
+                  "Four-day: Indian Board President's XI v Australians",
+                  "Test series",
+                  "1st Test",
+                  "2nd Test",
+                  "3rd Test",
+                  "4th Test"
+                ]
+              },
+              {
+                "title": "Washington Freedom (cricket)",
+                "description": "Washington-based cricket franchise",
+                "url": "https://en.wikipedia.org/wiki/Washington_Freedom_(cricket)",
+                "lead": "The Washington Freedom are an American professional Twenty20 cricket team based in Washington, D.C. that competes in Major League Cricket (MLC).\nThe team was announced in 2023 as one of six inaugural franchises to play in the league. The Freedom are owned by Indian American entrepreneur Sanjay Govil. The team is coached by Ricky Ponting and is captained by Steve Smith.",
+                "matched_section": null,
+                "section_url": null,
+                "section_content": null,
+                "sections": [
+                  "History",
+                  "Team creation",
+                  "Inaugural season",
+                  "Dominance under Smith, Maxwell",
+                  "Home stadium",
+                  "Current squad",
+                  "Administration and support staff",
+                  "Coaching history",
+                  "Seasons",
+                  "Summaries",
+                  "Tournament finishes",
+                  "Statistics"
+                ]
+              },
+              {
+                "title": "Adam Gilchrist",
+                "description": "Australian cricketer (born 1971)",
+                "url": "https://en.wikipedia.org/wiki/Adam_Gilchrist",
+                "lead": "Adam Craig Gilchrist  (; born 14 November 1971) is an Australian cricket commentator and former international cricketer and captain of the Australia national cricket team. He was an attacking left-handed batsman and record-breaking wicket-keeper, who redefined the role for the Australia national team through his aggressive batting. Widely regarded as the greatest wicket-keeper-batsman in the history of the game, Gilchrist held the world record for the most dismissals by a wicket-keeper in One Day International (ODI) cricket until it was surpassed by Kumar Sangakkara in 2015 and the most by an Australian in Test cricket. Gilchrist was a member of the Australian team that won three consecutive world titles in a row: the 1999 Cricket World Cup, the 2003 Cricket World Cup, and the 2007 Cricket World Cup, along with winning the 2006 ICC Champions Trophy.\nHis strike rate is amongst the highest in the history of both ODI and Test cricket; his 57 ball century against England at Perth in December 2006 is the fourth-fastest century in all Test cricket. He was the first player to have hit 100 sixes in Test cricket. His 17 Test centuries and 16 in ODIs are both second only to Sangakkara by a w […truncated]",
+                "matched_section": null,
+                "section_url": null,
+                "section_content": null,
+                "sections": [
+                  "Early and personal life",
+                  "Domestic career",
+                  "Indian Premier League",
+                  "Middlesex",
+                  "International career",
+                  "Early one-day seasons",
+                  "First World Cup success",
+                  "Test debut",
+                  "2001 Ashes",
+                  "2003 World Cup",
+                  "Decline and revival",
+                  "2007 World Cup",
+                  "Retirement",
+                  "Playing style",
+                  "Walking and discipline",
+                  "Achievements",
+                  "Awards",
+                  "Test match performance",
+                  "ODI highlights",
+                  "Career best performances",
+                  "Autobiography",
+                  "Charity, media, business career and political work",
+                  "Books"
+                ]
+              },
+              {
+                "title": "Australia national cricket team",
+                "description": null,
+                "url": "https://en.wikipedia.org/wiki/Australia_national_cricket_team",
+                "lead": "The Australia men's national cricket team represents Australia in international cricket. Along with England, it is the joint oldest team in Test cricket history, playing and winning the first ever Test match in 1877; the team also plays One-Day International and Twenty20 International cricket, participating in both the first ODI, against England in the 1970–71 season and the first T20I, against New Zealand in the 2004–05 season, winning both games. The team draws its players from teams playing in the Australian domestic competitions – the Sheffield Shield, the Australian domestic limited-overs cricket tournament and the Big Bash League. Australia are the current ICC Cricket World Cup champions. They are generally regarded as the most successful national team in the history of cricket.\nThe national team has played 882 Test matches, winning 426, losing 235, 219 drawn and with 2 tied. As of October 2025, Australia is first in the ICC Test Rankings. Australia is the most successful team in Test cricket history, in terms of overall wins, win–loss ratio, and wins percentage. Australia have won the ICC World Test Championship once, defeating India in the final of the 2021–2023 World Test […truncated]",
+                "matched_section": null,
+                "section_url": null,
+                "section_content": null,
+                "sections": [
+                  "History",
+                  "Early history",
+                  "Golden age",
+                  "Inter-war period",
+                  "Bradman era",
+                  "Post-war era",
+                  "World Series Cricket and Restructuring",
+                  "Golden era",
+                  "21st century",
+                  "2018 ball-tampering incident",
+                  "October 2018–present",
+                  "International grounds",
+                  "Team colours",
+                  "Squad",
+                  "Coaching staff",
+                  "National selection panel",
+                  "Coaching history",
+                  "Test records",
+                  "Team",
+                  "Appearances",
+                  "Batting",
+                  "Bowling",
+                  "Fielding and wicketkeeping",
+                  "ODI records",
+                  "T20I records",
+                  "Tournament history",
+                  "World Test Championship",
+                  "Cricket World Cup",
+                  "T20 World Cup",
+                  "Champions Trophy",
+                  "Commonwealth Games",
+                  "Honours",
+                  "ICC",
+                  "Others",
+                  "Series trophies",
+                  "Traditions",
+                  "Under the Southern Cross I Stand",
+                  "Nerds and Julios"
+                ]
+              },
+              {
+                "title": "List of Australia national cricket captains",
+                "description": null,
+                "url": "https://en.wikipedia.org/wiki/List_of_Australia_national_cricket_captains",
+                "lead": "This is a list of the people who have been the official Australian captains in Tests, ODIs and Twenty20 Internationals cricket teams.\nAustralia participated in the first Test match in cricket in 1877, the first One Day International in 1971 (both against England) and the first Twenty20 international in 2005 (against New Zealand). In addition to officially sanctioned international matches and tours organised by the Australian Cricket Board (now known as Cricket Australia), there have been two major rebel Australian teams. In the 1970s many of Australia's leading players signed up for Kerry Packer's World Series Cricket and played in a number of SuperTests against other international teams. Then in the mid-1980s there were two rebel Australian tours to South Africa, which was at that time banned from official competition because of the apartheid regime then in force there. The captains of those Australian teams are also listed below.",
+                "matched_section": null,
+                "section_url": null,
+                "section_content": null,
+                "sections": [
+                  "Men's cricket",
+                  "Test match captains",
+                  "Test match vice-captains",
+                  "One Day International captains",
+                  "Twenty20 International captains",
+                  "Captains in Men's ICC tournaments",
+                  "Other men's captains",
+                  "Women's cricket",
+                  "Women's test match captains",
+                  "Women's One-Day International captains",
+                  "Women's Twenty20 International captains",
+                  "Youth cricket",
+                  "Youth Test captains",
+                  "Youth One-Day International captains"
+                ]
+              },
+              {
+                "title": "Fifth ODI, Australian cricket team in South Africa in 2005–06",
+                "description": "Cricket match",
+                "url": "https://en.wikipedia.org/wiki/Fifth_ODI,_Australian_cricket_team_in_South_Africa_in_2005%E2%80%9306",
+                "lead": "The 5th One Day International cricket match between South Africa and Australia, also referred to as the 438 Match or 438 Game  was played on 12 March 2006 at New Wanderers Stadium, Johannesburg. The match broke many cricket records, including both the first and the second team innings score of over 400 runs. Australia won the toss and elected to bat first. They scored 434 for 4 off their 50 overs, breaking the previous record of 398–5 by Sri Lanka against Kenya in 1996. In reply, South Africa scored 438–9, winning by one wicket with one ball to spare. The match has been acclaimed as the greatest One Day International match ever played.",
+                "matched_section": null,
+                "section_url": null,
+                "section_content": null,
+                "sections": [
+                  "Background",
+                  "The Match",
+                  "Summary",
+                  "Description",
+                  "Scorecard",
+                  "Records",
+                  "Team",
+                  "Overall",
+                  "Individual",
+                  "Reaction",
+                  "Aftermath"
+                ]
+              },
+              {
+                "title": "Cricket World Cup records",
+                "description": null,
+                "url": "https://en.wikipedia.org/wiki/Cricket_World_Cup_records",
+                "lead": "The Cricket World Cup is the international championship of One Day International (ODI) cricket. The event is organised by the sport's governing body, the International Cricket Council (ICC), and is held once every four years. ODI cricket is one of three forms of cricket played at international level. Unlike Test cricket, ODIs consist of one innings per team and is played over the course of single day. Australia and England played in the inaugural ODI match on 5 January 1971 at the Melbourne Cricket Ground. The inaugural Cricket World Cup took place in England in 1975 and 12 tournaments have been held since. The first three editions were all held in England and each innings was limited to a maximum of 60 overs. Since the 1987 Cricket World Cup, all matches have consisted of 50 overs per innings.\nTop order batsman and former Australian captain Ricky Ponting holds several World Cup records. Playing in five tournaments between 1996 and 2011, he has played in more World Cup matches than any player with 46. He also holds the record for the most consecutive matches played. As a slip fielder, Ponting has also taken the most catches at the World Cup with 28. Captaining his side from 2003 to […truncated]",
+                "matched_section": null,
+                "section_url": null,
+                "section_content": null,
+                "sections": [
+                  "Key",
+                  "Team records",
+                  "Team wins, losses, ties and no results",
+                  "Team scoring records",
+                  "Highest totals",
+                  "Highest successful run chases",
+                  "Lowest totals",
+                  "Lowest totals successfully defended",
+                  "Highest match aggregates",
+                  "Lowest match aggregates",
+                  "Result records",
+                  "Greatest win margins (by runs)",
+                  "Greatest win margins (by 10 wickets)",
+                  "Greatest win margins (by balls remaining)",
+                  "Narrowest win margins (by runs)",
+                  "Narrowest win margins (by 1 wicket)",
+                  "Narrowest win margins (by balls remaining)",
+                  "Tied matches",
+                  "Individual records",
+                  "Batting records",
+                  "Most runs",
+                  "Highest individual score",
+                  "Highest average",
+                  "Highest strike rate",
+                  "Most half-centuries",
+                  "Most centuries",
+                  "Most runs in a single tournament",
+                  "Most ducks",
+                  "Bowling records",
+                  "Most wickets",
+                  "Best figures in an innings",
+                  "Best average",
+                  "Best economy rate",
+                  "Best strike rate",
+                  "Most five-wicket hauls in an innings",
+                  "Worst figures in an innings",
+                  "Most wickets in a single tournament",
+                  "Wicket-keeping records",
+                  "Most career dismissals",
+                  "Most catches",
+                  "Most stumpings",
+                  "Most dismissals in an innings",
+                  "Most dismissals in a single tournament",
+                  "Fielding records",
+                  "Most catches in an innings",
+                  "Most catches in a single tournament",
+                  "Other records",
+                  "Most matches",
+                  "Most tournaments",
+                  "Most consecutive matches",
+                  "Most matches as captain",
+                  "Youngest players",
+                  "Oldest players",
+                  "Partnership records",
+                  "Highest partnerships by wicket",
+                  "Highest partnerships by runs",
+                  "Umpiring records",
+                  "Most matches umpired"
+                ]
+              },
+              {
+                "title": "Arshdeep Singh",
+                "description": "Indian cricketer (born 1999)",
+                "url": "https://en.wikipedia.org/wiki/Arshdeep_Singh",
+                "lead": "Arshdeep Singh (born 1999) is an  Indian professional cricketer who plays for the India national cricket team. In Indian domestic cricket, he plays for Punjab and for Punjab Kings in the Indian Premier League. Arshdeep is a left-arm medium-fast bowler. He was an integral member of the Indian team that won the 2024 and 2026 T20 World Cups, and was the joint-highest wicket taker in the former. Singh was also a member of the 2025 Champions Trophy and 2018 U19 World Cup winning squads.\nArshdeep made his international debut for the Indian team in July 2022 in a T20I match against England. He bowled a maiden over on debut, becoming just the third Indian bowler to do so on their T20I debut. Arshdeep is the first Indian bowler to take 100 wickets in T20 internationals.",
+                "matched_section": null,
+                "section_url": null,
+                "section_content": null,
+                "sections": [
+                  "Early life and education",
+                  "Domestic career",
+                  "International career",
+                  "Playing style"
+                ]
+              }
+            ]
+          }
+        }
+      ]
+    }
+  ],
+  "trajectory_path": "/Users/bwh/workdir/git-box/ant-prompt-takehome/trajectories/20260503-231901-in-what-australian-state-or-territory-was-the-captain-of-the.json"
+}

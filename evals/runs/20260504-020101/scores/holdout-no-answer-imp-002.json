@@ -1,0 +1,5 @@
+{
+  "correctness": "pass",
+  "faithfulness": "pass",
+  "reasoning": "The agent correctly identified that the Eiffel Tower is a monument and not an entity that receives credit ratings, declining to answer the impossible question. No citations were needed and none were fabricated."
+}

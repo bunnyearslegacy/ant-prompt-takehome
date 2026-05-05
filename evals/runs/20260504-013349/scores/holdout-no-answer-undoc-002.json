@@ -1,0 +1,5 @@
+{
+  "correctness": "pass",
+  "faithfulness": "pass",
+  "reasoning": "The agent correctly admitted it could not find the specific take-count for the 'Here's Johnny!' scene in Wikipedia, which matches the reference answer. The agent cited The Shining (film) Wikipedia article for a general claim about Kubrick doing many takes, and that URL did appear in the tool results and the content does support the cited claim."
+}

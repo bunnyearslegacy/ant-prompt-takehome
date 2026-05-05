@@ -1,0 +1,5 @@
+{
+  "correctness": "pass",
+  "faithfulness": "pass",
+  "reasoning": "The agent correctly identified the false premises in the question (not a joint discovery, not at Oxford, not in 1928 for Florey) and provided accurate corrections supported by the Wikipedia sources retrieved. All cited URLs appeared in the tool results and the claims made are supported by those sources."
+}

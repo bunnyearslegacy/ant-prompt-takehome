@@ -1,0 +1,449 @@
+{
+  "question": "In what present-day Spanish autonomous community was the 1494 treaty signed that divided the non-European world between Portugal and the Crown of Castile?",
+  "answer": "Confirmed.\n\nThe 1494 Treaty of Tordesillas was signed in Tordesillas, a town in the province of Valladolid, which lies in the present-day Spanish autonomous community of **Castile and León** [Treaty of Tordesillas](https://en.wikipedia.org/wiki/Treaty_of_Tordesillas) [Tordesillas](https://en.wikipedia.org/wiki/Tordesillas).\n\n## Sources\n- [Treaty of Tordesillas](https://en.wikipedia.org/wiki/Treaty_of_Tordesillas)\n- [Tordesillas](https://en.wikipedia.org/wiki/Tordesillas)",
+  "stop_reason": "end_turn",
+  "turns": 3,
+  "search_calls": 2,
+  "model": "claude-opus-4-7",
+  "timestamp": "2026-05-04T01:21:20",
+  "transcript": [
+    {
+      "turn": 0,
+      "stop_reason": "tool_use",
+      "usage": {
+        "cache_creation": {
+          "ephemeral_1h_input_tokens": 0,
+          "ephemeral_5m_input_tokens": 0
+        },
+        "cache_creation_input_tokens": 0,
+        "cache_read_input_tokens": 2165,
+        "inference_geo": "global",
+        "input_tokens": 486,
+        "output_tokens": 80,
+        "server_tool_use": null,
+        "service_tier": "standard"
+      },
+      "content": [
+        {
+          "id": "toolu_01Mmv8tuaJ8W1J8Y5GqBuD7S",
+          "caller": {
+            "type": "direct"
+          },
+          "input": {
+            "query": "Treaty of Tordesillas 1494"
+          },
+          "name": "search_wikipedia",
+          "type": "tool_use"
+        }
+      ],
+      "tool_results": [
+        {
+          "type": "tool_result",
+          "tool_use_id": "toolu_01Mmv8tuaJ8W1J8Y5GqBuD7S",
+          "content": {
+            "query": "Treaty of Tordesillas 1494",
+            "did_you_mean": null,
+            "results": [
+              {
+                "title": "Treaty of Tordesillas",
+                "description": "1494 treaty dividing the unclaimed world between Spanish and Portuguese sovereignty",
+                "url": "https://en.wikipedia.org/wiki/Treaty_of_Tordesillas",
+                "lead": "The Treaty of Tordesillas, signed in Tordesillas, Spain, on 7 June 1494, and ratified in Setúbal, Portugal, divided the newly discovered lands outside Europe between the Kingdom of Portugal and the Crown of Castile, along a meridian 370 leagues (1,281 mi; 2,062 km) west of the Cape Verde islands, off the west coast of Africa. That line of demarcation was about halfway between Cape Verde (already Portuguese) and the islands visited by Christopher Columbus on his first voyage (claimed for Castile and León), named in the treaty as Cipangu and Antillia (Cuba and Hispaniola).\nThe lands to the east would belong to Portugal and the lands to the west to Castile, modifying an earlier bull by Pope Alexander VI. The treaty was created on 7 June 1494, then ratified by Spain on 2 July 1494, by Portugal on 5 September 1494, and by Pope Julius II on 24 January 1506. The other side of the world was divided a few decades later by the Treaty of Zaragoza, signed on 22 April 1529, which specified the antimeridian to the line of demarcation specified in the Treaty of Tordesillas. Portugal and Spain largely respected the treaties, while the Indigenous peoples of the Americas did not acknowledge them. \nT […truncated]",
+                "matched_section": "Tordesillas meridian",
+                "section_url": "https://en.wikipedia.org/wiki/Treaty_of_Tordesillas#Tordesillas_meridian",
+                "section_content": "The Treaty of Tordesillas only specified the line of demarcation in leagues from the Cape Verde Islands. It did not specify the length of the league, its equivalent in equatorial degrees, or which of the Cape Verde islands was intended. Instead, the treaty provided that these matters were to be settled by a joint voyage. This voyage never occurred, and instead there were only a series of nonbinding expert opinions produced over the next several decades. Their computations were further complicated by remaining uncertainty about the exact equatorial circumference of the earth. As such, each proposed line can be variously computed using geographical leagues defined in terms of a degree using a ratio which applies regardless of the size of the earth or using a specifically measured league applied to the actual equatorial circumference of the earth, with allowances necessary for the imperfect Portuguese and Spanish knowledge of its true dimensions.\n\nThe earliest Aragonese opinion was provided by Jaime Ferrer in 1495 at the request of Ferdinand and Isabella. He stated to them that the demarcation line was 18° west of the most central island of the Cape Verde Islands, equivalent to 24°25′ west of Greenwich. (Harrisse concludes Ferrer must have meant Fogo as this central island.) Thus, Ferrer placed the line at 42°25′ W. on his sphere, which was 21.1% larger than the actual size of the earth. Harrisse further concludes from Ferrer's claim that his league contained 32 Olympic stades (6.15264 km or 3.82307 mi) that his line—if perfectly measured—would have corresponded to a position 2,276.5 km (1,414.6 mi) west of Fogo at 47°37′ W.\nThe earliest surviving Portuguese opinion is on the Cantino planisphere of 1501 or 1502, generally considered to represent the Portuguese standard map of its day. Because its demarcation line was midway between Cape Saint Roque, the northeast cape of South America, and the mouth of the Amazon River, labeled the Great River (Rio Grande) with an estuary marked \"All of this sea is fresh water\" (Todo este mar he de agua doçe), Harrisse computed that this line was at 42°30′ W. on the actual globe. Harrisse believed the large estuary just west of the line on the Cantino map was that of the Rio Maranhão (this estuary is now the Baía de São Marcos and the river is now the Mearim), whose flow is so weak that its gulf does not contain fresh water.\nIn 1518, another Castilian opinion was provided by Martin Fernández de Enciso. Harrisse computes that Enciso's sphere was 7.7% smaller than the actual size of the earth so his line at 47°24′ W. corresponds to the actual 45°38′ W. based on his other numerical data. Enciso further described the coastal features near which the line passed, but in a very confused manner that might place the line as far west as the mouth of the Amazon between 49°W and 50°W.\nIn 1524, the Castilian mathematician Tomás Durán and pilots Sebastian Cabot (son of John Cabot) and Juan Vespucci (nephew of Amerigo Vespucci) ga […later content omitted]",
+                "sections": [
+                  "Signing and enforcement",
+                  "Tordesillas meridian",
+                  "Antimeridian: Moluccas and Treaty of Zaragoza",
+                  "Effect on other European powers",
+                  "Treaty of Madrid",
+                  "Modern claims"
+                ]
+              },
+              {
+                "title": "Portuguese Empire",
+                "description": "Colonial empire between 1415 and 1999",
+                "url": "https://en.wikipedia.org/wiki/Portuguese_Empire",
+                "lead": "The Portuguese Empire was the first European colonial empire, existing between 1415 and 1999. In conjunction with the Spanish Empire, it ushered in the European Age of Discovery. It achieved a global scale, controlling vast portions of the Americas, Africa and various islands in Asia and Oceania. It was one of the most powerful empires of the early modern period, while at its greatest extent in 1820, covering 5.5 million square km (2.1 million square miles), making it among the largest empires in history. Composed of colonies, factories, and later overseas territories, it was the longest-lived colonial empire in history, from the conquest of Ceuta in North Africa in 1415 to the handover of Macau to China in 1999.\nIn the wake of the Reconquista, Portuguese sailors began exploring the coast of Africa and the Atlantic archipelagos in 1418–1419, using recent developments in navigation, cartography, and maritime technology such as the caravel, with the aim of finding a sea route to the source of the lucrative spice trade. In 1488, Bartolomeu Dias rounded the Cape of Good Hope and Cape Agulhas, and in 1498 Vasco da Gama reached India. In 1500, Pedro Álvares Cabral, while on a voyage to I […truncated]",
+                "matched_section": "Treaty of Tordesillas (1494)",
+                "section_url": "https://en.wikipedia.org/wiki/Portuguese_Empire#Treaty_of_Tordesillas_(1494)",
+                "section_content": "Christopher Columbus's 1492 discovery for Spain of the New World, which he believed to be Asia, led to disputes between the Spanish and the Portuguese. These were eventually settled by the Treaty of Tordesillas in 1494, which divided the world outside of Europe in an exclusive duopoly between the Portuguese and the Spanish along a north–south meridian 370 leagues, or 970 miles (1,560 km), west of the Cape Verde islands. However, as it was not possible at the time to correctly measure longitude, the exact boundary was disputed by the two countries until 1777.\nThe completion of these negotiations with Spain is one of several reasons proposed by historians for why it took nine years for the Portuguese to follow up on Dias's voyage to the Cape of Good Hope, though it has also been speculated that other voyages were in fact taking place in secret during this time. Whether or not this was the case, the long-standing Portuguese goal of finding a sea route to Asia was finally achieved in a ground-breaking voyage commanded by Vasco da Gama.",
+                "sections": [
+                  "Origins (1139–1415)",
+                  "First Empire (1415–1663)",
+                  "Initial African coastline excursions",
+                  "Treaty of Tordesillas (1494)",
+                  "The Portuguese enter the Indian Ocean",
+                  "Trade with Maritime Asia, Africa and the Indian Ocean",
+                  "Goa, Malacca and Southeast Asia",
+                  "China and Japan",
+                  "Spice Islands (Moluccas) and Treaty of Zaragoza",
+                  "South Asia, Persian Gulf and Red Sea",
+                  "Sub-Saharan Africa",
+                  "Missionary expeditions",
+                  "Colonisation efforts in the Americas",
+                  "Canada",
+                  "Brazil",
+                  "Iberian Union, Protestant rivalry, and colonial stasis (1580–1663)",
+                  "Second Empire (1663–1822)",
+                  "Minas Gerais and the gold industry",
+                  "Pombaline and post-Pombaline Brazil",
+                  "Brazilian Independence",
+                  "Third empire (1822–1999)",
+                  "British Ultimatum and end of Portuguese monarchy (1890–1910)",
+                  "World War I",
+                  "Decolonisation and decline (1954–1999)",
+                  "Legacy",
+                  "General and cited sources"
+                ]
+              },
+              {
+                "title": "Age of Discovery",
+                "description": "Period of European global exploration",
+                "url": "https://en.wikipedia.org/wiki/Age_of_Discovery",
+                "lead": "The Age of Discovery (c. 1418 – c. 1620), also known as the Age of Exploration, was part of the early modern period and overlapped with the Age of Sail. It was a period from approximately the 15th to the 17th century, during which seafarers from European countries explored, colonized, and conquered regions across the globe. The Age of Discovery was a transformative period when previously isolated parts of the world became connected to form the world-system, and laid the groundwork for globalization. The extensive overseas exploration, particularly the opening of maritime routes to the East Indies and European colonization of the Americas by the Spaniards and Portuguese, later joined by the English, French, and Dutch, spurred international global trade. The interconnected global economy of the 21st century has its origins in the expansion of trade networks during this era.\nThe exploration created colonial empires and marked an increased adoption of colonialism as a government policy in several European states. As such, it is sometimes synonymous with the first wave of European colonization. This colonization reshaped power dynamics causing geopolitical shifts in Europe and creating […truncated]",
+                "matched_section": "Treaty of Tordesillas (1494)",
+                "section_url": "https://en.wikipedia.org/wiki/Age_of_Discovery#Treaty_of_Tordesillas_(1494)",
+                "section_content": "Shortly after Columbus's return from what would be called the \"West Indies\", a division of influence became necessary to avoid conflict between the Spaniards and Portuguese. On 4 May 1493, two months after Columbus's arrival, the Catholic Monarchs received a bull (Inter caetera) from Pope Alexander VI stating all lands west and south of a pole-to-pole line 100 leagues west and south of the Azores or the Cape Verde Islands should belong to Castile and, later, all mainlands and islands then belonging to India. It did not mention Portugal, which could not claim newly discovered lands east of the line.\nKing John II of Portugal was displeased with the arrangement, feeling it gave him too little land—preventing him from reaching India, his goal. He negotiated directly with Ferdinand and Isabella to move the line west, allowing him to claim newly discovered lands east of it. In 1494, the Treaty of Tordesillas divided the world between Portugal and Spain. Portugal gained control over Africa, Asia, and eastern South America (Brazil), encompassing everything outside Europe east of a line drawn 370 leagues west of the Cape Verde islands. The Spaniards received everything west of this line, including the islands discovered by Columbus on his first voyage. The dividing line, situated about halfway between Portuguese Cape Verde and Spanish discoveries in the Caribbean, split the known world of Atlantic islands evenly.\nIn 1500, Pedro Álvares Cabral, initially considering the Brazilian coast as a large island, claimed it for Portugal east of the dividing line. This claim was acknowledged by the Spaniards. Cabral, heading towards India, followed a corridor in the Atlantic negotiated by the treaty for favorable winds. Later the Spanish territory would prove to include huge areas of the continental mainland of North and South America, though Portuguese-controlled Brazil would expand across the line, and settlements by other European powers ignored the treaty.",
+                "sections": [
+                  "Concept",
+                  "Overview",
+                  "Background",
+                  "Rise of European trade",
+                  "Technology: Ship design and the compass",
+                  "Early geographical knowledge and maps",
+                  "Medieval European travel (1241–1438)",
+                  "Religion",
+                  "Chinese missions (1405–1433)",
+                  "Atlantic Ocean (1419–1507)",
+                  "Portuguese exploration",
+                  "After Prince Henry",
+                  "Spanish exploration: Columbus's landfall in the Americas",
+                  "Treaty of Tordesillas (1494)",
+                  "The Americas: The New World",
+                  "North America",
+                  "The \"True Indies\" and Brazil",
+                  "Indian Ocean (1497–1513)",
+                  "Vasco da Gama's route to India",
+                  "The \"Spice Islands\" and China",
+                  "Pacific Ocean (1513–1529)",
+                  "Balboa's expedition to the Pacific Ocean",
+                  "Subsequent developments to the east",
+                  "First circumnavigation",
+                  "Westward and eastward exploration meet",
+                  "Inland Spanish expeditions (1519–1532)",
+                  "Cortés' Mexico and the Aztec Empire",
+                  "Pizarro's Peru and the Inca Empire",
+                  "Major new trade routes (1542–1565)",
+                  "Northern European involvement (16th–17th centuries)",
+                  "Exploring North America",
+                  "Search for a northern route",
+                  "Barentsz' Arctic exploration",
+                  "Dutch Australia and New Zealand",
+                  "Russian exploration of Siberia (1581–1660)",
+                  "Conquest of the Khanate of Sibir",
+                  "Siberian river routes",
+                  "Russians reach the Pacific",
+                  "Global impact",
+                  "Economic impact in Europe",
+                  "Primary sources",
+                  "Secondary works",
+                  "Web sources"
+                ]
+              },
+              {
+                "title": "Treaty of Zaragoza",
+                "description": "1529 peace treaty between Spain and Portugal",
+                "url": "https://en.wikipedia.org/wiki/Treaty_of_Zaragoza",
+                "lead": "The Treaty of Zaragoza or Saragossa, also called the Capitulation of Zaragoza or Saragossa, was a peace treaty between Castile and Portugal, signed on 22 April 1529 by King John III of Portugal and the Habsburg Emperor Charles V in the Aragonese city of Zaragoza. The treaty defined the areas of Castilian and Portuguese influence in Asia in order to resolve the \"Moluccas issue\", which had arisen because both kingdoms claimed the lucrative Spice Islands (now Indonesia's Malukus) for themselves, asserting that they were within their area of influence as specified in 1494 by the Treaty of Tordesillas. The conflict began in 1520, when expeditions from both kingdoms reached the Pacific Ocean, because no agreed meridian of longitude had been established in the far east.",
+                "matched_section": "Treaty",
+                "section_url": "https://en.wikipedia.org/wiki/Treaty_of_Zaragoza#Treaty",
+                "section_content": "The Treaty of Zaragoza laid down that the eastern border between the two domain zones was 297+1⁄2 leagues (1,763 kilometres, 952 nautical miles), or 17° east, of the Maluku Islands. (For comparison Ambon Island in the Malukus is at 128 degrees east but the group itself spreads east-west on either side of it.)  This left the islands within the Portuguese domain. In exchange, the King of Portugal paid Emperor Charles V 350,000 gold ducats. The treaty included a safeguard clause which stated that the deal would be undone if at any time the emperor wished to revoke it, with the Portuguese being reimbursed the money they had to pay, and each nation \"will have the right and the action as that is now.\" That never happened, however, because the emperor desperately needed the Portuguese money to finance the War of the League of Cognac against his archrival Francis I of France.\nThe treaty did not clarify or modify the line of demarcation established by the Treaty of Tordesillas, nor did it validate Spain's claim to equal hemispheres (180° each), so the two lines divided the Earth into unequal portions. Portugal's portion was roughly 191° of the Earth's circumference, whereas Spain's portion was roughly 169°. There was a ±4° margin of uncertainty as to the exact size of both portions, due to the variation of opinion about the precise location of the Tordesillas line.\nUnder the treaty, Portugal gained control of all lands and seas west of the line, including all of Asia and its neighbouring islands so far \"discovered\", leaving Spain with most of the Pacific Ocean. Although the Philippines was not mentioned in the treaty, Spain implicitly relinquished any claim to it because it was well west of the line. Nevertheless, by 1542, King Charles V had decided to colonise the Philippines, assuming that Portugal would not protest too vigorously because the archipelago had no spices. Although he failed in his attempt, King Philip II succeeded in 1565, establishing the initial Spanish trading post at Manila. As his father had expected, there was little opposition from the Portuguese.\nIn later times, Portuguese colonization in Brazil during the Iberian Union extended far west of the line defined in the Treaty of Tordesillas and into what would have been Spanish territory under the treaty. In 1750, new limits were drawn in the Treaty of Madrid, establishing the current limits of Brazil.",
+                "sections": [
+                  "Background",
+                  "Conference of Badajoz–Elvas",
+                  "Treaty"
+                ]
+              },
+              {
+                "title": "Inter caetera",
+                "description": "1493 papal bull issued by Pope Alexander VI",
+                "url": "https://en.wikipedia.org/wiki/Inter_caetera",
+                "lead": "Inter caetera ('Among other [works]') was a papal bull issued by Pope Alexander VI on 4 May 1493, which granted to the Catholic Monarchs King Ferdinand II of Aragon and Queen Isabella I of Castile all lands to the \"west and south\" of a pole-to-pole line 100 leagues west and south of any of the islands of the Azores or the Cape Verde islands.\nIt remains unclear whether the pope intended a \"donation\" of sovereignty or an infeudation or investiture. Differing interpretations have been argued since the bull was issued, with some arguing that it was only meant to transform the possession and occupation of land into lawful sovereignty. Others, including the Spanish crown and the conquistadors, interpreted it in the widest possible sense, deducing that it gave Spain full political sovereignty.\nInter caetera and its supplement Dudum siquidem (September 1493) are two of the Bulls of Donation. While these bulls purported to settle disputes between Spain and Portugal, they did not address the exploratory and colonial ambitions of other nations, which became more of an issue after the Protestant Reformation.",
+                "matched_section": null,
+                "section_url": null,
+                "section_content": null,
+                "sections": [
+                  "Background",
+                  "Provisions",
+                  "Effects and aftermath",
+                  "Piis fidelium",
+                  "Legacy and reaction"
+                ]
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "turn": 1,
+      "stop_reason": "tool_use",
+      "usage": {
+        "cache_creation": {
+          "ephemeral_1h_input_tokens": 0,
+          "ephemeral_5m_input_tokens": 7223
+        },
+        "cache_creation_input_tokens": 7223,
+        "cache_read_input_tokens": 2165,
+        "inference_geo": "global",
+        "input_tokens": 1,
+        "output_tokens": 146,
+        "server_tool_use": null,
+        "service_tier": "standard"
+      },
+      "content": [
+        {
+          "citations": null,
+          "text": "The treaty was signed in Tordesillas, Spain. Tordesillas is a town in the province of Valladolid, which is in the autonomous community of Castile and León. Let me verify this.",
+          "type": "text"
+        },
+        {
+          "id": "toolu_016yL6sTsQGxci1dKR9LCEWM",
+          "caller": {
+            "type": "direct"
+          },
+          "input": {
+            "query": "Tordesillas town Valladolid province Castile and León"
+          },
+          "name": "search_wikipedia",
+          "type": "tool_use"
+        }
+      ],
+      "tool_results": [
+        {
+          "type": "tool_result",
+          "tool_use_id": "toolu_016yL6sTsQGxci1dKR9LCEWM",
+          "content": {
+            "query": "Tordesillas town Valladolid province Castile and León",
+            "did_you_mean": null,
+            "results": [
+              {
+                "title": "Province of Valladolid",
+                "description": "Province of Castile and León, Spain",
+                "url": "https://en.wikipedia.org/wiki/Province_of_Valladolid",
+                "lead": "Valladolid ( VAL-ə-də-LID; Spanish: [baʎaðoˈlið] ) is a province of northwestern Spain, in the central part of the autonomous community of Castile and León. It has a population of 525,398 across a total of 225 municipalities, an area of 8,110 km2 (3,130 sq mi), resulting in a population density of 64.77 people per km2.\nThe capital is the city of Valladolid. It is bordered by the provinces of Zamora, León, Palencia, Burgos, Segovia, Ávila, and Salamanca. It is the only Spanish province surrounded entirely by other provinces of the same autonomous community. It is the only peninsular province that has no mountains.\nLying on an extensive plain relevant to overland transport, the province is a major communications hub. Nationally, it connects Madrid with the north of Spain, from Vigo in Galicia to San Sebastián in the Basque Country; internationally, it is on the shortest land route connecting Porto in the north of Portugal with Hendaye in the south of France.\nThe cuisine of the province is similar to that of the rest of Castile, with meats and roasts occupying a central place. One of the most typical dishes is lechazo, a dish made from unweaned lambs (similar to veal). Suckling pig, b […truncated]",
+                "matched_section": "Castles of Valladolid",
+                "section_url": "https://en.wikipedia.org/wiki/Province_of_Valladolid#Castles_of_Valladolid",
+                "section_content": "The province of Valladolid is one of the European regions with the most castles, and is improving them for public use. The importance of these castles has led to the \"School of Valladolid\" (escuela de Valladolid) model of castle construction. The following castles are preserved in the province:\n\nCastromembibre Castle (Castromembibre)\nPeñafiel Castle (Peñafiel)\nCuriel de Duero Castle-Palace (Curiel de Duero)\nCuriel de Duero Castle (Curiel de Duero)\nCanillas de Esgueva Castle (Canillas de Esgueva)\nEncinas de Esgueva Castle (Encinas de Esgueva)\nFoncastín Castle (Foncastín)\nFuensaldaña Castle (Fuensaldaña)\nFuente el Sol Castle (Fuente el Sol)\nÍscar Castle (Íscar)\nLa Mota Castle (Medina del Campo)\nMota del Marqués Castle (Mota del Marqués)\nMontealegre Castle (Montealegre)\nMucientes Castle (Mucientes)\nPortillo Castle (Portillo)\nSan Pedro de Latarce Castle (San Pedro de Latarce)\nTiedra Castle (Tiedra)\nTordehumos Castle (Tordehumos)\nCastle of Torrelobatón (Torrelobatón)\nTrigueros del Valle Castle (Trigueros del Valle)\nUrueña Castle (Urueña)\nVillafuerte de Esgueva Castle (Villafuerte de Esgueva)\nVillagarcia de Campos Castle (Villagarcia de Campos)\nVillavellid Castle (Villavellid)\nCastle of Simancas (Simancas)\nCastroverde de Cerrato Castle (Castroverde de Cerrato)\nVillalba de los Alcores Castle (Villalba de los Alcores)\nBarcial de la Loma Castle (Barcial de la Loma)\nAlaejos Castle (Alaejos)\nPozaldez Castle (Pozaldez)\nSan Martín de Valvení Castle (San Martín de Valvení)\nEván de Abajo Castle (Siete Iglesias de Trabancos)\nEván de Arriba Castle (Siete Iglesias de Trabancos)\nAlderete Palace-Castle (Tordesillas)\nVillagómez la Nueva Castle (Villagómez la Nueva)",
+                "sections": [
+                  "History",
+                  "Geography",
+                  "Climate",
+                  "Nature",
+                  "Flora and vegetation",
+                  "Fauna",
+                  "Economy",
+                  "Energy",
+                  "Hydroelectric Power Plants",
+                  "Wind farms",
+                  "Photovoltaic parks",
+                  "Transport",
+                  "Roads",
+                  "Railways",
+                  "Airports",
+                  "Government and politics",
+                  "Political divisions",
+                  "Demography",
+                  "Population trends",
+                  "Demographic indicators",
+                  "Population",
+                  "Immigration",
+                  "Composition of the population",
+                  "Most populous municipalities",
+                  "Heritage",
+                  "Castles of Valladolid",
+                  "Walls",
+                  "Monasteries",
+                  "Culture",
+                  "Languages",
+                  "Cuisine",
+                  "Wine",
+                  "Meat",
+                  "Bread",
+                  "Sports",
+                  "Municipalities"
+                ]
+              },
+              {
+                "title": "Tordesillas",
+                "description": "Municipality in Castile and León, Spain",
+                "url": "https://en.wikipedia.org/wiki/Tordesillas",
+                "lead": "Tordesillas (Spanish pronunciation: [toɾðeˈsiʎas]) is a town and municipality in the province of Valladolid, Castile and León, central Spain. It is located 25 kilometres (16 mi) southwest of the provincial capital, Valladolid at an elevation of 704 m (2,310 ft). The population was c. 8,760 as of 2021.\nThe town is located on the Douro River although the river is not navigable at that point. Highways connect to Madrid (182 km (113 mi) southeast) and Salamanca (96 km (60 mi) southwest). The provincial capital Valladolid is also linked by four-lane highway. Because of its important highway connections Tordesillas has become a major transit hub. The economy is based on services—especially connected to tourism—and the agricultural production of the surrounding area. Wheat has long been the traditional agricultural product (see Cuisine of the province of Valladolid).\nThe town has many hotels with a Parador, four three-star hotels, one two-star hotel, and ten hostels and pensions. A camping site is nearby. Over 25 restaurants includes the three-star Parador restaurant. North of the town there is a fertile valley formed by the Douro, with extensive use of irrigation by central pivots.\nTorde […truncated]",
+                "matched_section": "Plaza Mayor and churches",
+                "section_url": "https://en.wikipedia.org/wiki/Tordesillas#Plaza_Mayor_and_churches",
+                "section_content": "The Plaza Mayor is the historic and attractive central community space framed by the 17th century colonnade and porticos creating the arcade that encircles it.\nNearby is the Church of Santa Maria, built from the sixteenth to the eighteenth centuries. It has a monumental baroque sacristy. The town's other landmark churches are San Juan, San Pedro, Santiago, and San Antolín.\nThe massive 15th-century Church of San Antolín is of special interest, containing a museum of religious art collected from churches in the vicinity.  The spacious church interior has a single nave, and its most outstanding feature is the sumptuous Alderete Chapel, containing the 1550 alabaster tomb  of Don Pedro de Alderete, Commander of the Order of Santiago.\nThere are also two other historic convents besides Santa Clara in Tordesillas — Convento de Carmelo and Convento de San Francisco.",
+                "sections": [
+                  "History",
+                  "Main sights",
+                  "Convent of Santa Clara",
+                  "Plaza Mayor and churches",
+                  "Festivals",
+                  "Festivities in honour of 'La Virgen de La Peña'",
+                  "Torneo del Toro de la Vega",
+                  "Notable people"
+                ]
+              },
+              {
+                "title": "Castile and León",
+                "description": "Autonomous community in northern Spain",
+                "url": "https://en.wikipedia.org/wiki/Castile_and_Le%C3%B3n",
+                "lead": "Castile and León is an autonomous community of Spain. While a capital has not been explicitly declared, the seats of the executive and legislative powers are set in Valladolid by law, and for all purposes that city (also the most populated municipality) serves as the de facto regional capital.\nCastile and León is a landlocked region in the northwest of the Iberian Peninsula, bordered by Portugal as well as by the Spanish autonomous communities of Galicia, Asturias, Cantabria, the Basque Country, La Rioja, Aragon, Castilla–La Mancha, the Community of Madrid and Extremadura. Chiefly comprising the northern half of the Inner Plateau, it is surrounded by mountain barriers (the Cantabrian Mountains to the North, the Sistema Central to the South and the Sistema Ibérico to the East) and most of the territory is drained by the Douro River (Spanish: Duero), flowing west toward the Atlantic Ocean.  Castile and León is the largest autonomous community in Spain by area, covering 94,216.91 km2, It is sparsely populated, with a population of around 2.4 million and a population density of about 25/km2. \nThe autonomous community was created in 1983 by grouping the provinces of León, Zamora, Salama […truncated]",
+                "matched_section": "Cortes of Castile and León",
+                "section_url": "https://en.wikipedia.org/wiki/Castile_and_Le%C3%B3n#Cortes_of_Castile_and_León",
+                "section_content": "During the first legislature, the Spanish Socialist Workers' Party was the party with the most representation in Cortes, being the first president of the community the Socialist Demetrio Madrid. Since the 1990s, regional policy has been framed by a series of absolute majorities of the People's Party, which continues to comfortably govern at present. Other national parties with presence in the community, either locally or regionally, are United Left (previously as Communist Party of Spain) and Union, Progress and Democracy, with a significant presence in the provinces of Ávila and Burgos. Previously Democratic and Social Centre of Adolfo Suárez also managed to be in the regional political life occupying the reformist center of the political spectrum.\nThe Leonesism through the Leonese People's Union, the Castilianism through Party of Castile and León, previously Commoners' Land or localistas parties like Independent Solution, Group of Zamoran Independent Electoral Members or Initiative for the Development of Soria have also had their presence, although at a lower level.\nThe community is governed by Alfonso Fernández Mañueco, of the People's Party. This party obtained 29 procurators in the 2019 Castilian-Leonese regional election. Mañueco's investiture was supported by the party Citizens, with 12 representatives. The party that obtained the most seats at the election, the Spanish Socialist Workers' Party is in opposition, with 35 representatives. The leader of the opposition is Luis Tudanca. In addition, four more formations obtained parliamentary representation in the region: Podemos (2 seats), Vox (1), XÁvila (1) and Leonese People's Union (1).\nA 2024 law passed by the regional Castile and León coalition (including Vox and the People's Party) omitted any mention of General Franco as a dictator, which sparked criticism.",
+                "sections": [
+                  "History",
+                  "Antecedents of the autonomy",
+                  "Autonomy",
+                  "Symbols",
+                  "Geography",
+                  "Orography",
+                  "Geology",
+                  "Hydrography",
+                  "Rivers",
+                  "Lakes and reservoirs",
+                  "Climate",
+                  "Nature",
+                  "Flora",
+                  "Fauna",
+                  "Demographics",
+                  "Historical evolution",
+                  "Present-day population distribution",
+                  "Religion",
+                  "Foreign population",
+                  "Languages",
+                  "Administration",
+                  "Provision of services",
+                  "Autonomous institutions",
+                  "Cortes of Castile and León",
+                  "Human rights",
+                  "Economy",
+                  "Unemployment rate",
+                  "Primary sector",
+                  "Secondary sector",
+                  "Tertiary sector",
+                  "Tourism",
+                  "Domestic trade and exports abroad",
+                  "Education",
+                  "Public Universities",
+                  "Private Universities",
+                  "Transport",
+                  "Rail",
+                  "Roads",
+                  "Air"
+                ]
+              },
+              {
+                "title": "Ferdinand II of León",
+                "description": "King of León and Galicia from 1157 to 1188",
+                "url": "https://en.wikipedia.org/wiki/Ferdinand_II_of_Le%C3%B3n",
+                "lead": "Ferdinand II (c. 1137 – 22 January 1188), was a member of the Castilian cadet branch of the House of Ivrea and King of León and Galicia from 1157 until his death.",
+                "matched_section": "War with the Kingdom of Castile and conference of Tordesillas (1178–1180)",
+                "section_url": "https://en.wikipedia.org/wiki/Ferdinand_II_of_Le%C3%B3n#War_with_the_Kingdom_of_Castile_and_conference_of_Tordesillas_(1178–1180)",
+                "section_content": "In 1178 Ferdinand II invaded the Kingdom of Castile. He seized the municipalities of Castrojeriz and Dueñas (both formerly lands of Teresa Fernández de Traba's first husband) before Alfonso VIII could have put these fortresses on alert, while the Castilian sovereign allied himself with Afonso I of Portugal, who sent his son, Infante Sancho, to fight against the King of León.\nIn 1180 the Kings of León and Castile met in the town of Tordesillas, where they agreed to put an end to their differences, sealing a peace agreement. On 6 February of that year, Ferdinand II's second wife Teresa Fernández de Traba died giving birth to their second son, who died at the same time as his mother and was buried together with her in the Royal Pantheon of the Kings of San Isidoro of León.",
+                "sections": [
+                  "Life",
+                  "Family",
+                  "Childhood and early years",
+                  "Beginning of reign and first marriage with Urraca of Portugal",
+                  "The war against the Kingdom of Castile (1162–1166)",
+                  "Conquest of Badajoz and war with the Kingdom of Portugal",
+                  "Second marriage with Teresa Fernández de Traba",
+                  "War with the Kingdom of Castile and conference of Tordesillas (1178–1180)",
+                  "Ordination of the territory",
+                  "Last years – third marriage with Urraca López de Haro",
+                  "Death and burial",
+                  "Issue"
+                ]
+              },
+              {
+                "title": "Isabella I of Castile",
+                "description": "Queen of Castile and León from 1474 to 1504",
+                "url": "https://en.wikipedia.org/wiki/Isabella_I_of_Castile",
+                "lead": "Isabella I (Spanish: Isabel I; 22 April 1451 – 26 November 1504), also known as Isabella the Catholic (Spanish: Isabel la Católica), was Queen of Castile and León from 1474 until her death in 1504. She was also Queen of Aragon from 1479 until her death as the wife of King Ferdinand II. Reigning together over a dynastically unified Spain, Isabella and Ferdinand are known as the Catholic Monarchs. Her reign marked the end of the Reconquista and also the start of the Spanish Empire, allowing Spain to dominate European politics for the next century.\nIsabella's marriage to Ferdinand of Aragon in 1469 created the basis of the de facto unification of Spain. With Ferdinand's help, she won the War of the Castilian Succession, securing her position as Queen of Castile. Isabella reorganized the governmental system, brought the crime rate down, and unburdened the kingdom of the debt which her half-brother King Henry IV had left behind. Her reforms and those she made with her husband had an influence that extended well beyond the borders of their united kingdoms.\nIsabella and Ferdinand are known for being the first monarchs to be referred to as the queen and king of Spain, respectively. Their a […truncated]",
+                "matched_section": null,
+                "section_url": null,
+                "section_content": null,
+                "sections": [
+                  "Life",
+                  "Early years",
+                  "Failed betrothals",
+                  "Marriage",
+                  "Coronation and the war with Portugal",
+                  "End of the war and consequences",
+                  "The Columbus gambit",
+                  "Reign",
+                  "Regulation of crime",
+                  "La Santa Hermandad",
+                  "Other criminal reforms",
+                  "Finances",
+                  "Government",
+                  "Events of 1492",
+                  "Granada",
+                  "Columbus and Portuguese relations",
+                  "Position on slavery",
+                  "Expulsion of the Jews",
+                  "Later years",
+                  "Women in the court of Queen Isabella I of Castile",
+                  "Death",
+                  "Appearance and personality",
+                  "Family",
+                  "Veneration",
+                  "Arms",
+                  "Legacy and popular culture",
+                  "Portrayal in film",
+                  "Portrayal in Video Games",
+                  "Commemoration",
+                  "Ancestry",
+                  "Explanatory notes",
+                  "In Spanish and Portuguese",
+                  "Books",
+                  "Articles",
+                  "Chronicles"
+                ]
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "turn": 2,
+      "stop_reason": "end_turn",
+      "usage": {
+        "cache_creation": {
+          "ephemeral_1h_input_tokens": 0,
+          "ephemeral_5m_input_tokens": 5829
+        },
+        "cache_creation_input_tokens": 5829,
+        "cache_read_input_tokens": 9388,
+        "inference_geo": "global",
+        "input_tokens": 1,
+        "output_tokens": 232,
+        "server_tool_use": null,
+        "service_tier": "standard"
+      },
+      "content": [
+        {
+          "citations": null,
+          "text": "Confirmed.\n\nThe 1494 Treaty of Tordesillas was signed in Tordesillas, a town in the province of Valladolid, which lies in the present-day Spanish autonomous community of **Castile and León** [Treaty of Tordesillas](https://en.wikipedia.org/wiki/Treaty_of_Tordesillas) [Tordesillas](https://en.wikipedia.org/wiki/Tordesillas).\n\n## Sources\n- [Treaty of Tordesillas](https://en.wikipedia.org/wiki/Treaty_of_Tordesillas)\n- [Tordesillas](https://en.wikipedia.org/wiki/Tordesillas)",
+          "type": "text"
+        }
+      ],
+      "tool_results": null
+    }
+  ],
+  "trajectory_path": "/Users/bwh/workdir/git-box/ant-prompt-takehome/trajectories/20260504-012120-in-what-present-day-spanish-autonomous-community-was-the-149.json"
+}

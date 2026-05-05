@@ -1,0 +1,274 @@
+{
+  "question": "How many years apart were Nobel Physics laureates Hideki Yukawa and Chen-Ning Yang born?",
+  "answer": "Yukawa was born January 23, 1907; Yang was born October 1, 1922. The difference is about 15 years and 8 months — so 15 years apart (or roughly 16 if rounding up).\n\n**Answer: 15 years apart** (Yukawa was born January 23, 1907; Yang was born October 1, 1922 — a gap of about 15 years and 8 months).\n\nSources:\n- [Hideki Yukawa](https://en.wikipedia.org/wiki/Hideki_Yukawa)\n- [Yang Chen-Ning](https://en.wikipedia.org/wiki/Yang_Chen-Ning)",
+  "stop_reason": "end_turn",
+  "turns": 2,
+  "search_calls": 2,
+  "model": "claude-opus-4-7",
+  "timestamp": "2026-05-04T20:28:57",
+  "transcript": [
+    {
+      "turn": 0,
+      "stop_reason": "tool_use",
+      "usage": {
+        "cache_creation": {
+          "ephemeral_1h_input_tokens": 0,
+          "ephemeral_5m_input_tokens": 0
+        },
+        "cache_creation_input_tokens": 0,
+        "cache_read_input_tokens": 2381,
+        "inference_geo": "global",
+        "input_tokens": 476,
+        "output_tokens": 140,
+        "server_tool_use": null,
+        "service_tier": "standard"
+      },
+      "content": [
+        {
+          "id": "toolu_01HBJiitkdpmwxdrSSdde76L",
+          "caller": {
+            "type": "direct"
+          },
+          "input": {
+            "query": "Hideki Yukawa physicist born"
+          },
+          "name": "search_wikipedia",
+          "type": "tool_use"
+        },
+        {
+          "id": "toolu_01Khid5SD5QPgYo3QT3MZHxR",
+          "caller": {
+            "type": "direct"
+          },
+          "input": {
+            "query": "Chen-Ning Yang physicist born"
+          },
+          "name": "search_wikipedia",
+          "type": "tool_use"
+        }
+      ],
+      "tool_results": [
+        {
+          "type": "tool_result",
+          "tool_use_id": "toolu_01HBJiitkdpmwxdrSSdde76L",
+          "content": {
+            "query": "Hideki Yukawa physicist born",
+            "did_you_mean": null,
+            "results": [
+              {
+                "title": "Hideki Yukawa",
+                "description": "Japanese theoretical physicist (1907–1981)",
+                "url": "https://en.wikipedia.org/wiki/Hideki_Yukawa",
+                "lead": "Hideki Yukawa (Japanese: 湯川 秀樹; né Ogawa; 23 January 1907 – 8 September 1981) was a Japanese theoretical physicist who received the Nobel Prize in Physics in 1949 \"for his prediction of the existence of mesons on the basis of theoretical work on nuclear forces.\"",
+                "matched_section": null,
+                "section_url": null,
+                "section_content": null,
+                "sections": [
+                  "Early life and education",
+                  "Career and research",
+                  "Activism",
+                  "Personal life and death",
+                  "Recognition",
+                  "Awards",
+                  "Memberships",
+                  "Orders"
+                ]
+              },
+              {
+                "title": "Yukawa potential",
+                "description": "Screened Coulomb potential which exponentially decays",
+                "url": "https://en.wikipedia.org/wiki/Yukawa_potential",
+                "lead": "In particle, atomic and condensed matter physics, a Yukawa potential (also called a screened Coulomb potential) is a potential named after the Japanese physicist Hideki Yukawa. The potential is of the form:\n\n  \n    \n      \n        \n          V\n          \n            Yukawa\n          \n        \n        (\n        r\n        )\n        =\n        −\n        \n          g\n          \n            2\n          \n        \n        \n          \n            \n              e\n              \n                −\n                α\n                m\n                r\n              \n            \n            r\n          \n        \n        ,\n      \n    \n    {\\displaystyle V_{\\text{Yukawa}}(r)=-g^{2}{\\frac {e^{-\\alpha mr}}{r}},}\n  \n\nwhere \n  \n    \n      \n        g\n      \n    \n    {\\displaystyle g}\n  \n is a magnitude scaling constant, i.e. is the amplitude of potential,  m is the mass of the particle, r is the radial distance to the particle, and α is another scaling constant, so that \n  \n    \n      \n        r\n        ≈\n        \n          \n            \n              1\n              \n                α\n                m\n              \n            \n          \n        \n      \n    \n    {\\displaystyle r\\approx {\\tfrac {1 […truncated]",
+                "matched_section": null,
+                "section_url": null,
+                "section_content": null,
+                "sections": [
+                  "History",
+                  "Relation to Coulomb potential",
+                  "Relation to wave equation",
+                  "Fourier transform",
+                  "Feynman amplitude",
+                  "Eigenvalues of Schrödinger equation",
+                  "Cross section",
+                  "Spherical shell"
+                ]
+              },
+              {
+                "title": "Yukawa",
+                "description": "Topics referred to by the same term",
+                "url": "https://en.wikipedia.org/wiki/Yukawa",
+                "lead": "Yukawa (written: 湯川) is a Japanese surname, but is also applied to proper nouns.",
+                "matched_section": null,
+                "section_url": null,
+                "section_content": null,
+                "sections": [
+                  "People",
+                  "Fictional characters",
+                  "Places",
+                  "Other"
+                ]
+              },
+              {
+                "title": "Toshihide Maskawa",
+                "description": "Japanese theoretical physicist (1940–2021)",
+                "url": "https://en.wikipedia.org/wiki/Toshihide_Maskawa",
+                "lead": "Toshihide Maskawa (or Masukawa) (益川 敏英, Masukawa Toshihide; 7 February 1940 – 23 July 2021) was a Japanese theoretical physicist known for his work on CP-violation who was awarded one quarter of the 2008 Nobel Prize in Physics \"for the discovery of the origin of the broken symmetry which predicts the existence of at least three families of quarks in nature.\"",
+                "matched_section": null,
+                "section_url": null,
+                "section_content": null,
+                "sections": [
+                  "Early life and education",
+                  "Career",
+                  "Nobel lecture",
+                  "Personal life",
+                  "Death",
+                  "Professional record",
+                  "Recognition",
+                  "Political proposition"
+                ]
+              },
+              {
+                "title": "Hideki",
+                "description": "Name list",
+                "url": "https://en.wikipedia.org/wiki/Hideki",
+                "lead": "Hideki (ひでき, ヒデキ) is a common masculine Japanese given name.",
+                "matched_section": null,
+                "section_url": null,
+                "section_content": null,
+                "sections": [
+                  "Written forms",
+                  "People with the name",
+                  "Fictional characters"
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "type": "tool_result",
+          "tool_use_id": "toolu_01Khid5SD5QPgYo3QT3MZHxR",
+          "content": {
+            "query": "Chen-Ning Yang physicist born",
+            "did_you_mean": null,
+            "results": [
+              {
+                "title": "Yang Chen-Ning",
+                "description": "Chinese-American physicist (1922–2025)",
+                "url": "https://en.wikipedia.org/wiki/Yang_Chen-Ning",
+                "lead": "Yang Chen-Ning (simplified Chinese: 杨振宁; traditional Chinese: 楊振寧; pinyin: Yáng Zhènníng; October 1, 1922 – October 18, 2025) also known as C.N. Yang and Franklin Yang, was a Chinese-American theoretical physicist who made significant contributions to statistical mechanics, integrable systems, gauge theory, particle physics and condensed matter physics.\nYang is known for his collaboration with Robert Mills in 1954 in developing non-abelian gauge theory, widely known as the Yang–Mills theory, which describes the nuclear forces in the Standard Model of particle physics.\nYang and Tsung-Dao Lee received the 1957 Nobel Prize in Physics for their work on parity non-conservation of the weak interaction, which was confirmed by the Wu experiment in 1956. The two proposed that the conservation of parity, a physical law observed to hold in all other physical processes, is violated in weak nuclear reactions – those nuclear processes that result in the emission of beta or alpha particles.",
+                "matched_section": null,
+                "section_url": null,
+                "section_content": null,
+                "sections": [
+                  "Early life and education",
+                  "Career",
+                  "Personal life and death",
+                  "Views on the CEPC",
+                  "Academic achievements",
+                  "Early contributions",
+                  "Main contributions",
+                  "13 seminal contributions",
+                  "Awards and honors",
+                  "List of awards",
+                  "Awards and places named after him",
+                  "Selected publications"
+                ]
+              },
+              {
+                "title": "Chen Yang",
+                "description": "Topics referred to by the same term",
+                "url": "https://en.wikipedia.org/wiki/Chen_Yang",
+                "lead": "Chen Yang or Yang Chen may refer to:",
+                "matched_section": "People surnamed Chen",
+                "section_url": "https://en.wikipedia.org/wiki/Chen_Yang#People_surnamed_Chen",
+                "section_content": "Chen Yang (TV host) (born 1954), Chinese TV host and newspaper columnist\nChen Yang (footballer) (born 1977), Chinese football player and manager\nChen Yang (gymnast) (born 1987), Chinese trampolinist\nChen Yang (discus thrower) (born 1991), Chinese discus thrower\nChen Yang (field hockey) (born 1997), Chinese field hockey player",
+                "sections": [
+                  "People surnamed Chen",
+                  "People surnamed Yang"
+                ]
+              },
+              {
+                "title": "Chien-Shiung Wu",
+                "description": "Chinese-American physicist (1912–1997)",
+                "url": "https://en.wikipedia.org/wiki/Chien-Shiung_Wu",
+                "lead": "Chien-Shiung Wu (Chinese: 吳健雄; pinyin: Wú Jiànxióng; May 31, 1912 – February 16, 1997) was a Chinese-American particle and experimental physicist who made significant contributions in the fields of nuclear and particle physics. Wu worked on the Manhattan Project, where she helped develop the process for separating uranium into uranium-235 and uranium-238 isotopes by gaseous diffusion. She is best known for conducting the Wu experiment, which proved that parity is not conserved. This discovery resulted in her colleagues Tsung-Dao Lee and Chen-Ning Yang winning the 1957 Nobel Prize in Physics, while Wu herself was awarded the inaugural Wolf Prize in Physics in 1978. Her expertise in experimental physics evoked comparisons to Marie Curie. Her nicknames include the \"First Lady of Physics\", the \"Chinese Marie Curie\" and the \"Queen of Nuclear Research\".",
+                "matched_section": null,
+                "section_url": null,
+                "section_content": null,
+                "sections": [
+                  "Early life",
+                  "Education",
+                  "Early physics career",
+                  "Berkeley",
+                  "World War II and the Manhattan Project",
+                  "Famous early experiments and academic leading career",
+                  "Chinese Civil War and permanent residency",
+                  "Establishing beta decay",
+                  "Parity experiment",
+                  "Weak force and conserved vector current",
+                  "Later years and social advocacy",
+                  "Final years and legacy",
+                  "Honors, awards, and distinctions"
+                ]
+              },
+              {
+                "title": "Hu Ning",
+                "description": "Chinese physicist and writer",
+                "url": "https://en.wikipedia.org/wiki/Hu_Ning",
+                "lead": "Hu Ning (simplified Chinese: 胡宁; traditional Chinese: 胡寧; 1916–1997) was a Chinese physicist and writer.",
+                "matched_section": null,
+                "section_url": null,
+                "section_content": null,
+                "sections": [
+                  "Biography",
+                  "Publications"
+                ]
+              },
+              {
+                "title": "Xue Qikun",
+                "description": "Chinese physicist",
+                "url": "https://en.wikipedia.org/wiki/Xue_Qikun",
+                "lead": "Xue Qikun (Chinese: 薛其坤; pinyin: Xuē Qíkūn; born December 1963) is a Chinese physicist. He is a professor of Tsinghua University, Beijing. He has done much work in condensed matter physics, especially on superconductors and topological insulators.  In 2013, Xue was the first to achieve the quantum anomalous Hall effect (QAHE), an unusual orderly motion of electrons in a conductor, in his laboratory at Tsinghua University.  Xue is a  member of the Chinese Academy of Sciences, vice president for research of Tsinghua University, and director of State Key Lab of Quantum Physics. In 2016, he was one of the first recipients of the new Chinese Future Science Prize for experimental discovery of high-temperature superconductivity at material interfaces and the QAHE. This award has been described as \"China's Nobel Prize\".",
+                "matched_section": null,
+                "section_url": null,
+                "section_content": null,
+                "sections": [
+                  "Career",
+                  "Research and achievements",
+                  "Honors",
+                  "Selected papers"
+                ]
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "turn": 1,
+      "stop_reason": "end_turn",
+      "usage": {
+        "cache_creation": {
+          "ephemeral_1h_input_tokens": 0,
+          "ephemeral_5m_input_tokens": 4265
+        },
+        "cache_creation_input_tokens": 4265,
+        "cache_read_input_tokens": 2381,
+        "inference_geo": "global",
+        "input_tokens": 1,
+        "output_tokens": 213,
+        "server_tool_use": null,
+        "service_tier": "standard"
+      },
+      "content": [
+        {
+          "citations": null,
+          "text": "Yukawa was born January 23, 1907; Yang was born October 1, 1922. The difference is about 15 years and 8 months — so 15 years apart (or roughly 16 if rounding up).\n\n**Answer: 15 years apart** (Yukawa was born January 23, 1907; Yang was born October 1, 1922 — a gap of about 15 years and 8 months).\n\nSources:\n- [Hideki Yukawa](https://en.wikipedia.org/wiki/Hideki_Yukawa)\n- [Yang Chen-Ning](https://en.wikipedia.org/wiki/Yang_Chen-Ning)",
+          "type": "text"
+        }
+      ],
+      "tool_results": null
+    }
+  ],
+  "trajectory_path": "/Users/bwh/workdir/git-box/ant-prompt-takehome/trajectories/20260504-202857-how-many-years-apart-were-nobel-physics-laureates-hideki-yuk.json"
+}

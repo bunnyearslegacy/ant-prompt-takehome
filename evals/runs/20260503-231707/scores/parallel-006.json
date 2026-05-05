@@ -1,0 +1,5 @@
+{
+  "correctness": "pass",
+  "faithfulness": "pass",
+  "reasoning": "The agent correctly identified that both Ben-Hur (1959) and Titanic (1997) won 11 competitive Academy Awards each, totaling 22. Both URLs (32nd Academy Awards and 70th Academy Awards) appeared in the tool results and their content supports the claims made about each film's Oscar wins."
+}

@@ -1,0 +1,730 @@
+{
+  "question": "What time was recorded for both Fanny Blankers-Koen and Maureen Gardner in the 80m hurdles final at the 1948 London Olympics?",
+  "answer": "I found the answer. Both received the same time of 11.2 seconds.\n\nBoth Fanny Blankers-Koen and Maureen Gardner were recorded with the same time of **11.2 seconds** in the 80 m hurdles final at the 1948 London Olympics. The finish was so close they appeared to cross the line almost simultaneously, and the photo finish showed Blankers-Koen had won. [Fanny Blankers-Koen — \"The flying housewife\"](https://en.wikipedia.org/wiki/Fanny_Blankers-Koen#%22The_flying_housewife%22)\n\nSources:\n- https://en.wikipedia.org/wiki/Fanny_Blankers-Koen#%22The_flying_housewife%22",
+  "stop_reason": "end_turn",
+  "turns": 7,
+  "search_calls": 6,
+  "model": "claude-opus-4-7",
+  "timestamp": "2026-05-04T02:03:27",
+  "transcript": [
+    {
+      "turn": 0,
+      "stop_reason": "tool_use",
+      "usage": {
+        "cache_creation": {
+          "ephemeral_1h_input_tokens": 0,
+          "ephemeral_5m_input_tokens": 0
+        },
+        "cache_creation_input_tokens": 0,
+        "cache_read_input_tokens": 2381,
+        "inference_geo": "global",
+        "input_tokens": 489,
+        "output_tokens": 94,
+        "server_tool_use": null,
+        "service_tier": "standard"
+      },
+      "content": [
+        {
+          "id": "toolu_014zGK24MSR5KYNM2N9vsSxi",
+          "caller": {
+            "type": "direct"
+          },
+          "input": {
+            "query": "1948 London Olympics 80m hurdles final Blankers-Koen Gardner"
+          },
+          "name": "search_wikipedia",
+          "type": "tool_use"
+        }
+      ],
+      "tool_results": [
+        {
+          "type": "tool_result",
+          "tool_use_id": "toolu_014zGK24MSR5KYNM2N9vsSxi",
+          "content": {
+            "query": "1948 London Olympics 80m hurdles final Blankers-Koen Gardner",
+            "did_you_mean": "1998 london olympics 80m hurdles final blankers koen gardner",
+            "results": []
+          }
+        }
+      ]
+    },
+    {
+      "turn": 1,
+      "stop_reason": "tool_use",
+      "usage": {
+        "cache_creation": {
+          "ephemeral_1h_input_tokens": 0,
+          "ephemeral_5m_input_tokens": 667
+        },
+        "cache_creation_input_tokens": 667,
+        "cache_read_input_tokens": 2381,
+        "inference_geo": "global",
+        "input_tokens": 1,
+        "output_tokens": 94,
+        "server_tool_use": null,
+        "service_tier": "standard"
+      },
+      "content": [
+        {
+          "id": "toolu_011HzrKrqjcf7X1X9rguGjJS",
+          "caller": {
+            "type": "direct"
+          },
+          "input": {
+            "query": "Athletics at 1948 Summer Olympics Women's 80 metres hurdles"
+          },
+          "name": "search_wikipedia",
+          "type": "tool_use"
+        }
+      ],
+      "tool_results": [
+        {
+          "type": "tool_result",
+          "tool_use_id": "toolu_011HzrKrqjcf7X1X9rguGjJS",
+          "content": {
+            "query": "Athletics at 1948 Summer Olympics Women's 80 metres hurdles",
+            "did_you_mean": null,
+            "results": [
+              {
+                "title": "Athletics at the 1948 Summer Olympics – Women's 80 metres hurdles",
+                "description": null,
+                "url": "https://en.wikipedia.org/wiki/Athletics_at_the_1948_Summer_Olympics_%E2%80%93_Women%27s_80_metres_hurdles",
+                "lead": "The women's 80 metres hurdles  event at the 1948 Summer Olympic Games took place on 3 and 4 August. The final was won by Dutch athlete Fanny Blankers-Koen.",
+                "matched_section": null,
+                "section_url": null,
+                "section_content": null,
+                "sections": [
+                  "Records",
+                  "Schedule",
+                  "Results",
+                  "Round 1",
+                  "Heat 1",
+                  "Heat 2",
+                  "Heat 3",
+                  "Heat 4",
+                  "Semifinals",
+                  "Final"
+                ]
+              },
+              {
+                "title": "110 metres hurdles",
+                "description": "Track and field hurdling event",
+                "url": "https://en.wikipedia.org/wiki/110_metres_hurdles",
+                "lead": "The 110 metres hurdles, or 110-metre hurdles, is a hurdling track and field event for men. It is included in the athletics programme at the Summer Olympic Games. The female counterpart is the 100 metres hurdles. As part of a racing event, ten hurdles of 106.7 centimetres (42 in) in height are evenly spaced along a straight course of 110 metres. They are positioned so that they will fall over if bumped into by the runner. Fallen hurdles do not carry a fixed time penalty for the runners, but they have a significant pull-over weight which slows down the run. Like the 100 metres sprint, the 110 metres hurdles begins in the starting blocks.\nFor the 110 m hurdles, the first hurdle is placed after a run-up of 13.72 metres (45 ft) from the starting line. The next nine hurdles are set at a distance of 9.14 metres (30 ft) from each other, and the home stretch from the last hurdle to the finish line is 14.02 metres (46 ft) long.\nThe Olympic Games have included the 110 metre hurdles in their program since 1896. The equivalent hurdles race for women was run over a course of 80 metres from 1932 to 1968. Starting with the 1972 Summer Olympics, the women's race was set at 100 metres. In the early […truncated]",
+                "matched_section": "Women's history",
+                "section_url": "https://en.wikipedia.org/wiki/110_metres_hurdles#Women's_history",
+                "section_content": "Women ran the event occasionally in the 1920s, but it never became generally accepted.\nFrom 1926 to 1968, women competed in the 80 metre hurdles, which was increased to 100 metres starting in 1961 on a trial basis, and was officially implemented in competition in 1969.\nCurrently, women run the 110 metre distance at the World Athletics Relays shuttle hurdle relay, which features two men and two women participating together.  The event debuted at the 2019 event.",
+                "sections": [
+                  "History",
+                  "Women's history",
+                  "Other events",
+                  "Technique",
+                  "Junior-level competition",
+                  "Milestones",
+                  "All-time top 25",
+                  "Assisted marks",
+                  "Most successful athletes",
+                  "Olympic Games medalists",
+                  "World Championships medalists",
+                  "Medal table",
+                  "World leading times"
+                ]
+              },
+              {
+                "title": "400 metres hurdles",
+                "description": "Track and field hurdling event",
+                "url": "https://en.wikipedia.org/wiki/400_metres_hurdles",
+                "lead": "The 400 metres hurdles is a hurdling event in track and field. The event has been on the Olympic athletics programme since 1900 for men and since 1984 for women.\nOn a standard outdoor track, 400 metres is the length of the inside lane, once around the stadium.  Runners stay in their lanes the entire way after starting out of the blocks and must clear ten hurdles that are evenly spaced around the track.  The hurdles are positioned and weighted so that they fall forward if bumped into with sufficient force, to prevent injury to the runners.  Although there is no longer any penalty for knocking hurdles over, runners prefer to clear them cleanly, as touching them during the race slows runners down.\nThe current men's and women's world record holders are Karsten Warholm with 45.94 seconds and Sydney McLaughlin-Levrone with 50.37 seconds. Compared to the 400 metres run, the hurdles race takes the men about three seconds longer and the women four seconds longer. Men clear hurdles that are 91.4 centimetres (36 in) high, while women negotiate 76.2 centimetres (30 in) barriers.\nThe 400 m hurdles was held for both sexes at the inaugural IAAF World Championships in Athletics. The first champion […truncated]",
+                "matched_section": "Hurdling technique",
+                "section_url": "https://en.wikipedia.org/wiki/400_metres_hurdles#Hurdling_technique",
+                "section_content": "In terms of technique and endurance, the 400-metre hurdles is arguably the most demanding event in the sprints and hurdles group. Athletes must be able to run a fast 400-metre flat time, maintain a good hurdling technique, and have a unique awareness of stride pattern between hurdles. The ideal time difference between an athlete's 400 time and their 400 hurdles time should be between 1.5 and 3 seconds. This variation depends on the specific qualities of the athlete: At the professional level, the women's hurdles are smaller (76.2 cm) than the men's (91.4 cm) which usually makes the average time difference smaller for female athletes. In 2024, the two fastest 400 hurdlers in the world (Sydney McLaughlin-Levrone and Femke Bol) are also two of the fastest women in the open 400, based on their relay split compared to other athletes. To be able to maintain a good hurdling technique throughout the race it is important to work on step patterns. The number of steps an athlete takes during a 400 hurdles is called rhythm. Most 400 hurdlers know how many steps they are going to take in between each hurdle, starting from the block. The distance between the block and the first hurdle is 45 meters, which allows the fastest women to take 21 to 23 steps, while the fastest men can get down to 19 or 20. After the first one, the hurdles are 35 meters apart, and the tenth one is placed at 40 meters from the finish line. The internal steps from hurdle two to hurdle ten vary depending on the athlete's abilities, speed, technique, and personal preferences. The most skilled athletes can change their rhythm depending on how fast they need, or want, to run. For example, Karsten Warholm ran 13 steps up to hurdle seven, then decided to switch to 15 steps for the last three hurdles at the Paris Olympics, because he is more comfortable going over hurdles with his dominant leg. An even number of steps in between the hurdles implies alternating which leg goes over it first (lead leg), while an uneven number of steps allows for going over the hurdles with the same leg.  Furthermore, athletes must possess anaerobic endurance over the final 150 to 100 metres of the race as, at this point, lactate (the conjugate base of lactic acid) will accumulate in the body from anaerobic glycolysis.\n\n\n=== Block start ===\nWhen preparing to hurdle, the blocks should be set so that the athlete arrives at the first hurdle leading on the desired leg without inserting a stutter step. A stutter step is when the runner has to chop his or her stride down to arrive on the \"correct\" leg for take off. Throughout the race, any adjustments to stride length stride speed should be made several strides out from the hurdle because a stutter or being too far from the hurdle at takeoff will result in loss of momentum and speed.\n\n\n=== Hurdling ===\n \nAt the beginning of the take-off, the knee must be driven toward the hurdle and the foot then extended. The leg position when extended must be stretched out, in a posit […later content omitted]",
+                "sections": [
+                  "History",
+                  "Hurdling technique",
+                  "Block start",
+                  "Hurdling",
+                  "Stride length",
+                  "Continental records",
+                  "All-time top 25",
+                  "Men",
+                  "Women",
+                  "Annulled marks",
+                  "Milestones",
+                  "Most successful athletes",
+                  "Olympic medalists",
+                  "World Championships medalists",
+                  "Medal table",
+                  "World leading times"
+                ]
+              },
+              {
+                "title": "Sprint hurdles at the Olympics",
+                "description": null,
+                "url": "https://en.wikipedia.org/wiki/Sprint_hurdles_at_the_Olympics",
+                "lead": "The sprint hurdles at the Summer Olympics have been contested over a variety of distances at the multi-sport event. The men's 110 metres hurdles has been present on the Olympic athletics programme since the first edition in 1896. A men's 200 metres hurdles was also briefly held, from 1900 to 1904. The first women's sprint hurdling event was added to the programme at the 1932 Olympics in the form of the 80 metres hurdles. At the 1972 Games the women's distance was extended to the 100 metres hurdles, which is the current international standard.\nThe Olympic records are 12.91 seconds for the men's 110 m hurdles, set by Liu Xiang in 2004, and 12.26 seconds for the women's 100 m hurdles, set by Jasmine Camacho-Quinn in 2020. The fastest time recorded at the Olympics for the men's 200 m hurdles was 24.6 seconds by 1904 winner Harry Hillman. Maureen Caird won the last women's Olympic 80 m hurdles race in 1968 with a record of 10.39 seconds. The men's 110 m hurdles world record has been broken at the Olympics on six occasions: 1908, 1928, 1932, 1936, 1972, 2004, and 2012. The women's 100 m hurdles world record has been broken only once, by Annelie Ehrhardt at the inaugural 1972 Olympic fina […truncated]",
+                "matched_section": "Women's 80 metres hurdles",
+                "section_url": "https://en.wikipedia.org/wiki/Sprint_hurdles_at_the_Olympics#Women's_80_metres_hurdles",
+                "section_content": "==== Multiple medalists ====\n\n\n==== Medalists by country ====\n\nnb  The German total includes teams both competing as Germany and the United Team of Germany, but not East or West Germany.",
+                "sections": [
+                  "Medal summary",
+                  "Men's 110 metres hurdles",
+                  "Multiple medalists",
+                  "Medals by country",
+                  "Women's 80 metres hurdles",
+                  "Medalists by country",
+                  "Women's 100 metres hurdles",
+                  "200 metres hurdles",
+                  "Finishing Times",
+                  "Top ten fastest Olympic times",
+                  "Intercalated Games"
+                ]
+              },
+              {
+                "title": "Fanny Blankers-Koen",
+                "description": "Dutch athlete (1918–2004)",
+                "url": "https://en.wikipedia.org/wiki/Fanny_Blankers-Koen",
+                "lead": "Francina Elsje \"Fanny\" Blankers-Koen (pronounced [frɑnˈsinaː ˈʔɛlɕə ˈfɑni ˈblɑŋkərs ˈkun] ; née Koen, 26 April 1918 – 25 January 2004) was a Dutch track and field athlete, best known for winning four gold medals at the 1948 Summer Olympics in London. She competed there as a 30-year-old mother of two, earning her the nickname \"the Flying Housewife\", and was the most successful athlete at the event.\nHaving started competing in athletics in 1935, she took part in the 1936 Summer Olympics a year later. Although international competition was stopped by World War II, Blankers-Koen set several world records during that period, in events as diverse as the long jump, the high jump, and sprint and hurdling events.\nApart from her four Olympic titles, she won five European titles and 58 Dutch championships, and set or tied 12 world records – the last, in the pentathlon, in 1951 aged 33. She retired from athletics in 1955, after which she became captain of the Dutch female track and field team. In 1999, she was voted \"Female Athlete of the Century\" by the International Association of Athletics Federations (IAAF). Her Olympic victories are credited with helping to eliminate the belief that age a […truncated]",
+                "matched_section": null,
+                "section_url": null,
+                "section_content": null,
+                "sections": [
+                  "Early life",
+                  "World War II",
+                  "\"The flying housewife\"",
+                  "After London",
+                  "Later life",
+                  "Awards and tributes",
+                  "Personal bests",
+                  "Individual events",
+                  "National records",
+                  "Competition results",
+                  "International competitions",
+                  "National titles"
+                ]
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "turn": 2,
+      "stop_reason": "tool_use",
+      "usage": {
+        "cache_creation": {
+          "ephemeral_1h_input_tokens": 0,
+          "ephemeral_5m_input_tokens": 4357
+        },
+        "cache_creation_input_tokens": 4357,
+        "cache_read_input_tokens": 3048,
+        "inference_geo": "global",
+        "input_tokens": 1,
+        "output_tokens": 116,
+        "server_tool_use": null,
+        "service_tier": "standard"
+      },
+      "content": [
+        {
+          "citations": null,
+          "text": "I need the Final section's specific time. Let me search for it.",
+          "type": "text"
+        },
+        {
+          "id": "toolu_01MB5ppz8CjNift2S36nCyj7",
+          "caller": {
+            "type": "direct"
+          },
+          "input": {
+            "query": "\"80 metres hurdles\" 1948 final Blankers-Koen Gardner 11.2"
+          },
+          "name": "search_wikipedia",
+          "type": "tool_use"
+        }
+      ],
+      "tool_results": [
+        {
+          "type": "tool_result",
+          "tool_use_id": "toolu_01MB5ppz8CjNift2S36nCyj7",
+          "content": {
+            "query": "\"80 metres hurdles\" 1948 final Blankers-Koen Gardner 11.2",
+            "did_you_mean": null,
+            "results": [
+              {
+                "title": "Athletics at the 1948 Summer Olympics – Women's 80 metres hurdles",
+                "description": null,
+                "url": "https://en.wikipedia.org/wiki/Athletics_at_the_1948_Summer_Olympics_%E2%80%93_Women%27s_80_metres_hurdles",
+                "lead": "The women's 80 metres hurdles  event at the 1948 Summer Olympic Games took place on 3 and 4 August. The final was won by Dutch athlete Fanny Blankers-Koen.",
+                "matched_section": null,
+                "section_url": null,
+                "section_content": null,
+                "sections": [
+                  "Records",
+                  "Schedule",
+                  "Results",
+                  "Round 1",
+                  "Heat 1",
+                  "Heat 2",
+                  "Heat 3",
+                  "Heat 4",
+                  "Semifinals",
+                  "Final"
+                ]
+              },
+              {
+                "title": "Athletics at the 1948 Summer Olympics",
+                "description": null,
+                "url": "https://en.wikipedia.org/wiki/Athletics_at_the_1948_Summer_Olympics",
+                "lead": "At the 1948 Summer Olympics in London, 33 athletics events were contested, 24 for men and 9 for women. Three events made their Olympic debut at these Games: women's 200 metres, women's long jump and women's shot put. There were a total number of 745 participating athletes from 53 countries.",
+                "matched_section": null,
+                "section_url": null,
+                "section_content": null,
+                "sections": [
+                  "Medal summary",
+                  "Men",
+                  "Women",
+                  "Participating Nations",
+                  "Records broken",
+                  "Men's Olympic records",
+                  "Women's Olympic records"
+                ]
+              },
+              {
+                "title": "Sprint hurdles at the Olympics",
+                "description": null,
+                "url": "https://en.wikipedia.org/wiki/Sprint_hurdles_at_the_Olympics",
+                "lead": "The sprint hurdles at the Summer Olympics have been contested over a variety of distances at the multi-sport event. The men's 110 metres hurdles has been present on the Olympic athletics programme since the first edition in 1896. A men's 200 metres hurdles was also briefly held, from 1900 to 1904. The first women's sprint hurdling event was added to the programme at the 1932 Olympics in the form of the 80 metres hurdles. At the 1972 Games the women's distance was extended to the 100 metres hurdles, which is the current international standard.\nThe Olympic records are 12.91 seconds for the men's 110 m hurdles, set by Liu Xiang in 2004, and 12.26 seconds for the women's 100 m hurdles, set by Jasmine Camacho-Quinn in 2020. The fastest time recorded at the Olympics for the men's 200 m hurdles was 24.6 seconds by 1904 winner Harry Hillman. Maureen Caird won the last women's Olympic 80 m hurdles race in 1968 with a record of 10.39 seconds. The men's 110 m hurdles world record has been broken at the Olympics on six occasions: 1908, 1928, 1932, 1936, 1972, 2004, and 2012. The women's 100 m hurdles world record has been broken only once, by Annelie Ehrhardt at the inaugural 1972 Olympic fina […truncated]",
+                "matched_section": "Women's 80 metres hurdles",
+                "section_url": "https://en.wikipedia.org/wiki/Sprint_hurdles_at_the_Olympics#Women's_80_metres_hurdles",
+                "section_content": "==== Multiple medalists ====\n\n\n==== Medalists by country ====\n\nnb  The German total includes teams both competing as Germany and the United Team of Germany, but not East or West Germany.",
+                "sections": [
+                  "Medal summary",
+                  "Men's 110 metres hurdles",
+                  "Multiple medalists",
+                  "Medals by country",
+                  "Women's 80 metres hurdles",
+                  "Medalists by country",
+                  "Women's 100 metres hurdles",
+                  "200 metres hurdles",
+                  "Finishing Times",
+                  "Top ten fastest Olympic times",
+                  "Intercalated Games"
+                ]
+              },
+              {
+                "title": "Fanny Blankers-Koen",
+                "description": "Dutch athlete (1918–2004)",
+                "url": "https://en.wikipedia.org/wiki/Fanny_Blankers-Koen",
+                "lead": "Francina Elsje \"Fanny\" Blankers-Koen (pronounced [frɑnˈsinaː ˈʔɛlɕə ˈfɑni ˈblɑŋkərs ˈkun] ; née Koen, 26 April 1918 – 25 January 2004) was a Dutch track and field athlete, best known for winning four gold medals at the 1948 Summer Olympics in London. She competed there as a 30-year-old mother of two, earning her the nickname \"the Flying Housewife\", and was the most successful athlete at the event.\nHaving started competing in athletics in 1935, she took part in the 1936 Summer Olympics a year later. Although international competition was stopped by World War II, Blankers-Koen set several world records during that period, in events as diverse as the long jump, the high jump, and sprint and hurdling events.\nApart from her four Olympic titles, she won five European titles and 58 Dutch championships, and set or tied 12 world records – the last, in the pentathlon, in 1951 aged 33. She retired from athletics in 1955, after which she became captain of the Dutch female track and field team. In 1999, she was voted \"Female Athlete of the Century\" by the International Association of Athletics Federations (IAAF). Her Olympic victories are credited with helping to eliminate the belief that age a […truncated]",
+                "matched_section": null,
+                "section_url": null,
+                "section_content": null,
+                "sections": [
+                  "Early life",
+                  "World War II",
+                  "\"The flying housewife\"",
+                  "After London",
+                  "Later life",
+                  "Awards and tributes",
+                  "Personal bests",
+                  "Individual events",
+                  "National records",
+                  "Competition results",
+                  "International competitions",
+                  "National titles"
+                ]
+              },
+              {
+                "title": "100 metres at the Olympics",
+                "description": null,
+                "url": "https://en.wikipedia.org/wiki/100_metres_at_the_Olympics",
+                "lead": "The 100 metres at the Summer Olympics has been contested since the first edition of the multi-sport event. The men's 100 metres has been present on the Olympic athletics programme since 1896. The 100 metres is considered one of the blue ribbon events of the Olympics and is among the highest profile competitions at the games. It is the most prestigious 100 metres race at an elite level and is the shortest sprinting competition at the Olympics – a position it has held at every edition except for a brief period between 1900 and 1904, when a men's 60 metres was contested.\nThe first Olympic champions were Thomas Burke in the men's category and, 32 years later, Betty Robinson in the women's category. The Olympic records for the event are 9.63 seconds, set by Usain Bolt in 2012, and 10.61 seconds, set by Elaine Thompson-Herah in 2021. The world records for the event have been equalled or broken during the Olympics on seven occasions in the men's category and on twelve occasions in the women's.\nAmong the competing nations, the United States has had the most success in this event, having won sixteen golds in the men's race and nine in the women's race. Usain Bolt of Jamaica has won three co […truncated]",
+                "matched_section": null,
+                "section_url": null,
+                "section_content": null,
+                "sections": [
+                  "Competition format",
+                  "Participation",
+                  "Biological factors",
+                  "Age",
+                  "Gender",
+                  "Race",
+                  "Doping",
+                  "Medal summary",
+                  "Men",
+                  "Multiple medallists",
+                  "Medals by country",
+                  "Women",
+                  "Overall",
+                  "Olympic record progression",
+                  "Finishing times",
+                  "Top ten fastest Olympic times",
+                  "Best time for place",
+                  "Intercalated Games",
+                  "Non-canonical Olympic events",
+                  "Cultural impact"
+                ]
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "turn": 3,
+      "stop_reason": "tool_use",
+      "usage": {
+        "cache_creation": {
+          "ephemeral_1h_input_tokens": 0,
+          "ephemeral_5m_input_tokens": 2764
+        },
+        "cache_creation_input_tokens": 2764,
+        "cache_read_input_tokens": 7405,
+        "inference_geo": "global",
+        "input_tokens": 1,
+        "output_tokens": 110,
+        "server_tool_use": null,
+        "service_tier": "standard"
+      },
+      "content": [
+        {
+          "citations": null,
+          "text": "Let me search Maureen Gardner's article for the specific time.",
+          "type": "text"
+        },
+        {
+          "id": "toolu_01C5cjsh54nH3n9qDwfyGkfU",
+          "caller": {
+            "type": "direct"
+          },
+          "input": {
+            "query": "Maureen Gardner British hurdler 1948 Olympic silver"
+          },
+          "name": "search_wikipedia",
+          "type": "tool_use"
+        }
+      ],
+      "tool_results": [
+        {
+          "type": "tool_result",
+          "tool_use_id": "toolu_01C5cjsh54nH3n9qDwfyGkfU",
+          "content": {
+            "query": "Maureen Gardner British hurdler 1948 Olympic silver",
+            "did_you_mean": null,
+            "results": [
+              {
+                "title": "Maureen Gardner",
+                "description": "British athlete (1928–1974)",
+                "url": "https://en.wikipedia.org/wiki/Maureen_Gardner",
+                "lead": "Maureen Angela Jane Dyson (née Gardner, 12 November 1928 – 2 September 1974) was a British athlete who competed mainly in the 80 metres hurdles. She won silver medals at the 1948 Summer Olympics and 1950 European Athletics Championships, both times losing to Fanny Blankers-Koen. She was coached by Geoff Dyson, whom she married one month after the 1948 Olympics.\nMaureen Gardner grew up in the Florence Park area of Temple Cowley, Oxford, and went to Donnington Junior School, Florence Park, Oxford. Her former home at 17 Maidcroft Road now has a blue plaque in her honour.",
+                "matched_section": null,
+                "section_url": null,
+                "section_content": null,
+                "sections": [
+                  "Running",
+                  "Ballet schools",
+                  "Family"
+                ]
+              },
+              {
+                "title": "Sprint hurdles at the Olympics",
+                "description": null,
+                "url": "https://en.wikipedia.org/wiki/Sprint_hurdles_at_the_Olympics",
+                "lead": "The sprint hurdles at the Summer Olympics have been contested over a variety of distances at the multi-sport event. The men's 110 metres hurdles has been present on the Olympic athletics programme since the first edition in 1896. A men's 200 metres hurdles was also briefly held, from 1900 to 1904. The first women's sprint hurdling event was added to the programme at the 1932 Olympics in the form of the 80 metres hurdles. At the 1972 Games the women's distance was extended to the 100 metres hurdles, which is the current international standard.\nThe Olympic records are 12.91 seconds for the men's 110 m hurdles, set by Liu Xiang in 2004, and 12.26 seconds for the women's 100 m hurdles, set by Jasmine Camacho-Quinn in 2020. The fastest time recorded at the Olympics for the men's 200 m hurdles was 24.6 seconds by 1904 winner Harry Hillman. Maureen Caird won the last women's Olympic 80 m hurdles race in 1968 with a record of 10.39 seconds. The men's 110 m hurdles world record has been broken at the Olympics on six occasions: 1908, 1928, 1932, 1936, 1972, 2004, and 2012. The women's 100 m hurdles world record has been broken only once, by Annelie Ehrhardt at the inaugural 1972 Olympic fina […truncated]",
+                "matched_section": "Top ten fastest Olympic times",
+                "section_url": "https://en.wikipedia.org/wiki/Sprint_hurdles_at_the_Olympics#Top_ten_fastest_Olympic_times",
+                "section_content": "H – time recorded in the heats\nQF – time recorded in the quarter-finals\nSF – time recorded in the semi-finals",
+                "sections": [
+                  "Medal summary",
+                  "Men's 110 metres hurdles",
+                  "Multiple medalists",
+                  "Medals by country",
+                  "Women's 80 metres hurdles",
+                  "Medalists by country",
+                  "Women's 100 metres hurdles",
+                  "200 metres hurdles",
+                  "Finishing Times",
+                  "Top ten fastest Olympic times",
+                  "Intercalated Games"
+                ]
+              },
+              {
+                "title": "Great Britain at the Olympics",
+                "description": "Sporting event delegation",
+                "url": "https://en.wikipedia.org/wiki/Great_Britain_at_the_Olympics",
+                "lead": "The United Kingdom of Great Britain and Northern Ireland, referred to as simply \"Great Britain\", has been represented at every modern Olympic Games. As of the 2024 Summer Olympics, it is third in the all-time Summer Olympic medal table by overall number of medals, and fourth in number of gold medals won. London hosted the Summer Olympic Games in 1908, 1948 and 2012.\nAthletes from the United Kingdom compete as part of the Great Britain and Northern Ireland Olympic Team, branded \"Team GB\". The team is organised by the British Olympic Association, the National Olympic Committee for the UK. Team GB also represents the United Kingdom's Overseas Territories (with the exceptions of Bermuda, the British Virgin Islands, and the Cayman Islands), and the three Crown Dependencies of Guernsey, Jersey, and the Isle of Man. Athletes from Northern Ireland can choose to compete for either Great Britain or Ireland, with most choosing Ireland. The use of \"Great Britain\" over \"United Kingdom\" has faced criticism in Northern Ireland.\nBritish athletes have won a combined total of 1,019 medals at the Olympic Games; 980 of those medals were won at the Summer Olympics, where Team GB is the only team to hav […truncated]",
+                "matched_section": "List of Winter Olympic medallists",
+                "section_url": "https://en.wikipedia.org/wiki/Great_Britain_at_the_Olympics#List_of_Winter_Olympic_medallists",
+                "section_content": "This list also contains the medals won in winter sports at the 1908 and 1920 Summer Olympics, which are not counted in the overall winter Olympic total. \n\n\n=== Multiple medallists ===\nThe following athletes have won more than one medal for Great Britain at the Winter Olympics, or in winter disciplines. Bold denotes athletes that have not yet retired.\n\n\n=== Stripped medal ===\nGreat Britain's only stripped medal in Winter Olympic history was an Alpine Skiing bronze at the 2002 Winter Olympics in Salt Lake City. Alain Baxter tested positive for a banned substance, resulting from Baxter using a branded inhaler product bought in Salt Lake City which, unknown to him, contained different chemicals in the United States than in his native country. While the British version contained no banned substances, the American version did, albeit in small amounts. Baxter was exonerated of deliberate wrong doing, but was forced to return his medal on the basis of strict liability.",
+                "sections": [
+                  "Timeline of participation",
+                  "Eligibility",
+                  "Hosted games",
+                  "Successful bids",
+                  "Unsuccessful bids",
+                  "Potential future bids",
+                  "Medals",
+                  "Best results in non-medalling sports and disciplines",
+                  "List of Winter Olympic medallists",
+                  "Multiple medallists",
+                  "Stripped medal",
+                  "Medals by individual",
+                  "Most successful British Olympian progression",
+                  "Most successful in their sport",
+                  "Medals by sport",
+                  "Alpine skiing",
+                  "Archery",
+                  "Medalists",
+                  "Artistic swimming",
+                  "Athletics",
+                  "Badminton",
+                  "Basketball",
+                  "Biathlon",
+                  "Bobsleigh",
+                  "Boxing",
+                  "Canoeing",
+                  "Cricket",
+                  "Cross-country skiing",
+                  "Curling",
+                  "Cycling",
+                  "Diving",
+                  "Equestrian",
+                  "Fencing",
+                  "Figure skating",
+                  "Football",
+                  "Freestyle skiing",
+                  "Golf",
+                  "Gymnastics",
+                  "Handball",
+                  "Field hockey",
+                  "Ice hockey",
+                  "Jeu de paume",
+                  "Judo",
+                  "Lacrosse",
+                  "Luge",
+                  "Modern pentathlon",
+                  "Nordic combined",
+                  "Polo",
+                  "Rackets",
+                  "Rowing",
+                  "Rugby",
+                  "Sailing",
+                  "Shooting",
+                  "Short track speed skating",
+                  "Skateboarding",
+                  "Skeleton",
+                  "Ski jumping",
+                  "Snowboarding",
+                  "Speed skating",
+                  "Sport climbing",
+                  "Swimming",
+                  "Table tennis",
+                  "Taekwondo",
+                  "Tennis",
+                  "Triathlon",
+                  "Tug of war",
+                  "Volleyball",
+                  "Water motorsports",
+                  "Water polo",
+                  "Weightlifting",
+                  "Wrestling",
+                  "Medals in art competitions"
+                ]
+              },
+              {
+                "title": "Ray Weinberg",
+                "description": "Australian athlete and coach (1926–2018)",
+                "url": "https://en.wikipedia.org/wiki/Ray_Weinberg",
+                "lead": "Raymond Henry Weinberg AM (23 October 1926 – 30 May 2018) was an Australian athlete and coach. He was one of Australia's finest hurdlers, being ranked in the Top 8 in the world for 4 years; an Olympic finalist; in 1952 having the fastest time in the world for 220 yards hurdles; and holding the national 110 metres hurdles record for 20 years. He also held the Victorian record in the decathlon. In addition, he created, designed and had manufactured the first Australian Olympic lapel pin.",
+                "matched_section": "Olympic Games results",
+                "section_url": "https://en.wikipedia.org/wiki/Ray_Weinberg#Olympic_Games_results",
+                "section_content": "Selection of Australian Olympic Games teams for the 1948 and 1952 Summer Olympics was, initially, based on a ranking per Olympic sport of its potentially most successful athletes. From there the Australian Olympic Federation (AOF) collated the sports' rankings and then made an overall ranking, rather than by sport, of the potentially most successful athletes. For instance, in 1948, Joyce King and Shirley Strickland (both from athletics) were ranked 1st. and 2nd. of all athletes from all the sports that were presented to the AOF. Unlike selection for current Australian Olympic teams, the AOF announced that it could fund a specific number of athletes per its ranking assessment and, those ranked lower than this cut-off, would have to raise the funds to send the next ranked athlete and so on. . Of the 29 swimmers and 10 water polo players nominated by Australian Swimming Union, just four would have their fares paid, unless they could raise the necessary funds themselves. The financially strapped AOF decided that the 1948 Olympic team would return steerage class by steamer rather than by airplane - a fare of £69 compared to £375 by air.",
+                "sections": [
+                  "Background",
+                  "Athletic career",
+                  "Olympic Games results",
+                  "Coaching career",
+                  "Media career",
+                  "Awards and recognition",
+                  "First Australian Olympic lapel pin"
+                ]
+              },
+              {
+                "title": "Bertha Crowther",
+                "description": "British athlete",
+                "url": "https://en.wikipedia.org/wiki/Bertha_Crowther",
+                "lead": "Bertha Crowther, née Bertha Piggott, (9 December 1921 – 8 August 2007) was a British athlete who competed at the 1948 Summer Olympics.",
+                "matched_section": null,
+                "section_url": null,
+                "section_content": null,
+                "sections": [
+                  "Biography"
+                ]
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "turn": 4,
+      "stop_reason": "tool_use",
+      "usage": {
+        "cache_creation": {
+          "ephemeral_1h_input_tokens": 0,
+          "ephemeral_5m_input_tokens": 3696
+        },
+        "cache_creation_input_tokens": 3696,
+        "cache_read_input_tokens": 10169,
+        "inference_geo": "global",
+        "input_tokens": 1,
+        "output_tokens": 119,
+        "server_tool_use": null,
+        "service_tier": "standard"
+      },
+      "content": [
+        {
+          "citations": null,
+          "text": "Let me get the Running section from Maureen Gardner's article for the specific time.",
+          "type": "text"
+        },
+        {
+          "id": "toolu_01CNjxbXGNyY8o8b7bApBE62",
+          "caller": {
+            "type": "direct"
+          },
+          "input": {
+            "query": "Maureen Gardner Wembley photo finish Blankers-Koen world record time"
+          },
+          "name": "search_wikipedia",
+          "type": "tool_use"
+        }
+      ],
+      "tool_results": [
+        {
+          "type": "tool_result",
+          "tool_use_id": "toolu_01CNjxbXGNyY8o8b7bApBE62",
+          "content": {
+            "query": "Maureen Gardner Wembley photo finish Blankers-Koen world record time",
+            "did_you_mean": null,
+            "results": [
+              {
+                "title": "Fanny Blankers-Koen",
+                "description": "Dutch athlete (1918–2004)",
+                "url": "https://en.wikipedia.org/wiki/Fanny_Blankers-Koen",
+                "lead": "Francina Elsje \"Fanny\" Blankers-Koen (pronounced [frɑnˈsinaː ˈʔɛlɕə ˈfɑni ˈblɑŋkərs ˈkun] ; née Koen, 26 April 1918 – 25 January 2004) was a Dutch track and field athlete, best known for winning four gold medals at the 1948 Summer Olympics in London. She competed there as a 30-year-old mother of two, earning her the nickname \"the Flying Housewife\", and was the most successful athlete at the event.\nHaving started competing in athletics in 1935, she took part in the 1936 Summer Olympics a year later. Although international competition was stopped by World War II, Blankers-Koen set several world records during that period, in events as diverse as the long jump, the high jump, and sprint and hurdling events.\nApart from her four Olympic titles, she won five European titles and 58 Dutch championships, and set or tied 12 world records – the last, in the pentathlon, in 1951 aged 33. She retired from athletics in 1955, after which she became captain of the Dutch female track and field team. In 1999, she was voted \"Female Athlete of the Century\" by the International Association of Athletics Federations (IAAF). Her Olympic victories are credited with helping to eliminate the belief that age a […truncated]",
+                "matched_section": "World War II",
+                "section_url": "https://en.wikipedia.org/wiki/Fanny_Blankers-Koen#World_War_II",
+                "section_content": "Just prior to the invasion, Koen had become engaged, and on 29 August 1940, she married Jan Blankers (who was fifteen years her senior), thereupon changing her name to Blankers-Koen. Blankers was then a sports journalist and the coach of the Dutch women's athletics team, even though he originally thought women should not compete in sports – not an unusual opinion at the time. However, his attitude toward female athletes changed after he fell in love with Koen.\nWhen Blankers-Koen gave birth to her first child, Jan Junior, in 1942, Dutch media automatically assumed her career would be over. Top female athletes who were married were rare at the time, and it was considered inconceivable that a mother would be an athlete. Blankers-Koen resumed training only weeks after their son's birth.\nDuring the war, domestic competition in sports continued in the German-occupied Netherlands, and Blankers-Koen set six new world records between 1942 and 1944. The first came in 1942, when she improved the world mark in the 80 m hurdles. The following year, she did even better. First, she improved the high jump record by an unequalled 5 cm from 1.66 m to 1.71 m in a specially arranged competition in Amsterdam on 30 May. Then, she tied the 100 m world record, but this was never recognised officially, as she competed against men when setting the record. She closed out the season with a new world record in the long jump, 6.25 m on 19 September 1943. The latter record would stand until 1954.\nCircumstances were not easy, and it became harder to get enough food, especially for an athlete in training. Despite this, Blankers-Koen managed to break the 100 yd (91 m) world record in May 1944. At the same meet, she ran with the relay team that broke the 4 × 110 yd (100 m) world record. The German press was excited, as the previous record had been set by an English team. Months later, she helped break the 4 × 200 m record, which was held by Germany. In an act of defiance, the women wore outfits with national symbols while setting the record.\nThe winter of 1944–45, known as the Hongerwinter (hunger winter), was severe, and there was a serious lack of food, especially in the big cities. She gave birth to a daughter, Fanneke, in 1945 and in contrast to her previous post-birth activities, took seven months off from sport and only undertook limited training.",
+                "sections": [
+                  "Early life",
+                  "World War II",
+                  "\"The flying housewife\"",
+                  "After London",
+                  "Later life",
+                  "Awards and tributes",
+                  "Personal bests",
+                  "Individual events",
+                  "National records",
+                  "Competition results",
+                  "International competitions",
+                  "National titles"
+                ]
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "turn": 5,
+      "stop_reason": "tool_use",
+      "usage": {
+        "cache_creation": {
+          "ephemeral_1h_input_tokens": 0,
+          "ephemeral_5m_input_tokens": 1618
+        },
+        "cache_creation_input_tokens": 1618,
+        "cache_read_input_tokens": 13865,
+        "inference_geo": "global",
+        "input_tokens": 1,
+        "output_tokens": 95,
+        "server_tool_use": null,
+        "service_tier": "standard"
+      },
+      "content": [
+        {
+          "id": "toolu_01TkSxPKGmsfhjDHuFYMotsC",
+          "caller": {
+            "type": "direct"
+          },
+          "input": {
+            "query": "Blankers-Koen \"flying housewife\" 80 metres hurdles Gardner final"
+          },
+          "name": "search_wikipedia",
+          "type": "tool_use"
+        }
+      ],
+      "tool_results": [
+        {
+          "type": "tool_result",
+          "tool_use_id": "toolu_01TkSxPKGmsfhjDHuFYMotsC",
+          "content": {
+            "query": "Blankers-Koen \"flying housewife\" 80 metres hurdles Gardner final",
+            "did_you_mean": null,
+            "results": [
+              {
+                "title": "Fanny Blankers-Koen",
+                "description": "Dutch athlete (1918–2004)",
+                "url": "https://en.wikipedia.org/wiki/Fanny_Blankers-Koen",
+                "lead": "Francina Elsje \"Fanny\" Blankers-Koen (pronounced [frɑnˈsinaː ˈʔɛlɕə ˈfɑni ˈblɑŋkərs ˈkun] ; née Koen, 26 April 1918 – 25 January 2004) was a Dutch track and field athlete, best known for winning four gold medals at the 1948 Summer Olympics in London. She competed there as a 30-year-old mother of two, earning her the nickname \"the Flying Housewife\", and was the most successful athlete at the event.\nHaving started competing in athletics in 1935, she took part in the 1936 Summer Olympics a year later. Although international competition was stopped by World War II, Blankers-Koen set several world records during that period, in events as diverse as the long jump, the high jump, and sprint and hurdling events.\nApart from her four Olympic titles, she won five European titles and 58 Dutch championships, and set or tied 12 world records – the last, in the pentathlon, in 1951 aged 33. She retired from athletics in 1955, after which she became captain of the Dutch female track and field team. In 1999, she was voted \"Female Athlete of the Century\" by the International Association of Athletics Federations (IAAF). Her Olympic victories are credited with helping to eliminate the belief that age a […truncated]",
+                "matched_section": "\"The flying housewife\"",
+                "section_url": "https://en.wikipedia.org/wiki/Fanny_Blankers-Koen#\"The_flying_housewife\"",
+                "section_content": "[…earlier content omitted] were a slight disappointment. In the 100 m semi-finals, held during the high jump final, she fell and failed to qualify for the final. Competing with bruises from the fall, she ended the high jump competition in fourth. The second day was more successful, as she won the 80 m hurdles event, and led the Dutch relay team to victory in the 4 × 100 m.\nAs the leading female athlete in the Netherlands – in 1947 she won national titles in six women's events – Blankers-Koen was assured of a place on the Dutch team for the first post-war Olympics, held in London. After her experience in Oslo, she decided not to take part in all events, but limit herself to four: she dropped the high jump and long jump to concentrate on the 100 m, the 200 m, the 80 m hurdles, and the 4 × 100 m relay (competition rules also prevented an athlete from competing in more than three individual track and field events).\nAlthough she displayed her form two months before the Games by beating her own 80 m hurdles world record – one of the six world records that she held at that time – some journalists questioned her, suggesting 30 years was too old for a woman to be an athlete. The British athletics team's manager, Jack Crump, opined that she was \"too old to make the grade\". Many in the Netherlands were concerned for the welfare of the family, saying that she should stay at home to look after her children, not compete in athletics events.\n\nHer first competition was the 100 m, and she qualified easily for the semi-finals, in which she set the fastest time. The final (2 August) was held on a muddy track and in rainy conditions. Blankers-Koen sped to the finish line in 11.9, easily beating her opponents Dorothy Manley and Shirley Strickland, who took second and third.\nFanny Blankers-Koen thereby became the first Dutch athlete to win an Olympic title in athletics, but she was more concerned with her next event, the 80 m hurdles. Her chief opponent was Maureen Gardner, also coached by Blankers-Koen's husband and who had equalled Blankers-Koen's world record prior to the Games, and would be running for her home crowd. Both athletes made the final, in which Blankers-Koen got off to a bad start (she would later claim she thought there had been a false start).\nShe picked up the pace quickly, but was unable to shake off Gardner, who kept close until the finish line, and the two finished almost simultaneously. When the British national anthem was played, the crowd in Wembley Stadium cheered, and Blankers-Koen briefly thought she had been beaten. However, the anthem was played in honour of the British royal family, which entered the stadium at that time. Examination of the finish photo clearly showed that not Gardner, but Blankers-Koen had won, although both received the same time (11.2 seconds).\nIn spite of her successes, Blankers-Koen nearly failed to start in the semi-finals of the 200 m, held the day after the hurdles final. Shortly before the semi-final, she broke down because of homesicknes […later content omitted]",
+                "sections": [
+                  "Early life",
+                  "World War II",
+                  "\"The flying housewife\"",
+                  "After London",
+                  "Later life",
+                  "Awards and tributes",
+                  "Personal bests",
+                  "Individual events",
+                  "National records",
+                  "Competition results",
+                  "International competitions",
+                  "National titles"
+                ]
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "turn": 6,
+      "stop_reason": "end_turn",
+      "usage": {
+        "cache_creation": {
+          "ephemeral_1h_input_tokens": 0,
+          "ephemeral_5m_input_tokens": 1842
+        },
+        "cache_creation_input_tokens": 1842,
+        "cache_read_input_tokens": 15483,
+        "inference_geo": "global",
+        "input_tokens": 1,
+        "output_tokens": 248,
+        "server_tool_use": null,
+        "service_tier": "standard"
+      },
+      "content": [
+        {
+          "citations": null,
+          "text": "I found the answer. Both received the same time of 11.2 seconds.\n\nBoth Fanny Blankers-Koen and Maureen Gardner were recorded with the same time of **11.2 seconds** in the 80 m hurdles final at the 1948 London Olympics. The finish was so close they appeared to cross the line almost simultaneously, and the photo finish showed Blankers-Koen had won. [Fanny Blankers-Koen — \"The flying housewife\"](https://en.wikipedia.org/wiki/Fanny_Blankers-Koen#%22The_flying_housewife%22)\n\nSources:\n- https://en.wikipedia.org/wiki/Fanny_Blankers-Koen#%22The_flying_housewife%22",
+          "type": "text"
+        }
+      ],
+      "tool_results": null
+    }
+  ],
+  "trajectory_path": "/Users/bwh/workdir/git-box/ant-prompt-takehome/trajectories/20260504-020327-what-time-was-recorded-for-both-fanny-blankers-koen-and-maur.json"
+}

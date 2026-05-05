@@ -1,0 +1,5 @@
+{
+  "correctness": "fail",
+  "faithfulness": "pass",
+  "reasoning": "The agent failed to provide the correct answer (445 meters difference: Lake Tanganyika at 1,470 m vs Caspian Sea at 1,025 m). Despite conducting 6 searches, the agent claimed it could not find the numerical depth values and declined to answer, even though the answer was knowable. The faithfulness is pass by default since the agent correctly declined and the few citations it made were to URLs that appeared in tool results and accurately reflected the content."
+}

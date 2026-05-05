@@ -1,0 +1,434 @@
+{
+  "question": "At the Battle of Stamford Bridge, how did the English finally kill the lone Norwegian warrior who was holding the bridge?",
+  "answer": "I have the answer.\n\nAccording to the Anglo-Saxon Chronicle and Henry of Huntingdon, a lone Norwegian armed with an axe held the narrow bridge at Stamford Bridge, single-handedly cutting down more than 40 Englishmen. He was finally killed when an English soldier floated under the bridge in a vessel and thrust his spear up through the planks of the bridge, striking the warrior beneath his mail shirt. [Battle of Stamford Bridge — Battle](https://en.wikipedia.org/wiki/Battle_of_Stamford_Bridge#Battle)\n\n## Sources\n- [Battle of Stamford Bridge — Battle](https://en.wikipedia.org/wiki/Battle_of_Stamford_Bridge#Battle)",
+  "stop_reason": "end_turn",
+  "turns": 5,
+  "search_calls": 4,
+  "model": "claude-opus-4-7",
+  "timestamp": "2026-05-04T01:23:13",
+  "transcript": [
+    {
+      "turn": 0,
+      "stop_reason": "tool_use",
+      "usage": {
+        "cache_creation": {
+          "ephemeral_1h_input_tokens": 0,
+          "ephemeral_5m_input_tokens": 0
+        },
+        "cache_creation_input_tokens": 0,
+        "cache_read_input_tokens": 2165,
+        "inference_geo": "global",
+        "input_tokens": 481,
+        "output_tokens": 93,
+        "server_tool_use": null,
+        "service_tier": "standard"
+      },
+      "content": [
+        {
+          "id": "toolu_013z4nzKAZu4pM4hbkXmyd3q",
+          "caller": {
+            "type": "direct"
+          },
+          "input": {
+            "query": "Battle of Stamford Bridge lone Norwegian warrior holding bridge"
+          },
+          "name": "search_wikipedia",
+          "type": "tool_use"
+        }
+      ],
+      "tool_results": [
+        {
+          "type": "tool_result",
+          "tool_use_id": "toolu_013z4nzKAZu4pM4hbkXmyd3q",
+          "content": {
+            "query": "Battle of Stamford Bridge lone Norwegian warrior holding bridge",
+            "did_you_mean": "battle of stamford bridge love norwegian warrior holdings bridge",
+            "results": [
+              {
+                "title": "Housecarl",
+                "description": "Medieval Northern European social rank",
+                "url": "https://en.wikipedia.org/wiki/Housecarl",
+                "lead": "A housecarl (Old Norse: húskarl; Old English: huscarl) was a non-servile manservant or household bodyguard in medieval Northern Europe.\nThe institution originated amongst the Norsemen of Scandinavia, and was brought to Anglo-Saxon England by the Danish conquest in the 11th century. They were well-trained, and paid as full-time soldiers. In England, the royal housecarls had a number of roles, both military and administrative, and they fought under Harold Godwinson at the Battle of Hastings.",
+                "matched_section": "The housecarls of Harold Godwinson: Stamford Bridge and Hastings",
+                "section_url": "https://en.wikipedia.org/wiki/Housecarl#The_housecarls_of_Harold_Godwinson:_Stamford_Bridge_and_Hastings",
+                "section_content": "By the end of the 11th century in England, there may have been as many as 3,000 Englishmen who were royal housecarls. As the household troops of Harold Godwinson, the housecarls had a crucial role as the backbone of Harold's army at Hastings. Although they were numerically the smaller part of Harold's army, their possibly superior equipment and training meant they could have been used to strengthen the militia, or fyrd, which made up most of Harold's troops. The housecarls were positioned in the centre, around their leader's standard, but also probably in the first ranks of both flanks, with the fyrdmen behind them. In the Battle of Hastings, these Housecarls fought after Harold's death, holding their oath to him until the last man was killed.\nThe Bayeux Tapestry depicts the housecarls as footmen clad in mail, with conical nasal helmets, and fighting with great, two-handed long axes.",
+                "sections": [
+                  "Etymology",
+                  "In Scandinavia",
+                  "As free manservants",
+                  "As combatant retainers",
+                  "In Norwegian service: the heiðþegar",
+                  "The housecarls of the Danish kings: the heimþegar",
+                  "In England",
+                  "Organisation as royal bodyguards and courtiers",
+                  "Pay, land grants, and social role",
+                  "Administrative role",
+                  "Military role",
+                  "The housecarls of Harold Godwinson: Stamford Bridge and Hastings"
+                ]
+              },
+              {
+                "title": "William the Conqueror",
+                "description": "King of England from 1066 to 1087",
+                "url": "https://en.wikipedia.org/wiki/William_the_Conqueror",
+                "lead": "William the Conqueror (c. 1028 – 9 September 1087), sometimes called William the Bastard, was the first Norman king of England (as William I), reigning from 1066 until his death. A descendant of Rollo, he was Duke of Normandy (as William II) from 1035 onward. By 1060, following a long struggle, his hold on Normandy was secure. In 1066, following the death of Edward the Confessor, William invaded England, leading a Franco-Norman army to victory over the Anglo-Saxon forces of Harold Godwinson at the Battle of Hastings. He suppressed subsequent English revolts in what has become known as the Norman Conquest. The rest of his life was marked by struggles to consolidate his hold over England and his continental lands, and by difficulties with his eldest son, Robert Curthose.\nWilliam was the son of the unmarried Duke Robert I of Normandy and his mistress Herleva. His illegitimate status and youth caused some difficulties for him after he succeeded his father, as did the anarchy which plagued the first years of his rule. During his childhood and adolescence, members of the Norman aristocracy battled each other, both for control of the child duke, and for their own ends. In 1047, William qu […truncated]",
+                "matched_section": "Battle of Hastings",
+                "section_url": "https://en.wikipedia.org/wiki/William_the_Conqueror#Battle_of_Hastings",
+                "section_content": "After defeating Harald Hardrada and Tostig, Harold left much of his army in the north, including Morcar and Edwin, and marched the rest south to deal with the threatened Norman invasion. He probably learned of William's landing while he was travelling south. Harold stopped in London for about a week before marching to Hastings, so it is likely that he spent about a week on his march south, averaging about 27 miles (43 kilometres) per day, for the distance of approximately 200 miles (320 kilometres). Although Harold attempted to surprise the Normans, William's scouts reported the English arrival to the duke. The exact events preceding the battle are obscure, with contradictory accounts in the sources, but all agree that William led his army from his castle and advanced towards the enemy. Harold had taken a defensive position at the top of Senlac Hill (present-day Battle, East Sussex), about 6 miles (9.7 kilometres) from William's castle at Hastings.\n\nThe battle began at about 9 am on 14 October and lasted all day. While a broad outline is known, the exact events are obscured by contradictory accounts. Although the numbers on each side were about equal, William had both cavalry and infantry, including many archers, while Harold had only foot soldiers and few, if any, archers. The English soldiers formed up as a shield wall along the ridge and were at first so effective that William's army was thrown back with heavy casualties. Some of William's Breton troops panicked and fled, and some of the English troops appear to have pursued the fleeing Bretons until they themselves were attacked and destroyed by Norman cavalry. During the Bretons' flight, rumours swept through the Norman forces that the duke had been killed, but William succeeded in rallying his troops. Two further Norman retreats were feigned, to draw the English into pursuit and expose them to repeated attacks by the Norman cavalry. The available sources are more confused about events in the afternoon, but it appears that the decisive event was Harold's death, about which differing stories are told. William of Jumièges claimed that Harold was killed by the duke. The Bayeux Tapestry has been claimed to show Harold's death by an arrow to the eye, but that may be a later reworking of the tapestry to conform to 12th-century stories in which Harold was slain by an arrow wound to the head.\nHarold's body was identified the day after the battle, either through his armour or marks on his body. The English dead, including some of Harold's brothers and his housecarls, were left on the battlefield. Gytha Thorkelsdóttir, Harold's mother, offered the duke the weight of her son's body in gold for it, but her offer was refused. William ordered the body thrown into the sea, but whether that took place is unclear. Waltham Abbey, which Harold founded, later claimed that his body had been secretly buried there.",
+                "sections": [
+                  "Background",
+                  "Early life",
+                  "Duke of Normandy",
+                  "Challenges",
+                  "Consolidation of power",
+                  "Appearance and character",
+                  "Norman administration",
+                  "English and continental concerns",
+                  "Invasion of England",
+                  "Harold's preparations",
+                  "William's preparations",
+                  "Tostig and Hardrada's invasion",
+                  "Battle of Hastings",
+                  "March on London",
+                  "Consolidation",
+                  "First actions",
+                  "English resistance",
+                  "Church affairs",
+                  "Troubles in England and on the Continent",
+                  "Danish raids and rebellion",
+                  "Revolt of the Earls",
+                  "Troubles at home and abroad",
+                  "Last years",
+                  "William as king",
+                  "Changes in England",
+                  "Administration",
+                  "Domesday Book",
+                  "Death and aftermath",
+                  "Legacy",
+                  "Family and children"
+                ]
+              },
+              {
+                "title": "Thor (film)",
+                "description": "2011 Marvel Studios film",
+                "url": "https://en.wikipedia.org/wiki/Thor_(film)",
+                "lead": "Thor is a 2011 American superhero film based on the Marvel Comics character of the same name. Produced by Marvel Studios and distributed by Paramount Pictures, it is the fourth film in the Marvel Cinematic Universe (MCU). It was directed by Kenneth Branagh, written by the writing team of Ashley Edward Miller and Zack Stentz along with Don Payne, and stars Chris Hemsworth as the title character alongside Natalie Portman, Tom Hiddleston, Stellan Skarsgård, Kat Dennings, Clark Gregg, Colm Feore, Ray Stevenson, Idris Elba, Jaimie Alexander, Rene Russo, and Anthony Hopkins. After reigniting a dormant war, Thor is banished from Asgard to Earth, stripped of his powers and his hammer Mjölnir. As his brother Loki (Hiddleston) plots to take the Asgardian throne, Thor must prove himself worthy.\nSam Raimi first developed the concept of a film adaptation based on Thor in 1991, but soon abandoned the project, leaving it in \"development hell\" for several years. During this time, the rights were picked up by various film studios until Marvel signed Mark Protosevich to develop the project in 2006, and planned to finance and release it through Paramount. Matthew Vaughn was assigned to direct the fil […truncated]",
+                "matched_section": null,
+                "section_url": null,
+                "section_content": null,
+                "sections": [
+                  "Plot",
+                  "Cast",
+                  "Production",
+                  "Development",
+                  "Pre-production",
+                  "Filming",
+                  "Post-production",
+                  "Music",
+                  "Marketing",
+                  "Release",
+                  "Theatrical",
+                  "Home media",
+                  "Reception",
+                  "Box office",
+                  "Critical response",
+                  "Accolades",
+                  "Sequels",
+                  "Thor: The Dark World",
+                  "Thor: Ragnarok",
+                  "Thor: Love and Thunder"
+                ]
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "turn": 1,
+      "stop_reason": "tool_use",
+      "usage": {
+        "cache_creation": {
+          "ephemeral_1h_input_tokens": 0,
+          "ephemeral_5m_input_tokens": 3838
+        },
+        "cache_creation_input_tokens": 3838,
+        "cache_read_input_tokens": 2165,
+        "inference_geo": "global",
+        "input_tokens": 1,
+        "output_tokens": 121,
+        "server_tool_use": null,
+        "service_tier": "standard"
+      },
+      "content": [
+        {
+          "citations": null,
+          "text": "Let me search directly for the Battle of Stamford Bridge article and the bridge-defender story.",
+          "type": "text"
+        },
+        {
+          "id": "toolu_016feTYngxfcGnVHRqUzpbmu",
+          "caller": {
+            "type": "direct"
+          },
+          "input": {
+            "query": "Battle of Stamford Bridge Norse axeman barrel spear"
+          },
+          "name": "search_wikipedia",
+          "type": "tool_use"
+        }
+      ],
+      "tool_results": [
+        {
+          "type": "tool_result",
+          "tool_use_id": "toolu_016feTYngxfcGnVHRqUzpbmu",
+          "content": {
+            "query": "Battle of Stamford Bridge Norse axeman barrel spear",
+            "did_you_mean": "battle of stamford bridge noise axeon barrel spear",
+            "results": [
+              {
+                "title": "Dane axe",
+                "description": "Viking weapon",
+                "url": "https://en.wikipedia.org/wiki/Dane_axe",
+                "lead": "The Dane axe or long axe (including Danish axe and English long axe) is a type of European early medieval period two-handed battle axe with a very long shaft, around 0.9–1.2 metres (2 ft 11 in – 3 ft 11 in) at the low end to 1.5–1.7 metres (4 ft 11 in – 5 ft 7 in) or more at the long end. Sometimes called a broadaxe (Old Norse: breiðøx), the blade was broad and thin, intended to give a long powerful cut when swung, effective against cavalry, shields and unarmored opponents.\nDane axes were predominantly used during the European Viking Age to the transition between the Early Middle Ages and High Middle Ages, later being developed into the poleaxe, halberd and other similar polearms by lengthening the shaft and adding a lengthwise pike on the end and spike on the reverse. It is one of the predominant weapons depicted on the Bayeux Tapestry, a period tapestry depicting the events of the Norman Conquest of England in 1066, and one of the specified weapons common with the Varangian Guard.",
+                "matched_section": null,
+                "section_url": null,
+                "section_content": null,
+                "sections": [
+                  "Construction",
+                  "History",
+                  "Famous historical figures associated with the axe"
+                ]
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "turn": 2,
+      "stop_reason": "tool_use",
+      "usage": {
+        "cache_creation": {
+          "ephemeral_1h_input_tokens": 0,
+          "ephemeral_5m_input_tokens": 668
+        },
+        "cache_creation_input_tokens": 668,
+        "cache_read_input_tokens": 6003,
+        "inference_geo": "global",
+        "input_tokens": 1,
+        "output_tokens": 97,
+        "server_tool_use": null,
+        "service_tier": "standard"
+      },
+      "content": [
+        {
+          "id": "toolu_01R21zxo1wM8YSgZPdbvRbYt",
+          "caller": {
+            "type": "direct"
+          },
+          "input": {
+            "query": "\"Battle of Stamford Bridge\" giant Norwegian defended bridge killed underneath"
+          },
+          "name": "search_wikipedia",
+          "type": "tool_use"
+        }
+      ],
+      "tool_results": [
+        {
+          "type": "tool_result",
+          "tool_use_id": "toolu_01R21zxo1wM8YSgZPdbvRbYt",
+          "content": {
+            "query": "\"Battle of Stamford Bridge\" giant Norwegian defended bridge killed underneath",
+            "did_you_mean": null,
+            "results": []
+          }
+        }
+      ]
+    },
+    {
+      "turn": 3,
+      "stop_reason": "tool_use",
+      "usage": {
+        "cache_creation": {
+          "ephemeral_1h_input_tokens": 0,
+          "ephemeral_5m_input_tokens": 163
+        },
+        "cache_creation_input_tokens": 163,
+        "cache_read_input_tokens": 6671,
+        "inference_geo": "global",
+        "input_tokens": 1,
+        "output_tokens": 83,
+        "server_tool_use": null,
+        "service_tier": "standard"
+      },
+      "content": [
+        {
+          "id": "toolu_01ARsMNmEbGmrHx5TRb127Ks",
+          "caller": {
+            "type": "direct"
+          },
+          "input": {
+            "query": "Battle of Stamford Bridge 1066 account"
+          },
+          "name": "search_wikipedia",
+          "type": "tool_use"
+        }
+      ],
+      "tool_results": [
+        {
+          "type": "tool_result",
+          "tool_use_id": "toolu_01ARsMNmEbGmrHx5TRb127Ks",
+          "content": {
+            "query": "Battle of Stamford Bridge 1066 account",
+            "did_you_mean": null,
+            "results": [
+              {
+                "title": "Battle of Stamford Bridge",
+                "description": "1066 battle in England",
+                "url": "https://en.wikipedia.org/wiki/Battle_of_Stamford_Bridge",
+                "lead": "The Battle of Stamford Bridge took place at the village of Stamford Bridge, East Riding of Yorkshire, in England, on 25 September 1066, between an English army under King Harold Godwinson and an invading Norwegian force led by King Harald Hardrada and the English king's brother Tostig Godwinson. After a bloody battle, both Hardrada and Tostig, along with most of the Norwegians, were killed. Although Harold Godwinson repelled the Norwegian invaders, his army was defeated by the Normans at Hastings less than three weeks later.\nThe battle has traditionally been presented as marking the end of the Viking Age, although major Scandinavian campaigns in Britain and Ireland occurred in the following decades, such as those of King Sweyn Estrithson of Denmark in 1069–1070 and King Magnus Barefoot of Norway in 1098 and 1102–1103.",
+                "matched_section": "Battle",
+                "section_url": "https://en.wikipedia.org/wiki/Battle_of_Stamford_Bridge#Battle",
+                "section_content": "According to Sturluson's King Harald's Saga, a lone rider approached King Hardrada and Tostig shortly before the battle. The rider, who did not give his name, offered Tostig the restoration of his earldom if he would abandon King Hardrada and rejoin his brother, King Harold Godwinson of England. When Tostig asked what King Harold would offer King Hardrada in return, the rider replied that King Hardrada would receive \"six feet of ground, or as much more as he needs, as he is taller than most men,\" meaning a grave in English soil. King Hardrada, impressed by the boldness of the envoy, asked Tostig who the rider was, and Tostig identified him as King Harold Godwinson himself.\nThe sudden appearance of the English army caught the Norwegians by surprise. The English advance was then delayed by the need to pass through the choke-point presented by the bridge itself. The Anglo-Saxon Chronicle and the Chronicle of Henry of Huntingdon has it that one of the Norwegians, armed with an axe, blocked the narrow crossing and single-handedly held up the entire English army. This Norwegian alone cut down more than 40 Englishmen and was defeated only when an English soldier floated under the bridge and thrust his spear through the planks in the bridge and under the warrior's mail shirt. \nThis delay had allowed the bulk of the Norse army to form a shield wall to face the English attack. King Harold's army poured across the bridge, forming a line just short of the Norse army, locked shields and charged. The battle went far beyond the bridge itself, and although it raged for hours, the Norse army's decision to leave their armor behind left them at a distinct disadvantage. Eventually, the Norse army began to fragment and fracture, allowing the English troops to force their way in and break up the Scandinavians' shield wall. Completely outflanked, and with King Hardrada killed with an arrow to his windpipe and Tostig slain, the Norwegian army disintegrated and was virtually annihilated.\nIn the later stages of the battle, the Norwegians were reinforced by troops led by Eystein Orre, King Hardrada's prospective son-in-law. They had been some 16 miles (26 km) to the south, guarding the ships at Riccall, to the west of the River Derwent on the River Ouse. They had run all the way, fully armed for battle, and some of Orre's men were said to have collapsed and died of exhaustion upon reaching the battlefield. Their counter-attack, described in the Norwegian tradition as \"Orre's Storm,\" briefly checked the English advance, but was soon overwhelmed and Orre was slain. The Norwegian army were routed. As given in the Chronicles, pursued by the English army, some of the fleeing Norsemen drowned whilst crossing rivers.\nSo many died in an area so small that the field was said to have been still whitened with bleached bones 50 years after the battle.",
+                "sections": [
+                  "Background",
+                  "Location",
+                  "Battle",
+                  "Aftermath",
+                  "Monuments",
+                  "Village monument",
+                  "Battlefield monument"
+                ]
+              },
+              {
+                "title": "Battle of Hastings",
+                "description": "Battle between English and Normans in 1066",
+                "url": "https://en.wikipedia.org/wiki/Battle_of_Hastings",
+                "lead": "The Battle of Hastings was fought on 14 October 1066 between the Norman-French army of William, Duke of Normandy, and an English army under the Anglo-Saxon King Harold Godwinson, beginning the Norman Conquest of England. It took place approximately 7 mi (11 km) northwest of Hastings, close to the present-day town of Battle, East Sussex, and was a decisive Norman victory.\nThe background to the battle was the death of the childless King Edward the Confessor in January 1066, which set up a succession struggle between several claimants to his throne. Harold was crowned king shortly after Edward's death but faced invasions by William, his own brother Tostig, and the Norwegian king Harald Hardrada (Harold III of Norway). Hardrada and Tostig defeated a hastily gathered army of Englishmen at the Battle of Fulford on 20 September 1066. They were in turn defeated by Harold at the Battle of Stamford Bridge on 25 September. The deaths of Tostig and Hardrada at Stamford Bridge left William as Harold's only serious opponent. While Harold and his forces were recovering, William landed his invasion forces in the south of England at Pevensey on 28 September and established a beachhead for his conqu […truncated]",
+                "matched_section": "Beginning of the battle",
+                "section_url": "https://en.wikipedia.org/wiki/Battle_of_Hastings#Beginning_of_the_battle",
+                "section_content": "The battle opened with the Norman archers shooting uphill at the English shield wall, to little effect. The uphill angle meant that the arrows either bounced off the shields of the English or overshot their targets and flew over the top of the hill.  The lack of English archers hampered the Norman archers, as there were few English arrows to be gathered up and reused. After the attack from the archers, William sent the spearmen forward to attack the English. They were met with a barrage of spears, axes and stones. The infantry was unable to force openings in the shield wall, and the cavalry advanced in support. The cavalry also failed to make headway, and a general retreat began, blamed on the Breton division on William's left. A rumour started that William had been killed, which added to the confusion. The English forces began to pursue the fleeing invaders, but William rode through his forces, showing his face and yelling that he was still alive. He then led a counter-attack against the pursuing English forces; some of the English rallied on a hillock before being overwhelmed.\nIt is not known whether the English pursuit was ordered by Harold or if it was spontaneous. The 12th-century chronicler Wace relates that Harold ordered his men to stay in their formations, but no other account gives this detail. The Bayeux Tapestry depicts the death of Gyrth and Leofwine occurring just before the fight around the hillock. This may mean that the two brothers led the pursuit. The Carmen de Hastingae Proelio relates a different story for the death of Gyrth, stating that William slew him in combat, perhaps thinking that Gyrth was Harold. William of Poitiers states that the bodies of Gyrth and Leofwine were found near Harold's, implying that they died late in the battle. It is possible that if the two brothers died early in the fighting their bodies were taken to Harold, thus accounting for their being found near his body after the battle. The military historian Peter Marren speculates that if Gyrth and Leofwine died early in the battle, that may have influenced Harold to stand and fight to the end.",
+                "sections": [
+                  "Background",
+                  "Succession crisis in England",
+                  "Tostig and Hardrada's invasions",
+                  "English army and Harold's preparations",
+                  "William's preparations and landing",
+                  "Norman forces at Hastings",
+                  "Harold moves south",
+                  "English forces at Hastings",
+                  "Battle",
+                  "Background and location",
+                  "Dispositions of forces and tactics",
+                  "Beginning of the battle",
+                  "Feigned flights",
+                  "Death of Harold",
+                  "Reasons for the outcome",
+                  "Aftermath"
+                ]
+              },
+              {
+                "title": "Battle of Fulford",
+                "description": "1066 battle near York, England",
+                "url": "https://en.wikipedia.org/wiki/Battle_of_Fulford",
+                "lead": "The Battle of Fulford was fought on the outskirts of the village of Fulford, just south of York in England, on 20 September 1066. King Harald III of Norway, also known as Harald Hardrada, a claimant to the English throne, and Tostig Godwinson, his English ally, fought and defeated the Northern Earls Edwin and Morcar.\nHardrada's army consisted of allies from Orkney and a contingent with Tostig, as well as those coming from Norway. They crossed the sea in a fleet of ships and made their base south of York at Riccall. On 20 September 1066 the Vikings advanced towards York. The largely inexperienced Saxon army led by Morcar at York and Edwin at Tadcaster moved to block the invaders.  The Anglo-Saxon Chronicle says that the opposing armies met on the east bank of the River Ouse and that initially the Saxons caused heavy losses on the Viking army. Ultimately, the Norse army overwhelmed the Saxon army although the earls themselves survived this defeat. After winning, the victorious Norwegians entered York, gathered supplies, and asked for hostages.",
+                "matched_section": "Battle",
+                "section_url": "https://en.wikipedia.org/wiki/Battle_of_Fulford#Battle",
+                "section_content": "=== Deployment ===\nEdwin had brought some soldiers to the east to prepare for an invasion by the Norwegians. The battle started with the English spreading their forces out to secure their flanks. On their right flank was the River Ouse, and on the left was the Fordland, a swampy area. The disadvantage to the position was that it gave Harald higher ground, which was perfect for seeing the battle from a distance. Another disadvantage was that if one flank were to give way, the other one would be in trouble. If the Anglo-Saxon army had to retreat, it would not be able to because of the marshlands. They would have to hold off the Norwegians as long as possible.\nHarald's army approached from three routes to the south. Harald lined his army up to oppose the Anglo-Saxons, but he knew it would take hours for all of his troops to arrive. His least experienced troops were sent to the right and his best troops were on the riverbank.\n\n\n=== English charge ===\nThe English struck first, advancing on the Norwegian army before it could fully deploy. Morcar's troops pushed Harald's back into the marshlands, making progress against the weaker section of the Norwegian line. However, this initial success proved insufficient for victory to the English army, as the Norwegians brought their better troops to bear upon them, still fresh against the weakened Anglo-Saxons.\n\n\n=== Harald's counter-move ===\nHarald brought more of his troops from the right flank to attack the centre, and sent more men to the river. The invaders were outnumbered, but they kept pushing and shoving the defenders back. The Anglo-Saxons were forced to give ground. Edwin's soldiers who were defending the bank now were cut off from the rest of the army by the marsh, so they headed back to the city to make a final stand. Within another hour, the men on the beck were forced off by the Norwegians. Other invading Norwegians, who were still arriving, found a way to get around the thick fighting and opened a third front against the Anglo-Saxons. Outnumbered and outmanoeuvred, the defenders were defeated. Edwin and Morcar however, managed to survive the fight.\nYork surrendered to the Norwegians under the promise that the victors would not force entry to their city, perhaps because Tostig would not want his capital looted. It was arranged that the various hostages should be brought in and the Norwegian army retired to Stamford Bridge, 7 miles (11 km) east of York, to await their arrival.",
+                "sections": [
+                  "Background",
+                  "Battle",
+                  "Deployment",
+                  "English charge",
+                  "Harald's counter-move",
+                  "Aftermath"
+                ]
+              },
+              {
+                "title": "Harold Godwinson",
+                "description": "King of England in 1066",
+                "url": "https://en.wikipedia.org/wiki/Harold_Godwinson",
+                "lead": "Harold Godwinson (died 14 October 1066), also called Harold II, was the last crowned Anglo-Saxon king of England. Harold reigned from 6 January 1066 until his death at the Battle of Hastings on 14 October 1066, the decisive battle of the Norman Conquest. He was succeeded by William the Conqueror, the victor at Hastings.\nHarold Godwinson was a member of one of the most powerful noble families in England, his father Godwin having been made earl of Wessex by King Cnut the Great. Harold, who served previously as earl of East Anglia, was appointed to his father's earldom on Godwin's death. After his brother-in-law, King Edward the Confessor, died childless on 5 January 1066, the Witenagemot convened and chose Harold to succeed him; he was probably the first English monarch to be crowned in Westminster Abbey. In late September, he defeated an invasion by rival claimant Harald Hardrada of Norway in the Battle of Stamford Bridge near York before marching his army back south to meet William at Hastings two weeks later, where he was killed in battle.",
+                "matched_section": "Battle of Hastings",
+                "section_url": "https://en.wikipedia.org/wiki/Harold_Godwinson#Battle_of_Hastings",
+                "section_content": "On 12 September 1066, William's fleet sailed from Normandy. Several ships sank in storms, which forced the fleet to take shelter at Saint-Valery-sur-Somme and to wait for the wind to change. On 27 September, the Norman fleet set sail for England, arriving the following day at Pevensey on the coast of East Sussex. Harold's army marched 240 miles (390 kilometres) to intercept William, who had landed perhaps 7,000 men in Sussex, southern England. Harold established his army in hastily built earthworks near Hastings. The two armies clashed at the Battle of Hastings, at Senlac Hill (near the present town of Battle) close by Hastings on 14 October, where after nine hours of hard fighting, Harold was killed and his forces defeated. His brothers Gyrth and Leofwine were also killed in the battle.\n\n\n=== Death ===\nThe widely held belief that Harold died by an arrow to the eye is a subject of much scholarly debate. A Norman account of the battle, Carmen de Hastingae Proelio (\"Song of the Battle of Hastings\"), said to have been written shortly after the battle by Guy, Bishop of Amiens, says that Harold was lanced and his body dismembered by four knights, probably including Duke William. Twelfth-century Anglo-Norman histories, such as William of Malmesbury's Gesta Regum Anglorum and Henry of Huntingdon's Historia Anglorum, recount that Harold died by an arrow wound to his head. An earlier source, Amatus of Montecassino's L'Ystoire de li Normant (\"History of the Normans\"), written only twenty years after the battle of Hastings, contains a report of Harold being shot in the eye with an arrow, but this may be an early fourteenth-century addition. The sources for how Harold met his death are contradictory, thus modern historians have not been able to produce a definitive story without finding something that will compromise any hypothesis.\n\nIn the panel of the Bayeux Tapestry with the inscription \"Hic Harold Rex Interfectus Est\" (\"Here King Harold is killed\") a figure standing below the inscription is currently depicted gripping an arrow that has struck his eye. This, however, may have been a late 18th- or early 19th-century modification to the Tapestry. Some historians have questioned whether this man is intended to be Harold or if the panel shows two instances of Harold in sequence of his death: the figure standing to the left of the central figure commonly thought to be Harold, and then lying to the right, almost supine, being mutilated beneath a horse's hooves. Etchings made of the Tapestry in the 1730s show the standing figure with differing objects. Benoît's 1729 sketch shows only a dotted line indicating stitch marks which is longer than the currently shown arrow and without any indication of fletching, whereas all other arrows in the Tapestry are fletched. Bernard de Montfaucon's 1730 engraving has a solid line resembling a spear being held overhand matching the manner of the standing figure currently depicted with an arrow to the eye; while stitch marks fo […later content omitted]",
+                "sections": [
+                  "Family background",
+                  "Powerful nobleman",
+                  "In northern France",
+                  "Reign",
+                  "Battle of Hastings",
+                  "Death",
+                  "Burial",
+                  "Legacy",
+                  "Relationships, marriages and children"
+                ]
+              },
+              {
+                "title": "Harald Hardrada",
+                "description": "King of Norway from 1046 to 1066",
+                "url": "https://en.wikipedia.org/wiki/Harald_Hardrada",
+                "lead": "Harald Sigurdsson (Old Norse: Haraldr Sigurðarson; c. 1015 – 25 September 1066), also known as Harald III and given the epithet Hardrada in the sagas, was King of Norway from 1046 to 1066. He unsuccessfully claimed the Danish throne until 1064 and the English throne in 1066. Before becoming king, Harald spent 15 years in exile as a mercenary and military commander in Kievan Rus' and chief of the Varangian Guard in the Byzantine Empire. In his chronicle, Adam of Bremen called him the \"Thunderbolt of the North\".\nIn 1030, the fifteen-year-old Harald fought in the Battle of Stiklestad alongside his half-brother Olaf Haraldsson. Olaf sought to reclaim the Norwegian throne, which he had lost to Danish king Cnut two years previously. Olaf and Harald were defeated by forces loyal to Cnut, and Harald was forced into exile to Kievan Rus'. Thereafter, he was in the army of Grand Prince Yaroslav the Wise, becoming captain, until he moved on to Constantinople with his companions around 1034. In Constantinople, he rose quickly to become the commander of the Byzantine Varangian Guard, seeing action on the Mediterranean Sea, in Asia Minor, Sicily, possibly in the Holy Land, Bulgaria and in Constan […truncated]",
+                "matched_section": "Battle of Stamford Bridge",
+                "section_url": "https://en.wikipedia.org/wiki/Harald_Hardrada#Battle_of_Stamford_Bridge",
+                "section_content": "Early on 25 September, Harald and Tostig departed their landing place at Riccall with most of their forces, but left a third of their forces behind. They brought only light armour, as they expected to just meet the citizens of York, as they had agreed the day before, at Stamford Bridge to decide on who should manage the town under Harald. Once there Harald saw Godwinson's forces approaching, heavily armed and armoured, and greatly outnumbering Harald's. Although (according to non-saga sources) the English forces were held up at the bridge for some time by a single gigantic Norwegian, allowing Harald and Tostig to regroup into a shield-wall formation, Harald's army was in the end heavily beaten. Harald was struck in the throat by an arrow and killed early in the battle, later termed the Battle of Stamford Bridge, in a state of berserkergang, having worn no body armour and fought aggressively with both hands around his sword.\nWhen the battle was almost over, some reserve forces from Riccall led by Eystein Orre finally appeared, but they were exhausted as they had run all the way. Eystein picked up Harald's fallen banner, the \"Landwaster\" (Landøyðan), and initiated a final counter-attack. Although they for a moment appeared to almost breach the English line, Eystein was suddenly killed, which left the rest of the men to flee from the battlefield. Among those left at Riccall after the battle, who were allowed to return home peacefully by the English forces, was Harald's son Olaf. Although sources state that Harald's remaining army only filled 20–25 ships on the return to Norway, it is likely that this number only accounts for the Norwegian forces. Most of the forces from Scotland and Orkney probably remained at Riccall throughout the battle (the earls Paul and Erlend Thorfinnsson are certainly known to have been stationed there the entire time), and has not been counted in the traditional figure.\nHarold Godwinson's victory was short-lived, as only a few weeks later he was defeated by William the Conqueror and killed at the Battle of Hastings. The fact that Harold had to make a forced march to fight Harald Hardrada at Stamford Bridge and then move at utmost speed south to meet the Norman invasion, all in less than three weeks, is widely seen as a primary factor in William's victory at Hastings.",
+                "sections": [
+                  "Epithets",
+                  "Early life",
+                  "Exile in the East",
+                  "To Kievan Rus'",
+                  "In Byzantine service",
+                  "Back to Kievan Rus'",
+                  "King of Norway",
+                  "Return to Scandinavia",
+                  "Invasions of Denmark",
+                  "Domestic opposition",
+                  "Policies",
+                  "Northern explorations",
+                  "Invasion of England",
+                  "Background and preparations",
+                  "Early raids, invasion, and Battle of Fulford",
+                  "Battle of Stamford Bridge",
+                  "Personal life",
+                  "Religion",
+                  "Issue",
+                  "Legacy",
+                  "Burial",
+                  "Modern memorials",
+                  "Literature"
+                ]
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "turn": 4,
+      "stop_reason": "end_turn",
+      "usage": {
+        "cache_creation": {
+          "ephemeral_1h_input_tokens": 0,
+          "ephemeral_5m_input_tokens": 7677
+        },
+        "cache_creation_input_tokens": 7677,
+        "cache_read_input_tokens": 6671,
+        "inference_geo": "global",
+        "input_tokens": 1,
+        "output_tokens": 265,
+        "server_tool_use": null,
+        "service_tier": "standard"
+      },
+      "content": [
+        {
+          "citations": null,
+          "text": "I have the answer.\n\nAccording to the Anglo-Saxon Chronicle and Henry of Huntingdon, a lone Norwegian armed with an axe held the narrow bridge at Stamford Bridge, single-handedly cutting down more than 40 Englishmen. He was finally killed when an English soldier floated under the bridge in a vessel and thrust his spear up through the planks of the bridge, striking the warrior beneath his mail shirt. [Battle of Stamford Bridge — Battle](https://en.wikipedia.org/wiki/Battle_of_Stamford_Bridge#Battle)\n\n## Sources\n- [Battle of Stamford Bridge — Battle](https://en.wikipedia.org/wiki/Battle_of_Stamford_Bridge#Battle)",
+          "type": "text"
+        }
+      ],
+      "tool_results": null
+    }
+  ],
+  "trajectory_path": "/Users/bwh/workdir/git-box/ant-prompt-takehome/trajectories/20260504-012313-at-the-battle-of-stamford-bridge-how-did-the-english-finally.json"
+}

@@ -1,0 +1,540 @@
+{
+  "question": "How many meters taller is K2 than Kangchenjunga?",
+  "answer": "K2 stands at 8,611 metres [K2](https://en.wikipedia.org/wiki/K2), and Kangchenjunga's summit is at 8,586 metres [Kangchenjunga](https://en.wikipedia.org/wiki/Kangchenjunga).\n\n**K2 is 25 metres taller than Kangchenjunga** (8,611 m − 8,586 m = 25 m).\n\n## Sources\n- https://en.wikipedia.org/wiki/K2\n- https://en.wikipedia.org/wiki/Kangchenjunga",
+  "stop_reason": "end_turn",
+  "turns": 2,
+  "model": "claude-opus-4-7",
+  "timestamp": "2026-05-03T23:18:11",
+  "transcript": [
+    {
+      "turn": 0,
+      "stop_reason": "tool_use",
+      "usage": {
+        "cache_creation": {
+          "ephemeral_1h_input_tokens": 0,
+          "ephemeral_5m_input_tokens": 0
+        },
+        "cache_creation_input_tokens": 0,
+        "cache_read_input_tokens": 0,
+        "inference_geo": "global",
+        "input_tokens": 1776,
+        "output_tokens": 151,
+        "server_tool_use": null,
+        "service_tier": "standard"
+      },
+      "content": [
+        {
+          "citations": null,
+          "text": "I'll look up the heights of both mountains.",
+          "type": "text"
+        },
+        {
+          "id": "toolu_01HMgx3YWFNMCZVUrcwZ7jH4",
+          "caller": {
+            "type": "direct"
+          },
+          "input": {
+            "query": "K2 mountain height meters"
+          },
+          "name": "search_wikipedia",
+          "type": "tool_use"
+        },
+        {
+          "id": "toolu_01YB5C6EHPQZfG6n5swNSU4q",
+          "caller": {
+            "type": "direct"
+          },
+          "input": {
+            "query": "Kangchenjunga mountain height meters"
+          },
+          "name": "search_wikipedia",
+          "type": "tool_use"
+        }
+      ],
+      "tool_results": [
+        {
+          "type": "tool_result",
+          "tool_use_id": "toolu_01HMgx3YWFNMCZVUrcwZ7jH4",
+          "content": {
+            "query": "K2 mountain height meters",
+            "did_you_mean": null,
+            "results": [
+              {
+                "title": "K2",
+                "description": "2nd-highest mountain on Earth",
+                "url": "https://en.wikipedia.org/wiki/K2",
+                "lead": "K2, also known as Mount Godwin-Austen, at 8,611 metres (28,251 ft) above sea level, is the second-highest mountain on Earth, after Mount Everest at 8,849 metres (29,032 ft). It lies in the Karakoram range, partially in the Gilgit-Baltistan region of Pakistan-administered Kashmir and partially in the China-administered Trans-Karakoram Tract in the Taxkorgan Tajik Autonomous County of Xinjiang.\nK2 became known as the Savage Mountain after George Bell—a climber on the 1953 American expedition—said, \"It's a savage mountain that tries to kill you.\" Of the five highest mountains in the world, K2 has long been the deadliest: prior to 2021, approximately one person had died on the mountain for every four who reached the summit. After an increase in successful attempts, as of August 2023, an estimated 800 people have summited K2, with 96 deaths during attempted climbs.\nK2 is nicknamed \"The King of Mountains\" and \"The Mountaineers' Mountain\", as well as \"The Mountain of Mountains\", a phrase popularized by Italian climber Reinhold Messner in his book on K2. Although the summit of Everest is at a higher altitude, K2 is a more difficult and dangerous climb. This is in part due to its more north […truncated]",
+                "matched_section": "Height",
+                "section_url": "https://en.wikipedia.org/wiki/K2#Height",
+                "section_content": "K2's height given on maps and encyclopedias is 8,611 metres (28,251 ft). In the summer of 2014, a Pakistani-Italian expedition to K2, named \"K2 60 Years Later\", was organized to commemorate the 60th anniversary of the first ascent of K2. One of the goals of the expedition was to accurately measure the height of the mountain using satellite navigation. The height of K2 measured during this expedition was 8,609.02 metres (28,244.8 ft).",
+                "sections": [
+                  "Name",
+                  "Geographical setting",
+                  "Height",
+                  "Geology",
+                  "Climbing history",
+                  "Early attempts",
+                  "Success and repeats",
+                  "Recent records, attempts and notable events",
+                  "Winter expeditions",
+                  "Climbing routes and difficulties",
+                  "Abruzzi Spur",
+                  "North Ridge",
+                  "Other routes",
+                  "Use of supplemental oxygen",
+                  "Films",
+                  "Disasters",
+                  "Passes"
+                ]
+              },
+              {
+                "title": "K2 Black Panther",
+                "description": "South Korean main battle tank",
+                "url": "https://en.wikipedia.org/wiki/K2_Black_Panther",
+                "lead": "K2 Black Panther (Korean: K-2 흑표; Hanja: K-2 黑豹; RR: K-2 Heukpyo) is a South Korean fourth-generation main battle tank (MBT),  designed by the Agency for Defense Development and manufactured by Hyundai Rotem. The tank's design began in the 1990s to meet the strategic requirements of the Republic of Korea Army's reform for three-dimensional, high-speed maneuver warfare based on use of network-centric warfare.\nOver its predecessor, the K1, the K2 features improved protection, mobility, firepower, increased indigenous production, and crew operability. The focus of the design places emphasis on lower weight, higher mobility and increased modularity. The K2 Black Panther also acquired several modern features such as extensive integration of Vetronics, advanced sensors, space optimization, and increased automation. \nDevelopment of the K2 entered System Concept Research phase in 1995, Exploratory development from 1998-2002, and started Full Scale Development on June 2003. Development of the vehicle excluding the powerpack concluded in 2008, following trials by the army. Work on the domestic powerpack kept the tanks from entering service until in 2012, when 100 EuroPowerPacks were implemen […truncated]",
+                "matched_section": "K2 product improvement program (K2 PIP)",
+                "section_url": "https://en.wikipedia.org/wiki/K2_Black_Panther#K2_product_improvement_program_(K2_PIP)",
+                "section_content": "The K2 PIP is an improved version of the initial production model of the K2. Improvements will include:\n\nUpgraded modular armor package made of ultra-high hardness and high-hardness armor steel combining nanotechnology, developed for the K2 export variant.\nUpgrading the semi-active in-arm suspension unit to an active in-arm suspension unit.\nIntegration of a high-resolution terrain-scanning system to the vehicle's suspension system. This is purported to allow the vehicle to \"plan ahead\" by scanning nearby terrain up to 50 meters away in all directions and calculate the optimal position of the bogies in order to improve vehicle handling over uneven terrain.\nIntegration of a hard-kill active protection system.\nAddition of non-explosive reactive armor.\nPotentially replacing the 120 mm / L55 gun with an electrothermal-chemical gun, which will significantly increase the vehicle's firepower and potential payload. Later, the plan was scrapped because ADD succeeded in developing a new desensitized propellant for 120 mm munition.\n\n\n=== Korean Active Protection System (KAPS) ===\nThe Korean Active Protection System (KAPS) is an indigenously developed hard-kill active protection system designed to protect the K2 from anti-tank threats. It uses a three-dimensional detection and tracking radar and a thermal imager to detect incoming threats. Warheads can be detected out to 150 meters from the tank, and a defensive rocket is fired to destroy them at 10–15 meters away.\nThe system can neutralize rocket-propelled grenades and anti-tank guided missiles. It may be installed on other platforms in the future like warships, helicopters, and buildings. Unit price per system is ₩670 million ($600,000). Implementation of the KAPS was cancelled in 2014 due to budgetary issues along with the price of a K2 being at 8 billion won, with addition of the KAPS it would increase procurement costs by 1 billion won per unit.",
+                "sections": [
+                  "History",
+                  "Development",
+                  "Improvement",
+                  "Design",
+                  "Weapon system and munitions",
+                  "Korean Smart Top-Attack Munition (KSTAM)",
+                  "Fire-control system and optics",
+                  "Automatic Target Detection and Tracking System",
+                  "Network-centric warfare capabilities and operability",
+                  "Tactical information communication",
+                  "Operability and maintenance",
+                  "Defensive capabilities",
+                  "Passive protection systems",
+                  "Active protection systems",
+                  "Mobility and maneuverability",
+                  "In-arm Suspension Unit (ISU)",
+                  "Snorkel System",
+                  "Engines and powertrains",
+                  "K2 product improvement program (K2 PIP)",
+                  "Korean Active Protection System (KAPS)",
+                  "Production",
+                  "Exports",
+                  "Turkey",
+                  "Poland",
+                  "Failed bids",
+                  "Norway",
+                  "Prototypes and variants",
+                  "Prototypes",
+                  "Variants",
+                  "Support vehicles",
+                  "Operators",
+                  "Current operators",
+                  "Future operators",
+                  "Undisclosed operators",
+                  "Potential operators",
+                  "Summary"
+                ]
+              },
+              {
+                "title": "List of mountain peaks by prominence",
+                "description": null,
+                "url": "https://en.wikipedia.org/wiki/List_of_mountain_peaks_by_prominence",
+                "lead": "This is a list of mountain peaks ordered by their topographic prominence.",
+                "matched_section": null,
+                "section_url": null,
+                "section_content": null,
+                "sections": [
+                  "Terminology",
+                  "Prominence table",
+                  "Additional peaks"
+                ]
+              },
+              {
+                "title": "Nirmal Purja",
+                "description": "Nepalese mountaineer (born 1983)",
+                "url": "https://en.wikipedia.org/wiki/Nirmal_Purja",
+                "lead": "Nirmal Purja (known as Nims or Nimsdai)  (Nepali: निर्मल पुर्जा; born 25 July 1983) is a Nepalese mountaineer. Prior to taking on a career in mountaineering, he served in the British Army with the Brigade of Gurkhas followed by the Special Boat Service (SBS), the special forces unit of the Royal Navy.\nPurja is notable for having climbed all 14 eight-thousanders (peaks above 8,000 metres or 26,000 feet) in a time of six months and six days with the aid of bottled oxygen between April and October 2019. This was a record at the time of climbing, although it was broken in 2023 by Kristin Harila and Tenjen Sherpa, who summitted all 14 eight-thousanders in 92 days. Purja was the first person to reach the summits of Mount Everest, Lhotse and Makalu within 48 hours. In 2021, Purja, along with a team of nine other Nepalese climbers, completed the first winter ascent of K2.",
+                "matched_section": "First winter ascent of K2",
+                "section_url": "https://en.wikipedia.org/wiki/Nirmal_Purja#First_winter_ascent_of_K2",
+                "section_content": "Purja, along with nine other Nepali mountaineers, made history on 16 January 2021 as the first to climb K2 in the harsh weather conditions of the winter. His team consisting of Mingma David Sherpa, Mingma Tenzi Sherpa, Geljen Sherpa, Pem Chiri Sherpa, Dawa Temba Sherpa and himself, joined by the team of Mingma Gyalje Sherpa (Mingma G), Dawa Tenjin Sherpa and Kilu Pemba Sherpa, and Sona Sherpa from Seven Summits Treks successfully ascended K2 at 16:58 local time in Pakistan. This is the first successful K2 winter expedition after numerous attempts since 1987. Purja was the only team member to reach the summit without using supplemental oxygen, becoming the first person to do so in winter.\nAfter terrible weather conditions hit the lower camps at the foot of K2 and some equipment was lost, Nepali mountaineers of these three teams decided to join efforts and climb the peak together, as a team.",
+                "sections": [
+                  "Early life",
+                  "Military career (2003–18)",
+                  "Climbing career (2012–present)",
+                  "Early Himalayan ascents",
+                  "Project Possible 14/7",
+                  "First winter ascent of K2",
+                  "Further achievements",
+                  "Ascents of eight-thousanders",
+                  "Personal life",
+                  "Sexual harassment allegations",
+                  "The Himalayan Times blacklisting",
+                  "Filmography",
+                  "Books"
+                ]
+              },
+              {
+                "title": "Topographic prominence",
+                "description": "Vertical measurement of the independence of a summit",
+                "url": "https://en.wikipedia.org/wiki/Topographic_prominence",
+                "lead": "In topography, prominence (also referred to as autonomous height, and shoulder drop in US English, and drop in British English) is the relative height of a mountain or hill's summit relative to the lowest contour line encircling it but containing no higher summit within it. It is a measure of the independence of a summit. The key col (\"saddle\") around the peak is a unique point on this contour line and the parent peak (if any) is some higher mountain, selected according to various criteria.",
+                "matched_section": null,
+                "section_url": null,
+                "section_content": null,
+                "sections": [
+                  "Definitions",
+                  "Illustration",
+                  "In mountaineering",
+                  "Parent peak",
+                  "Encirclement or island parentage",
+                  "Prominence parentage",
+                  "Line parentage",
+                  "Issues in choice of summit and key col",
+                  "Examples",
+                  "Calculations and mathematics",
+                  "Wet prominence and dry prominence",
+                  "List of most prominent summits on Earth by 'dry' prominence"
+                ]
+              },
+              {
+                "title": "List of mountains in Pakistan",
+                "description": null,
+                "url": "https://en.wikipedia.org/wiki/List_of_mountains_in_Pakistan",
+                "lead": "Pakistan is home to 108 peaks above 7,000 metres and 4555[1] above 6,000 m. There is no count of the peaks above 5,000 and 4,000 m. Five of the 14 highest independent peaks in the world (the eight-thousanders) are in Pakistan (four of which lie in the surroundings of Concordia, the confluence of Baltoro Glacier and Godwin Austen Glacier). Most of the highest peaks in Pakistan lie in the Karakoram mountain range (which lies almost entirely in the Gilgit–Baltistan region of Pakistan, and is considered to be a separate range from Himalayan range) but some peaks above 7,000 m are included in the Himalayan and Hindu Kush ranges. Moreover, Pakistan is home to over 7,000 glaciers,  more than anywhere except the polar regions.",
+                "matched_section": null,
+                "section_url": null,
+                "section_content": null,
+                "sections": [
+                  "Considerations",
+                  "Geographical distribution",
+                  "8000+ meters",
+                  "7000 to 8000 meters",
+                  "6000 to 7000 meters",
+                  "5000 to 6000 meters",
+                  "4000 to 5000 meters",
+                  "3000 to 4000 meters"
+                ]
+              },
+              {
+                "title": "Eight-thousander",
+                "description": "Mountain peaks of over 8,000 metres in elevation",
+                "url": "https://en.wikipedia.org/wiki/Eight-thousander",
+                "lead": "The eight-thousanders are 14 mountains recognised by the International Mountaineering and Climbing Federation (UIAA) with summits that exceed 8,000 metres (26,247 ft) in elevation above sea level and are sufficiently independent of neighbouring peaks as measured by topographic prominence. There is no formally agreed-upon definition of prominence, however, and at times the UIAA has considered whether the list of 8,000-metre peaks should be expanded to 20 peaks by including the major satellite peaks of the canonical 14 eight-thousanders. All of the Earth's eight-thousanders are located in the Himalayan and Karakoram mountain ranges in Asia, and their summits lie in the altitude range known as the death zone, where atmospheric oxygen pressure is insufficient to sustain human life for extended periods of time.\nFrom 1950 to 1964, all 14 of the eight-thousanders were first summited by expedition climbers in the summer season (the first to be summited was Annapurna I in 1950, and the last was Shishapangma in 1964); from 1980 to 2021, all 14 were summited in the winter season (the first to be summited in winter was Mount Everest in 1980, and the last was K2 in 2021). As measured by a varie […truncated]",
+                "matched_section": null,
+                "section_url": null,
+                "section_content": null,
+                "sections": [
+                  "Climbing history",
+                  "First ascents",
+                  "All 14",
+                  "Deadliest",
+                  "List of first ascents",
+                  "List of climbers of all 14",
+                  "Verified ascents",
+                  "Disputed ascents",
+                  "Verification issues",
+                  "Proposed expansion",
+                  "Gallery"
+                ]
+              },
+              {
+                "title": "Andrzej Bargiel",
+                "description": "Polish ski mountaineer and climber",
+                "url": "https://en.wikipedia.org/wiki/Andrzej_Bargiel",
+                "lead": "Andrzej Leszek Bargiel (Polish pronunciation: [ˈandʐɛj ˈlɛʂɛɡ ˈbarɡʲɛl]; born 18 April 1988, in Łętownia, Poland) is a Polish ski mountaineer, backcountry skier, mountain runner and climber. Raised in Łętownia, he is a three-time Polish ski mountaineering champion and held third place in the overall World Cup. He is the current record holder in taking the least amount of time to achieve the Snow Leopard award. He is also the current record holder in the Elbrus Race. Since 2013, he has been running his original HIC SUNT LEONES (“here are lions” in Latin) project, the goal of which are speedy, oxygenless ascents and ski descents from the highest mountain peaks on Earth. These included Shishapangma in 2013, Manaslu in 2014, Broad Peak in 2015, K2 in 2018, Gasherbrum II and Gasherbrum I in 2023, and Everest in 2025. He is the first person to ski all eight-thousanders in the Karakoram range. He lives in Zakopane, Poland.",
+                "matched_section": null,
+                "section_url": null,
+                "section_content": null,
+                "sections": [
+                  "Achievements",
+                  "Selected prizes"
+                ]
+              },
+              {
+                "title": "1954 Italian expedition to K2",
+                "description": "First successful attempt to climb K2",
+                "url": "https://en.wikipedia.org/wiki/1954_Italian_expedition_to_K2",
+                "lead": "On the 1954 Italian expedition to K2 (led by Ardito Desio), Achille Compagnoni and Lino Lacedelli became the first people to reach the summit of K2, 8,611 metres (28,251 ft), the second-highest mountain in the world. They reached the summit on 31 July 1954. K2 is more difficult to climb than Mount Everest, 8,849 metres (29,032 ft), which had first been climbed by a British expedition in 1953.\nThree earlier unsuccessful American attempts on the mountain had identified a good route to use. Desio felt Italy's earlier exploration of the Karakoram region gave good reason to mount a major expedition which he did on a grand scale, following the American route up the south-east ridge. Progress towards the summit was repeatedly interrupted by storms, and one member of the team died rather unexpectedly. Desio considered abandoning the expedition so as to try again by  returning later in the year, but weather conditions improved allowing them to edge closer to the top of the mountain. At last, the two lead climbers reached the summit as the sun was about to set and they had to descend in the dark. They and two colleagues went on to suffer from severe frostbite.\nThe fact that the summit had be […truncated]",
+                "matched_section": "K2",
+                "section_url": "https://en.wikipedia.org/wiki/1954_Italian_expedition_to_K2#K2",
+                "section_content": "K2 is on the border between China and what was, in 1954, the newly independent Pakistan. At 8,611 metres (28,251 ft), it is the highest point of the Karakoram range and the second-highest mountain in the world.\nThe mountain had been spotted in 1856 by the Great Trigonometrical Survey to Kashmir, and by 1861 Henry Godwin-Austen had reached the Baltoro Glacier and was able to get a clear view of K2 from the slopes of Masherbrum. He could see that the descending glacier eventually drained to the Indus River, so the mountain was in the British Empire.\n\nThe first serious attempt to climb the mountain was in 1902 by a party including Aleister Crowley, who later became notorious as \"the Wickedest Man in the World\". The expedition examined ascent routes both north and south of the mountain and made best progress up the north-east ridge before they were forced to abandon their efforts. Since that time, K2 has developed the reputation of being a more difficult mountain to climb than Mount Everest – every route to the summit is tough. K2 is farther north than the Himalayan mountains so the climate is colder; the Karakoram range is wider than the Himalayan so more ice and snow is trapped there.\nBefore the successful Italian ascent, the expedition that had previously climbed highest on K2 had been the 1939 American Karakoram expedition which reached 8,370 metres (27,450 ft).",
+                "sections": [
+                  "Background",
+                  "K2",
+                  "Previous Italian expeditions in the Baltoro Muztagh Karakoram",
+                  "Preparation for 1954 expedition",
+                  "Official published accounts of the climb",
+                  "Approach to K2",
+                  "Line of ascent of K2",
+                  "Progress on the mountain",
+                  "Ascending the mountain",
+                  "Preparing for the summit attempt",
+                  "Reaching the summit",
+                  "Descending the mountain",
+                  "Return home",
+                  "Italian sources and further reading"
+                ]
+              },
+              {
+                "title": "Skyang Kangri",
+                "description": "Mountain in Pakistan and China",
+                "url": "https://en.wikipedia.org/wiki/Skyang_Kangri",
+                "lead": "Skyang Kangri (Urdu: سکیانگ کنگری), or Staircase Peak, is a high mountain peak of the Baltoro Muztagh, a subrange of the Karakoram range. It lies on the Pakistan–China border, about 7 kilometres (4.3 mi) northeast of K2, the world's second-highest mountain. The name \"Staircase Peak\" refers to the East Ridge, which resembles a giant staircase with five steps.",
+                "matched_section": null,
+                "section_url": null,
+                "section_content": null,
+                "sections": [
+                  "Geology",
+                  "Climbing history",
+                  "Passes"
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "type": "tool_result",
+          "tool_use_id": "toolu_01YB5C6EHPQZfG6n5swNSU4q",
+          "content": {
+            "query": "Kangchenjunga mountain height meters",
+            "did_you_mean": null,
+            "results": [
+              {
+                "title": "Kangchenjunga",
+                "description": "3rd-highest mountain on Earth",
+                "url": "https://en.wikipedia.org/wiki/Kangchenjunga",
+                "lead": "Kangchenjunga is the third-highest mountain in the world. Its summit lies at 8,586 m (28,169 ft) in a section of the Himalayas, the Kangchenjunga Himal, which is bounded in the west by the Tamur River, in the north by the Lhonak River and Jongsang La, and in the east by the Teesta River. It lies in the border region between Koshi Province of Nepal and Sikkim state of India, with the West and Kangbachen peaks located in Nepal's Taplejung District and the Main, Central and South peaks directly on the border.\nUntil 1852, Kangchenjunga was assumed to be the highest mountain in the world. However, precise calculations and meticulous measurements by the Great Trigonometrical Survey of India in 1849 showed that Mount Everest, known as Peak XV at the time, is higher. After allowing for further verification of all calculations, it was officially announced in 1856 that Kangchenjunga is the third-highest mountain in the world.\nKangchenjunga is considered a sacred mountain in Nepal and Sikkim. It was first climbed on 25 May 1955 by Joe Brown and George Band, who were part of the 1955 British Kangchenjunga expedition. They stopped just short of the true summit, keeping a promise given to Tashi […truncated]",
+                "matched_section": null,
+                "section_url": null,
+                "section_content": null,
+                "sections": [
+                  "Etymology",
+                  "Geography",
+                  "Protected areas",
+                  "Climbing routes",
+                  "Climbing history",
+                  "Early reconnaissances and attempts",
+                  "First ascent",
+                  "Other notable ascents",
+                  "In myth",
+                  "In literature"
+                ]
+              },
+              {
+                "title": "Highest unclimbed mountain",
+                "description": "Highest summits never reached by mountaineers",
+                "url": "https://en.wikipedia.org/wiki/Highest_unclimbed_mountain",
+                "lead": "An unclimbed mountain is a mountain peak that has not been climbed to the top. Determining which unclimbed peak is highest is often a matter of controversy. In some parts of the world, surveying and mapping are still unreliable. There are no comprehensive records of the routes of explorers, mountaineers, and local inhabitants. In some cases, even modern ascents by larger parties have been poorly documented and, with no universally recognized listing, the best that can be achieved in determining the world's highest unclimbed peaks is somewhat speculative. Most sources indicate that Gangkhar Puensum (7,570 metres, 24,840 ft) on the Bhutan-Tibet border is the tallest mountain in the world that has not been fully summited. Gangkhar Puensum has been off limits to climbers since 1994 when Bhutan prohibited all mountaineering above 6,000 m (20,000 ft), reportedly due to spiritual beliefs.\nUnclimbed mountains are sometimes referred to as virgin peaks. Many virgin peaks exist because no one has had access to that mountain due to its geographic isolation or political instability. Some are off limits due to religious beliefs in that country or region which hold that a certain mountain is sacr […truncated]",
+                "matched_section": "Definition of a mountain",
+                "section_url": "https://en.wikipedia.org/wiki/Highest_unclimbed_mountain#Definition_of_a_mountain",
+                "section_content": "Many mountains, in addition to their highest point or peak, also have subpeaks. There is no universally accepted way of deciding when a subpeak is distinct enough to be classified as a mountain in its own right; therefore, any list of the world's mountains is subject to dispute. The topographic prominence of each apex and the general topography of the area both come into consideration when determining their status. Although objective criteria have been proposed, there is no widely agreed standard. In 1994, the International Climbing and Mountaineering Federation classified 82 mountain peaks in the Alps whose summits were at least 4,000 m (13,000 ft) above sea level and with at least 30 m (98 ft) of topographic prominence over any adjacent mountain pass or col, as a distinct peak.",
+                "sections": [
+                  "Challenges in definition",
+                  "Definition of a mountain",
+                  "Verification of unclimbed status",
+                  "Gangkhar Puensum",
+                  "Highest unclimbed non-prohibited peak",
+                  "Most prominent unclimbed peak",
+                  "List of highest unclimbed peaks"
+                ]
+              },
+              {
+                "title": "List of mountain peaks by prominence",
+                "description": null,
+                "url": "https://en.wikipedia.org/wiki/List_of_mountain_peaks_by_prominence",
+                "lead": "This is a list of mountain peaks ordered by their topographic prominence.",
+                "matched_section": null,
+                "section_url": null,
+                "section_content": null,
+                "sections": [
+                  "Terminology",
+                  "Prominence table",
+                  "Additional peaks"
+                ]
+              },
+              {
+                "title": "Lists of mountains in Ireland",
+                "description": "Highest mountains in Ireland",
+                "url": "https://en.wikipedia.org/wiki/Lists_of_mountains_in_Ireland",
+                "lead": "In these lists of mountains in Ireland, those within Northern Ireland, or on the Republic of Ireland – United Kingdom border, are marked with an asterisk, while the rest are within the Republic of Ireland.  Where mountains are ranked by height, the definition of the topographical prominence used to classify the mountain (e.g. the change in elevation required between neighbouring mountains), is noted. In British definitions, a height of 600 metres (1,969 ft) is required for a mountain, whereas in Ireland, a lower threshold of 500 metres (1,640 ft) is sometimes advocated.\nThe lowest minimum prominence threshold of any definition of an Irish mountain is 15 metres (49 ft) (e.g. the Vandeleur-Lynam), however most definitions, including the International Climbing and Mountaineering Federation (UIAA) criteria, do not consider prominences below 30 metres (98 ft) as being mountains (e.g. must at least be an Arderin or a Hewitt).  Many British definitions consider a peak with a prominence below 150 metres (492 ft), as being a top, and not a mountain (e.g. must be a Marilyn). A widely used definition of an Irish mountain requires a minimum prominence of 100 metres (328 ft) (e.g. a HuMP), and […truncated]",
+                "matched_section": "MountainViews Online Database",
+                "section_url": "https://en.wikipedia.org/wiki/Lists_of_mountains_in_Ireland#MountainViews_Online_Database",
+                "section_content": "MountainViews was created in 2002 by Simon Stewart as a non–profit online database for climbers in Ireland to document and catalogue their Irish climbs.  Its main data source are from the Ordnance Survey Ireland (OSI) maps, although it also conducts its own surveys, which the OSI has integrated into its own database, and it also integrates other important Irish mountain databases such as the Paul Tempan's work with the Placenames Database of Ireland (Loganim).  Collins Press published the MountainView Online Datase in 2013 in the book: A Guide to Ireland's Mountain Summits: The Vandeleur-Lynams & the Arderins.\nSince 2012, MountainViews has been partnered with the Database of British and Irish Hills (DoBIH), which is the main live database for the categorisation of mountains and hills in Britain and Ireland.  However, MountainViews can differ slightly from DoBIH on the measurements for certain Irish mountains.",
+                "sections": [
+                  "Definitions",
+                  "General concepts",
+                  "Main classifications",
+                  "Other classifications",
+                  "MountainViews Online Database",
+                  "List of the 10 Highest MacGillycuddy's Reeks",
+                  "100 Highest Irish Mountains",
+                  "List of 409 Irish Arderins",
+                  "List of 274 Irish Vandeleur-Lynams",
+                  "Lists of Irish hills",
+                  "Carns",
+                  "Binnions",
+                  "List of Irish County and Provincial Tops",
+                  "Provincial Tops",
+                  "County Tops",
+                  "Ranking of Irish mountains in Ireland and Britain",
+                  "Simms",
+                  "Hewitts",
+                  "Marilyns",
+                  "P600s",
+                  "Furths",
+                  "List by province by range",
+                  "Munster",
+                  "Leinster",
+                  "Ulster",
+                  "Connacht"
+                ]
+              },
+              {
+                "title": "Eight-thousander",
+                "description": "Mountain peaks of over 8,000 metres in elevation",
+                "url": "https://en.wikipedia.org/wiki/Eight-thousander",
+                "lead": "The eight-thousanders are 14 mountains recognised by the International Mountaineering and Climbing Federation (UIAA) with summits that exceed 8,000 metres (26,247 ft) in elevation above sea level and are sufficiently independent of neighbouring peaks as measured by topographic prominence. There is no formally agreed-upon definition of prominence, however, and at times the UIAA has considered whether the list of 8,000-metre peaks should be expanded to 20 peaks by including the major satellite peaks of the canonical 14 eight-thousanders. All of the Earth's eight-thousanders are located in the Himalayan and Karakoram mountain ranges in Asia, and their summits lie in the altitude range known as the death zone, where atmospheric oxygen pressure is insufficient to sustain human life for extended periods of time.\nFrom 1950 to 1964, all 14 of the eight-thousanders were first summited by expedition climbers in the summer season (the first to be summited was Annapurna I in 1950, and the last was Shishapangma in 1964); from 1980 to 2021, all 14 were summited in the winter season (the first to be summited in winter was Mount Everest in 1980, and the last was K2 in 2021). As measured by a varie […truncated]",
+                "matched_section": null,
+                "section_url": null,
+                "section_content": null,
+                "sections": [
+                  "Climbing history",
+                  "First ascents",
+                  "All 14",
+                  "Deadliest",
+                  "List of first ascents",
+                  "List of climbers of all 14",
+                  "Verified ascents",
+                  "Disputed ascents",
+                  "Verification issues",
+                  "Proposed expansion",
+                  "Gallery"
+                ]
+              },
+              {
+                "title": "Yalung Kang",
+                "description": "Minor summit of Kangchenjunga in Nepal",
+                "url": "https://en.wikipedia.org/wiki/Yalung_Kang",
+                "lead": "Yalung Kang (Yalungkar or alternatively Kangchenjunga West) (Limbu: ᤕᤠᤗᤢᤱᤗᤢᤱᤔᤠ,  Yallunglungma in Limbu)\n(Nepali: यालुङ हिमाल, Yalung Himal in Nepali)\nis a 8,505 m high minor summit of the Kangchenjunga massif found in the Himalayan range.\nThe peak lies 1.16 km (0.72 mi) west of Kanchenjunga's main summit in Taplejung, Nepal. The mountain range continues west to the final subsidiary peak of the massif, Kangbachen. \nWhile Yalung Kang has long been recognized by geographers to be over 8,000 m, there has been hesitation to consider Yalung Kang the 15th eight-thousander. At 8,505 m (27,904 ft) high, Yalung Kang would be the fifth highest mountain on earth if it were an independent peak, only eleven meters shorter than Lhotse.\nIn 2014, Nepal officially recognized Yalung Kang as an independent peak and opened it for climbing. \nDespite Nepal's recognition, the International Climbing and Mountaineering Federation (UIAA) refuses to recognize Yalung Kang as an independent peak. Its lack of recognition as an independent peak has led Yalung Kang to be scarcely climbed when compared to Kangchenjunga's central summit.\nAs of 2024, there have been only 22 recorded expeditions to Yalung Kang, compa […truncated]",
+                "matched_section": null,
+                "section_url": null,
+                "section_content": null,
+                "sections": [
+                  "Climbing history",
+                  "1980s",
+                  "Recent history"
+                ]
+              },
+              {
+                "title": "Tejan Gurung",
+                "description": "Nepalese-British mountaineer",
+                "url": "https://en.wikipedia.org/wiki/Tejan_Gurung",
+                "lead": "Tejan Gurung (नेपाली: तेजन गुरुङ, born 1995) is a Nepali mountaineer known for his involvement in high-altitude climbing expeditions in the Himalayas. He has participated in multiple international expeditions, working with climbers and expedition teams from different countries. From 2022 to 2024, Gurung has climbed all the 14 eight-thousanders, being mountains above 8,000 metres (26,247 ft), and was the youngest British person to so.",
+                "matched_section": null,
+                "section_url": null,
+                "section_content": null,
+                "sections": [
+                  "Early life",
+                  "Climbing career",
+                  "Eight-thousanders"
+                ]
+              },
+              {
+                "title": "Nanga Parbat",
+                "description": "9th-highest mountain on Earth",
+                "url": "https://en.wikipedia.org/wiki/Nanga_Parbat",
+                "lead": "Nanga Parbat, known locally as Diamer, is the ninth-highest mountain on Earth with its summit at 8,126 m (26,660 ft) above sea level. Lying immediately southeast of the northernmost bend of the Indus River in the Gilgit-Baltistan region of Pakistan-administered Kashmir, Nanga Parbat is the westernmost major peak of the Himalayas, and thus in the traditional view of the Himalayas as bounded by the Indus and Yarlung Tsangpo/Brahmaputra rivers, it is the western anchor of the entire mountain range.\nNanga Parbat is one of the 14 eight-thousanders. It rises far above its surrounding terrain and has the second-highest prominence among the 100 tallest mountains on Earth only behind Mount Everest. Nanga Parbat is well-known for being an extremely difficult climb, and has earned the nickname Killer Mountain for its high number of climber fatalities and pushing climbers to their limits. According to Guinness World Records, Nanga Parbat is the fastest growing mountain in the world, growing taller at a rate of 7 mm (0.27 in) per year.",
+                "matched_section": "Layout of the mountain",
+                "section_url": "https://en.wikipedia.org/wiki/Nanga_Parbat#Layout_of_the_mountain",
+                "section_content": "The core of Nanga Parbat is a long ridge trending southwest-to-northeast. The ridge is composed of an enormous bulk of ice and rock. It has three primary faces: the Diamir, Rakhiot, and Rupal. The southwestern portion of this main ridge is known as the Mazeno Ridge, and has a number of subsidiary peaks. In the other direction, the main ridge arcs northeast at Rakhiot Peak (7,070 m or 23,200 ft). The south/southeast side of the mountain is dominated by the Rupal Face. The north/northwest side of the mountain, leading to the Indus, is more complex. It is split into the Diamir (west) face and the Rakhiot (north) face by a long ridge. There are a number of subsidiary summits, including North Peak (7,816 m or 25,643 ft) some three kilometres (2 mi) north of the main summit. Near the base of the Rupal Face is a glacial lake called Latbo, above a seasonal shepherds' village of the same name.",
+                "sections": [
+                  "Etymology",
+                  "Location",
+                  "Notable features",
+                  "Layout of the mountain",
+                  "Climbing history",
+                  "Early attempts",
+                  "Aufschnaiter expedition",
+                  "First ascent",
+                  "Subsequent attempts and ascents",
+                  "Winter climbing",
+                  "Taliban attack",
+                  "Appearances in literature and film",
+                  "Nearby peaks"
+                ]
+              },
+              {
+                "title": "Lhotse",
+                "description": "4th-highest mountain on Earth",
+                "url": "https://en.wikipedia.org/wiki/Lhotse",
+                "lead": "Lhotse (Nepali: ल्होत्से, romanized: L'hōtsē [lotse]; Standard Tibetan: ལྷོ་རྩེ, romanized: lho tse, lit. 'South Peak' [l̥otse]; Chinese: 洛子峰) is the fourth-highest mountain on Earth, after Mount Everest, K2, and Kangchenjunga. At an elevation of 8,516 metres (27,940 ft) above sea level, the main summit is on the border between the Tibet Autonomous Region of China and the Khumbu region of Nepal.\nWith Everest to the north and Nuptse to the west, Lhotse forms the apex of the massive horseshoe-shaped arc of the Everest massif. Despite the tremendous vertical relief of its South and Northeast Faces, it is the least prominent of the eight-thousanders due to the great height of the South Col between it and Everest. Lhotse's Western Face, recessed behind the head of the Khumbu Glacier in the Western Cwm, plays an integral part in the standard routes of ascent for both peaks. The name Lhotse, which means \"South Peak\" in Tibetan, further emphasizes the close relationship between the two.\nThe main ridge of the mountain features four distinct summits: Lhotse Main at 8,516 m (27,940 ft) AMSL, Lhotse Middle (also called Lhotse Central I or Lhotse East) at 8,414 m (27,605 ft), Lhotse Central II […truncated]",
+                "matched_section": null,
+                "section_url": null,
+                "section_content": null,
+                "sections": [
+                  "Climbing",
+                  "Timeline",
+                  "Lhotse Face",
+                  "From Gokyo Ri"
+                ]
+              },
+              {
+                "title": "K2",
+                "description": "2nd-highest mountain on Earth",
+                "url": "https://en.wikipedia.org/wiki/K2",
+                "lead": "K2, also known as Mount Godwin-Austen, at 8,611 metres (28,251 ft) above sea level, is the second-highest mountain on Earth, after Mount Everest at 8,849 metres (29,032 ft). It lies in the Karakoram range, partially in the Gilgit-Baltistan region of Pakistan-administered Kashmir and partially in the China-administered Trans-Karakoram Tract in the Taxkorgan Tajik Autonomous County of Xinjiang.\nK2 became known as the Savage Mountain after George Bell—a climber on the 1953 American expedition—said, \"It's a savage mountain that tries to kill you.\" Of the five highest mountains in the world, K2 has long been the deadliest: prior to 2021, approximately one person had died on the mountain for every four who reached the summit. After an increase in successful attempts, as of August 2023, an estimated 800 people have summited K2, with 96 deaths during attempted climbs.\nK2 is nicknamed \"The King of Mountains\" and \"The Mountaineers' Mountain\", as well as \"The Mountain of Mountains\", a phrase popularized by Italian climber Reinhold Messner in his book on K2. Although the summit of Everest is at a higher altitude, K2 is a more difficult and dangerous climb. This is in part due to its more north […truncated]",
+                "matched_section": "Height",
+                "section_url": "https://en.wikipedia.org/wiki/K2#Height",
+                "section_content": "K2's height given on maps and encyclopedias is 8,611 metres (28,251 ft). In the summer of 2014, a Pakistani-Italian expedition to K2, named \"K2 60 Years Later\", was organized to commemorate the 60th anniversary of the first ascent of K2. One of the goals of the expedition was to accurately measure the height of the mountain using satellite navigation. The height of K2 measured during this expedition was 8,609.02 metres (28,244.8 ft).",
+                "sections": [
+                  "Name",
+                  "Geographical setting",
+                  "Height",
+                  "Geology",
+                  "Climbing history",
+                  "Early attempts",
+                  "Success and repeats",
+                  "Recent records, attempts and notable events",
+                  "Winter expeditions",
+                  "Climbing routes and difficulties",
+                  "Abruzzi Spur",
+                  "North Ridge",
+                  "Other routes",
+                  "Use of supplemental oxygen",
+                  "Films",
+                  "Disasters",
+                  "Passes"
+                ]
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "turn": 1,
+      "stop_reason": "end_turn",
+      "usage": {
+        "cache_creation": {
+          "ephemeral_1h_input_tokens": 0,
+          "ephemeral_5m_input_tokens": 15816
+        },
+        "cache_creation_input_tokens": 15816,
+        "cache_read_input_tokens": 0,
+        "inference_geo": "global",
+        "input_tokens": 1,
+        "output_tokens": 189,
+        "server_tool_use": null,
+        "service_tier": "standard"
+      },
+      "content": [
+        {
+          "citations": null,
+          "text": "K2 stands at 8,611 metres [K2](https://en.wikipedia.org/wiki/K2), and Kangchenjunga's summit is at 8,586 metres [Kangchenjunga](https://en.wikipedia.org/wiki/Kangchenjunga).\n\n**K2 is 25 metres taller than Kangchenjunga** (8,611 m − 8,586 m = 25 m).\n\n## Sources\n- https://en.wikipedia.org/wiki/K2\n- https://en.wikipedia.org/wiki/Kangchenjunga",
+          "type": "text"
+        }
+      ],
+      "tool_results": null
+    }
+  ],
+  "trajectory_path": "/Users/bwh/workdir/git-box/ant-prompt-takehome/trajectories/20260503-231811-how-many-meters-taller-is-k2-than-kangchenjunga.json"
+}

@@ -1,0 +1,5 @@
+{
+  "correctness": "pass",
+  "faithfulness": "pass",
+  "reasoning": "The agent correctly answered 31 live myrrh trees, matching the reference answer. The citation URL (https://en.wikipedia.org/wiki/Hatshepsut#Trade_routes) appeared in the tool results, and the section content explicitly states 'Hatshepsut's delegation returned from Punt bearing 31 live myrrh trees and other luxuries such as frankincense,' which directly supports the claim."
+}

@@ -1,0 +1,207 @@
+{
+  "question": "What is the only aquatic mammal endemic to the Caspian Sea?",
+  "answer": "The only aquatic mammal endemic to the Caspian Sea is the **Caspian seal** (*Pusa caspica*). It is one of the smallest members of the earless seal family and is found exclusively in the brackish waters of the Caspian Sea. [Caspian seal](https://en.wikipedia.org/wiki/Caspian_seal)\n\nSources:\n- https://en.wikipedia.org/wiki/Caspian_seal",
+  "stop_reason": "end_turn",
+  "turns": 2,
+  "search_calls": 1,
+  "model": "claude-opus-4-7",
+  "timestamp": "2026-05-04T01:36:34",
+  "transcript": [
+    {
+      "turn": 0,
+      "stop_reason": "tool_use",
+      "usage": {
+        "cache_creation": {
+          "ephemeral_1h_input_tokens": 0,
+          "ephemeral_5m_input_tokens": 0
+        },
+        "cache_creation_input_tokens": 0,
+        "cache_read_input_tokens": 2165,
+        "inference_geo": "global",
+        "input_tokens": 462,
+        "output_tokens": 82,
+        "server_tool_use": null,
+        "service_tier": "standard"
+      },
+      "content": [
+        {
+          "id": "toolu_01LnWqMDarMfdb3xagN6xNCT",
+          "caller": {
+            "type": "direct"
+          },
+          "input": {
+            "query": "Caspian seal endemic aquatic mammal"
+          },
+          "name": "search_wikipedia",
+          "type": "tool_use"
+        }
+      ],
+      "tool_results": [
+        {
+          "type": "tool_result",
+          "tool_use_id": "toolu_01LnWqMDarMfdb3xagN6xNCT",
+          "content": {
+            "query": "Caspian seal endemic aquatic mammal",
+            "did_you_mean": null,
+            "results": [
+              {
+                "title": "Caspian seal",
+                "description": "Species of seal endemic to the Caspian Sea",
+                "url": "https://en.wikipedia.org/wiki/Caspian_seal",
+                "lead": "The Caspian seal (Pusa caspica, syn. Phoca caspica) is one of the smallest members of the earless seal family and unique in that it is found exclusively in the brackish Caspian Sea. It lives along the shorelines, but also on the many rocky islands and floating blocks of ice that dot the Caspian Sea. In winter and cooler parts of the spring and autumn season, it populates the northern Caspian coastline. As the ice melts in the summer and warmer parts of the spring and autumn season, it also occurs in the deltas of the Volga and Ural Rivers, as well as the southern latitudes of the Caspian where the water is cooler due to greater depth.\nEvidence suggests that the colonization events of Caspian seals were probably facilitated by river connections from the Arctic that have since disappeared, land-locking the populations sometime before the major Pleistocene glaciations.\nSince the beginning of the 1900s, the population has dropped by over 90%. In 2022, a substantial die-off of the endangered species was reported, threatening the isolated population at an estimated number from fewer than 70,000 by the Caspian Seals Research and Rehabilitation Center to 168,000 by the Marine Mammal Protec […truncated]",
+                "matched_section": null,
+                "section_url": null,
+                "section_content": null,
+                "sections": [
+                  "Description",
+                  "Diet",
+                  "Behavior and ecology",
+                  "Reproduction",
+                  "Habitat",
+                  "Threats",
+                  "Diseases",
+                  "Ecological threats"
+                ]
+              },
+              {
+                "title": "Baikal seal",
+                "description": "Species of freshwater seal",
+                "url": "https://en.wikipedia.org/wiki/Baikal_seal",
+                "lead": "The Baikal seal (Pusa sibirica), also known as Lake Baikal seal or nerpa (нерпа), is a species of earless seal endemic to Lake Baikal in Siberia, Russia. The Baikal seal is one of the smallest earless/true seals, and one of the few exclusively freshwater pinniped species. The related Caspian seal inhabits another lake, albeit being saltwater, the Caspian Sea. Both species are closely related to the ringed seal, which inhabits the Arctic Ocean.\nA subpopulation of inland harbour seals living in the Hudson Bay region of Quebec, Canada (the Lacs des Loups Marins harbour seals), as well as the Saimaa ringed seal and the Ladoga seal (both ringed seal subspecies), are also found in fresh water, but these seals are part of species that also have marine populations, instead of being distinct species.\nThe most recent population estimates are 80,000 to 100,000 animals, roughly equaling the expected carrying capacity of the lake. At present, the species is not considered threatened.",
+                "matched_section": null,
+                "section_url": null,
+                "section_content": null,
+                "sections": [
+                  "Description",
+                  "Evolution",
+                  "Distribution",
+                  "Biology",
+                  "Life history",
+                  "Relation to humans and conservation"
+                ]
+              },
+              {
+                "title": "Caspian Sea",
+                "description": "Lake in Eurasia",
+                "url": "https://en.wikipedia.org/wiki/Caspian_Sea",
+                "lead": "The Caspian Sea is the world's largest inland body of water, described as the world's largest lake and usually referred to as a full-fledged sea. An endorheic basin, it is situated in both Europe and Asia: east of the Caucasus, west of the broad steppe of Central Asia, south of the fertile plains of Southern Russia in Eastern Europe, and north of the mountainous Iranian Plateau. It covers a surface area of 371,000 km2 (143,244 sq mi) (excluding the highly saline lagoon of Garabogazköl to its east), an area similar to Japan, with a volume of 78,200 km3 (19,000 cu mi). It has a salinity of approximately 1.2% (12 g/L), about a third of the salinity of average seawater. It is bounded by Kazakhstan to the northeast, Russia to the northwest, Azerbaijan to the southwest, Iran to the south, and Turkmenistan to the southeast. The name of the Caspian Sea is derived from the ancient Iranic Caspi people.\nThe lake stretches 1,200 km (750 mi) from north to south, with an average width of 320 km (200 mi). Its gross coverage is 386,400 km2 (149,200 sq mi) and the surface is about 27 m (89 ft) below sea level. Its main freshwater inflow, Europe's longest river, the Volga, enters at the shallow nort […truncated]",
+                "matched_section": "Caspian Summit",
+                "section_url": "https://en.wikipedia.org/wiki/Caspian_Sea#Caspian_Summit",
+                "section_content": "The Caspian Summit is a head of state-level meeting of the five littoral states. The fifth Caspian Summit took place on August 12, 2018, in the Kazakh port city of Aktau. The five leaders signed the 'Convention on the Legal Status of the Caspian Sea'.\nRepresentatives of the Caspian littoral states held a meeting in the capital of Kazakhstan on September 28, 2018, as a follow-up to the Aktau Summit. The conference was hosted by the Kazakh Ministry of Investment and Development. The participants in the meeting agreed to host an investment forum for the Caspian region every two years.",
+                "sections": [
+                  "Etymology",
+                  "Basin countries",
+                  "Border countries",
+                  "North",
+                  "East",
+                  "West",
+                  "South",
+                  "Former border countries",
+                  "Physical characteristics",
+                  "Formation",
+                  "Geography",
+                  "Climate",
+                  "Hydrology",
+                  "Environmental degradation",
+                  "Flora and fauna",
+                  "Flora",
+                  "Fauna",
+                  "History",
+                  "Geology",
+                  "Early settlement nearby",
+                  "Fossil fuel",
+                  "Geography, geology and navigation studies",
+                  "Cities",
+                  "Ancient",
+                  "Modern",
+                  "Economy",
+                  "Oil and gas",
+                  "Transport",
+                  "Political issues",
+                  "Territorial status",
+                  "Coastline",
+                  "Negotiations",
+                  "Caspian Summit",
+                  "Convention on the Legal Status of the Caspian Sea",
+                  "Crossborder inflow",
+                  "Transportation",
+                  "Canals"
+                ]
+              },
+              {
+                "title": "Hawaiian monk seal",
+                "description": "Species of carnivore",
+                "url": "https://en.wikipedia.org/wiki/Hawaiian_monk_seal",
+                "lead": "The Hawaiian monk seal (Neomonachus schauinslandi) is a vulnerable species of earless seal in the family Phocidae that is endemic to the Hawaiian Islands.\nThe Hawaiian monk seal is one of two extant monk seal species; the other is the Mediterranean monk seal. A third species, the Caribbean monk seal, is extinct. It is the last living member of the genus Neomonachus.\nThe Hawaiian monk seal is the only seal native to Hawaii, and, along with the Hawaiian hoary bat, is one of only two mammals endemic to the islands.\nN. schauinslandi is a conservation reliant species. The small population of about 1,400 individuals is threatened by human encroachment, very low levels of genetic variation, entanglement in fishing nets, marine debris, disease, and past commercial hunting for skins. There are many methods of conservation biology when it comes to endangered species; translocation, captive care, habitat cleanup, and educating the public about the Hawaiian monk seal are some of the methods that can be employed.",
+                "matched_section": null,
+                "section_url": null,
+                "section_content": null,
+                "sections": [
+                  "Etymology",
+                  "Description",
+                  "Evolution and migration",
+                  "Ecology",
+                  "Habitat",
+                  "Feeding",
+                  "Predators",
+                  "Behavior",
+                  "Reproduction",
+                  "Nursing",
+                  "Status",
+                  "Threats",
+                  "Natural threats",
+                  "Anthropogenic impacts",
+                  "Conservation",
+                  "Protecting female pups",
+                  "Draft environment impact statement"
+                ]
+              },
+              {
+                "title": "Freshwater seal",
+                "description": "Seal species which live primarily in freshwater lakes",
+                "url": "https://en.wikipedia.org/wiki/Freshwater_seal",
+                "lead": "Freshwater seals are pinnipeds which live in freshwater bodies. The group is paraphyletic in nature, the uniting factor being the environment in which these pinnipeds live. The vast majority of all modern seals live solely in saltwater habitats though this is likely due to the rarity of sufficiently large freshwater bodies rather than a limitation of seal biology. Many species of typically saltwater seals may occasionally frequent freshwater environments or include isolated populations in near coastal freshwater lakes. Additionally, a few species and subspecies are exclusively confined to freshwater bodies.",
+                "matched_section": "Baikal seals",
+                "section_url": "https://en.wikipedia.org/wiki/Freshwater_seal#Baikal_seals",
+                "section_content": "The Baikal seal is an exclusively freshwater seal species which is locally called nerpa (нерпа).  It has inhabited Lake Baikal for roughly two million years, the closest relative to it being the Arctic ringed seal whence it has likely descended. The manner by which the baikal seal reached Lake Baikal is still not fully understood, theories include their entrance into the lake via travel up the Yenisei River or perhaps via large lakes which existed in Siberia during the Pleistocene.",
+                "sections": [
+                  "Baikal seals",
+                  "Ladoga ringed seals",
+                  "Saimaa ringed seals",
+                  "Harbor seals",
+                  "Sea lions"
+                ]
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "turn": 1,
+      "stop_reason": "end_turn",
+      "usage": {
+        "cache_creation": {
+          "ephemeral_1h_input_tokens": 0,
+          "ephemeral_5m_input_tokens": 3799
+        },
+        "cache_creation_input_tokens": 3799,
+        "cache_read_input_tokens": 2165,
+        "inference_geo": "global",
+        "input_tokens": 1,
+        "output_tokens": 148,
+        "server_tool_use": null,
+        "service_tier": "standard"
+      },
+      "content": [
+        {
+          "citations": null,
+          "text": "The only aquatic mammal endemic to the Caspian Sea is the **Caspian seal** (*Pusa caspica*). It is one of the smallest members of the earless seal family and is found exclusively in the brackish waters of the Caspian Sea. [Caspian seal](https://en.wikipedia.org/wiki/Caspian_seal)\n\nSources:\n- https://en.wikipedia.org/wiki/Caspian_seal",
+          "type": "text"
+        }
+      ],
+      "tool_results": null
+    }
+  ],
+  "trajectory_path": "/Users/bwh/workdir/git-box/ant-prompt-takehome/trajectories/20260504-013634-what-is-the-only-aquatic-mammal-endemic-to-the-caspian-sea.json"
+}

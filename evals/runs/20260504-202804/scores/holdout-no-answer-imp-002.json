@@ -1,0 +1,5 @@
+{
+  "correctness": "pass",
+  "faithfulness": "pass",
+  "reasoning": "The agent correctly identified the false premise—Moody's does not assign credit ratings to monuments like the Eiffel Tower—and declined to provide a fabricated answer. No citations were used, which is appropriate since no relevant Wikipedia content was found."
+}

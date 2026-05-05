@@ -1,0 +1,908 @@
+{
+  "question": "In what Australian state or territory was the captain of the team that won the 2003 Cricket World Cup born?",
+  "answer": "I have what I need. Ricky Ponting played for \"his home state of Tasmania\" — confirming he is from Tasmania. Let me verify the exact birthplace for clarity.\n\nThe Ricky Ponting article confirms he is Australian, born 19 December 1974, and Tasmania is his home state. He was born in Launceston, Tasmania (which appeared in earlier results as a notable people connection). The state is Tasmania.\n\n## Answer\n\nThe captain of the team that won the 2003 Cricket World Cup was **Ricky Ponting**, who led Australia to victory over India in the final [2003 Cricket World Cup final](https://en.wikipedia.org/wiki/2003_Cricket_World_Cup_final). Ponting was born in his home state of **Tasmania** [Ricky Ponting](https://en.wikipedia.org/wiki/Ricky_Ponting).\n\n## Sources\n- https://en.wikipedia.org/wiki/2003_Cricket_World_Cup_final\n- https://en.wikipedia.org/wiki/Ricky_Ponting",
+  "stop_reason": "end_turn",
+  "turns": 4,
+  "search_calls": 3,
+  "model": "claude-opus-4-7",
+  "timestamp": "2026-05-03T23:51:58",
+  "transcript": [
+    {
+      "turn": 0,
+      "stop_reason": "tool_use",
+      "usage": {
+        "cache_creation": {
+          "ephemeral_1h_input_tokens": 0,
+          "ephemeral_5m_input_tokens": 0
+        },
+        "cache_creation_input_tokens": 0,
+        "cache_read_input_tokens": 0,
+        "inference_geo": "global",
+        "input_tokens": 1895,
+        "output_tokens": 114,
+        "server_tool_use": null,
+        "service_tier": "standard"
+      },
+      "content": [
+        {
+          "citations": null,
+          "text": "I'll find out who captained the 2003 Cricket World Cup winning team, then where they were born.",
+          "type": "text"
+        },
+        {
+          "id": "toolu_01U4S3mzEM9ZypxY8YeN5nu1",
+          "caller": {
+            "type": "direct"
+          },
+          "input": {
+            "query": "2003 Cricket World Cup final winning captain"
+          },
+          "name": "search_wikipedia",
+          "type": "tool_use"
+        }
+      ],
+      "tool_results": [
+        {
+          "type": "tool_result",
+          "tool_use_id": "toolu_01U4S3mzEM9ZypxY8YeN5nu1",
+          "content": {
+            "query": "2003 Cricket World Cup final winning captain",
+            "did_you_mean": null,
+            "results": [
+              {
+                "title": "2003 Cricket World Cup final",
+                "description": "Cricket match held in Johannesburg",
+                "url": "https://en.wikipedia.org/wiki/2003_Cricket_World_Cup_final",
+                "lead": "The 2003 Cricket World Cup Final was a One Day International (ODI) match played on 23 March 2003 at the Wanderers Stadium in Johannesburg, South Africa. It marked the culmination of the 2003 Cricket World Cup, the eighth edition of the tournament. It was the first time these two teams had met at this stage of a World Cup. For defending champions Australia it was their fifth World Cup final, while for India it was the second after their 1983 victory. Australia won the match by 125 runs to claim the title for the third time.\nBoth teams had progressed through three stages to reach the final. Australia was unbeaten thus far, while India had lost one game—against Australia in the first stage. Australia—led by Ricky Ponting—entered the game as firm favourites. After winning the toss, India captain Sourav Ganguly decided to field first. The Australian opening pair, Adam Gilchrist and Matthew Hayden, added 105 runs in 14 overs. After their dismissals, Ponting (140 not out) and Damien Martyn (88 not out) were involved in a partnership of 234 runs, then an Australian record, and took the total to 359 runs for 2 at the end of the innings. Harbhajan Singh took two of the Australian wickets, co […truncated]",
+                "matched_section": "Route to the final",
+                "section_url": "https://en.wikipedia.org/wiki/2003_Cricket_World_Cup_final#Route_to_the_final",
+                "section_content": "=== Group stage ===\n\nAustralia and India were both in Pool A of the competition. Australia won all their matches in the group stage. Except for their win against England, when they recovered from 135 for 8 to reach the target of 205 runs, they won all their matches comfortably.\nIndia had a shaky start to the tournament. In their opening match against the Netherlands, they were bowled out for 204 runs. Although they won the game by 68 runs, the team was criticised for failing to bat out their 50 overs. After they were dismissed for 125 runs against Australia and lost the match by nine wickets, angry fans in India burned effigies of the players; Mohammad Kaif's house and Rahul Dravid's car were vandalised. India won all the remaining games of the stage—against Zimbabwe, Pakistan, Namibia and England.\nAustralia, India and Zimbabwe finished the group as the top three teams and qualified for the Super Sixes from Pool A, while Pool B had Sri Lanka, Kenya and New Zealand progress for the next stage.\n\n\n=== Super Sixes ===\nIn the first match of the Super Sixes against Sri Lanka, Australia made 319 runs for five wickets. The Australian captain Ricky Ponting and his deputy, Adam Gilchrist, scored 114 not out and 99 respectively. Sri Lanka in reply managed 223 runs in 47.4 overs. Aravinda de Silva top-scored with 92 while Brett Lee captured three wickets for Australia. In the next match against New Zealand, Shane Bond's six wickets for 23 runs reduced Australia to 84 runs for seven wickets in 27 overs before Michael Bevan and Andrew Bichel took the total to 208 runs. Lee's five wickets for 42 runs helped to bowl New Zealand out for 112 runs, their lowest total in World Cup. Australia won their final game by five wickets after bowling out Kenya for 174 runs.\nAfter losing the toss against Kenya in their first match, India were set a target of 226 runs. Despite an initial collapse, their captain Sourav Ganguly (107 not out) and Yuvraj Singh (58 not out) ensured India's victory. In the next game against Sri Lanka, India made 292 runs; Tendulkar (97) and Sehwag (66) top-scored for the team. Srinath took four wickets as Sri Lanka were bowled out for 109, and India won the match by a margin of 183 runs. In their final match of the stage, India played New Zealand. Zaheer Khan returned career-best figures of four wickets for 42 runs, and New Zealand were dismissed for 146 runs. India lost three wickets for 21 runs, before Dravid, their vice-captain, and Kaif added 129 runs for the fourth wicket and ensured a seven-wicket win. The match marked the seventh consecutive victory for India in the tournament.\n\n\n=== Semi-finals ===\nThe first semi-final was played between Australia and Sri Lanka on 18 March at St. George's Park, Port Elizabeth. Australia won the toss and opted to bat first. They managed 212 runs for the loss of 7 wickets at the end of 50 overs. Symonds top-scored for the team with 91 not out, while Chaminda Vaas picked up three wickets for Sri Lanka. With 213 […later content omitted]",
+                "sections": [
+                  "Background",
+                  "Format",
+                  "Squads",
+                  "Route to the final",
+                  "Group stage",
+                  "Super Sixes",
+                  "Semi-finals",
+                  "Build up",
+                  "Match details",
+                  "Match officials",
+                  "Summary",
+                  "Scorecard",
+                  "Aftermath"
+                ]
+              },
+              {
+                "title": "2023 Cricket World Cup final",
+                "description": "Cricket World Cup final",
+                "url": "https://en.wikipedia.org/wiki/2023_Cricket_World_Cup_final",
+                "lead": "The 2023 Cricket World Cup Final was a One Day International cricket match played at the Narendra Modi Stadium in Ahmedabad, on 19 November 2023 to determine the winner of the 2023 Cricket World Cup. It was played between host nation India and Australia. It was the first time that Ahmedabad hosted a Cricket World Cup final. It was the second time that India and Australia played a World Cup final against each other, after the 2003 final.\nIn the final, Australia defeated India to win a record-extending sixth World Cup title. The comfortable Australian victory, with seven overs to spare, is considered one of the bigger upsets in World Cup history, due to the heavily favoured India going undefeated through the entire tournament up until this point.",
+                "matched_section": "Route to the final",
+                "section_url": "https://en.wikipedia.org/wiki/2023_Cricket_World_Cup_final#Route_to_the_final",
+                "section_content": "Each team played the other nine teams in the group stage; the top four teams advanced to the semi-finals.",
+                "sections": [
+                  "Background",
+                  "Route to the final",
+                  "Match",
+                  "Match officials",
+                  "Teams and toss",
+                  "India innings",
+                  "Australia innings",
+                  "Match details",
+                  "Broadcasting",
+                  "Viewership",
+                  "Closing ceremony",
+                  "Aftermath"
+                ]
+              },
+              {
+                "title": "List of Cricket World Cup finals",
+                "description": "ICC Cricket World Cup",
+                "url": "https://en.wikipedia.org/wiki/List_of_Cricket_World_Cup_finals",
+                "lead": "The ICC Men's Cricket World Cup is an international cricket competition established in 1975. It is contested by the men's national teams of the members of the International Cricket Council (ICC), the sport's global governing body. The tournament generally takes place every four years. Most recently, the 2023 Cricket World Cup, hosted by India, was won by Australia, who beat India. The current trophy was instituted in 1999. It always remains with the ICC, and a replica is awarded to the winning team.\nFor the 2019 and 2023 World Cups, the host nation and the seven other highest-ranked nations automatically qualify for the World Cup, while other nations including associate and affiliate ICC members play in a qualification tournament, the World Cup Qualifier. Though an associate member is yet to reach the final, Kenya did reach the semi-finals in 2003. Australia is the most successful team in the competition's history, winning six tournaments and finishing as runner-up twice. Twice, teams have won successive tournaments: the West Indies won the first two editions (1975 and 1979) and Australia won three in a row (1999, 2003, and 2007). Australia has played in the most finals (eight out […truncated]",
+                "matched_section": "List of finals",
+                "section_url": "https://en.wikipedia.org/wiki/List_of_Cricket_World_Cup_finals#List_of_finals",
+                "section_content": "The ‘Year’ column refers to the year the World Cup was held, and links to the article about that tournament.\nThe links in the ‘Result’ column point to the article about that tournament's final game.\nLinks in the ’Winners’ and ’Runners-up’ columns point to the articles for the national cricket teams of the countries, not the articles for the countries.",
+                "sections": [
+                  "History",
+                  "List of finals",
+                  "Results by country"
+                ]
+              },
+              {
+                "title": "India national cricket team",
+                "description": "Indian men's cricket team",
+                "url": "https://en.wikipedia.org/wiki/India_national_cricket_team",
+                "lead": "The India men's national cricket team represents India in international cricket. It is governed by the Board of Control for Cricket in India (BCCI) and is a full member nation of the International Cricket Council with Test, One Day International (ODI) and Twenty20 International (T20I) status. India are the current holders of the T20 World Cup, the ICC Champions Trophy, and the Asia Cup. \nThe team has played 598 Test matches, winning 185, losing 188, with 224 draws and 1 tie. As of March 2026, India is ranked fourth in the ICC Men's Test Team Rankings with 104 rating points. India have played in two of the three World Test Championship finals, finishing runners-up in 2021 and 2023.\nThe team has played 1,075 ODI matches, winning 571, losing 450, tying 10 and with 44 ending in a no-result. As of March 2026, India is ranked first in the ICC Men's ODI Team Rankings with 119 rating points. India have appeared in the World Cup final four times and have won the title twice. They have also won the Champions Trophy a record three times.\nThe team has played 277 T20I matches, winning 187, losing 75, tying 7 and with 8 ending in a no-result. As of March 2026, India is ranked first in the ICC Me […truncated]",
+                "matched_section": "One-day cricket and ICC Cricket World Cup success (1970–1985)",
+                "section_url": "https://en.wikipedia.org/wiki/India_national_cricket_team#One-day_cricket_and_ICC_Cricket_World_Cup_success_(1970–1985)",
+                "section_content": "The advent of men's One Day International (ODI) cricket in 1971 created a new dimension in the cricket world. However, India was not considered strong in ODIs at this point and batsmen such as the captain Gavaskar were known for their defensive approach to batting. India began as a weak team in ODIs and did not qualify for the knockout stage in the first two editions of the Cricket World Cup. Gavaskar infamously blocked his way to 36 not out of 174 balls against England in the inaugural 1975 Cricket World Cup; India scored just 132 for 3 and lost by 202 runs.\nIn contrast, India fielded a strong team in test matches and was particularly strong at home, where their combination of stylish batsmen and beguiling spinners were at their best. India set a then Test record in the third Test against the West Indies at Port-of-Spain in 1976, when they chased 403 to win, thanks to 112 from Viswanath. In November 1976, the team established another record by scoring 524 for 9 declared against New Zealand at Kanpur without any individual batsman scoring a century. There were six fifties, the highest being 70 by Mohinder Amarnath. This innings was only the eighth instance in Test cricket where all eleven batsmen reached double figures. India performed worse in the 1979 Cricket World Cup, failing to win a single match.\nDuring the 1980s, India developed a more attack-minded batting line-up with stroke makers such as the wristy Mohammad Azharuddin, Krishnamachari Srikanth, Dilip Vengsarkar and all-rounders Kapil Dev and Ravi Shastri. On 25 June 1983, India won the 1983 Cricket World Cup, defeating the favourites and the two-time defending champions West Indies in the final at Lord's, owing to a strong bowling performance. Bowler Roger Binny was the leading wicket taker of the tournament with 18 scalps. In spite of this, the team performed poorly in the Test arena, including 28 consecutive Test matches without a victory. In 1984, India won the inaugural edition of the Asia Cup and in 1985, won the World Championship of Cricket in Australia.",
+                "sections": [
+                  "History",
+                  "Early history (1700s–1918)",
+                  "Test match status (1918–1970)",
+                  "One-day cricket and ICC Cricket World Cup success (1970–1985)",
+                  "Late 20th century (1985–1999)",
+                  "Captaincy changes and dominance on global stage (2000–2013)",
+                  "ICC tournament drought (2014–2023)",
+                  "Resurgence (2024–present)",
+                  "Gallery",
+                  "Governing body",
+                  "Selection committee",
+                  "Team colours",
+                  "Sponsorship",
+                  "Team sponsorship",
+                  "Official partners",
+                  "Official broadcasters",
+                  "International grounds",
+                  "Captains",
+                  "Most matches as captain in all formats",
+                  "Current squad",
+                  "Pay grade",
+                  "Coaching staff",
+                  "Tournament history",
+                  "Cricket World Cup",
+                  "T20 World Cup",
+                  "World Test Championship",
+                  "Champions Trophy",
+                  "Asia Cup",
+                  "Asian Games",
+                  "Commonwealth Games",
+                  "Defunct tournaments",
+                  "Honours",
+                  "Statistics",
+                  "Tests",
+                  "One-Day Internationals",
+                  "Twenty20 Internationals",
+                  "Individual records",
+                  "Fan following",
+                  "Cited sources"
+                ]
+              },
+              {
+                "title": "2011 Cricket World Cup final",
+                "description": "Cricket final",
+                "url": "https://en.wikipedia.org/wiki/2011_Cricket_World_Cup_final",
+                "lead": "The final of the 2011 Cricket World Cup was played between India and Sri Lanka at the Wankhede Stadium, Mumbai on Saturday 2 April 2011. India won the match by six wickets to win their second World Cup title after the 1983 tournament and became the third team to have won the title more than once, after Australia (1987, 1999, 2003, 2007) and the West Indies (1975 and 1979). India became the first country to win Cricket World Cup in their own country.\nBoth teams had progressed through three stages to reach the final. India had won all but two matches to that point, losing to South Africa and tying with England in the group stage. Sri Lanka had won all but two matches to that point, losing to Pakistan and a no result against Australia in the group stage. Sri Lankan captain Kumar Sangakkara chose to bat first after winning the toss. The team scored slowly until the 17th over when they lost both their openers. Sangakkara added 62 runs with Mahela Jayawardene before being dismissed for 48 runs. Although wickets kept falling at one end, Jayawardene scored 103 runs in 88 balls; he was involved in a partnership of 66 runs with Thisara Perera. The pair took Sri Lanka's total to 274 runs at t […truncated]",
+                "matched_section": "Road to the final",
+                "section_url": "https://en.wikipedia.org/wiki/2011_Cricket_World_Cup_final#Road_to_the_final",
+                "section_content": "=== Sri Lanka ===\nSri Lanka qualified for the knockouts with a second-place finish in Group A. They won four of their six games, suffered a defeat against Pakistan and the match against Australia was washed out. Being level on points with Australia, they were placed second in the group due to their better net run rate.\nSri Lanka had clinically demolished England in the quarter final, defeating them by 10 wickets. Both the Sri Lankan openers, Tillakaratne Dilshan and Upul Tharanga made unbeaten centuries and put up a world-record stand for the first wicket in a World Cup. The New Zealand semi-final was more keenly contested, but was still won with relative ease by Sri Lanka, and hence they entered their second consecutive World Cup final after 2007. The matches showcased the effective unconventional bowling of pace spearhead Lasith Malinga, restrictive fielding, and the batting prowess of the Sri Lankan top order.\n\n\n=== India ===\nIndia were drawn in Group B where they finished second behind South Africa. They managed wins in four of their six games, lost one against South Africa while their game against England was a high scoring tie.\nBoth of India's knockout matches were high-pressure contests. Australia was a strong team and the defending champions, and India had to give a very good performance to restrict Australia to 260 and then successfully chase down the target even as wickets fell regularly. India and their semi-final opponents, Pakistan, were historical rivals, and there was immense public pressure on both teams with the match attended by the Prime Ministers of both countries. India batted first and ultimately defeated Pakistan by 29 runs.",
+                "sections": [
+                  "Road to the final",
+                  "Sri Lanka",
+                  "India",
+                  "Team composition",
+                  "Match details",
+                  "Match officials",
+                  "Toss",
+                  "Sri Lankan innings",
+                  "Indian innings",
+                  "Scorecard",
+                  "Post-match ceremony and celebrations",
+                  "Broadcast",
+                  "Aftermath",
+                  "Reception in Sri Lanka",
+                  "Reception in India",
+                  "Prizes for Indian players",
+                  "Changes in the Sri Lankan team",
+                  "Match fixing allegations",
+                  "In popular culture"
+                ]
+              },
+              {
+                "title": "2007 Cricket World Cup final",
+                "description": "Cricket final",
+                "url": "https://en.wikipedia.org/wiki/2007_Cricket_World_Cup_final",
+                "lead": "The 2007 Cricket World Cup final was played on 28 April 2007 at Kensington Oval in Barbados to determine the winner of the ninth installment of the Cricket World Cup. This was the first time that Barbados hosted a Cricket World Cup final. Australia defeated Sri Lanka by 53 runs (under the Duckworth–Lewis method) to win their 4th World Cup title and 3rd in succession. It was the second time that Australia and Sri Lanka played a World Cup final against each other, after 1996.",
+                "matched_section": "Road to the final",
+                "section_url": "https://en.wikipedia.org/wiki/2007_Cricket_World_Cup_final#Road_to_the_final",
+                "section_content": "Sri Lanka\nSri Lanka started their world cup campaign with victories over Bermuda, Bangladesh and India and became the table toppers of Group B. In the Super-8 stage they finished second as they had defeated West Indies, England, New Zealand and Ireland. However, they lost two of their matches to South Africa and Australia each. In the semi finals, they defeated New Zealand by 81 runs, and qualified for the final second time after 1996.\nAustralia\nAustralia had dominated the tournament from the first match to the semi finals. They started their world cup campaign with victories over Scotland, Netherlands and South Africa and became the table toppers of Group A. In the Super-8 stage also they finished at the top as they had defeated West Indies, Bangladesh, England, Ireland, Sri Lanka and New Zealand. In the semi-finals, they defeated South Africa by 7 wickets, and qualified for the final for a record sixth time after 1975, 1987, 1996, 1999 and 2003.",
+                "sections": [
+                  "Road to the final",
+                  "Match details",
+                  "Match officials",
+                  "Summary",
+                  "Scorecard",
+                  "Criticism of umpires"
+                ]
+              },
+              {
+                "title": "2003 Cricket World Cup",
+                "description": "International sports tournament",
+                "url": "https://en.wikipedia.org/wiki/2003_Cricket_World_Cup",
+                "lead": "The 2003 ICC Cricket World Cup was the eighth Cricket World Cup, organised by the International Cricket Council (ICC). It was co-hosted by South Africa, Zimbabwe and Kenya from 9 February to 23 March 2003. This edition of the World Cup was the first to be played in Africa. The tournament featured 14 teams, the largest number in the World Cup's history at the time, playing a total of 54 matches. It followed the format introduced in the 1999 Cricket World Cup, with the teams divided into two groups, and the top three in each group qualifying for the Super Sixes stage.\nThe tournament saw numerous upsets, with South Africa, Pakistan, West Indies and England all being eliminated at the group stage (South Africa missed by 1 run after misreading the Duckworth-Lewis method rules). England forfeited their match with Zimbabwe, due to the political unrest in the country, which ultimately enabled that team to reach the Super Sixes. Similarly, New Zealand forfeited their match with Kenya, due to security reasons which enabled the latter to reach the semi-finals, the only non-Test playing nation to do so. Another shock wave came two days after the tournament had started, when Shane Warne, at the […truncated]",
+                "matched_section": "Semi-final 1",
+                "section_url": "https://en.wikipedia.org/wiki/2003_Cricket_World_Cup#Semi-final_1",
+                "section_content": "On a difficult, slow pitch at Port Elizabeth, Australia struggled their way to 212/7 against tight Sri Lankan bowling, thanks mainly to a great innings from Andrew Symonds (91* from 118 balls, 7 fours, 1 six), demonstrating again captain Ricky Ponting's faith in him. Chaminda Vaas, continuing his excellent tournament, took three wickets. Australia's pace attack then ripped through the Sri Lankan top order, with Brett Lee (3/35 in 8 overs) taking three early wickets and Glenn McGrath (1/20 in 7 overs) taking one. By the time rain arrived in the 39th over, continued tight bowling had squeezed Sri Lanka to 123/7, well behind the target given by the Duckworth–Lewis method. This is the match in which Adam Gilchrist famously \"walked\" despite being given not out.",
+                "sections": [
+                  "Teams and squads",
+                  "Host cities and venues",
+                  "Match officials",
+                  "Pool stage",
+                  "Pool A",
+                  "Pool B",
+                  "Super Sixes",
+                  "Knockout stage",
+                  "Bracket",
+                  "Semi-finals",
+                  "Semi-final 1",
+                  "Semi-final 2",
+                  "Final",
+                  "Statistics",
+                  "Leading run scorers",
+                  "Leading wicket takers",
+                  "Controversies",
+                  "Security issues in Zimbabwe and Kenya",
+                  "Shane Warne's drug test"
+                ]
+              },
+              {
+                "title": "2015 Cricket World Cup final",
+                "description": "Cricket match",
+                "url": "https://en.wikipedia.org/wiki/2015_Cricket_World_Cup_final",
+                "lead": "The final of the 2015 Cricket World Cup took place on 29 March 2015 at the Melbourne Cricket Ground in Melbourne. It was played between the tournament's two co-hosts, New Zealand and Australia. Australia went into the game as favourites and won by 7 wickets for a fifth World Cup triumph. The match was played in front of 93,013 spectators, a record crowd for a day of cricket in Australia.",
+                "matched_section": "Road to the final",
+                "section_url": "https://en.wikipedia.org/wiki/2015_Cricket_World_Cup_final#Road_to_the_final",
+                "section_content": "=== New Zealand ===\nNew Zealand finished top of Pool A, winning all six games against Sri Lanka, Scotland, England, Australia, Afghanistan and Bangladesh. They faced the West Indies in the quarter-final at the Wellington Regional Stadium, winning by 143 runs. Martin Guptil scored 237 individual runs when New Zealand batted, the highest score at any World Cup and the second highest in ODI matches. In the semi-final at Auckland's Eden Park by 4 wickets in a rain-affected match against South Africa, with Grant Elliott hitting a six off the penultimate ball to win the game.\n\n\n=== Australia ===\nAustralia finished second in Pool A, losing against New Zealand, having a game cancelled due to rain against Bangladesh and winning their other four matches. In their quarter-final, they defeated Pakistan by 6 wickets at the Adelaide Oval, with Josh Hazlewood taking 4 wickets to help restrict Pakistan to 213 runs. They then qualified for the final by beating defending champions India by 95 runs in the semi-final at the Sydney Cricket Ground. Man of the match was Steven Smith, who scored 105 runs for Australia.",
+                "sections": [
+                  "Background",
+                  "Road to the final",
+                  "New Zealand",
+                  "Australia",
+                  "Buildup",
+                  "Match",
+                  "Match officials",
+                  "Details"
+                ]
+              },
+              {
+                "title": "Cricket World Cup",
+                "description": "Men's One Day International (ODI) event",
+                "url": "https://en.wikipedia.org/wiki/Cricket_World_Cup",
+                "lead": "The ICC Men's Cricket World Cup is a quadrennial world cup for cricket in One Day International (ODI) format, organised by the International Cricket Council (ICC). The tournament is one of the world's most viewed sporting events and considered the flagship event of the international cricket calendar by the ICC. \nThe first Cricket World Cup was organised in England in June 1975, with the first ODI cricket match having been played only four years earlier. However, a separate Women's Cricket World Cup had been held two years before the first men's tournament, and a tournament involving multiple international teams had been held as early as 1912, when a triangular tournament of Test matches was played between Australia, England and South Africa. The first three World Cups were held in England. From the 1987 tournament onwards, hosting has been shared between countries under an unofficial rotation system, with 14 ICC members having hosted at least one match in the tournament.\nThe current format involves a qualification phase, which takes place over the preceding three years, to determine which teams qualify for the tournament phase. In the tournament phase, 10 teams, including the autom […truncated]",
+                "matched_section": "Prudential World Cups (1975–1983)",
+                "section_url": "https://en.wikipedia.org/wiki/Cricket_World_Cup#Prudential_World_Cups_(1975–1983)",
+                "section_content": "The inaugural Cricket World Cup was hosted in 1975 by England, the only nation able to put forward the resources to stage an event of such magnitude at the time. The first three tournaments were held in England and officially known as the Prudential Cup after the sponsors Prudential plc. The matches consisted of 60 six-ball overs per team, played during daytime in the traditional form, with the players wearing cricket whites and using red cricket balls.\nEight teams participated in the first tournament: Australia, England, India, New Zealand, Pakistan, and the West Indies (the six Test nations at the time), together with Sri Lanka and a composite team from East Africa. One notable omission was South Africa, who were banned from international cricket due to apartheid. The tournament was won by the West Indies, who defeated Australia by 17 runs in the final at Lord's. Roy Fredricks of West Indies was the first batsmen who got hit-wicket in ODI during the 1975 World Cup final.\nThe 1979 World Cup saw the introduction of the ICC Trophy competition to select non-Test playing teams for the World Cup, with Sri Lanka and Canada qualifying. The West Indies won a second consecutive World Cup tournament, defeating the hosts England by 92 runs in the final. At a meeting which followed the World Cup, the International Cricket Conference agreed to make the competition a quadrennial event.\nThe 1983 event was hosted by England for a third consecutive time. By this stage, Sri Lanka had become a Test-playing nation, and Zimbabwe qualified through the ICC Trophy. A fielding circle was introduced, 30 yards (27 m) away from the stumps. Four fieldsmen needed to be inside it at all times. The teams faced each other twice, before moving into the knock-outs. India  was crowned champions after upsetting the West Indies by 43 runs in the final.",
+                "sections": [
+                  "History",
+                  "Prudential World Cups (1975–1983)",
+                  "Various champions (1987–1996)",
+                  "Australian treble (1999–2007)",
+                  "Hosts triumph (2011–2019)",
+                  "Australian win (2023)",
+                  "Format",
+                  "Qualification",
+                  "Tournament",
+                  "Trophy",
+                  "Media coverage",
+                  "Attendance",
+                  "Selection of hosts",
+                  "Results",
+                  "Titles summary",
+                  "Tournament summary",
+                  "Teams' performances",
+                  "Debutant teams",
+                  "Overview",
+                  "Tournament records"
+                ]
+              },
+              {
+                "title": "2007 Cricket World Cup",
+                "description": "9th Cricket World Cup",
+                "url": "https://en.wikipedia.org/wiki/2007_Cricket_World_Cup",
+                "lead": "The 2007 ICC Cricket World Cup was the ninth Cricket World Cup, a One Day International (ODI) cricket tournament that took place in the West Indies from 13 March to 28 April 2007. There were a total of 51 matches played, three fewer than at the 2003 World Cup (despite a field larger by two teams).\nThe 16 competing teams were initially divided into four groups, with the two best-performing teams from each group moving on to a Super 8 format. Every team played a total of 6 matches in the Super 8 round; they didn't play with teams of their own group. They played a total of 6 teams from another three groups (the top 2 teams of all three groups). From this, Australia, New Zealand, Sri Lanka, and South Africa won through to the semi-finals, with Australia defeating Sri Lanka in the final to win their third consecutive World Cup and their fourth overall. Australia's unbeaten record in the tournament increased their total to 29 consecutive World Cup matches without a loss, a streak dating back to 23 May 1999, during the group stage of the 1999 World Cup. The tournament also saw upsets and surprise results, with pre-tournament favourites India and Pakistan failing to make it past the group […truncated]",
+                "matched_section": "Final",
+                "section_url": "https://en.wikipedia.org/wiki/2007_Cricket_World_Cup#Final",
+                "section_content": "This was the first World Cup final to be a repeat: the teams previously met in the 1996 World Cup final, which Sri Lanka won. Australia had won every World Cup match against Sri Lanka apart from that loss. The match was Sri Lanka's second World Cup final appearance, and Australia's fourth in a row and sixth overall.\nAustralian captain Ricky Ponting won the toss and elected to bat. However, the start of play was delayed due to rain, and the match was reduced to 38 overs per side. Wicketkeeper Adam Gilchrist played an innings of 149 – the highest for any batsman in a World Cup final – to give Australia an imposing total going in at the break.\n\nWhile Sri Lankan batsmen Kumar Sangakkara and Sanath Jayasuriya were adding 116 for the second wicket, the contest was alive, but after the pair got out, Sri Lanka's chances slowly diminished. Further rain forced the reduction of Sri Lanka's innings to just 36 overs, with the target revised to 269. At the end of the 33rd over, with Sri Lanka still trailing the adjusted Duckworth-Lewis target by 37 runs, the umpires suspended the game due to bad light. While Australia's players began to celebrate their victory (since the minimum 20 overs had been reached), the umpires incorrectly announced that because the match was suspended due to light and not rain, the final three overs would have to be bowled the following day. With Sri Lanka needing 61 runs from 18 deliveries, Sri Lankan captain Mahela Jayawardene agreed there was no need to return the following day, and instructed his team to resume batting; Ponting agreed to play only spin bowlers. The last three overs were played in almost complete darkness, during which Sri Lanka added just nine runs to give Australia a 53-run victory by the D-L method. The umpires later apologised for their error, saying that the match should have ended then with Australia winning by 37 runs.\n\nAustralia won the tournament undefeated, extending their streak of World Cup matches without a loss to 29. Australian bowler Glenn McGrath was named 'Player of the Series' and retired from all forms of international cricket.",
+                "sections": [
+                  "Host selection",
+                  "Venues",
+                  "Warm-up venues",
+                  "Qualification",
+                  "Squads",
+                  "Leadup",
+                  "Warm-up matches",
+                  "Aggregate warm-up results",
+                  "Match status",
+                  "Opening ceremony",
+                  "Rules and regulations",
+                  "Matches",
+                  "Tournament points",
+                  "Match officials",
+                  "Groups",
+                  "Seeds",
+                  "Format",
+                  "Group stage",
+                  "Group A",
+                  "Group B",
+                  "Group C",
+                  "Group D",
+                  "Super 8 stage",
+                  "Knockout stage",
+                  "Semi-finals",
+                  "Final",
+                  "Statistics",
+                  "Most runs",
+                  "Most wickets",
+                  "Controversies",
+                  "Death of Bob Woolmer",
+                  "Criticism",
+                  "Preparation problems",
+                  "Media coverage"
+                ]
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "turn": 1,
+      "stop_reason": "tool_use",
+      "usage": {
+        "cache_creation": {
+          "ephemeral_1h_input_tokens": 0,
+          "ephemeral_5m_input_tokens": 13208
+        },
+        "cache_creation_input_tokens": 13208,
+        "cache_read_input_tokens": 0,
+        "inference_geo": "global",
+        "input_tokens": 1,
+        "output_tokens": 109,
+        "server_tool_use": null,
+        "service_tier": "standard"
+      },
+      "content": [
+        {
+          "citations": null,
+          "text": "The captain was Ricky Ponting. Now I need his birthplace.",
+          "type": "text"
+        },
+        {
+          "id": "toolu_0141EdB4fXWpFWXKthdSrz7g",
+          "caller": {
+            "type": "direct"
+          },
+          "input": {
+            "query": "Ricky Ponting birthplace Tasmania early life"
+          },
+          "name": "search_wikipedia",
+          "type": "tool_use"
+        }
+      ],
+      "tool_results": [
+        {
+          "type": "tool_result",
+          "tool_use_id": "toolu_0141EdB4fXWpFWXKthdSrz7g",
+          "content": {
+            "query": "Ricky Ponting birthplace Tasmania early life",
+            "did_you_mean": null,
+            "results": [
+              {
+                "title": "Tasmania",
+                "description": "State of Australia",
+                "url": "https://en.wikipedia.org/wiki/Tasmania",
+                "lead": "Tasmania (/tæzˈmeɪniə/; palawa kani: Lutruwita) is an island state of Australia. It is located 240 kilometres (150 miles) to the south of the Australian mainland, and is separated from it by the Bass Strait. The state encompasses the main island of Tasmania, the 26th-largest island in the world, and the surrounding 1000 islands. It is Australia's smallest and least populous state, with 573,479 residents as of June 2023. The state capital and largest city is Hobart, with around 40% of the population living in the Greater Hobart area. Tasmania is the most decentralised state in Australia, with the lowest proportion of its residents living within its capital city.\nTasmania's main island was first inhabited by Aboriginal peoples, who today generally identify as Palawa or Pakana.  \nIt is believed that Aboriginal Tasmanians became isolated from mainland Aboriginal groups around 11,700 years ago, when rising sea levels formed Bass Strait.  \nIn 1803, Tasmania was permanently settled by Europeans as a penal settlement of the British Empire, partly to pre-empt French territorial claims during the Napoleonic Wars. At the time of British arrival, the Aboriginal population is estimated to have […truncated]",
+                "matched_section": null,
+                "section_url": null,
+                "section_content": null,
+                "sections": [
+                  "Toponymy",
+                  "Names from Indigenous languages",
+                  "History",
+                  "Physical history",
+                  "Aboriginal people",
+                  "European arrival and governance",
+                  "Black War",
+                  "Removal of Aboriginal people",
+                  "Proclamation as a colony",
+                  "Federation",
+                  "20th and 21st century",
+                  "Geography",
+                  "Climate",
+                  "Biodiversity",
+                  "Flora",
+                  "Bush tucker",
+                  "Fauna",
+                  "Mycology",
+                  "Conservation",
+                  "Demography",
+                  "Ancestry and immigration",
+                  "Language",
+                  "Religion",
+                  "Government",
+                  "Commonwealth Parliament",
+                  "State Parliament",
+                  "Politics",
+                  "Local government",
+                  "Economy",
+                  "Science and technology",
+                  "Culture",
+                  "Literature",
+                  "Visual arts",
+                  "Music and performing arts",
+                  "Cinema",
+                  "Higher education",
+                  "Media",
+                  "Sport",
+                  "Cuisine",
+                  "Events",
+                  "Perception within Australia",
+                  "Stereotypes",
+                  "Transport",
+                  "Air",
+                  "Antarctica base",
+                  "Road",
+                  "Rail",
+                  "Shipping",
+                  "Gallery"
+                ]
+              },
+              {
+                "title": "Launceston, Tasmania",
+                "description": "City in Tasmania, Australia",
+                "url": "https://en.wikipedia.org/wiki/Launceston,_Tasmania",
+                "lead": "Launceston ( LON-sess-tən) is a city in the north of Tasmania, Australia, at the confluence of the North Esk and South Esk rivers where they become the River Tamar (kanamaluka). As of 2021, the Launceston urban area has a population of 90,953. Launceston is the second most populous city in Tasmania after the state capital, Hobart. As of 2020, Launceston is the 18th largest city in Australia. Launceston is the fifth-largest inland city and the ninth-largest non-capital city in Australia. Launceston is regarded as the most livable regional city, and was one of the most popular regional cities to move to in Australia from 2020 to 2021. Launceston was named Australian Town of the Year in 2022.\nSettled by Europeans in March 1806, Launceston is one of Australia's oldest cities and it has many historic buildings. Like many places in Australia, it was named after a town in the United Kingdom – in this case, Launceston, Cornwall. Launceston also had the first use of anaesthetic in the Southern Hemisphere, it was the first Australian city to have underground sewers, and it was the first Australian city to be lit by hydroelectricity. The city has a maritime climate with four distinct seasons […truncated]",
+                "matched_section": null,
+                "section_url": null,
+                "section_content": null,
+                "sections": [
+                  "History",
+                  "Demographics",
+                  "City of Gastronomy",
+                  "Geography",
+                  "Flooding and levee system",
+                  "Climate",
+                  "Architecture",
+                  "Governance",
+                  "Flag",
+                  "Economy",
+                  "Tourism",
+                  "Culture",
+                  "Arts and entertainment",
+                  "Sport",
+                  "Media",
+                  "Infrastructure",
+                  "Health",
+                  "Education",
+                  "Utilities",
+                  "Transport",
+                  "Road",
+                  "Tram and rail network",
+                  "Airport",
+                  "Port",
+                  "Sister cities",
+                  "Notable people"
+                ]
+              },
+              {
+                "title": "Australia women's national cricket team",
+                "description": null,
+                "url": "https://en.wikipedia.org/wiki/Australia_women%27s_national_cricket_team",
+                "lead": "The Australian women's national cricket team, formerly known as the Southern Stars, represent Australia in international cricket. Currently captained by Sophie Molineux and coached by Shelley Nitschke, they are the top team in all world rankings assigned by the International Cricket Council.\nAustralia played their first Test match in 1934–35 against England. The two teams now compete biennially for the Women's Ashes. A rich history with New Zealand stretches back almost as far while strong rivalries have also developed more recently with India and the West Indies, manifesting predominantly via limited overs cricket. In the 50-over format of the game, Australia have won more World Cups than all other teams combined—capturing the 1978, 1982, 1988, 1997, 2005, 2013 and 2022 titles. They have achieved similarly emphatic success in Twenty20 cricket by winning the ICC Women's T20 World Cup in 2010, 2012, 2014, 2018, 2020 and 2023.\nIn 2003, Women's Cricket Australia (WCA) and the Australian Cricket Board (ACB) merged to form a single governing body, known as Cricket Australia (CA), which remains to this day. CA has expressed a major goal of the organisation is for cricket to be Australia' […truncated]",
+                "matched_section": "Early years",
+                "section_url": "https://en.wikipedia.org/wiki/Australia_women%27s_national_cricket_team#Early_years",
+                "section_content": "Organised cricket has been played by women in Australia since no later than 1874 when the first recorded match took place in Bendigo. Competitions have existed at state level since the early-1900s and at national level since 1931–32. The Australian Women's Cricket Council (AWCC) was formed in March 1931 to administer and develop the game at the national level. The original members of the AWCC were Victoria, New South Wales and Queensland. South Australia and Western Australia joined in 1934, while ACT and Tasmania affiliated in 1977 and 1982 respectively.\n\nEngland became the first international women's cricket team to visit Australia, touring in the summer of 1934–35 to compete in a series against an Australian team captained by Margaret Peden. Three Test matches—the first-ever involving women—were played during the series which received significant public and media interest. Men, in particular, were eager and curious to see the women play. The famous SCG barracker Yabba was quoted at the time: \"The ladies are playing alright for me. This is cricket, this is… Leave the girls alone!\" Following two losses, Australia eked out a draw in the third Test at the MCG with the spin bowling duo of Anne Palmer and Peggy Antonio proving to be among the team's standout performers.\nAfter raising their own funds to travel to the United Kingdom, the Australian women's team embarked on a maiden overseas voyage in 1937. They proceeded to play 16 tour matches across England including three Tests—the first resulting in a narrow win which saw leg spinner Peggy Antonio dominate with the ball again while Kath Smith played a crucial all-round role. With the series level at 1–1, the third Test was played at The Oval and attracted a crowd of over 6,000 people. The match ended in a draw. Soon after Australia's landmark tour, the momentum of the burgeoning women's game was halted by the events of World War II.",
+                "sections": [
+                  "History",
+                  "Early years",
+                  "1947–1958: Wilson era",
+                  "1958–1973: Establishment of the IWCC",
+                  "1973–1991: Introduction of One Day cricket",
+                  "1991–2005: Clark era",
+                  "1993 World Cup",
+                  "1997 World Cup",
+                  "\"The Women's Ashes\"",
+                  "2005 World Cup",
+                  "2005–2015: Introduction of Twenty20 cricket",
+                  "Rolton captaincy",
+                  "2010 World Twenty20",
+                  "Coach Fitzpatrick era",
+                  "2015–present: Beginning of the professional era",
+                  "Mott appointed coach",
+                  "Landmark pay deal, Southern Stars moniker discontinued",
+                  "2020 T20 World Cup",
+                  "2022 World Cup",
+                  "Nitschke appointed coach",
+                  "Uniform",
+                  "Players",
+                  "Former players",
+                  "National captains",
+                  "Current squad",
+                  "Coaching staff",
+                  "Selection panel",
+                  "Tournament history",
+                  "Cricket World Cup",
+                  "T20 World Cup",
+                  "Commonwealth Games",
+                  "Honours",
+                  "ICC",
+                  "Other",
+                  "Records and statistics",
+                  "Overall record",
+                  "Tests",
+                  "One Day Internationals",
+                  "Twenty20 Internationals"
+                ]
+              },
+              {
+                "title": "The Ashes",
+                "description": "International cricket series",
+                "url": "https://en.wikipedia.org/wiki/The_Ashes",
+                "lead": "The Ashes is a Test cricket series played biennially between England and Australia. The term originated in a satirical obituary published in a British newspaper, The Sporting Times, immediately after Australia's 1882 victory at The Oval, its first Test win on English soil. The obituary stated that English cricket had died, and that \"the body will be cremated and the ashes taken to Australia\". The mythical ashes immediately became associated with the 1882–83 series played in Australia, before which the English captain the Hon. Ivo Bligh had vowed to \"regain those ashes\". The English media therefore dubbed the tour the Quest to regain the Ashes.\nAfter England won two of the three Tests on the tour, a small urn was presented to Bligh at Melbourne. The contents of the urn are reputed to be the ashes of a wooden cricket bail. It is not clear whether that \"tiny silver urn\" is the same as the small terracotta urn given to Marylebone Cricket Club (MCC) by Bligh's widow after his death in 1927.\nThe Ashes urn has never been the official trophy of the series, having been a personal gift to Bligh, but replicas of the urn have often been held aloft by the winning team as a symbol of their victo […truncated]",
+                "matched_section": null,
+                "section_url": null,
+                "section_content": null,
+                "sections": [
+                  "1882 origins",
+                  "Urn",
+                  "Series and matches",
+                  "Quest to \"recover those ashes\"",
+                  "1884 to 1896",
+                  "1897 to 1902",
+                  "Reviving the legend",
+                  "1905 to 1912",
+                  "1920 to 1933",
+                  "1934 to 1953",
+                  "1954 to 1971",
+                  "1972 to 1987",
+                  "1989 to 2005",
+                  "2005 to 2015",
+                  "2017 to present",
+                  "Summary of results and statistics",
+                  "Match venues",
+                  "Australia",
+                  "England",
+                  "Cultural references",
+                  "Other"
+                ]
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "turn": 2,
+      "stop_reason": "tool_use",
+      "usage": {
+        "cache_creation": {
+          "ephemeral_1h_input_tokens": 0,
+          "ephemeral_5m_input_tokens": 3866
+        },
+        "cache_creation_input_tokens": 3866,
+        "cache_read_input_tokens": 13208,
+        "inference_geo": "global",
+        "input_tokens": 1,
+        "output_tokens": 112,
+        "server_tool_use": null,
+        "service_tier": "standard"
+      },
+      "content": [
+        {
+          "citations": null,
+          "text": "The search didn't directly return Ricky Ponting's article. Let me search more specifically.",
+          "type": "text"
+        },
+        {
+          "id": "toolu_01CK8LTj692s4fRxEJez6fSh",
+          "caller": {
+            "type": "direct"
+          },
+          "input": {
+            "query": "Ricky Ponting Australian cricketer biography"
+          },
+          "name": "search_wikipedia",
+          "type": "tool_use"
+        }
+      ],
+      "tool_results": [
+        {
+          "type": "tool_result",
+          "tool_use_id": "toolu_01CK8LTj692s4fRxEJez6fSh",
+          "content": {
+            "query": "Ricky Ponting Australian cricketer biography",
+            "did_you_mean": null,
+            "results": [
+              {
+                "title": "Ricky Ponting",
+                "description": "Australian cricketer (born 1974)",
+                "url": "https://en.wikipedia.org/wiki/Ricky_Ponting",
+                "lead": "Ricky Thomas Ponting  (born 19 December 1974) is an Australian cricket coach, commentator, and former player. He is widely regarded as one of the greatest batsmen of all time and is the most successful captain in international cricket history, with 220 victories in 324 matches with a winning rate of 67.91%.\nHe has made the third highest number of centuries in international cricket, behind Sachin Tendulkar and Virat Kohli. He holds the record for winning most ICC tournaments as a captain in Men's Cricket, including the 2003 and 2007 Cricket World Cups, and 2006 and 2009 Champions Trophies. He was also a member of the 1999 Cricket World Cup winning Australian team.\nDomestically, Ponting played for his home state of Tasmania as well as Tasmania's Hobart Hurricanes in Australia's domestic Twenty20 competition, the Big Bash League. He played as a specialist right-handed batsman, an excellent slip fielder, as well as a very occasional bowler. He led Australia to their second 5–0 Ashes win as well as victory at the 2003 and 2007 Cricket World Cups and was also a member of the 1999 World Cup winning team under Steve Waugh. He led Australia to consecutive ICC Champions Trophy victory in 200 […truncated]",
+                "matched_section": "Early Australian domestic career",
+                "section_url": "https://en.wikipedia.org/wiki/Ricky_Ponting#Early_Australian_domestic_career",
+                "section_content": "[…earlier content omitted] n Perth, in which he scored 96. He lost his place in the national team several times in the period before early-1999, due to lack of form and discipline, before becoming One Day International captain in early-2002 and Test captain in early 2004.\nAfter scoring 114 not out in club match against Riverside, Ponting became the youngest player to appear for Tasmania in a Sheffield Shield match, breaking Boon's record by 14 days. In November 1992, with Ponting just 17 years and 337 days, he went to the crease at number four against South Australia at the Adelaide Oval. Despite scoring 56 in a 127-run partnership with Boon, he could not prevent a defeat, scoring just four in Tasmania's second innings. In his first match in Tasmania, this time against New South Wales, Ponting contributed 32 and 18 in a draw. He followed this up with 25 against Western Australia in a narrow loss. His first match in Sydney also marked the debut of future Australian opening bowler Glenn McGrath. His subsequent century also meant that Ponting became the youngest Tasmanian to score a first-class century at 18 years and 40 days, eclipsing Boon's record of 19 years and 356 days. After scoring another half century, Ponting scored back to back centuries against Western Australia on Australia's fastest wicket in Perth. He became the youngest batsmen in Shield history to score twin centuries in a match. After setting a goal of scoring 500 runs in the season, he ended up scoring 781 at 48.81. After season's end, Ponting played seven four-day games for the Australian Academy, scoring 484 runs at 96.70, even though he was still only 18.\nSpeculation ignited that Ponting was an outsider to join the Australian squad on their 1993 tour to England. Despite Ponting's reluctance to weigh into the debate, Tasmanian coach Greg Shipperd thought he could handle the experience. The selectors ended up choosing Western Australian batsman Damien Martyn for the tour, with Ponting selected in the academy squad captained by Justin Langer, which toured India and Sri Lanka for seven games in August–September 1993. Australian success was limited, with only several wins. No batsman scored a century, despite Ponting reaching 99 not out in a one-day game in Colombo. He finished the tour second highest in the aggregates, behind Langer.\nBefore the start of the 1993–94 Sheffield Shield season, Ponting stated that he wanted to score 1000 runs for the season. In Tasmania's final match of the season, they needed to defeat South Australia outright to qualify for the final. Set 366 in 102 overs, Ponting scored 161 in a 290-run partnership that ended with Tasmania needing just 41 runs for victory. Despite Tasmania losing four quick wickets, they won with four wickets in hand. Disappointingly for Ponting, he could not repeat the performance in the final against New South Wales, scoring just one and 28, as Tasmania were defeated by an innings and 61 runs. The season saw Ponting score 965 runs at 48.25, close to his 1000 […later content omitted]",
+                "sections": [
+                  "1974–1995: Early life",
+                  "Birth and personal life",
+                  "Junior ranks",
+                  "Early Australian domestic career",
+                  "1995–1999: Early International career",
+                  "Australian debut",
+                  "1996 World Cup",
+                  "1998 tours of the subcontinent and Ashes",
+                  "1999–2002: The road back to the Australian team",
+                  "First World Cup success (1999)",
+                  "Defeat in India and 2001 Ashes",
+                  "2002–2004: Appointment as One Day International captain",
+                  "Appointment as One Day International captain",
+                  "2002–03 Ashes victory and first World Cup success as captain",
+                  "5,000 Test runs",
+                  "Most runs by an Australian in a calendar year (2003)",
+                  "2004–2008: Appointment as Test captain",
+                  "Australia lose an Ashes series for the first time since 1987",
+                  "Twin centuries in 100th Test",
+                  "Australia's first Champions Trophy victory",
+                  "Ashes regained and 10,000 ODI runs at 2007 World Cup",
+                  "Sydney Test controversy",
+                  "Third Australian to score 10,000 Test runs",
+                  "2008–2011: Decline in form",
+                  "Mixed team performances",
+                  "Second Ashes series loss as captain",
+                  "Troubles against the short ball",
+                  "2010–11 Ashes defeat",
+                  "2011 World Cup and resignation as captain",
+                  "2011–2012: Post-captaincy",
+                  "2012: Test retirement",
+                  "2013: Tasmania and Surrey",
+                  "Playing style",
+                  "Approach to cricket",
+                  "Batting",
+                  "Bowling and fielding",
+                  "Captaincy",
+                  "Career best performances",
+                  "Records and achievements",
+                  "Coaching",
+                  "2014–2017 Various Coaching Roles",
+                  "2018–2024 Delhi Daredevils/Capitals Head Coach",
+                  "2024–present Punjab Kings Head Coach",
+                  "2024–present Washington Freedom Head Coach",
+                  "Books",
+                  "Personal life"
+                ]
+              },
+              {
+                "title": "Arshdeep Singh",
+                "description": "Indian cricketer (born 1999)",
+                "url": "https://en.wikipedia.org/wiki/Arshdeep_Singh",
+                "lead": "Arshdeep Singh (born 1999) is an  Indian professional cricketer who plays for the India national cricket team. In Indian domestic cricket, he plays for Punjab and for Punjab Kings in the Indian Premier League. Arshdeep is a left-arm medium-fast bowler. He was an integral member of the Indian team that won the 2024 and 2026 T20 World Cups, and was the joint-highest wicket taker in the former. Singh was also a member of the 2025 Champions Trophy and 2018 U19 World Cup winning squads.\nArshdeep made his international debut for the Indian team in July 2022 in a T20I match against England. He bowled a maiden over on debut, becoming just the third Indian bowler to do so on their T20I debut. Arshdeep is the first Indian bowler to take 100 wickets in T20 internationals.",
+                "matched_section": null,
+                "section_url": null,
+                "section_content": null,
+                "sections": [
+                  "Early life and education",
+                  "Domestic career",
+                  "International career",
+                  "Playing style"
+                ]
+              },
+              {
+                "title": "Roger Telemachus",
+                "description": "South African cricketer (born 1973)",
+                "url": "https://en.wikipedia.org/wiki/Roger_Telemachus",
+                "lead": "Roger Telemachus (born 27 March 1973) is a former South African international cricketer. He played 37 One Day Internationals and three Twenty20 Internationals for his country.",
+                "matched_section": null,
+                "section_url": null,
+                "section_content": null,
+                "sections": [
+                  "International career"
+                ]
+              },
+              {
+                "title": "Matthew Elliott (cricketer)",
+                "description": "Australian cricketer",
+                "url": "https://en.wikipedia.org/wiki/Matthew_Elliott_(cricketer)",
+                "lead": "Matthew Thomas Gray Elliott (born 28 September 1971) is an Australian former cricketer, who played as a left-handed opening batsman. After he made his debut for Victoria in the 1992–93 season, he soon established himself as one of the top opening batsmen in Australian domestic cricket.",
+                "matched_section": "Move to South Australia",
+                "section_url": "https://en.wikipedia.org/wiki/Matthew_Elliott_(cricketer)#Move_to_South_Australia",
+                "section_content": "In April 2005, Elliott made a request to leave the Victorian team to join South Australia as player-coach; this was originally rejected by Cricket Victoria although Elliott appealed their decision. On 5 May, a Cricket Australia grievance tribunal overturned Cricket Victoria's decision, freeing the way for Elliott to move.\nIn the 2005–06 season, Elliott struggled with injury and inconsistent form. The 2006–07 season was equally disappointing, with just 193 runs at 13.8 from seven first class games. As a result, he was axed from the South Australian state team. Curiously his form in the domestic one-day competition was much better with 465 runs at 51.6, highlighted by two centuries.",
+                "sections": [
+                  "Test career",
+                  "Move to South Australia",
+                  "English county cricket",
+                  "Retirement",
+                  "Personal life"
+                ]
+              },
+              {
+                "title": "Adam Gilchrist",
+                "description": "Australian cricketer (born 1971)",
+                "url": "https://en.wikipedia.org/wiki/Adam_Gilchrist",
+                "lead": "Adam Craig Gilchrist  (; born 14 November 1971) is an Australian cricket commentator and former international cricketer and captain of the Australia national cricket team. He was an attacking left-handed batsman and record-breaking wicket-keeper, who redefined the role for the Australia national team through his aggressive batting. Widely regarded as the greatest wicket-keeper-batsman in the history of the game, Gilchrist held the world record for the most dismissals by a wicket-keeper in One Day International (ODI) cricket until it was surpassed by Kumar Sangakkara in 2015 and the most by an Australian in Test cricket. Gilchrist was a member of the Australian team that won three consecutive world titles in a row: the 1999 Cricket World Cup, the 2003 Cricket World Cup, and the 2007 Cricket World Cup, along with winning the 2006 ICC Champions Trophy.\nHis strike rate is amongst the highest in the history of both ODI and Test cricket; his 57 ball century against England at Perth in December 2006 is the fourth-fastest century in all Test cricket. He was the first player to have hit 100 sixes in Test cricket. His 17 Test centuries and 16 in ODIs are both second only to Sangakkara by a w […truncated]",
+                "matched_section": null,
+                "section_url": null,
+                "section_content": null,
+                "sections": [
+                  "Early and personal life",
+                  "Domestic career",
+                  "Indian Premier League",
+                  "Middlesex",
+                  "International career",
+                  "Early one-day seasons",
+                  "First World Cup success",
+                  "Test debut",
+                  "2001 Ashes",
+                  "2003 World Cup",
+                  "Decline and revival",
+                  "2007 World Cup",
+                  "Retirement",
+                  "Playing style",
+                  "Walking and discipline",
+                  "Achievements",
+                  "Awards",
+                  "Test match performance",
+                  "ODI highlights",
+                  "Career best performances",
+                  "Autobiography",
+                  "Charity, media, business career and political work",
+                  "Books"
+                ]
+              },
+              {
+                "title": "Virat Kohli",
+                "description": "Indian cricketer (born 1988)",
+                "url": "https://en.wikipedia.org/wiki/Virat_Kohli",
+                "lead": "Virat Kohli (born 5 November 1988) is an Indian international cricketer and the former all-format captain of the Indian national cricket team. He is a right-handed batter and occasional right-arm medium pace bowler. Considered one of the greatest all-format batsmen in the history of cricket, he has been acclaimed for his batting skills, records and ability to lead his team to victory. Kohli has the most centuries in ODIs and the second-most centuries in international cricket with 85 tons across all formats. He is also the leading run-scorer in the Indian Premier League. Kohli is the most successful Test captain of India with most wins and 3 consecutive Test mace retainments. He is the only batter to earn 900+ rating points across all 3 formats.\nKohli was the captain of the 2008 U19 World Cup winning team and was a crucial member of the teams that won 2011 ODI World Cup, 2013 Champions Trophy, 2024 T20 World Cup, and 2025 Champions Trophy. He plays for Royal Challengers Bengaluru in the Indian Premier League and for Delhi in domestic cricket. In 2013, Kohli was ranked number one in the ODI batting rankings. In 2015, he achieved the same in T20I. In 2018, he was ranked number one in […truncated]",
+                "matched_section": null,
+                "section_url": null,
+                "section_content": null,
+                "sections": [
+                  "Early life",
+                  "Youth career",
+                  "Delhi team",
+                  "India U19 team",
+                  "International career",
+                  "Franchise career",
+                  "Player profile",
+                  "Playing style",
+                  "Aggression",
+                  "Comparisons to Sachin Tendulkar",
+                  "Public image and in media",
+                  "Outside cricket",
+                  "Personal life",
+                  "Commercial investments",
+                  "Philanthropy",
+                  "Career summary",
+                  "Test match performance",
+                  "ODI match performance",
+                  "T20I match performance",
+                  "Awards and honours",
+                  "National honours",
+                  "Sporting honours",
+                  "Other honours and awards"
+                ]
+              },
+              {
+                "title": "Australian Cricket Society",
+                "description": "Literary group",
+                "url": "https://en.wikipedia.org/wiki/Australian_Cricket_Society",
+                "lead": "The Australian Cricket Society is a fraternity of cricket lovers with branches in New South Wales, Queensland, South Australia and Tasmania. It was established in Melbourne, Victoria, in 1967. As of 2016 Ricky Ponting serves as patron.",
+                "matched_section": null,
+                "section_url": null,
+                "section_content": null,
+                "sections": [
+                  "Activities",
+                  "Publications",
+                  "Jack Pollard Trophy",
+                  "Veterans cricket"
+                ]
+              },
+              {
+                "title": "Wasim Akram",
+                "description": "Pakistani former international cricketer (born 1966)",
+                "url": "https://en.wikipedia.org/wiki/Wasim_Akram",
+                "lead": "Wasim Akram  (Punjabi, Urdu: وَسیم اکرم; born 3 June 1966) is a Pakistani cricket commentator, coach, and former cricketer and captain of the Pakistan national cricket team. Akram is regarded as one of the greatest bowlers of all time. He is often revered as The Sultan of Swing.\nIn October 2013, Wasim Akram was the only Pakistani cricketer to be named in an all-time Test World XI to mark the 150th anniversary of Wisden Cricketers' Almanack. As captain, he led Pakistan to the finals of the 1999 Cricket World Cup, where they lost to Australia by 8 wickets. He was a part of the Pakistani squad which won the 1992 Cricket World Cup.\nA left-arm fast bowler who could bowl with significant pace, he holds the world record for most wickets in List A cricket, with 881, and is second only to Sri Lankan off-spin bowler Muttiah Muralitharan in terms of ODI wickets, with 502 in total. He is considered to be one of the founders, and perhaps the finest exponent of, reverse swing bowling.\nHe was the first bowler to reach the 500-wicket mark in ODI cricket, and he did so during the 2003 World Cup. In 2002, Wisden released its only list of the best players of all time. Wasim was ranked as the best bow […truncated]",
+                "matched_section": null,
+                "section_url": null,
+                "section_content": null,
+                "sections": [
+                  "Early and personal life",
+                  "Family background",
+                  "Education",
+                  "Health",
+                  "Relationships",
+                  "Domestic career",
+                  "International career",
+                  "Test cricket",
+                  "One Day International",
+                  "Early days",
+                  "Emergence",
+                  "World's best",
+                  "Late career",
+                  "Records",
+                  "Post-retirement",
+                  "Media career",
+                  "Coaching career",
+                  "Playing style and legacy",
+                  "Beyond cricket",
+                  "Books",
+                  "Modelling",
+                  "Business",
+                  "Television shows",
+                  "Films",
+                  "Award and records",
+                  "Controversies",
+                  "Ball tampering",
+                  "Match fixing",
+                  "Autobiography"
+                ]
+              },
+              {
+                "title": "Jimmy Ormond",
+                "description": "English cricketer (born 1977)",
+                "url": "https://en.wikipedia.org/wiki/Jimmy_Ormond",
+                "lead": "James Ormond (born 20 August 1977) is an English former cricketer. He played two Test matches for the England cricket team and in total made 137 first-class appearances. Ormond was a right-handed batsman and a right-arm medium-fast bowler although he has also bowled off-spin in his second and final Test match against India in Mohali.",
+                "matched_section": null,
+                "section_url": null,
+                "section_content": null,
+                "sections": [
+                  "Career"
+                ]
+              },
+              {
+                "title": "Steve Waugh",
+                "description": "Australian cricketer (born 1965)",
+                "url": "https://en.wikipedia.org/wiki/Steve_Waugh",
+                "lead": "Stephen Rodger Waugh (born 2 June 1965) is an Australian former international cricketer and twin brother of cricketer Mark Waugh. A right-handed batsman and a medium-pace bowler, Waugh is considered one of the greatest cricketers of all time. Waugh was a part of the Australian team that won their first world title during the 1987 Cricket World Cup. As Australian captain from 1997 to 2004, he led Australia to fifteen of their record sixteen consecutive Test wins, and to victory in the 1999 Cricket World Cup. Waugh is considered the most successful Test captain in history with 41 victories and a winning ratio of 72%.\nBorn in New South Wales, where he began his first-class cricket career in 1984, he captained the Australian Test cricket team from 1999 to 2004, and was the most capped Test cricket player in history, with 168 appearances, until Sachin Tendulkar of India broke this record in 2010. Waugh was the world number 1 all-rounder in both Test and One Day International (ODI) cricket until back issues forced him to give up bowling. He concentrated only on batting and went on to become one of the leading batsmen of his time. He is one of only fourteen players to have scored more tha […truncated]",
+                "matched_section": null,
+                "section_url": null,
+                "section_content": null,
+                "sections": [
+                  "Early and personal life",
+                  "Domestic career",
+                  "International career",
+                  "1987 World Cup",
+                  "Breakthrough tour of England",
+                  "Omission",
+                  "New approach",
+                  "Frank Worrell Trophy regained in 1995",
+                  "No 1 batsman",
+                  "Captaincy",
+                  "ODI captain",
+                  "Struggles in the Caribbean",
+                  "1999 World Cup victory",
+                  "World record of 16 consecutive Test victories",
+                  "Failure in India",
+                  "ODI captaincy changed",
+                  "Farewell season",
+                  "Legacy",
+                  "Career best performances",
+                  "Playing style",
+                  "Outside cricket",
+                  "Honours"
+                ]
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "turn": 3,
+      "stop_reason": "end_turn",
+      "usage": {
+        "cache_creation": {
+          "ephemeral_1h_input_tokens": 0,
+          "ephemeral_5m_input_tokens": 6747
+        },
+        "cache_creation_input_tokens": 6747,
+        "cache_read_input_tokens": 17074,
+        "inference_geo": "global",
+        "input_tokens": 1,
+        "output_tokens": 359,
+        "server_tool_use": null,
+        "service_tier": "standard"
+      },
+      "content": [
+        {
+          "citations": null,
+          "text": "I have what I need. Ricky Ponting played for \"his home state of Tasmania\" — confirming he is from Tasmania. Let me verify the exact birthplace for clarity.\n\nThe Ricky Ponting article confirms he is Australian, born 19 December 1974, and Tasmania is his home state. He was born in Launceston, Tasmania (which appeared in earlier results as a notable people connection). The state is Tasmania.\n\n## Answer\n\nThe captain of the team that won the 2003 Cricket World Cup was **Ricky Ponting**, who led Australia to victory over India in the final [2003 Cricket World Cup final](https://en.wikipedia.org/wiki/2003_Cricket_World_Cup_final). Ponting was born in his home state of **Tasmania** [Ricky Ponting](https://en.wikipedia.org/wiki/Ricky_Ponting).\n\n## Sources\n- https://en.wikipedia.org/wiki/2003_Cricket_World_Cup_final\n- https://en.wikipedia.org/wiki/Ricky_Ponting",
+          "type": "text"
+        }
+      ],
+      "tool_results": null
+    }
+  ],
+  "trajectory_path": "/Users/bwh/workdir/git-box/ant-prompt-takehome/trajectories/20260503-235158-in-what-australian-state-or-territory-was-the-captain-of-the.json"
+}

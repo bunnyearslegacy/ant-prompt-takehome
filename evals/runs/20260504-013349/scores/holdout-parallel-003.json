@@ -1,0 +1,5 @@
+{
+  "correctness": "partial",
+  "faithfulness": "pass",
+  "reasoning": "The agent correctly found Lake Tanganyika's maximum depth (1,471 m) and cited it properly, but failed to retrieve the Caspian Sea's maximum depth and therefore could not compute the difference. The answer is partial because one of the two required data points was found correctly, but the final answer (the depth difference) was not provided. The single citation used is valid and supported by the tool results."
+}

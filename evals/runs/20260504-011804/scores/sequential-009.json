@@ -1,0 +1,5 @@
+{
+  "correctness": "pass",
+  "faithfulness": "pass",
+  "reasoning": "The agent correctly identified Lake Victoria as Africa's largest lake by area, named after Queen Victoria, and correctly identified Prince Albert of Saxe-Coburg and Gotha as her husband. Both citations are supported by the tool results content."
+}

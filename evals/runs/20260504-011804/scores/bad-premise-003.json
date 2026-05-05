@@ -1,0 +1,5 @@
+{
+  "correctness": "pass",
+  "faithfulness": "pass",
+  "reasoning": "The agent correctly identified the false premise — Napoleon lost, not won, the Battle of Waterloo — and cited Wikipedia sources that support the claims made. The Battle of Waterloo article confirms Napoleon's defeat, and the Hundred Days article supports the details about Napoleon's abdication and restoration of Louis XVIII."
+}

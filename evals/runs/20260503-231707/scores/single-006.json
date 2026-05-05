@@ -1,0 +1,5 @@
+{
+  "correctness": "pass",
+  "faithfulness": "pass",
+  "reasoning": "The agent's answer correctly describes how the lone Norwegian warrior was killed (English soldier floated under the bridge and thrust spear up through the planks), matching the reference answer. The citation URL (Battle_of_Stamford_Bridge#Battle) appeared in the tool results and the section content directly supports the claim."
+}

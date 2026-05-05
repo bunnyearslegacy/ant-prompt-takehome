@@ -1,0 +1,5 @@
+{
+  "correctness": "pass",
+  "faithfulness": "pass",
+  "reasoning": "The agent correctly identified that the Treaty of Tordesillas was signed in Tordesillas, which is in the province of Valladolid within the autonomous community of Castile and León. The citation to the Wikipedia article on Tordesillas is supported by the tool results, which confirm Tordesillas is 'a town and municipality in the province of Valladolid, Castile and León, central Spain.'"
+}

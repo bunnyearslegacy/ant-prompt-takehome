@@ -1,0 +1,5 @@
+{
+  "correctness": "pass",
+  "faithfulness": "pass",
+  "reasoning": "The agent correctly identified K2 at 8,611m and Kangchenjunga at 8,586m, giving a difference of 25m, which matches the reference answer. Both URLs appeared in the tool results and the content supports the height claims made."
+}

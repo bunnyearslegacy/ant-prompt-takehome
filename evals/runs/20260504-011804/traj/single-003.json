@@ -1,0 +1,166 @@
+{
+  "question": "Approximately how many separate fragments does the Antikythera mechanism survive as?",
+  "answer": "The Antikythera mechanism survives as 82 separate fragments, after conservation efforts divided what was originally found as one lump (later separated into three main fragments) [Antikythera mechanism](https://en.wikipedia.org/wiki/Antikythera_mechanism). Four of those fragments contain gears.\n\n## Sources\n- [Antikythera mechanism](https://en.wikipedia.org/wiki/Antikythera_mechanism)",
+  "stop_reason": "end_turn",
+  "turns": 2,
+  "search_calls": 1,
+  "model": "claude-opus-4-7",
+  "timestamp": "2026-05-04T01:22:44",
+  "transcript": [
+    {
+      "turn": 0,
+      "stop_reason": "tool_use",
+      "usage": {
+        "cache_creation": {
+          "ephemeral_1h_input_tokens": 0,
+          "ephemeral_5m_input_tokens": 0
+        },
+        "cache_creation_input_tokens": 0,
+        "cache_read_input_tokens": 2165,
+        "inference_geo": "global",
+        "input_tokens": 464,
+        "output_tokens": 78,
+        "server_tool_use": null,
+        "service_tier": "standard"
+      },
+      "content": [
+        {
+          "id": "toolu_01PX1treB6wJvzZPwkXnoPGA",
+          "caller": {
+            "type": "direct"
+          },
+          "input": {
+            "query": "Antikythera mechanism fragments"
+          },
+          "name": "search_wikipedia",
+          "type": "tool_use"
+        }
+      ],
+      "tool_results": [
+        {
+          "type": "tool_result",
+          "tool_use_id": "toolu_01PX1treB6wJvzZPwkXnoPGA",
+          "content": {
+            "query": "Antikythera mechanism fragments",
+            "did_you_mean": null,
+            "results": [
+              {
+                "title": "Antikythera mechanism",
+                "description": "Ancient Greek analogue astronomical computer",
+                "url": "https://en.wikipedia.org/wiki/Antikythera_mechanism",
+                "lead": "The Antikythera mechanism ( AN-tik-ih-THEER-ə, US also  AN-ty-kih-) is an ancient Greek hand-powered orrery (model of the Solar System). It is the oldest known example of an analogue computer. It could be used to predict astronomical positions and eclipses decades in advance. It could also be used to track the four-year cycle of athletic games similar to an olympiad, the cycle of the ancient Olympic Games.\nThe artefact was among wreckage retrieved from a shipwreck off the coast of the Greek island Antikythera in 1901. In 1902, during a visit to the National Archaeological Museum in Athens, it was noticed by Greek politician Spyridon Stais as containing a gear, prompting the first study of the fragment by his cousin, Valerios Stais, the museum director. The device, housed in the remains of a wooden-framed case of (uncertain) overall size 34 cm × 18 cm × 9 cm (13.4 in × 7.1 in × 3.5 in), was found as one lump, later separated into three main fragments which are now divided into 82 separate fragments after conservation efforts. Four of these fragments contain gears, while inscriptions are found on many others. The largest gear is about 13 cm (5 in) in diameter and originally had 223 t […truncated]",
+                "matched_section": null,
+                "section_url": null,
+                "section_content": null,
+                "sections": [
+                  "History",
+                  "Discovery",
+                  "Origin",
+                  "Design",
+                  "Mechanics",
+                  "Operation",
+                  "Faces",
+                  "Front face",
+                  "Rear face",
+                  "Doors",
+                  "Gearing",
+                  "Known gear scheme",
+                  "Reconstruction efforts",
+                  "Proposed gear schemes",
+                  "Accuracy",
+                  "Similar devices in ancient literature",
+                  "Roman world",
+                  "Eastern Mediterranean and others",
+                  "Popular culture and museum replicas"
+                ]
+              },
+              {
+                "title": "Antikythera wreck",
+                "description": "Roman-era shipwreck",
+                "url": "https://en.wikipedia.org/wiki/Antikythera_wreck",
+                "lead": "The Antikythera wreck (Greek: ναυάγιο των Αντικυθήρων, romanized: navágio ton Antikythíron) is a Roman-era shipwreck dating from the second quarter of the first century BC.\nIt was discovered by sponge divers off Point Glyphadia on the Greek island of Antikythera in 1900.\nThe wreck yielded numerous statues, coins, and other artifacts dating back to the fourth century BC, as well as the severely corroded remnants of a device many regard as the world's oldest known analog computer, the Antikythera mechanism. These ancient artifacts, works of art, and elements of the ship are now on display at the National Archaeological Museum of Athens.",
+                "matched_section": null,
+                "section_url": null,
+                "section_content": null,
+                "sections": [
+                  "Discovery",
+                  "Artifact recovery",
+                  "Dating",
+                  "21st-century expeditions"
+                ]
+              },
+              {
+                "title": "Antikythera",
+                "description": "Greek island",
+                "url": "https://en.wikipedia.org/wiki/Antikythera",
+                "lead": "Antikythera ( AN-tik-ih-THEER-ə,  US also  AN-ty-kih-; Modern Greek: Αντικύθηρα, romanized: Antikýthira, IPA: [andiˈciθira]) or Anticythera, known in antiquity as Aigilia (Αἰγιλία), is a Greek island lying on the edge of the Aegean Sea, between Crete and Peloponnese. Since the 2011 local government reform, it is part of the municipality of Kythira island.\nNorth of Antikythera is the Kythira-Antikythira Strait, through which Mediterranean water enters the Sea of Crete.\nIts land area is 20.43 square kilometres (7.89 square miles), and it lies 38 kilometres (24 miles) south-east of Kythira. It is the most distant part of the Attica region from its heart in the Athens metropolitan area. It is lozenge-shaped, 10.5 km (6.5 mi) NNW to SSE by 3.4 km (2.1 mi) ENE to WSW. It is notable for being the location of the discovery of the Antikythera mechanism and for the historical Roman-era Antikythera wreck.\nIts main settlement and port is Potamós (pop. 34 inhabitants in the 2011 census). The only other settlements are Galanianá (pop. 15), and Charchalianá (pop. 19). Antikythera is periodically visited by the Ablemon Nautical Company ferry F/B Ionis on its route between Piraeus (Athens) and Kiss […truncated]",
+                "matched_section": null,
+                "section_url": null,
+                "section_content": null,
+                "sections": [
+                  "History",
+                  "Fauna",
+                  "Climate Observation Center (PANGEA)",
+                  "Notable people"
+                ]
+              },
+              {
+                "title": "Michael T. Wright (curator)",
+                "description": null,
+                "url": "https://en.wikipedia.org/wiki/Michael_T._Wright_(curator)",
+                "lead": "Michael T. Wright, FSA (Born: 16 June, 1948) is a former curator of mechanical engineering at the Science Museum and later at Imperial College in London, England. He is known for his analysis of the original fragments of the Antikythera mechanism and for the reconstruction of this Ancient Greek brass mechanism.",
+                "matched_section": "Antikythera mechanism",
+                "section_url": "https://en.wikipedia.org/wiki/Michael_T._Wright_(curator)#Antikythera_mechanism",
+                "section_content": "Michael Wright made a study of the original fragments of the Antikythera mechanism, an Ancient Greek brass mechanism, together with Allan George Bromley. They used a technique called linear X-ray tomography which was suggested by retired consultant radiologist, Alan Partridge. For this, Wright designed and made an apparatus for linear tomography, allowing the generation of sectional 2D radiographicimages.\nEarly results of this survey were presented in 1997, which showed that Price's reconstruction was fundamentally flawed.\nFurther study of the new imagery allowed Wright to advance a number of proposals. Firstly he developed the idea, suggested by Price in \"Gears from the Greeks\", that the mechanism could have served as a planetarium. Wright's planetarium not only modelled the motion of the Sun and Moon, but also the Inferior Planets (Mercury and Venus), and the Superior Planets (Mars, Jupiter and Saturn).\nWright proposed that the Sun and Moon could have moved in accordance with the theories of Hipparchus and the five known planets moved according to the simple epicyclic theory suggested by the theorem of Apollonius. In order to prove that this was possible using the level of technology apparent in the mechanism, Wright produced a working model of such a planetarium.\nWright also increased upon Price's gear count of 27 to 31 including 1 in Fragment C that was eventually identified as part of a Moon phase display. He suggested that this is a mechanism that shows the phase of the Moon by means of a rotating semi-silvered ball, realized by the differential rotation of the sidereal cycle of the Moon and the Sun's yearly cycle. This precedes previously known mechanisms of this sort by a millennium and a half.\nMore accurate tooth counts were also obtained, allowing a new gearing scheme to be advanced.  This more accurate information allowed Wright to confirm Price's perceptive suggestion that the upper back dial displays the Metonic cycle with 235 lunar months divisions over a five-turn scale. In addition to this Wright proposed the remarkable idea that the main back dials are in the form of spirals, with the upper back dial out as a five-turn spiral containing 47 divisions in each turn. It therefore presented a visual display of the 235 months of the Metonic cycle (19 years ≈ 235 Synodic Months). Wright also observed that fragmentary inscriptions suggested that the pointer on the subsidiary dial showed a count of four cycles of the 19-year period, equal to the 76-year Callippic cycle.\nBased on more tentative observations, Wright also came to the conclusion that the lower back dial counted Draconic Months and could perhaps have been used for eclipse prediction.\nAll these findings have been incorporated into Wright's working model, demonstrating that a single mechanism with all these functions could be built, and would work.\nDespite the improved imagery provided by the linear tomography, Wright could not reconcile all the known gears into a single coheren […later content omitted]",
+                "sections": [
+                  "Overview",
+                  "Antikythera mechanism"
+                ]
+              },
+              {
+                "title": "Antikythera Ephebe",
+                "description": "Greek bronze statue",
+                "url": "https://en.wikipedia.org/wiki/Antikythera_Ephebe",
+                "lead": "The Antikythera Ephebe, registered as Bronze statue of a youth in the museum collections, is a Greek bronze statue of a young man of languorous grace that was found in 1900 by sponge-divers in the area of the ancient  Antikythera shipwreck off the island of Antikythera, Greece. It was the first of the series of Greek bronze sculptures that the Aegean and Mediterranean yielded up in the twentieth century which have fundamentally altered the modern view of ancient Greek sculpture. The wreck site, which is dated about 70–60 BC, also yielded the Antikythera mechanism (an astronomical calculating device), a characterful head of a Stoic philosopher, and a hoard of coins. The coins included a disproportionate quantity of Pergamene cistophoric tetradrachms and Ephesian coins, leading scholars to surmise that it had begun its journey on the Ionian coast, perhaps at Ephesus; none of its recovered cargo has been identified as from mainland Greece.",
+                "matched_section": null,
+                "section_url": null,
+                "section_content": null,
+                "sections": [
+                  "Description of the statue",
+                  "Possible origin",
+                  "Gallery"
+                ]
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "turn": 1,
+      "stop_reason": "end_turn",
+      "usage": {
+        "cache_creation": {
+          "ephemeral_1h_input_tokens": 0,
+          "ephemeral_5m_input_tokens": 3986
+        },
+        "cache_creation_input_tokens": 3986,
+        "cache_read_input_tokens": 2165,
+        "inference_geo": "global",
+        "input_tokens": 1,
+        "output_tokens": 150,
+        "server_tool_use": null,
+        "service_tier": "standard"
+      },
+      "content": [
+        {
+          "citations": null,
+          "text": "The Antikythera mechanism survives as 82 separate fragments, after conservation efforts divided what was originally found as one lump (later separated into three main fragments) [Antikythera mechanism](https://en.wikipedia.org/wiki/Antikythera_mechanism). Four of those fragments contain gears.\n\n## Sources\n- [Antikythera mechanism](https://en.wikipedia.org/wiki/Antikythera_mechanism)",
+          "type": "text"
+        }
+      ],
+      "tool_results": null
+    }
+  ],
+  "trajectory_path": "/Users/bwh/workdir/git-box/ant-prompt-takehome/trajectories/20260504-012244-approximately-how-many-separate-fragments-does-the-antikythe.json"
+}

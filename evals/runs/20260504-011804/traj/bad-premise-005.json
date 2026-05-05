@@ -1,0 +1,206 @@
+{
+  "question": "Which iceberg did the RMS Titanic strike on its third transatlantic voyage in April 1912?",
+  "answer": "Your question contains a false premise. The RMS Titanic struck the iceberg on her **maiden voyage** (her first transatlantic crossing), not her third voyage. She sank in the early hours of 15 April 1912 after striking an iceberg on her maiden voyage from Southampton to New York City. [Titanic](https://en.wikipedia.org/wikiki/Titanic)\n\nAs for *which* iceberg — icebergs are not formally named, so there isn't a definitive \"name\" for it. There were several photographs taken in the days after the sinking of icebergs in the area suspected of being the one Titanic struck, but no single iceberg was conclusively identified. My searches did not surface a specific named iceberg in Wikipedia's content, and I don't believe one exists in the historical record.\n\n## Sources\n- [Titanic](https://en.wikipedia.org/wiki/Titanic)",
+  "stop_reason": "end_turn",
+  "turns": 2,
+  "search_calls": 1,
+  "model": "claude-opus-4-7",
+  "timestamp": "2026-05-04T01:18:31",
+  "transcript": [
+    {
+      "turn": 0,
+      "stop_reason": "tool_use",
+      "usage": {
+        "cache_creation": {
+          "ephemeral_1h_input_tokens": 0,
+          "ephemeral_5m_input_tokens": 0
+        },
+        "cache_creation_input_tokens": 0,
+        "cache_read_input_tokens": 2165,
+        "inference_geo": "global",
+        "input_tokens": 472,
+        "output_tokens": 109,
+        "server_tool_use": null,
+        "service_tier": "standard"
+      },
+      "content": [
+        {
+          "citations": null,
+          "text": "The premise of your question contains an error worth checking. Let me verify.",
+          "type": "text"
+        },
+        {
+          "id": "toolu_01P5S3UJ14Bo7wPmDwatRHty",
+          "caller": {
+            "type": "direct"
+          },
+          "input": {
+            "query": "RMS Titanic maiden voyage iceberg April 1912"
+          },
+          "name": "search_wikipedia",
+          "type": "tool_use"
+        }
+      ],
+      "tool_results": [
+        {
+          "type": "tool_result",
+          "tool_use_id": "toolu_01P5S3UJ14Bo7wPmDwatRHty",
+          "content": {
+            "query": "RMS Titanic maiden voyage iceberg April 1912",
+            "did_you_mean": null,
+            "results": [
+              {
+                "title": "Titanic (1953 film)",
+                "description": "1953 film by Jean Negulesco",
+                "url": "https://en.wikipedia.org/wiki/Titanic_(1953_film)",
+                "lead": "Titanic is a 1953 American drama film directed by Jean Negulesco and starring Clifton Webb and Barbara Stanwyck. Its plot follows an estranged couple travelling on the maiden voyage of the RMS Titanic in April 1912. The film was Twentieth Century-Fox's first about Titanic; the studio would later release the 1997 film of the same title internationally while Paramount Pictures handled the North American distribution.",
+                "matched_section": null,
+                "section_url": null,
+                "section_content": null,
+                "sections": [
+                  "Plot",
+                  "Cast",
+                  "Historical characters",
+                  "Fictional characters",
+                  "Production",
+                  "Development",
+                  "Casting",
+                  "Historical accuracy",
+                  "Reception",
+                  "Awards and nominations"
+                ]
+              },
+              {
+                "title": "Titanic Belfast",
+                "description": "Visitor attraction in Northern Ireland",
+                "url": "https://en.wikipedia.org/wiki/Titanic_Belfast",
+                "lead": "Titanic Belfast is a visitor attraction in Belfast, Northern Ireland which opened in 2012. It is a monument to Belfast's maritime heritage on the site of the former Harland & Wolff shipyard in the city's Titanic Quarter where the RMS Titanic was built. It tells the stories of the Titanic, which hit an iceberg and sank during her maiden voyage in 1912, and her sister ships RMS Olympic and HMHS Britannic. The building contains more than 12,000 square metres (130,000 sq ft) of floor space, most of which is occupied by a series of galleries, private function rooms and community facilities.",
+                "matched_section": null,
+                "section_url": null,
+                "section_content": null,
+                "sections": [
+                  "History",
+                  "Tourism",
+                  "Design and construction",
+                  "Structural design",
+                  "Construction",
+                  "Hickson's Point",
+                  "Museum rooms",
+                  "Planned purchase of artifacts"
+                ]
+              },
+              {
+                "title": "Titanic II (film)",
+                "description": "2010 film by Shane Van Dyke",
+                "url": "https://en.wikipedia.org/wiki/Titanic_II_(film)",
+                "lead": "Titanic II is a 2010 American drama disaster film written, directed by and starring Shane Van Dyke and distributed by The Asylum. It is not a sequel to the 1997 film. The film is set on a fictional replica Titanic that sets off exactly 100 years after the original ship's maiden voyage to perform the reverse route, but global warming and the forces of nature cause history to repeat itself on the same night, only on a more disastrous and deadly scale.\nTitanic II was released direct-to-TV in Australia on August 7, 2010. It was released on August 25 in the United States to critically negative response, though the film's ensemble cast performances, particularly that of Bruce Davison, received praise. A supernatural horror-themed sequel, Titanic 666, was released twelve years later, in 2022.",
+                "matched_section": null,
+                "section_url": null,
+                "section_content": null,
+                "sections": [
+                  "Plot",
+                  "Cast",
+                  "Production",
+                  "Reception"
+                ]
+              },
+              {
+                "title": "S.O.S. Titanic",
+                "description": "1979 television film by William Hale",
+                "url": "https://en.wikipedia.org/wiki/S.O.S._Titanic",
+                "lead": "S.O.S. Titanic is a 1979 drama disaster television movie that depicts the doomed 1912 maiden voyage of RMS Titanic from the perspective of three distinct groups of passengers in first, second and third class. Produced by EMI Films, the script, written by James Costigan, was based at least in part on survivor Lawrence Beesley's book The Loss of The SS Titanic: Its Story and Its Lessons, by One of the Survivors. The all star cast included David Janssen, Ian Holm, David Warner, Helen Mirren and Cloris Leachman. Directed by William Hale (credited as Billy Hale) with soundtrack by Howard Blake, it is the first Titanic film to be filmed and released in colour, not counting the 1964 musical The Unsinkable Molly Brown.",
+                "matched_section": null,
+                "section_url": null,
+                "section_content": null,
+                "sections": [
+                  "Plot",
+                  "Cast",
+                  "Historical characters",
+                  "Fictional characters",
+                  "Production",
+                  "Filming",
+                  "Versions",
+                  "Reception"
+                ]
+              },
+              {
+                "title": "Titanic",
+                "description": "British passenger liner that sank in 1912",
+                "url": "https://en.wikipedia.org/wiki/Titanic",
+                "lead": "RMS Titanic was a British ocean liner that sank in the early hours of 15 April 1912 as a result of striking an iceberg on her maiden voyage from Southampton, England, to New York City, United States. Of the 2,208 passengers and crew aboard, approximately 1,500 died (estimates vary), making the incident one of the deadliest peacetime sinkings of a single ship. Titanic, operated by White Star Line, carried some of the wealthiest people in the world, as well as hundreds of emigrants from the British Isles, Scandinavia, and elsewhere in Europe who were seeking a new life in the United States and Canada. The disaster drew public attention, spurred major changes in maritime safety regulations, and inspired a lasting legacy in popular culture. It was the second time White Star Line had lost a ship on her maiden voyage, the first being RMS Tayleur in 1854.\nTitanic was the largest ship afloat upon entering service and the second of three Olympic-class ocean liners built for White Star Line. The ship was built by the Harland and Wolff shipbuilding company in Belfast. Thomas Andrews Jr., the chief naval architect of the shipyard, died in the disaster. Titanic was under the command of Captain […truncated]",
+                "matched_section": "Maiden voyage",
+                "section_url": "https://en.wikipedia.org/wiki/Titanic#Maiden_voyage",
+                "section_content": "Both Olympic and Titanic registered Liverpool as their home port. The offices of the White Star Line, as well as Cunard, were in Liverpool, and up until the introduction of the Olympic, most British ocean liners for both Cunard and White Star, such as Lusitania and Mauretania, sailed from Liverpool followed by a port of call in Queenstown, Ireland. Since the company's founding in 1845, a vast majority of their operations had taken place from Liverpool. However, in 1907 White Star Line established another service from Southampton on England's south coast, which became known as White Star's \"Express Service\". Southampton had many advantages over Liverpool, the first being its proximity to London.\n\nIn addition, Southampton, being on the south coast, allowed ships to easily cross the English Channel and make a port of call on the northern coast of France, usually at Cherbourg. This allowed British ships to pick up clientele from continental Europe before recrossing the channel and picking up passengers at Queenstown. The Southampton-Cherbourg-New York run would become so popular that most British ocean liners began using the port after World War I. Out of respect for Liverpool, ships continued to be registered there until the early 1960s. Queen Elizabeth 2 was one of the first ships registered in Southampton when introduced into service by Cunard in 1969.\nTitanic's maiden voyage was intended to be the first of many trans-Atlantic crossings between Southampton and New York via Cherbourg and Queenstown on westbound runs, returning via Plymouth in England while eastbound. The entire schedule of voyages through to December 1912 still exists. When the route was established, four ships were assigned to the service. In addition to Teutonic and Majestic, RMS Oceanic and the brand new RMS Adriatic sailed the route. When the Olympic entered service in June 1911, the ship replaced Teutonic, which after completing a last run on the service in late April was transferred to the Dominion Line's Canadian service. The following August, Adriatic was transferred to White Star Line's main Liverpool-New York service, and in November, Majestic was withdrawn from service pending the arrival of Titanic in the coming months and was mothballed as a reserve ship.\nWhite Star Line's initial plans for Olympic and Titanic on the Southampton run followed the same routine as their predecessors had done before them. Each would sail once every three weeks from Southampton and New York, usually leaving at noon each Wednesday from Southampton and each Saturday from New York, thus enabling the White Star Line to offer weekly sailings in each direction. Special trains were scheduled from London and Paris to convey passengers to Southampton and Cherbourg respectively. The deep-water dock at Southampton, then known as the \"White Star Dock\", had been specially constructed to accommodate the new Olympic-class liners, and had opened in 1911.\n\n\n=== Crew ===\n\nTitanic had about 866 crew members o […later content omitted]",
+                "sections": [
+                  "Background",
+                  "Dimensions and layout",
+                  "Features",
+                  "Power",
+                  "Technology",
+                  "Compartments and funnels",
+                  "Rudder and steering engines",
+                  "Water, ventilation and heating",
+                  "Radio communications",
+                  "Passenger facilities",
+                  "Mail and cargo",
+                  "Lifeboats",
+                  "Building and preparing the ship",
+                  "Construction, launch and fitting-out",
+                  "Sea trials",
+                  "Maiden voyage",
+                  "Crew",
+                  "Passengers",
+                  "Collecting passengers",
+                  "Atlantic crossing",
+                  "Sinking",
+                  "Aftermath of sinking",
+                  "Immediate aftermath",
+                  "Insurance, aid for survivors and lawsuits",
+                  "Investigations into the disaster",
+                  "Role of SS Californian",
+                  "Survivors and victims",
+                  "Retrieval and burial of the dead",
+                  "Wreck",
+                  "Legacy",
+                  "Safety",
+                  "Cultural legacy",
+                  "In Northern Ireland",
+                  "Diagrams and timeline",
+                  "Replicas",
+                  "Comparable disasters",
+                  "Books"
+                ]
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "turn": 1,
+      "stop_reason": "end_turn",
+      "usage": {
+        "cache_creation": {
+          "ephemeral_1h_input_tokens": 0,
+          "ephemeral_5m_input_tokens": 3942
+        },
+        "cache_creation_input_tokens": 3942,
+        "cache_read_input_tokens": 2165,
+        "inference_geo": "global",
+        "input_tokens": 1,
+        "output_tokens": 292,
+        "server_tool_use": null,
+        "service_tier": "standard"
+      },
+      "content": [
+        {
+          "citations": null,
+          "text": "Your question contains a false premise. The RMS Titanic struck the iceberg on her **maiden voyage** (her first transatlantic crossing), not her third voyage. She sank in the early hours of 15 April 1912 after striking an iceberg on her maiden voyage from Southampton to New York City. [Titanic](https://en.wikipedia.org/wikiki/Titanic)\n\nAs for *which* iceberg — icebergs are not formally named, so there isn't a definitive \"name\" for it. There were several photographs taken in the days after the sinking of icebergs in the area suspected of being the one Titanic struck, but no single iceberg was conclusively identified. My searches did not surface a specific named iceberg in Wikipedia's content, and I don't believe one exists in the historical record.\n\n## Sources\n- [Titanic](https://en.wikipedia.org/wiki/Titanic)",
+          "type": "text"
+        }
+      ],
+      "tool_results": null
+    }
+  ],
+  "trajectory_path": "/Users/bwh/workdir/git-box/ant-prompt-takehome/trajectories/20260504-011831-which-iceberg-did-the-rms-titanic-strike-on-its-third-transa.json"
+}

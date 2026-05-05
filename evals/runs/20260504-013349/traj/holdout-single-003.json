@@ -1,0 +1,198 @@
+{
+  "question": "In what month and year did Hannes Meyer become director of the Bauhaus, succeeding Walter Gropius?",
+  "answer": "I found a precise date. According to the Hinnerk Scheper article, Hannes Meyer succeeded Walter Gropius as director of the Bauhaus on **1 April 1928**.\n\nHannes Meyer became director of the Bauhaus in **April 1928**, succeeding Walter Gropius on 1 April 1928 [Hinnerk Scheper — The time at the Bauhaus](https://en.wikipedia.org/wiki/Hinnerk_Scheper#The_time_at_the_Bauhaus). This is consistent with the Walter Gropius article, which states Gropius left the Bauhaus in 1928 and Meyer took over [Walter Gropius — Bauhaus period (1919–1932)](https://en.wikipedia.org/wiki/Walter_Gropius#Bauhaus_period_(1919–1932)).\n\nSources:\n- https://en.wikipedia.org/wiki/Hinnerk_Scheper#The_time_at_the_Bauhaus\n- https://en.wikipedia.org/wiki/Walter_Gropius#Bauhaus_period_(1919–1932)",
+  "stop_reason": "end_turn",
+  "turns": 2,
+  "search_calls": 1,
+  "model": "claude-opus-4-7",
+  "timestamp": "2026-05-04T01:36:28",
+  "transcript": [
+    {
+      "turn": 0,
+      "stop_reason": "tool_use",
+      "usage": {
+        "cache_creation": {
+          "ephemeral_1h_input_tokens": 0,
+          "ephemeral_5m_input_tokens": 0
+        },
+        "cache_creation_input_tokens": 0,
+        "cache_read_input_tokens": 2165,
+        "inference_geo": "global",
+        "input_tokens": 475,
+        "output_tokens": 89,
+        "server_tool_use": null,
+        "service_tier": "standard"
+      },
+      "content": [
+        {
+          "id": "toolu_018CjFN9XTHLQTUQzPpwQEzZ",
+          "caller": {
+            "type": "direct"
+          },
+          "input": {
+            "query": "Hannes Meyer Bauhaus director succeeded Gropius"
+          },
+          "name": "search_wikipedia",
+          "type": "tool_use"
+        }
+      ],
+      "tool_results": [
+        {
+          "type": "tool_result",
+          "tool_use_id": "toolu_018CjFN9XTHLQTUQzPpwQEzZ",
+          "content": {
+            "query": "Hannes Meyer Bauhaus director succeeded Gropius",
+            "did_you_mean": null,
+            "results": [
+              {
+                "title": "Bauhaus",
+                "description": "German art school and art movement",
+                "url": "https://en.wikipedia.org/wiki/Bauhaus",
+                "lead": "The Staatliches Bauhaus (German: [ˈʃtaːtlɪçəs ˈbaʊˌhaʊs] ), commonly known as the Bauhaus (German for 'building house'), was a German art school operational from 1919 to 1933 that combined crafts and the fine arts. The school became famous for its approach to design, which attempted to unify individual artistic vision with the principles of mass production and emphasis on function.\nThe Bauhaus was founded by architect Walter Gropius in Weimar. It was grounded in the idea of creating a Gesamtkunstwerk (\"comprehensive artwork\") in which all the arts would eventually be brought together. The Bauhaus style later became one of the most influential currents in modern design, modernist architecture, and architectural education. The Bauhaus movement had a profound influence on subsequent developments in art, architecture, graphic design, interior design, industrial design, and typography. Staff at the Bauhaus included prominent artists such as Paul Klee, Wassily Kandinsky, Gunta Stölzl, and László Moholy-Nagy at various points.\n\nThe school existed in three German cities—Weimar, from 1919 to 1925; Dessau, from 1925 to 1932; and Berlin, from 1932 to 1933—under three different architect-direc […truncated]",
+                "matched_section": "Bauhaus and German modernism",
+                "section_url": "https://en.wikipedia.org/wiki/Bauhaus#Bauhaus_and_German_modernism",
+                "section_content": "[…earlier content omitted] s and the Bauhaus—the radically simplified forms, the rationality and functionality, and the idea that mass production was reconcilable with the individual artistic spirit—were already partly developed in Germany before the Bauhaus was founded. The German national designers' organization Deutscher Werkbund was formed in 1907 by Hermann Muthesius to harness the new potentials of mass production, with a mind towards preserving Germany's economic competitiveness with England. In its first seven years, the Werkbund came to be regarded as the authoritative body on questions of design in Germany, and was copied in other countries. Many fundamental questions of craftsmanship versus mass production, the relationship of usefulness and beauty, the practical purpose of formal beauty in a commonplace object, and whether or not a single proper form could exist, were argued out among its 1,870 members (by 1914).\n\nGerman architectural modernism was known as Neues Bauen. Beginning in June 1907, Peter Behrens' pioneering industrial design work for the German electrical company AEG successfully integrated art and mass production on a large scale. He designed consumer products, standardized parts, created clean-lined designs for the company's graphics, developed a consistent corporate identity, built the modernist landmark AEG Turbine Factory, and made full use of newly developed materials such as poured concrete and exposed steel. Behrens was a founding member of the Werkbund, and both Walter Gropius and Adolf Meyer worked for him in this period.\nThe Bauhaus was founded at a time when the German zeitgeist had turned from emotional Expressionism to the matter-of-fact New Objectivity. An entire group of working architects, including Erich Mendelsohn, Bruno Taut and Hans Poelzig, turned away from fanciful experimentation and towards rational, functional, sometimes standardized building. Beyond the Bauhaus, many other significant German-speaking architects in the 1920s responded to the same aesthetic issues and material possibilities as the school. They also responded to the promise \"to promote the object of assuring to every German a healthful habitation\" written into the new Weimar Constitution (Article 155). Ernst May, Bruno Taut and Martin Wagner, among others, built large housing blocks in Frankfurt and Berlin. The acceptance of modernist design into everyday life was the subject of publicity campaigns, well-attended public exhibitions like the Weissenhof Estate, films, and sometimes fierce public debate.\n\n\n=== Bauhaus and Vkhutemas ===\n\nThe Vkhutemas, the Russian state art and technical school founded in 1920 in Moscow, has been compared to Bauhaus. Founded a year after the Bauhaus school, Vkhutemas has close parallels to the German Bauhaus in its intent, organization and scope. The two schools were the first to train artist-designers in a modern manner. Both schools were state-sponsored initiatives to merge traditional craft with modern technology, with a basic […later content omitted]",
+                "sections": [
+                  "Terms and concepts",
+                  "Bauhaus and German modernism",
+                  "Bauhaus and Vkhutemas",
+                  "History of the Bauhaus",
+                  "Weimar",
+                  "Dessau",
+                  "Berlin",
+                  "Architectural output",
+                  "Impact",
+                  "The White City",
+                  "Sotsmisto in Zaporizhzhia",
+                  "Centenary",
+                  "The New European Bauhaus",
+                  "Bauhaus staff and students",
+                  "Gallery",
+                  "Explanatory footnotes",
+                  "General and cited references"
+                ]
+              },
+              {
+                "title": "Walter Gropius",
+                "description": "German-American architect (1883–1969)",
+                "url": "https://en.wikipedia.org/wiki/Walter_Gropius",
+                "lead": "Walter Adolph Georg Gropius (German: [ˈvaltɐ ˈadɔlf ˈɡeːɔʁk ˈɡʁoːpiʊs]; 18 May 1883 – 5 July 1969) was a German-American architect and founder of the Bauhaus School, who is widely regarded as one of the pioneering masters of modernist architecture. He was a founder of Bauhaus in Weimar and taught there for several years, becoming known as a leading proponent of the International Style. Gropius emigrated from Germany to England in 1934 and from England to the United States in 1937, where he spent much of the rest of his life teaching at the Harvard Graduate School of Design. In the United States he worked on several projects with Marcel Breuer and with the firm The Architects Collaborative, of which he was a founding partner. In 1959, he won the AIA Gold Medal, one of the most prestigious awards in architecture.",
+                "matched_section": "Bauhaus period (1919–1932)",
+                "section_url": "https://en.wikipedia.org/wiki/Walter_Gropius#Bauhaus_period_(1919–1932)",
+                "section_content": "Gropius's career advanced in the postwar period. Henry van de Velde, the master of the Grand-Ducal Saxon School of Arts and Crafts in Weimar was asked to step down in 1915 due to his Belgian nationality. His recommendation for Gropius to succeed him led eventually to Gropius's appointment as master of the school in 1919. It was this academy which Gropius transformed into the world-famous Bauhaus (a.k.a. Gropius School of Arts), attracting a faculty that included Paul Klee, Johannes Itten, Josef Albers, Herbert Bayer, László Moholy-Nagy, Otto Bartning and Wassily Kandinsky.\nIn principle, the Bauhaus represented an opportunity to extend beauty and quality to every home through well designed industrially produced objects. The Bauhaus program was experimental and the emphasis was theoretical. One example product of the Bauhaus was the armchair F 51, designed for the Bauhaus's directors room in 1920 – nowadays a re-edition in the market, manufactured by the German company TECTA/Lauenfoerde.\nIn 1919, Gropius was involved in the Glass Chain utopian expressionist correspondence under the pseudonym \"Mass\". Usually more notable for his functionalist approach, the Monument to the March Dead, designed in 1919 and executed in 1920, indicates that expressionism was an influence on him at that time. In 1920, the Bauhaus was given its first major commission that would utilize almost all of the workshops in the school. This commission was for a house for Adolf Sommerfeld made from wood. The architectural designs for the house came from Gropius and Adolf Meyer. The Sommerfeld House was completed in 1921.\nIn 1923, Gropius designed his famous door handles, now considered an icon of 20th-century design and often listed as one of the most influential designs to emerge from Bauhaus. Facing political and financial difficulties in Weimar, Gropius and the Bauhaus moved to Dessau in 1925 following an offer from the city. Gropius designed the new Bauhaus Dessau school building in 1925–26 on commission from the city of Dessau. He collaborated with Carl Fieger, Ernst Neufert and others within his private architectural practice. Gropius also designed the Master Houses (Meisterhäuser) (1925–1926) in Dessau, along with the Törten Housing Estate (Siedlung Dessau-Törten) which was built from 1926 to 1928. In 1927 he designed the Dessau City Employment office (Arbeitsamt), but left the Bauhaus and Dessau before construction began. The City Employment office was completed in 1929. He also designed large-scale housing projects in Berlin, Karlsruhe that were major contributions to the New Objectivity movement, including a contribution to the Siemensstadt project in Berlin.\n\nGropius left the Bauhaus in 1928 and moved to Berlin. Hannes Meyer took over the role of Bauhaus director. Gropius became a lecturer at the Marxist Workers' School, an educational institute founded and administered by the Communist Party of Germany. Other Bauhaus members lectured at the school, and even supplied it […later content omitted]",
+                "sections": [
+                  "Early life and family",
+                  "Career",
+                  "Early career (1908–1918)",
+                  "Bauhaus period (1919–1932)",
+                  "England (1934–1937)",
+                  "United States (from 1937)",
+                  "The Architects Collaborative",
+                  "Death",
+                  "Legacy",
+                  "Honours and recognition",
+                  "Selected buildings",
+                  "Gallery"
+                ]
+              },
+              {
+                "title": "Bauhaus Dessau",
+                "description": "Historic building in Saxony-Anhalt, Germany",
+                "url": "https://en.wikipedia.org/wiki/Bauhaus_Dessau",
+                "lead": "Bauhaus Dessau, also Bauhaus-Building Dessau, is a building-complex in Dessau-Roßlau. It is considered the pinnacle of pre-war modern design in Europe and originated out of the dissolution of the Weimar School and the move by local politicians to reconcile the city's industrial character with its cultural past.\nThe building was constructed between 1925 and 1926 according to plans by Walter Gropius as a school building for the Bauhaus School of Art, Design and Architecture. The building itself and the Masters' Houses that were built in the immediate vicinity established the reputation of the Bauhaus as an \"icon of modernism\".\nWar-damaged and structurally altered sections were largely reconstructed from 1965 onwards in the spirit of the original. The building was restored and partially modernized in 1976. Between 1996 and 2006, the building was restored and repaired in accordance with the principles of historical preservation.\nSince 1996, the building complex has been part of the UNESCO World Heritage Site Bauhaus and its Sites in Weimar, Dessau and Bernau, which also includes the Haus am Horn, the art school building and the main building of the Bauhaus University in Weimar, the Mas […truncated]",
+                "matched_section": "Bauhaus building",
+                "section_url": "https://en.wikipedia.org/wiki/Bauhaus_Dessau#Bauhaus_building",
+                "section_content": "[…earlier content omitted] t of the building was taken from the studio building of the same name in Weimar, which is named after its builder Louis Preller.\n\n\n=== Characteristics ===\n\nAs early as 1911, Walter Gropius and Adolf Meyer jointly designed the Fagus Factory in Alfeld (Leine). They used elements that would later become characteristic and determine the style: The entire building was organized according to function. The purpose of the building determined its form; its aesthetics resulted from its functionality. The facade design also foreshadowed its later usage. The revolutionary steel skeleton construction – load-bearing steel elements with brick infill covered by a flat roof – made it possible to forego structural reinforcement of the building corners. These \"open corners\" were supplemented with windows and balconies that wrapped around the edges, thereby conveying an impression of lightness. The curtain wall itself did not carry any load, but showed the load-bearing elements that had become integral parts of the design. New approaches were also taken in the color scheme. The outer walls were kept in a neutral, plain white, while the interior was painted in various colors between load-bearing and exterior elements. Each of the thirteen workshops made its own special contribution; the metal workshop, carpentry, stained glass, weaving, mural painting, and harmonization studies, among others, acted equally as both art and craft, all of which were united by the architecture workshop led by Walter Gropius, Hannes Meyer, and later Mies van der Rohe.\n\n\n=== History ===\n\n\n==== Background ====\nThe Bauhaus was renamed and reorganized in 1919 under the new management of Walter Gropius, who succeeded Henry van de Velde, as the successor institution to the Grand-Ducal Saxon Art School founded in 1906 by the Grand Duke of Saxony-Weimar. Walter Gropius, the architect, acted as director from 1919 to 1928. After the relationship with the increasingly right-wing dominated Thuringian state had become progressively more and more strained, the Bauhaus was forced to close down in 1925 due to political pressure. The declaration of closure had already been published in numerous daily newspapers on 29 December 1924. However, it only became legally binding after the expiration of the contracts, which were valid until 31 March 1925. The mayor of Dessau, Fritz Hesse, and his cultural advisor Ludwig Grote made it possible for Gropius to move the school to Dessau, where the Bauhaus was rebuilt between 1925 and 1926 according to Gropius' designs and recognized as the State University of Anhalt in 1926.\n\n\n==== Formation ====\n\nIn March 1925, Gropius' office was commissioned by the city of Dessau to design the community building for the Dessau School of Arts and Crafts (from 1926 onwards technical schools) and the Bauhaus. In September 1925, construction of the joint school building began. The topping-out ceremony was held on 21 March 1926, and the inauguration took place on 4 December 1926. The sc […later content omitted]",
+                "sections": [
+                  "Bauhaus building",
+                  "Description",
+                  "Characteristics",
+                  "History",
+                  "Background",
+                  "Formation",
+                  "National Socialism period",
+                  "War- and post-war era",
+                  "1994–1996",
+                  "Restoration 1996–2006",
+                  "Current usage",
+                  "Masters' Houses (Meisterhäuser)",
+                  "Törten Housing Estate (Siedlung Dessau-Törten)",
+                  "Arcade Houses (Laubenganghäuser)",
+                  "Building reconstruction",
+                  "Additional buildings",
+                  "Bauhaus tour",
+                  "Literature",
+                  "Films"
+                ]
+              },
+              {
+                "title": "Women of the Bauhaus",
+                "description": null,
+                "url": "https://en.wikipedia.org/wiki/Women_of_the_Bauhaus",
+                "lead": "The Bauhaus was seen as a progressive academic institution, as it declared equality between the sexes and accepted both male and female students into its programs. During a time when women were denied admittance to formal art academies, the Bauhaus provided them with an unprecedented level of opportunity for both education and artistic development, though generally only in weaving and other fields considered at the time to be appropriate for women.\nThe Bauhaus was founded by the architect Walter Gropius in 1919 and operated until 1933. The school's main objective was the unification of the arts. The Bauhaus taught a combination of fine arts, craft and industrial arts, and design theory in order to produce artists that were equipped to create both practical and aesthetically pleasing works to cater to an increasingly industrialized world. The school had a significant impact on the development of art, architecture, graphic design, interior design, industrial design and typography.",
+                "matched_section": "Brief history of the Bauhaus",
+                "section_url": "https://en.wikipedia.org/wiki/Women_of_the_Bauhaus#Brief_history_of_the_Bauhaus",
+                "section_content": "At the Bauhaus's inception, the school was located in Weimar. In its inaugural year in 1919, more female students applied than male students. Over time, the proportion of female students was deliberately reduced, as the female predominance collided with the interests of the male hierarchy. The accepted students came from varied socio-economic and educational backgrounds.\nThe curriculum began with a technical introduction to the arts through a study of materials, colour theory, and formal relationships meant to prepare the students for their later studies in specialized programs.\nInitially, most female students specialized in the disciplines of weaving or ceramics. However, as the Bauhaus progressed, female students were encouraged to specialize in other programs as well. This shift was predominantly facilitated by the radical Hungarian artist, László Moholy-Nagy, who became a part of the Bauhaus's administration in 1923.\nIn 1925, the Bauhaus moved to Dessau, where Gropius designed a new building for the school that embodied the fundamental design theory of the Bauhaus. A unicorn was made. In 1928, Gropius stepped down as director, and was succeeded by the architect, Hannes Meyer.\nA few years later, the increasingly conservative municipal government forced Meyer to resign and replaced him with Ludwig Mies van der Rohe. In 1932, the school moved once again to Berlin.\nDue to the changes in location and leadership, the Bauhaus school's artistic and political objectives continuously shifted, which contributed to the school's financial instability. Due to the increasing political pressure of the anti-modernist Nazi government, the Bauhaus shut its doors in 1933.",
+                "sections": [
+                  "Brief history of the Bauhaus",
+                  "Some key female artists",
+                  "Controversies",
+                  "21st century academic interest and publications",
+                  "Gallery"
+                ]
+              },
+              {
+                "title": "Hinnerk Scheper",
+                "description": "German painter (1897–1957)",
+                "url": "https://en.wikipedia.org/wiki/Hinnerk_Scheper",
+                "lead": "Hinnerk Scheper (born 6 September 1897 in Wulften (Badbergen); district of Bersenbrück/Osnabrück, as Gerhard Hermann Heinrich Scheper; died 5 February 1957 in Berlin) was a German colour designer, mural painter, architectural colorist, non-fiction author, photographer, monument conservator, restorer, state curator, and urban planner.",
+                "matched_section": "The time at the Bauhaus",
+                "section_url": "https://en.wikipedia.org/wiki/Hinnerk_Scheper#The_time_at_the_Bauhaus",
+                "section_content": "From 1918 to 1919 he attended the School of Arts and Crafts (majoring in photography) in Düsseldorf and Bremen. From 1919 to 1922 he studied at the Bauhaus in Weimar in the preliminary course of Johannes Itten and Paul Klee as well as mural painting with Itten and Oskar Schlemmer. Hinnerk Scheper passed his master examination as a painter. In the same year he married his fellow student Lou Berkenkamp. From 1922 to 1925 Scheper worked as a mural painter and colour designer, also for buildings in Weimar and Münster. From 1925, Scheper headed the workshop for mural painting at the Bauhaus in Dessau, succeeding Wassily Kandinsky, until the final closure of the Bauhaus by the National Socialists in 1933.\n\n\n=== The “Bauhaus Wallpaper” ===\n\nUnder the leadership of director Hannes Meyer, who succeeded Walter Gropius on 1 April 1928, a group was appointed to develop designs for the Bauhaus Wallpaper Collection; they were Hinnerk Scheper, Ludwig Hilberseimer, Josef Albers and Joost Schmidt. Hinnerk organized a design competition for the wallpaper patterns among his students in the mural painting workshop. Through Maria Rasch, sister of Emil Rasch, co-owner of the wallpaper factory Tapetenfabrik Gebr. Rasch in Bramsche, the production of the Bauhaus patterns was stimulated. The collection comprised 14 patterns, each with 5 to 15 colour variations, each with a structured, small-scale design that could be processed free of waste. After initial difficulties, the wallpaper became a complete economic success and through constant modernisation, the patterns also outlasted the Bauhaus closure up to today's Rasch range.\n\n\"It gave us the opportunity to transfer a peculiar colour and a texture of the tinted surface that we developed from the plaster to the paper. In this way we were able to generalise and popularise our type of wall treatment and also our principle of interior design by means of mechanical reproduction to an industrial product that is accessible to all.\"",
+                "sections": [
+                  "Life",
+                  "The time at the Bauhaus",
+                  "The “Bauhaus Wallpaper”",
+                  "The Time in Moscow",
+                  "The Time of National Socialism",
+                  "After World War II",
+                  "Family",
+                  "Works",
+                  "Own literary works - non-fiction",
+                  "Literature",
+                  "Itemized statements (in German)"
+                ]
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "turn": 1,
+      "stop_reason": "end_turn",
+      "usage": {
+        "cache_creation": {
+          "ephemeral_1h_input_tokens": 0,
+          "ephemeral_5m_input_tokens": 7903
+        },
+        "cache_creation_input_tokens": 7903,
+        "cache_read_input_tokens": 2165,
+        "inference_geo": "global",
+        "input_tokens": 1,
+        "output_tokens": 378,
+        "server_tool_use": null,
+        "service_tier": "standard"
+      },
+      "content": [
+        {
+          "citations": null,
+          "text": "I found a precise date. According to the Hinnerk Scheper article, Hannes Meyer succeeded Walter Gropius as director of the Bauhaus on **1 April 1928**.\n\nHannes Meyer became director of the Bauhaus in **April 1928**, succeeding Walter Gropius on 1 April 1928 [Hinnerk Scheper — The time at the Bauhaus](https://en.wikipedia.org/wiki/Hinnerk_Scheper#The_time_at_the_Bauhaus). This is consistent with the Walter Gropius article, which states Gropius left the Bauhaus in 1928 and Meyer took over [Walter Gropius — Bauhaus period (1919–1932)](https://en.wikipedia.org/wiki/Walter_Gropius#Bauhaus_period_(1919–1932)).\n\nSources:\n- https://en.wikipedia.org/wiki/Hinnerk_Scheper#The_time_at_the_Bauhaus\n- https://en.wikipedia.org/wiki/Walter_Gropius#Bauhaus_period_(1919–1932)",
+          "type": "text"
+        }
+      ],
+      "tool_results": null
+    }
+  ],
+  "trajectory_path": "/Users/bwh/workdir/git-box/ant-prompt-takehome/trajectories/20260504-013628-in-what-month-and-year-did-hannes-meyer-become-director-of-t.json"
+}

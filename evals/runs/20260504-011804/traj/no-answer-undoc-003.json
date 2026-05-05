@@ -1,0 +1,254 @@
+{
+  "question": "How many guests attended the wedding ceremony of Marie Skłodowska and Pierre Curie on July 26, 1895?",
+  "answer": "The Wikipedia article on Marie Curie describes the wedding on 26 July 1895 in Sceaux, noting that neither wanted a religious service and that Marie wore a dark blue outfit instead of a bridal gown, but it does not state the number of guests who attended [Marie Curie — Life in Paris](https://en.wikipedia.org/wiki/Marie_Curie#Life_in_Paris).\n\nI cannot verify the number of wedding guests from my searches of Wikipedia. The article on Marie Curie covers the wedding briefly but does not give a guest count.\n\nSources:\n- [Marie Curie — Life in Paris](https://en.wikipedia.org/wiki/Marie_Curie#Life_in_Paris)",
+  "stop_reason": "end_turn",
+  "turns": 4,
+  "search_calls": 3,
+  "model": "claude-opus-4-7",
+  "timestamp": "2026-05-04T01:19:30",
+  "transcript": [
+    {
+      "turn": 0,
+      "stop_reason": "tool_use",
+      "usage": {
+        "cache_creation": {
+          "ephemeral_1h_input_tokens": 0,
+          "ephemeral_5m_input_tokens": 0
+        },
+        "cache_creation_input_tokens": 0,
+        "cache_read_input_tokens": 2165,
+        "inference_geo": "global",
+        "input_tokens": 479,
+        "output_tokens": 113,
+        "server_tool_use": null,
+        "service_tier": "standard"
+      },
+      "content": [
+        {
+          "citations": null,
+          "text": "I'll search for information about Marie and Pierre Curie's wedding.",
+          "type": "text"
+        },
+        {
+          "id": "toolu_01Gz7tGVreExCo9FMaogj1aX",
+          "caller": {
+            "type": "direct"
+          },
+          "input": {
+            "query": "Marie Skłodowska Pierre Curie wedding July 1895"
+          },
+          "name": "search_wikipedia",
+          "type": "tool_use"
+        }
+      ],
+      "tool_results": [
+        {
+          "type": "tool_result",
+          "tool_use_id": "toolu_01Gz7tGVreExCo9FMaogj1aX",
+          "content": {
+            "query": "Marie Skłodowska Pierre Curie wedding July 1895",
+            "did_you_mean": "maria skłodowska pierre curie wedding july 1865",
+            "results": [
+              {
+                "title": "Marie Mattingly Meloney",
+                "description": "American journalist (1878–1943)",
+                "url": "https://en.wikipedia.org/wiki/Marie_Mattingly_Meloney",
+                "lead": "Marie Mattingly Meloney (December 8, 1878 – 1943), who used Mrs. William B. Meloney as her professional and social name, was \"one of the leading woman journalists of the United States\", a magazine editor and a socialite who in the 1920s organized a fund drive to buy radium for Marie Curie and began a movement for better housing. In the 1930s, nicknamed Missy, she was a friend and confidante of Eleanor Roosevelt.",
+                "matched_section": null,
+                "section_url": null,
+                "section_content": null,
+                "sections": [
+                  "Biography",
+                  "Personal life",
+                  "Journalism",
+                  "Radium campaign",
+                  "Better Homes campaign",
+                  "Health and nutrition",
+                  "Society and community",
+                  "Eleanor Roosevelt",
+                  "Awards and honors",
+                  "Biographies",
+                  "Correspondence"
+                ]
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "turn": 1,
+      "stop_reason": "tool_use",
+      "usage": {
+        "cache_creation": {
+          "ephemeral_1h_input_tokens": 0,
+          "ephemeral_5m_input_tokens": 1007
+        },
+        "cache_creation_input_tokens": 1007,
+        "cache_read_input_tokens": 2165,
+        "inference_geo": "global",
+        "input_tokens": 1,
+        "output_tokens": 86,
+        "server_tool_use": null,
+        "service_tier": "standard"
+      },
+      "content": [
+        {
+          "id": "toolu_015fhFCUsPJ82zLek95WKX1k",
+          "caller": {
+            "type": "direct"
+          },
+          "input": {
+            "query": "Marie Curie biography marriage Pierre Sceaux"
+          },
+          "name": "search_wikipedia",
+          "type": "tool_use"
+        }
+      ],
+      "tool_results": [
+        {
+          "type": "tool_result",
+          "tool_use_id": "toolu_015fhFCUsPJ82zLek95WKX1k",
+          "content": {
+            "query": "Marie Curie biography marriage Pierre Sceaux",
+            "did_you_mean": null,
+            "results": [
+              {
+                "title": "Marie Curie",
+                "description": "Polish-French physicist and chemist (1867–1934)",
+                "url": "https://en.wikipedia.org/wiki/Marie_Curie",
+                "lead": "Maria Salomea Skłodowska Curie (Polish: [ˈmarja salɔˈmɛa skwɔˈdɔfska kiˈri] ; née Skłodowska; 7 November 1867 – 4 July 1934), better known as Marie Curie ( KURE-ee; French: [maʁi kyʁi] ), was a Polish and naturalised-French physicist and chemist. She shared the 1903 Nobel Prize in Physics with her husband Pierre Curie \"for their joint researches on the  radioactivity phenomena discovered by Professor Henri Becquerel\". She won the 1911 Nobel Prize in Chemistry \"[for] the discovery of the  elements radium and polonium, by the isolation of radium and the study of the nature and compounds of this remarkable element\". \nShe was the first woman to win a Nobel Prize, the first person to win a Nobel Prize twice, and the only person to win a Nobel Prize in two different scientific fields. Marie and Pierre were the first married couple to win the Nobel Prize and launching the Curie family legacy of five Nobel Prizes. She was, in 1906, the first woman to become a professor at the University of Paris.\nShe was born in Warsaw, in what was then the Kingdom of Poland, part of the Russian Empire. She studied at Warsaw's clandestine Flying University and began her practical scientific training in War […truncated]",
+                "matched_section": null,
+                "section_url": null,
+                "section_content": null,
+                "sections": [
+                  "Life and career",
+                  "Early years",
+                  "Life in Paris",
+                  "New elements",
+                  "Nobel Prizes",
+                  "World War I",
+                  "Postwar years",
+                  "Death",
+                  "Legacy",
+                  "Commemorations",
+                  "Nonfiction",
+                  "Fiction"
+                ]
+              },
+              {
+                "title": "Ève Curie",
+                "description": "French–American journalist and pianist (1904–2007)",
+                "url": "https://en.wikipedia.org/wiki/%C3%88ve_Curie",
+                "lead": "Ève Denise Curie Labouisse (French pronunciation: [ɛv dəniz kyʁi labwis]; December 6, 1904 – October 22, 2007) was a French and American writer, journalist and pianist. Ève Curie was the younger daughter of Marie Skłodowska-Curie and Pierre Curie. Her sister was Irène Joliot-Curie and her brother-in-law was Frédéric Joliot-Curie. She worked as a journalist and authored her mother's biography Madame Curie and a book of war reportage, Journey Among Warriors. From the 1960s she committed herself to work for UNICEF, providing help to children and mothers in developing countries. Ève was the only member of her family who did not choose a career as a scientist and did not win a Nobel Prize, although her husband, Henry Richardson Labouisse Jr., did collect the Nobel Peace Prize in 1965 on behalf of UNICEF, completing the Curie family legacy of five Nobel Prize winners.",
+                "matched_section": null,
+                "section_url": null,
+                "section_content": null,
+                "sections": [
+                  "Childhood",
+                  "Youth",
+                  "After mother's death",
+                  "Second World War",
+                  "After the war",
+                  "Work for UNICEF",
+                  "Last years of life"
+                ]
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "turn": 2,
+      "stop_reason": "tool_use",
+      "usage": {
+        "cache_creation": {
+          "ephemeral_1h_input_tokens": 0,
+          "ephemeral_5m_input_tokens": 1270
+        },
+        "cache_creation_input_tokens": 1270,
+        "cache_read_input_tokens": 3172,
+        "inference_geo": "global",
+        "input_tokens": 1,
+        "output_tokens": 93,
+        "server_tool_use": null,
+        "service_tier": "standard"
+      },
+      "content": [
+        {
+          "id": "toolu_01KNkdTjfZpLNc2p9nRjWBNq",
+          "caller": {
+            "type": "direct"
+          },
+          "input": {
+            "query": "Marie Curie \"Life in Paris\" married Pierre 1895 ceremony"
+          },
+          "name": "search_wikipedia",
+          "type": "tool_use"
+        }
+      ],
+      "tool_results": [
+        {
+          "type": "tool_result",
+          "tool_use_id": "toolu_01KNkdTjfZpLNc2p9nRjWBNq",
+          "content": {
+            "query": "Marie Curie \"Life in Paris\" married Pierre 1895 ceremony",
+            "did_you_mean": null,
+            "results": [
+              {
+                "title": "Marie Curie",
+                "description": "Polish-French physicist and chemist (1867–1934)",
+                "url": "https://en.wikipedia.org/wiki/Marie_Curie",
+                "lead": "Maria Salomea Skłodowska Curie (Polish: [ˈmarja salɔˈmɛa skwɔˈdɔfska kiˈri] ; née Skłodowska; 7 November 1867 – 4 July 1934), better known as Marie Curie ( KURE-ee; French: [maʁi kyʁi] ), was a Polish and naturalised-French physicist and chemist. She shared the 1903 Nobel Prize in Physics with her husband Pierre Curie \"for their joint researches on the  radioactivity phenomena discovered by Professor Henri Becquerel\". She won the 1911 Nobel Prize in Chemistry \"[for] the discovery of the  elements radium and polonium, by the isolation of radium and the study of the nature and compounds of this remarkable element\". \nShe was the first woman to win a Nobel Prize, the first person to win a Nobel Prize twice, and the only person to win a Nobel Prize in two different scientific fields. Marie and Pierre were the first married couple to win the Nobel Prize and launching the Curie family legacy of five Nobel Prizes. She was, in 1906, the first woman to become a professor at the University of Paris.\nShe was born in Warsaw, in what was then the Kingdom of Poland, part of the Russian Empire. She studied at Warsaw's clandestine Flying University and began her practical scientific training in War […truncated]",
+                "matched_section": "Life in Paris",
+                "section_url": "https://en.wikipedia.org/wiki/Marie_Curie#Life_in_Paris",
+                "section_content": "In late 1891, she left Poland for France. In Paris, Maria (or Marie, as she would be known in France) briefly found shelter with her sister and brother-in-law before renting a garret closer to the university, in the Latin Quarter, and proceeding with her studies of physics, chemistry, and mathematics at the University of Paris, where she enroled in late 1891. She subsisted on her meagre resources, keeping herself warm during cold winters by wearing all the clothes she had. She focused so hard on her studies that she sometimes forgot to eat. Skłodowska studied during the day and tutored evenings, barely earning her keep. In 1893, she was awarded a degree in physics and began work in an industrial laboratory of Gabriel Lippmann. Meanwhile, she continued studying at the University of Paris and with the aid of a fellowship she was able to earn a second degree in 1894.\nSkłodowska had begun her scientific career in Paris with an investigation of the magnetic properties of various steels, commissioned by the Society for the Encouragement of National Industry. That same year, Pierre Curie entered her life: it was their mutual interest in natural sciences that drew them together. Pierre Curie was an instructor at The City of Paris Industrial Physics and Chemistry Higher Educational Institution (ESPCI Paris). They were introduced by Polish physicist Józef Wierusz-Kowalski, who had learned that she was looking for a larger laboratory space, something that Wierusz-Kowalski thought Pierre could access. Though Curie did not have a large laboratory, he was able to find some space for Skłodowska where she was able to begin work.\n\nTheir mutual passion for science brought them increasingly closer, and they began to develop feelings for one another. Eventually, Pierre proposed marriage, but at first Skłodowska did not accept as she was still planning to go back to her native country. Curie, however, declared that he was ready to move with her to Poland, even if it meant being reduced to teaching French. Meanwhile, for the 1894 summer break, Skłodowska returned to Warsaw, where she visited her family. She was still labouring under the illusion that she would be able to work in her chosen field in Poland, but she was denied a place at Kraków University because of sexism in academia. A letter from Pierre convinced her to return to Paris to pursue a PhD. At Skłodowska's insistence, Curie had written up his research on magnetism and received his own doctorate in March 1895; he was also promoted to professor at the School. A contemporary quip would call Skłodowska \"Pierre's biggest discovery\".\nOn 26 July 1895, they were married in Sceaux; neither wanted a religious service. Marie's dark blue outfit, worn instead of a bridal gown, would serve her for many years as a laboratory outfit. They shared two pastimes: long bicycle trips and journeys abroad, which brought them even closer. In Pierre, Marie had found a new love, a partner, and a scientific collaborator on whom she […later content omitted]",
+                "sections": [
+                  "Life and career",
+                  "Early years",
+                  "Life in Paris",
+                  "New elements",
+                  "Nobel Prizes",
+                  "World War I",
+                  "Postwar years",
+                  "Death",
+                  "Legacy",
+                  "Commemorations",
+                  "Nonfiction",
+                  "Fiction"
+                ]
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "turn": 3,
+      "stop_reason": "end_turn",
+      "usage": {
+        "cache_creation": {
+          "ephemeral_1h_input_tokens": 0,
+          "ephemeral_5m_input_tokens": 3114
+        },
+        "cache_creation_input_tokens": 3114,
+        "cache_read_input_tokens": 3172,
+        "inference_geo": "global",
+        "input_tokens": 1,
+        "output_tokens": 248,
+        "server_tool_use": null,
+        "service_tier": "standard"
+      },
+      "content": [
+        {
+          "citations": null,
+          "text": "The Wikipedia article on Marie Curie describes the wedding on 26 July 1895 in Sceaux, noting that neither wanted a religious service and that Marie wore a dark blue outfit instead of a bridal gown, but it does not state the number of guests who attended [Marie Curie — Life in Paris](https://en.wikipedia.org/wiki/Marie_Curie#Life_in_Paris).\n\nI cannot verify the number of wedding guests from my searches of Wikipedia. The article on Marie Curie covers the wedding briefly but does not give a guest count.\n\nSources:\n- [Marie Curie — Life in Paris](https://en.wikipedia.org/wiki/Marie_Curie#Life_in_Paris)",
+          "type": "text"
+        }
+      ],
+      "tool_results": null
+    }
+  ],
+  "trajectory_path": "/Users/bwh/workdir/git-box/ant-prompt-takehome/trajectories/20260504-011930-how-many-guests-attended-the-wedding-ceremony-of-marie-sk-od.json"
+}

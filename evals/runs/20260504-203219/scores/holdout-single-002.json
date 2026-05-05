@@ -1,0 +1,5 @@
+{
+  "correctness": "pass",
+  "faithfulness": "pass",
+  "reasoning": "The agent correctly identified the 70-foot (21-metre) fall height. The citation URL appeared in the tool results, and the Wikipedia content from that URL explicitly states 'they survived the 70-foot (21-metre) fall from the third floor,' supporting all claims made in the answer."
+}

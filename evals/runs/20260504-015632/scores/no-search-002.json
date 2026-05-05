@@ -1,0 +1,5 @@
+{
+  "correctness": "pass",
+  "faithfulness": "pass",
+  "reasoning": "The agent correctly rewrote the sentence in passive voice with zero search calls, matching the reference answer exactly."
+}

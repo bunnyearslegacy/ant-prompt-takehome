@@ -1,0 +1,5 @@
+{
+  "correctness": "pass",
+  "faithfulness": "fail",
+  "reasoning": "The answer is factually correct (Jiangsu province, via Chien-Shiung Wu born in Liuhe, Taicang). However, the citations are not fully supported by the tool results. The Chien-Shiung Wu Wikipedia article was returned but its content didn't include her birthplace details in the retrieved sections. The Liuhe, Taicang article was returned but only showed it's a town in Taicang/Suzhou without explicitly mentioning Wu as a famous person in the retrieved content. The agent cited these URLs as supporting specific claims that weren't actually confirmed in the retrieved content."
+}

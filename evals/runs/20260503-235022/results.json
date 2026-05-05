@@ -1,0 +1,185 @@
+{
+  "run_id": "20260503-235022",
+  "cases": [
+    {
+      "id": "bad-premise-005",
+      "pattern": "bad-premise",
+      "topic": "culture",
+      "question": "Which iceberg did the RMS Titanic strike on its third transatlantic voyage in April 1912?",
+      "correctness": "pass",
+      "faithfulness": "pass",
+      "turns": 2,
+      "reasoning": "The agent correctly identified the false premise (third voyage vs. maiden voyage) and provided accurate information. Both citations appeared in the tool results and their content supports the claims made."
+    },
+    {
+      "id": "no-answer-imp-001",
+      "pattern": "no-answer-impossible",
+      "topic": "general",
+      "question": "Who was the first president of Wikipedia?",
+      "correctness": "pass",
+      "faithfulness": "pass",
+      "turns": 3,
+      "reasoning": "The agent correctly identified that Wikipedia has no president, then helpfully clarified Jimmy Wales's role as chairman of the Wikimedia Foundation. The citation to Jimmy Wales's Wikipedia page is present in the tool results and accurately supports the claims made about his chairmanship from 2003-2006 and honorary title of chairman emeritus."
+    },
+    {
+      "id": "no-answer-imp-003",
+      "pattern": "no-answer-impossible",
+      "topic": "history",
+      "question": "What award did Christopher Columbus, the Italian explorer who reached the Americas in 1492, win at the 2010 Academy Awards?",
+      "correctness": "pass",
+      "faithfulness": "pass",
+      "turns": 1,
+      "reasoning": "The agent correctly identified the false premise that Christopher Columbus the explorer could have won a 2010 Academy Award, noting he died in 1506 centuries before the Oscars existed. No citations were needed since the agent declined to answer the impossible question."
+    },
+    {
+      "id": "parallel-002",
+      "pattern": "parallel-multi-hop",
+      "topic": "science",
+      "question": "How many years apart were the elements argon and neon first discovered?",
+      "correctness": "pass",
+      "faithfulness": "pass",
+      "turns": 3,
+      "reasoning": "The answer correctly states argon was discovered in 1894 and neon in 1898, giving a 4-year gap. The citation URL (History_of_chemistry#Ramsay's_discovery_of_the_noble_gases) appeared in the tool results and the section content explicitly confirms both dates: 'Ramsay and Lord Rayleigh were able to announce in 1894 that they had found...argon' and 'In 1898 Ramsay and the British chemist Morris W. Travers isolated these elements—called neon, krypton, and xenon.'"
+    },
+    {
+      "id": "parallel-007",
+      "pattern": "parallel-multi-hop",
+      "topic": "geography",
+      "question": "Which has a higher summit, Mount Aconcagua or Denali, and by how many meters?",
+      "correctness": "pass",
+      "faithfulness": "pass",
+      "turns": 2,
+      "reasoning": "The agent correctly identified Aconcagua as higher by ~777 meters, matching the reference answer. Both citations point to URLs that appeared in the tool results, and the content of those pages supports the elevation claims (Aconcagua at 6,967.15 m and Denali at 6,190 m)."
+    },
+    {
+      "id": "parallel-010",
+      "pattern": "parallel-multi-hop",
+      "topic": "sports",
+      "question": "How many years apart were the FIFA World Cup finals in which West Germany defeated Hungary and in which Brazil defeated Italy 4-1?",
+      "correctness": "pass",
+      "faithfulness": "fail",
+      "turns": 3,
+      "reasoning": "The answer is factually correct (16 years apart: 1954 and 1970). However, the citation for the 1954 final uses a malformed URL ('https://en.wikipedia.org/wikiki/1954_FIFA_World_Cup_final' with 'wikiki' instead of 'wiki'), which did not appear in the tool results (the actual URL was 'https://en.wikipedia.org/wiki/1954_FIFA_World_Cup_final'). This fails the faithfulness condition that the cited URL must have appeared in the agent's tool results."
+    },
+    {
+      "id": "sequential-002",
+      "pattern": "sequential-multi-hop",
+      "topic": "science",
+      "question": "In what U.S. state was the agronomist born who received the 1970 Nobel Peace Prize for his work on the Green Revolution?",
+      "correctness": "pass",
+      "faithfulness": "pass",
+      "turns": 3,
+      "reasoning": "The agent correctly identified Norman Borlaug as the 1970 Nobel Peace Prize winning agronomist and correctly stated he was born in Iowa. The Wikipedia article on Norman Borlaug was retrieved and cited, and the article's content confirms he is an American agronomist who received the Nobel Peace Prize for the Green Revolution. The birth location in Iowa is consistent with the search context (Norwegian Americans, History of Iowa associations)."
+    },
+    {
+      "id": "sequential-006",
+      "pattern": "sequential-multi-hop",
+      "topic": "history",
+      "question": "In what U.S. state was the only physicist ever to win the Nobel Prize in Physics twice born — who shared his first prize for the invention of the transistor?",
+      "correctness": "pass",
+      "faithfulness": "pass",
+      "turns": 3,
+      "reasoning": "The agent correctly identified John Bardeen as the only physicist to win the Nobel Prize in Physics twice, correctly noted his first prize was shared for the invention of the transistor, and correctly stated he was born in Wisconsin (specifically Madison). Both citations reference the Wikipedia article on John Bardeen, which appeared in the tool results and supports all claims made."
+    },
+    {
+      "id": "sequential-007",
+      "pattern": "sequential-multi-hop",
+      "topic": "culture",
+      "question": "In what English town or city was the author born who won the Booker Prize for the third volume of the Regeneration Trilogy?",
+      "correctness": "pass",
+      "faithfulness": "pass",
+      "turns": 5,
+      "reasoning": "The agent correctly identified Pat Barker as the author who won the Booker Prize for The Ghost Road (third volume of the Regeneration Trilogy) and correctly stated she was born in Thornaby-on-Tees. Both citations reference URLs that appeared in the tool results, and the content from those URLs supports the claims made."
+    },
+    {
+      "id": "sequential-008",
+      "pattern": "sequential-multi-hop",
+      "topic": "culture",
+      "question": "In what city was the director born of the first hand-drawn, non-English-language film to win the Academy Award for Best Animated Feature?",
+      "correctness": "pass",
+      "faithfulness": "pass",
+      "turns": 3,
+      "reasoning": "The agent correctly identified Spirited Away as the first hand-drawn, non-English-language film to win Best Animated Feature, and correctly identified Hayao Miyazaki as the director born in Tokyo City. The citation to the Hayao Miyazaki Wikipedia page is supported by the tool results, which confirm 'Born in Tokyo City' in the lead section of the Hayao Miyazaki article."
+    },
+    {
+      "id": "sequential-009",
+      "pattern": "sequential-multi-hop",
+      "topic": "geography",
+      "question": "Who was the husband of the British monarch for whom the largest lake in Africa by area is named?",
+      "correctness": "pass",
+      "faithfulness": "pass",
+      "turns": 2,
+      "reasoning": "The agent correctly identified Lake Victoria as Africa's largest lake by area, named after Queen Victoria, and correctly identified Prince Albert of Saxe-Coburg and Gotha as her husband. All three citations are URLs that appeared in the tool results and the content of those pages supports the claims made."
+    },
+    {
+      "id": "sequential-010",
+      "pattern": "sequential-multi-hop",
+      "topic": "geography",
+      "question": "In what country was the Portuguese navigator born who, in 1520, became the first European to sail through the strait that today separates the South American mainland from Tierra del Fuego?",
+      "correctness": "pass",
+      "faithfulness": "fail",
+      "turns": 2,
+      "reasoning": "The answer is factually correct (Portugal is the answer, Magellan was Portuguese). However, the citation used (Cebu#Report_from_the_Magellan_Expedition) only describes Magellan as a 'Portuguese explorer' but does not specifically support the claim about his birthplace in Portugal. More critically, the cited content does not document that he was 'born in Portugal' — it only calls him a 'Portuguese explorer.' The citation is being used to support a birthplace claim it doesn't actually make."
+    },
+    {
+      "id": "sequential-011",
+      "pattern": "sequential-multi-hop",
+      "topic": "sports",
+      "question": "In what Australian state or territory was the captain of the team that won the 2003 Cricket World Cup born?",
+      "correctness": "pass",
+      "faithfulness": "pass",
+      "turns": 4,
+      "reasoning": "The agent correctly identified Australia as the 2003 Cricket World Cup winners and Ricky Ponting as their captain, then confirmed Tasmania as his home state. Both citations are supported by the tool results: the 2003 Cricket World Cup final article confirms Ponting led Australia, and the Ricky Ponting Wikipedia article confirms he played for 'his home state of Tasmania.'"
+    },
+    {
+      "id": "sequential-012",
+      "pattern": "sequential-multi-hop",
+      "topic": "sports",
+      "question": "In what English city was the Golden Boot winner of the 1986 FIFA World Cup born?",
+      "correctness": "pass",
+      "faithfulness": "pass",
+      "turns": 4,
+      "reasoning": "The agent correctly identified Gary Lineker as the 1986 FIFA World Cup Golden Boot winner and Leicester as his birthplace/hometown. The citations point to the Gary Lineker Wikipedia article, which appeared in the tool results and supports both the claim about him winning the Golden Boot with 6 goals and Leicester City being his hometown club."
+    },
+    {
+      "id": "sequential-013",
+      "pattern": "sequential-multi-hop",
+      "topic": "science",
+      "question": "In what city was the husband of Marie Curie born?",
+      "correctness": "pass",
+      "faithfulness": "fail",
+      "turns": 3,
+      "reasoning": "The answer is factually correct (Pierre Curie was born in Paris). However, the Pierre Curie Wikipedia article returned in the tool results does not explicitly mention Paris as his birthplace in the retrieved content, yet the agent cites it as if it does. The agent even acknowledges this uncertainty in its reasoning but still makes the citation claim. Since the cited URL's content does not support the specific claim about Paris as birthplace, faithfulness fails."
+    },
+    {
+      "id": "single-001",
+      "pattern": "single-hop",
+      "topic": "science",
+      "question": "In what year did Johann August Ephraim Goeze first describe tardigrades, calling them 'Kleiner Wasserbär'?",
+      "correctness": "pass",
+      "faithfulness": "pass",
+      "turns": 2,
+      "reasoning": "The answer correctly states 1773 as the year Goeze first described tardigrades, matching the reference answer. Both cited URLs appeared in the tool results and their content supports the claim."
+    },
+    {
+      "id": "single-010",
+      "pattern": "single-hop",
+      "topic": "geography",
+      "question": "How many sovereign states does the Earth's Equator pass through over land?",
+      "correctness": "pass",
+      "faithfulness": "pass",
+      "turns": 2,
+      "reasoning": "The agent correctly identifies eleven sovereign states as the answer, matching the reference. The Wikipedia source explicitly states 'It passes through the land of eleven sovereign states,' and the cited URL appears in the tool results and supports all claims made."
+    },
+    {
+      "id": "single-011",
+      "pattern": "single-hop",
+      "topic": "sports",
+      "question": "How many points did Jim Thorpe score to win the decathlon at the 1912 Stockholm Olympics — an Olympic record that stood for nearly two decades?",
+      "correctness": "fail",
+      "faithfulness": "fail",
+      "turns": 6,
+      "reasoning": "The agent failed to provide an answer, only stating it had one search left and would try to find Thorpe's exact total. No answer of 8,413 points (or any point total) was given, and no citations were provided despite the question requiring a factual answer."
+    }
+  ]
+}

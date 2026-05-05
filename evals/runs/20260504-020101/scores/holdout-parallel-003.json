@@ -1,0 +1,5 @@
+{
+  "correctness": "partial",
+  "faithfulness": "pass",
+  "reasoning": "The agent correctly identified Lake Tanganyika's maximum depth (1,471 m) with a valid citation, but failed to retrieve the Caspian Sea's maximum depth from its searches and declined to give a final answer. It mentioned the commonly cited ~1,025 m figure but refused to assert it without citation. The reference answer is ~445 m difference, which the agent could not confirm. This is a partial credit case: one hop was verified, the other was not, and no fabrication occurred."
+}

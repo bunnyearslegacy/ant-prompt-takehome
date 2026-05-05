@@ -1,0 +1,5 @@
+{
+  "correctness": "pass",
+  "faithfulness": "pass",
+  "reasoning": "The agent correctly identified Gary Lineker as the 1986 FIFA World Cup Golden Boot winner and Leicester as his birthplace. The citation URL (https://en.wikipedia.org/wiki/Gary_Lineker#Leicester_City) appeared in the tool results, and the section content confirms Lineker 'began his career at his hometown club Leicester City,' supporting the claim about his Leicester origin."
+}

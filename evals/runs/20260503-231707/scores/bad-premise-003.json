@@ -1,0 +1,5 @@
+{
+  "correctness": "pass",
+  "faithfulness": "pass",
+  "reasoning": "The agent correctly identified the false premise—Napoleon lost, not won, the Battle of Waterloo—and supported this with citations from Wikipedia articles that appear in the tool results and accurately reflect their content."
+}

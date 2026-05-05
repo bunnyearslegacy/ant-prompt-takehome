@@ -1,0 +1,144 @@
+{
+  "question": "In what year did Johann August Ephraim Goeze first describe tardigrades, calling them 'Kleiner Wasserbär'?",
+  "answer": "Johann August Ephraim Goeze first described tardigrades in **1773**, calling them *Kleiner Wasserbär* (\"little water bear\"). [Tardigrade](https://en.wikipedia.org/wiki/Tardigrade) [Johann August Ephraim Goeze](https://en.wikipedia.org/wiki/Johann_August_Ephraim_Goeze)\n\n## Sources\n- https://en.wikipedia.org/wiki/Tardigrade\n- https://en.wikipedia.org/wiki/Johann_August_Ephraim_Goeze",
+  "stop_reason": "end_turn",
+  "turns": 2,
+  "model": "claude-opus-4-7",
+  "timestamp": "2026-05-03T23:13:55",
+  "transcript": [
+    {
+      "turn": 0,
+      "stop_reason": "tool_use",
+      "usage": {
+        "cache_creation": {
+          "ephemeral_1h_input_tokens": 0,
+          "ephemeral_5m_input_tokens": 0
+        },
+        "cache_creation_input_tokens": 0,
+        "cache_read_input_tokens": 0,
+        "inference_geo": "global",
+        "input_tokens": 1800,
+        "output_tokens": 95,
+        "server_tool_use": null,
+        "service_tier": "standard"
+      },
+      "content": [
+        {
+          "id": "toolu_01V8NL61m9LFZ2J6EE9iKTEG",
+          "caller": {
+            "type": "direct"
+          },
+          "input": {
+            "query": "Johann August Ephraim Goeze tardigrades Kleiner Wasserbär"
+          },
+          "name": "search_wikipedia",
+          "type": "tool_use"
+        }
+      ],
+      "tool_results": [
+        {
+          "type": "tool_result",
+          "tool_use_id": "toolu_01V8NL61m9LFZ2J6EE9iKTEG",
+          "content": {
+            "query": "Johann August Ephraim Goeze tardigrades Kleiner Wasserbär",
+            "did_you_mean": null,
+            "results": [
+              {
+                "title": "Johann August Ephraim Goeze",
+                "description": "German entomologist (1731 – 1793)",
+                "url": "https://en.wikipedia.org/wiki/Johann_August_Ephraim_Goeze",
+                "lead": "Johann August Ephraim Goeze (German: [joˈhan ˈʔaʊɡʊst ˈʔeːfʁa.ɪm ˈɡœtsə]; 28 May 1731 – 27 June 1793) was a German pastor and zoologist, born in Aschersleben. He translated numerous works on zoology into German and conducted microscopic observations on organisms. He is best known for the discovery of tardigrades in 1773, which he called \"water bears\".",
+                "matched_section": null,
+                "section_url": null,
+                "section_content": null,
+                "sections": [
+                  "Life and work",
+                  "Works"
+                ]
+              },
+              {
+                "title": "Tardigrade",
+                "description": "Phylum of microscopic animals",
+                "url": "https://en.wikipedia.org/wiki/Tardigrade",
+                "lead": "Tardigrades ( ), also known as water bears or moss piglets, are a phylum of eight-legged segmented micro-animals. They were first described by the German zoologist Johann August Ephraim Goeze in 1773, who called them Kleiner Wasserbär 'little water bear'. In 1776, the Italian biologist Lazzaro Spallanzani named them Tardigrada, which means 'slow walkers'.\nTardigrades live in diverse regions of Earth's biosphere – mountaintops, the deep sea, tropical rainforests, and the Antarctic. They are among the most resilient animals known, with individual species able to survive severe conditions, such as exposure to extreme temperatures, extreme pressures (both high and low), air deprivation, radiation, dehydration, and starvation – that would quickly kill most other forms of life. Tardigrades have survived exposure to outer space.\nThere are about 1,500 known species in the phylum Tardigrada, a part of the superphylum Ecdysozoa. The earliest known fossil is from the Cambrian, some 500 million years ago. They lack several of the Hox genes found in arthropods, and the middle region of the body corresponding to an arthropod's thorax and abdomen. Instead, most of their body is homologous to an a […truncated]",
+                "matched_section": null,
+                "section_url": null,
+                "section_content": null,
+                "sections": [
+                  "Description",
+                  "Body structure",
+                  "Nervous system and senses",
+                  "Locomotion",
+                  "Feeding and excretion",
+                  "Reproduction and life cycle",
+                  "Ecology and life history",
+                  "Environmental tolerance",
+                  "Dehydrated 'tun' state",
+                  "Surviving other stresses",
+                  "Exposure to space",
+                  "Damage protection proteins",
+                  "Taxonomic history",
+                  "Evolution",
+                  "Evolutionary history",
+                  "Genomics",
+                  "Phylogeny",
+                  "In culture and society",
+                  "Early 20th century beginnings",
+                  "Popularity",
+                  "From science to popular culture"
+                ]
+              },
+              {
+                "title": "List of tardigrades of South Africa",
+                "description": "List of recorded species of the tardigrade fauna of South Africa",
+                "url": "https://en.wikipedia.org/wiki/List_of_tardigrades_of_South_Africa",
+                "lead": "The list of tardigrades of South Africa is a list of species that form a part of the phylum Tardigrada of the fauna of South Africa. The list follows the SANBI listing.\nTardigrades ( ), also known as water bears or moss piglets, are a phylum of eight-legged segmented micro-animals. They were first described by the German zoologist Johann August Ephraim Goeze in 1773, who called them Kleiner Wasserbär 'little water bear'. In 1776, the Italian biologist Lazzaro Spallanzani named them Tardigrada, which means 'slow walkers'.\nTardigrades live in diverse regions of Earth's biosphere – mountaintops, the deep sea, tropical rainforests, and the Antarctic. They are among the most resilient animals known, with individual species able to survive severe conditions, such as exposure to extreme temperatures, extreme pressures (both high and low), air deprivation, radiation, dehydration, and starvation – that would quickly kill most other forms of life. Tardigrades have survived exposure to outer space.\nThere are about 1,500 known species in the phylum Tardigrada, a part of the superphylum Ecdysozoa. The earliest known fossil is from the Cambrian, some 500 million years ago. They lack several of t […truncated]",
+                "matched_section": null,
+                "section_url": null,
+                "section_content": null,
+                "sections": [
+                  "Class Heterotardigrada",
+                  "Order Echiniscoidea",
+                  "Family Echiniscidae",
+                  "Class Eutardigrada",
+                  "Order Parachela",
+                  "Family Hypsibiidae",
+                  "Family Calohypsibiidae",
+                  "Family Macrobiotidae",
+                  "Order Apochela",
+                  "Family Milnesiidae"
+                ]
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "turn": 1,
+      "stop_reason": "end_turn",
+      "usage": {
+        "cache_creation": {
+          "ephemeral_1h_input_tokens": 0,
+          "ephemeral_5m_input_tokens": 3593
+        },
+        "cache_creation_input_tokens": 3593,
+        "cache_read_input_tokens": 0,
+        "inference_geo": "global",
+        "input_tokens": 1,
+        "output_tokens": 196,
+        "server_tool_use": null,
+        "service_tier": "standard"
+      },
+      "content": [
+        {
+          "citations": null,
+          "text": "Johann August Ephraim Goeze first described tardigrades in **1773**, calling them *Kleiner Wasserbär* (\"little water bear\"). [Tardigrade](https://en.wikipedia.org/wiki/Tardigrade) [Johann August Ephraim Goeze](https://en.wikipedia.org/wiki/Johann_August_Ephraim_Goeze)\n\n## Sources\n- https://en.wikipedia.org/wiki/Tardigrade\n- https://en.wikipedia.org/wiki/Johann_August_Ephraim_Goeze",
+          "type": "text"
+        }
+      ],
+      "tool_results": null
+    }
+  ],
+  "trajectory_path": "/Users/bwh/workdir/git-box/ant-prompt-takehome/trajectories/20260503-231355-in-what-year-did-johann-august-ephraim-goeze-first-describe-.json"
+}

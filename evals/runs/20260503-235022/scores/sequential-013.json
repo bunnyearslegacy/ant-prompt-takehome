@@ -1,0 +1,5 @@
+{
+  "correctness": "pass",
+  "faithfulness": "fail",
+  "reasoning": "The answer is factually correct (Pierre Curie was born in Paris). However, the Pierre Curie Wikipedia article returned in the tool results does not explicitly mention Paris as his birthplace in the retrieved content, yet the agent cites it as if it does. The agent even acknowledges this uncertainty in its reasoning but still makes the citation claim. Since the cited URL's content does not support the specific claim about Paris as birthplace, faithfulness fails."
+}

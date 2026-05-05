@@ -1,0 +1,5 @@
+{
+  "correctness": "pass",
+  "faithfulness": "pass",
+  "reasoning": "The agent correctly identified Georgia as the answer through proper sequential reasoning: Petrosian (1963-1969 champion) lost to Spassky, who lost to Fischer in 1972. The Wikipedia article on Tigran Petrosian confirms he was born in Tbilisi, Georgian SSR (present-day Georgia), and the citation URL appeared in the tool results with matching content."
+}

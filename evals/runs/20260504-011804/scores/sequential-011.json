@@ -1,0 +1,5 @@
+{
+  "correctness": "pass",
+  "faithfulness": "pass",
+  "reasoning": "The agent correctly identified Australia as the 2003 Cricket World Cup winner, Ricky Ponting as captain, and Tasmania as his home state/birthplace. The citations are properly sourced: the 2003 Cricket World Cup final article confirms Ponting led Australia, and the Ricky Ponting Wikipedia article confirms his home state is Tasmania. Both URLs appeared in the tool results and support the claims made."
+}

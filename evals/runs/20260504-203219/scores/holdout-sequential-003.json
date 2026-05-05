@@ -1,0 +1,5 @@
+{
+  "correctness": "pass",
+  "faithfulness": "pass",
+  "reasoning": "The agent correctly identified John of Austria as the Holy League fleet commander at Lepanto, and correctly stated he was born in Regensburg, Bavaria. All three citations reference URLs that appeared in the tool results, and the content of those pages supports the claims made."
+}

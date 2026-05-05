@@ -1,0 +1,1116 @@
+{
+  "question": "Who succeeded — as Astronomer Royal — the English astronomer for whom the famous periodic comet that next returns to perihelion in 2061 is named?",
+  "answer": "I have all the information I need.\n\n## Answer\n\nThe famous periodic comet that next returns to perihelion in 2061 is **Halley's Comet**, named after the English astronomer **Edmond Halley**, who was the second Astronomer Royal in Britain, succeeding John Flamsteed in 1720 [Edmond Halley](https://en.wikipedia.org/wiki/Edmond_Halley).\n\nHalley was succeeded as Astronomer Royal by **James Bradley**, who served as the third Astronomer Royal from 1742. Bradley is best known for his discoveries of the aberration of light and the nutation of Earth's axis [James Bradley — Biography](https://en.wikipedia.org/wiki/James_Bradley#Biography).\n\n## Sources\n- https://en.wikipedia.org/wiki/Edmond_Halley\n- https://en.wikipedia.org/wiki/James_Bradley",
+  "stop_reason": "end_turn",
+  "turns": 4,
+  "model": "claude-opus-4-7",
+  "timestamp": "2026-05-03T23:18:29",
+  "transcript": [
+    {
+      "turn": 0,
+      "stop_reason": "tool_use",
+      "usage": {
+        "cache_creation": {
+          "ephemeral_1h_input_tokens": 0,
+          "ephemeral_5m_input_tokens": 0
+        },
+        "cache_creation_input_tokens": 0,
+        "cache_read_input_tokens": 0,
+        "inference_geo": "global",
+        "input_tokens": 1807,
+        "output_tokens": 126,
+        "server_tool_use": null,
+        "service_tier": "standard"
+      },
+      "content": [
+        {
+          "citations": null,
+          "text": "The comet is Halley's Comet, named after Edmond Halley. I need to find who succeeded him as Astronomer Royal.",
+          "type": "text"
+        },
+        {
+          "id": "toolu_01D6Tw5gLpoYT6aKf8xDUb9T",
+          "caller": {
+            "type": "direct"
+          },
+          "input": {
+            "query": "Edmond Halley Astronomer Royal successor"
+          },
+          "name": "search_wikipedia",
+          "type": "tool_use"
+        }
+      ],
+      "tool_results": [
+        {
+          "type": "tool_result",
+          "tool_use_id": "toolu_01D6Tw5gLpoYT6aKf8xDUb9T",
+          "content": {
+            "query": "Edmond Halley Astronomer Royal successor",
+            "did_you_mean": "edmond harley astronomer royal succession",
+            "results": [
+              {
+                "title": "Halley Research Station",
+                "description": "Antarctic research facility on the Brunt Ice Shelf",
+                "url": "https://en.wikipedia.org/wiki/Halley_Research_Station",
+                "lead": "Halley Research Station is a research facility in Antarctica on the Brunt Ice Shelf operated by the British Antarctic Survey (BAS). The base was established in 1956 to study the Earth's atmosphere. Measurements from Halley led to the discovery of the ozone hole in 1985.\nThe current base is the sixth in a line of structures and includes design elements intended to overcome the challenge of building on a floating ice shelf without being buried and crushed by snow. As of 2020, the base has been left unstaffed through winter since 2017, due to concerns over the propagation of an ice crack and how this might cut off the evacuation route in an emergency. \nThe Halley Bay Important Bird Area with its emperor penguin colony lies in the vicinity of the base.",
+                "matched_section": "Halley I",
+                "section_url": "https://en.wikipedia.org/wiki/Halley_Research_Station#Halley_I",
+                "section_content": "Built: 1956\n1956: Main structure\n1961: Main living hut\n1964: Office block on surface\nAbandoned: 1968\nStructure: Timber hut",
+                "sections": [
+                  "History",
+                  "The buildings",
+                  "Halley I",
+                  "Halley II",
+                  "Halley III",
+                  "Halley IV",
+                  "Halley V",
+                  "Halley VI",
+                  "Design competition",
+                  "Design elements",
+                  "Relocation",
+                  "Climate",
+                  "Inhabitants",
+                  "Winter crew",
+                  "Base life",
+                  "In popular culture"
+                ]
+              },
+              {
+                "title": "De motu corporum in gyrum",
+                "description": "1684 document by Isaac Newton containing mathematical derivations of Kepler's laws",
+                "url": "https://en.wikipedia.org/wiki/De_motu_corporum_in_gyrum",
+                "lead": "De motu corporum in gyrum (from Latin: \"On the motion of bodies in an orbit\"; abbreviated De Motu) is the presumed title of a manuscript by Isaac Newton sent to Edmond Halley in November 1684. The manuscript was prompted by a visit from Halley earlier that year when he had questioned Newton about problems then occupying the minds of Halley and his scientific circle in London, including Sir Christopher Wren and Robert Hooke.\nThis manuscript gave important mathematical derivations relating to the three relations now known as \"Kepler's laws of planetary motion\" (before Newton's work, these had not been generally regarded as scientific laws).  Halley reported the communication from Newton to the Royal Society on 10 December 1684 (Old Style). After further encouragement from Halley, Newton developed the ideas outlined by De Motu into his book Philosophiæ Naturalis Principia Mathematica.",
+                "matched_section": "Halley's question",
+                "section_url": "https://en.wikipedia.org/wiki/De_motu_corporum_in_gyrum#Halley's_question",
+                "section_content": "The details of Edmund Halley's visit to Newton in 1684 are known to us only from reminiscences of thirty to forty years later. According to one of these reminiscences, Halley asked Newton, \"what he thought the Curve would be that would be described by the Planets supposing the force of attraction towards the Sun to be reciprocal to the square of their distance from it.\"\nAnother version of the question was given by Newton himself, but also about thirty years after the event: he wrote that Halley, asking him \"if I knew what figure the Planets described in their Orbs about the Sun was very desirous to have my Demonstration\" In light of these differing reports, both produced from old memories, it is hard to know exactly what words Halley used.",
+                "sections": [
+                  "Contents",
+                  "Theorem 1",
+                  "Theorem 2",
+                  "Theorem 3",
+                  "Theorem 4",
+                  "Commentaries on the contents",
+                  "Halley's question",
+                  "Role of Robert Hooke"
+                ]
+              },
+              {
+                "title": "History of astronomy",
+                "description": null,
+                "url": "https://en.wikipedia.org/wiki/History_of_astronomy",
+                "lead": "The history of astronomy focuses on the efforts of civilizations to understand the universe beyond earth's atmosphere. Astronomy is one of the oldest natural sciences, achieving a high level of success in the second half of the first millennium. Astronomy has origins in the religious, mythological, cosmological, calendrical, and astrological beliefs and practices of prehistory. Early astronomical records date back to the Babylonians around 1000 BC. There is also astronomical evidence of interest from early Chinese, Central American and North European cultures.\nAstronomy was used by early cultures for timekeeping, navigation, spiritual and religious practices, and agricultural planning. Ancient astronomers observed and charted the skies in an effort to learn about the workings of the universe. During the Renaissance Period, revolutionary ideas emerged about astronomy. One such idea was contributed in 1543 by Polish astronomer Nicolaus Copernicus, who developed a heliocentric model that depicted the planets orbiting the Sun. This was the start of the Copernican Revolution, with the invention of the telescope in 1608 playing a key part. Later developments included the reflecting teles […truncated]",
+                "matched_section": null,
+                "section_url": null,
+                "section_content": null,
+                "sections": [
+                  "Prehistory",
+                  "Ancient times",
+                  "Mesopotamia",
+                  "India",
+                  "Greece and Hellenistic world",
+                  "Ptolemaic system",
+                  "Egypt",
+                  "China",
+                  "Mesoamerica",
+                  "Middle Ages",
+                  "Middle East",
+                  "Western Europe",
+                  "Renaissance and Early Modern Europe",
+                  "Copernican Revolution",
+                  "Galileo",
+                  "Completing the Solar System",
+                  "Stellar astronomy",
+                  "Modern astronomy",
+                  "19th century",
+                  "20th century"
+                ]
+              },
+              {
+                "title": "Prime meridian",
+                "description": "Line of longitude, at which longitude is defined to be 0°",
+                "url": "https://en.wikipedia.org/wiki/Prime_meridian",
+                "lead": "A prime meridian is a meridian (a line of longitude) in a geographic coordinate system at which longitude is defined to be 0°. On a spheroid, a prime meridian and its anti-meridian (the 180th meridian in a 360-degree system) form a great ellipse. This divides the body (e.g. Earth) into two hemispheres: the Eastern Hemisphere and the Western Hemisphere (for an east-west notational system). Unlike the equator, which also divides a spherical celestial body into two hemispheres, the prime meridian is astronomically arbitrary. For each of Earth's historic prime meridians, various conventions have been used or advocated in different regions throughout history, but none (unlike the prime meridian of Mars) have a basis in physical geography. Earth's current international standard prime meridian is the IERS Reference Meridian. It is derived, but differs slightly, from the Greenwich Meridian, the previous standard. \n\nLongitudes for the Earth and Moon are measured from their prime meridian (at 0°) to 180° east and west. For all other Solar System bodies, longitude is measured from 0° (their prime meridian) to 360°. West longitudes are used if the rotation of the body is prograde (or 'direct', […truncated]",
+                "matched_section": null,
+                "section_url": null,
+                "section_content": null,
+                "sections": [
+                  "History",
+                  "International prime meridian",
+                  "Prime meridian at Greenwich",
+                  "IERS Reference Meridian",
+                  "List of places",
+                  "Prime meridian on other celestial bodies",
+                  "List of historic prime meridians on Earth"
+                ]
+              },
+              {
+                "title": "Isaac Newton",
+                "description": "English polymath (1642–1727)",
+                "url": "https://en.wikipedia.org/wiki/Isaac_Newton",
+                "lead": "Sir Isaac Newton ( ; 4 January [O.S. 25 December] 1643 – 31 March [O.S. 20 March] 1727) was an English polymath who was a mathematician, physicist, astronomer, alchemist, theologian, author and inventor. He was a key figure in the Scientific Revolution and the Enlightenment that followed. His book Philosophiæ Naturalis Principia Mathematica (Mathematical Principles of Natural Philosophy), first published in 1687, achieved the first great unification in physics and established classical mechanics. Newton also made seminal contributions to optics, and shares credit with the German mathematician Gottfried Wilhelm Leibniz for formulating infinitesimal calculus, although he developed calculus years before Leibniz. Newton contributed to and refined the scientific method, and his work is considered the most influential in bringing forth modern science.\nIn the Principia, Newton formulated the laws of motion and universal gravitation that formed the dominant scientific viewpoint for centuries until it was superseded by the theory of relativity. While this is the case, his laws still serve as excellent approximations for the vast majority of physical phenomena involving low speeds (much less […truncated]",
+                "matched_section": "Royal Mint",
+                "section_url": "https://en.wikipedia.org/wiki/Isaac_Newton#Royal_Mint",
+                "section_content": "In the 1690s, Newton wrote a number of religious tracts dealing with the literal and symbolic interpretation of the Bible. A manuscript Newton sent to John Locke in which he disputed the fidelity of 1 John 5:7—the Johannine Comma—and its fidelity to the original manuscripts of the New Testament, remained unpublished until 1785.\nNewton was also a member of the Parliament of England for Cambridge University in 1689 and 1701, but according to some accounts his only comments were to complain about a cold draught in the chamber and request that the window be closed. He was, however, noted by the Cambridge diarist Abraham de la Pryme to have rebuked students who were frightening locals by claiming that a house was haunted.\nNewton moved to London to take up the post of Warden of the Mint during the reign of King William III in 1696, a position that he had obtained through the patronage of Charles Montagu, 1st Earl of Halifax, then Chancellor of the Exchequer. He took charge of England's great recoining, clashed with Robert Lucas, 3rd Baron Lucas of Shenfield, the Governor of the Tower, and secured the job of deputy comptroller of the temporary Chester branch for Edmond Halley. Newton became perhaps the best-known Master of the Mint upon the death of Thomas Neale in 1699, a position he held for the last 30 years of his life. These appointments were intended as sinecures, but Newton took them seriously. He retired from his Cambridge duties in 1701, and exercised his authority to reform the currency and punish clippers and counterfeiters.\nAs Warden, and afterwards as Master, of the Royal Mint, Newton estimated that 20 per cent of the coins taken in during the Great Recoinage of 1696 were counterfeit. Counterfeiting was high treason, punishable by the felon being hanged, drawn and quartered. Despite this, convicting even the most flagrant criminals could be extremely difficult, but Newton proved equal to the task.\nDisguised as a habitué of bars and taverns, he gathered much of that evidence himself. For all the barriers placed to prosecution, and separating the branches of government, English law still had ancient and formidable customs of authority. Newton had himself made a justice of the peace in all the home counties. A draft letter regarding the matter is included in Newton's personal first edition of Philosophiæ Naturalis Principia Mathematica, which he must have been amending at the time. Then he conducted more than 100 cross-examinations of witnesses, informers, and suspects between June 1698 and Christmas 1699. He successfully prosecuted 28 coiners, including the serial counterfeiter William Chaloner, who was hanged.\nBeyond prosecuting counterfeiters, he improved minting technology and reduced the standard deviation of the weight of guineas from 1.3 grams to 0.75 grams. Starting in 1707, Newton introduced the practice of testing a small sample of coins, a pound in weight, in the trial of the pyx, which helped to reduce the size of admissible error. […later content omitted]",
+                "sections": [
+                  "Early life",
+                  "The King's School",
+                  "University of Cambridge",
+                  "Revision of Geographia Generalis",
+                  "Scientific studies",
+                  "Mathematics",
+                  "Optics",
+                  "Philosophiæ Naturalis Principia Mathematica",
+                  "Other significant work",
+                  "Philosophy of science",
+                  "Later life",
+                  "Royal Mint",
+                  "Knighthood",
+                  "Wealth",
+                  "Death",
+                  "Personality",
+                  "Theology",
+                  "Religious views",
+                  "Religious thought",
+                  "Alchemy",
+                  "Legacy",
+                  "Recognition",
+                  "Apple story",
+                  "Commemorations",
+                  "The Enlightenment",
+                  "Works",
+                  "Published in his lifetime",
+                  "Published posthumously",
+                  "Primary",
+                  "Alchemy further reading",
+                  "Religion",
+                  "Science",
+                  "Digital archives"
+                ]
+              },
+              {
+                "title": "Savilian Professor of Geometry",
+                "description": "Mathematics professorship at the University of Oxford",
+                "url": "https://en.wikipedia.org/wiki/Savilian_Professor_of_Geometry",
+                "lead": "The position of Savilian Professor of Geometry  was established at the University of Oxford in 1619. It was founded (at the same time as the Savilian Professorship of Astronomy) by Sir Henry Savile, a mathematician and classical scholar who was Warden of Merton College, Oxford, and Provost of Eton College, reacting to what has been described by one 20th-century mathematician as \"the wretched state of mathematical studies in England\" at that time. He appointed Henry Briggs as the first professor. Edward Titchmarsh (professor 1931–63) said when applying that he was not prepared to lecture on geometry, and the requirement was removed from the duties of the post to enable his appointment, although the title of the chair was not changed. The two Savilian chairs have been linked with professorial fellowships at New College, Oxford, since the late 19th century. Before then, for over 175 years until the middle of the 19th century, the geometry professors had an official residence adjoining the college in New College Lane.\nThere have been 20 professors; Frances Kirwan, the current (as of 2020) and first female holder of the chair, was appointed in 2017. The post has been held by a number of […truncated]",
+                "matched_section": null,
+                "section_url": null,
+                "section_content": null,
+                "sections": [
+                  "Foundation and duties",
+                  "Appointment",
+                  "Professors' house",
+                  "List of professors"
+                ]
+              },
+              {
+                "title": "Gravity",
+                "description": "Attraction of masses and energy",
+                "url": "https://en.wikipedia.org/wiki/Gravity",
+                "lead": "In physics, gravity (from Latin  gravitas 'weight'), also known as gravitation or a gravitational interaction, is a fundamental interaction, which may be described as the force that draws material objects towards each other.\nThe gravitational attraction between clouds of primordial hydrogen and clumps of dark matter in the early universe caused the hydrogen gas to coalesce, eventually condensing and fusing to form stars. At larger scales this resulted in galaxies and clusters, so gravity is a primary driver for the large-scale structures in the universe. Gravity has an infinite range, although its effects become weaker as objects get farther away.\nGravity is described by the general theory of relativity, proposed by Albert Einstein in 1915, which describes gravity in terms of the curvature of spacetime, caused by the uneven distribution of mass. The most extreme example of this curvature of spacetime is a black hole, from which nothing—not even light—can escape once past the black hole's event horizon. However, for most applications, gravity is sufficiently well approximated by Newton's law of universal gravitation, which describes gravity as an attractive force between any two bod […truncated]",
+                "matched_section": null,
+                "section_url": null,
+                "section_content": null,
+                "sections": [
+                  "Characterization",
+                  "History",
+                  "Ancient world",
+                  "Scientific Revolution",
+                  "Newton's theory of gravitation",
+                  "Einstein's general relativity",
+                  "On Earth",
+                  "Gravity wave",
+                  "Orbits",
+                  "Astrophysics",
+                  "Stars and black holes",
+                  "Gravitational radiation",
+                  "Dark matter",
+                  "Gravitational lensing",
+                  "Speed of gravity",
+                  "Anomalies and discrepancies",
+                  "Models",
+                  "Newtonian action-at-a-distance",
+                  "Gravitational field",
+                  "Action principles",
+                  "General relativity",
+                  "Constraints",
+                  "General characteristics",
+                  "Einstein field equations",
+                  "Solutions",
+                  "Tests of general relativity",
+                  "Gravity and quantum mechanics",
+                  "Alternative theories"
+                ]
+              },
+              {
+                "title": "John Harrison",
+                "description": "English clockmaker (1693–1776)",
+                "url": "https://en.wikipedia.org/wiki/John_Harrison",
+                "lead": "John Harrison (3 April [O.S. 24 March] 1693 – 24 March 1776) was an English carpenter and clockmaker who invented the marine chronometer, a long-sought-after device for solving the problem of how to calculate longitude while at sea.\nHarrison's solution revolutionized navigation and greatly increased the safety of long-distance sea travel. The problem he solved had been considered so important following the Scilly naval disaster of 1707 that the British Parliament was offering financial rewards of up to £20,000 (equivalent to £3.83 million in 2025) under the 1714 Longitude Act, though Harrison never received the full reward due to political rivalries. He presented his first design in 1730, and worked over many years on improved designs, making several advances in time-keeping technology, finally turning to what were called sea watches. Harrison gained support from the Longitude Board in building and testing his designs. Towards the end of his life, he received recognition and a reward from Parliament.",
+                "matched_section": null,
+                "section_url": null,
+                "section_content": null,
+                "sections": [
+                  "Early life",
+                  "Longitude problem",
+                  "First three marine timekeepers",
+                  "Longitude watches",
+                  "\"Jefferys\" watch",
+                  "H4",
+                  "Death and memorials",
+                  "Later history",
+                  "In literature, television, drama and music",
+                  "Works"
+                ]
+              },
+              {
+                "title": "Sydney Observatory",
+                "description": "Historic site in New South Wales, Australia",
+                "url": "https://en.wikipedia.org/wiki/Sydney_Observatory",
+                "lead": "The Sydney Observatory is a heritage-listed meteorological station, astronomical observatory, function venue, science museum, and education facility located on Observatory Hill at Upper Fort Street, in the inner city Sydney suburb of Millers Point in the City of Sydney local government area of New South Wales, Australia. It was designed by William Weaver (plans) and Alexander Dawson (supervision) and built from 1857 to 1859 by Charles Bingemann & Ebenezer Dewar. It is also known as The Sydney Observatory; Observatory; Fort Phillip; Windmill Hill; and Flagstaff Hill. It was added to the New South Wales State Heritage Register on 22 December 2000.\nThe site was formerly a defence fort, semaphore station, time ball station, meteorological station, observatory and windmills. The site evolved from a fort built on 'Windmill Hill' in the early 19th century to an observatory within the following 100 years. It is now a working museum where evening visitors can observe the stars and planets through a modern 40-centimetre (16 in) Schmidt-Cassegrain telescope and an historic 29-centimetre (11 in) refractor telescope built in 1874, the oldest telescope in Australia in regular use.",
+                "matched_section": null,
+                "section_url": null,
+                "section_content": null,
+                "sections": [
+                  "History",
+                  "Early use of the site",
+                  "Observatory",
+                  "Construction of an observatory",
+                  "Operations, 1858 to 1980s",
+                  "Disestablishment as a functioning observatory",
+                  "Georg Merz and Sons, vintage 7.25-inch refracting telescope",
+                  "Description",
+                  "Modifications and dates",
+                  "Heritage listing",
+                  "Attribution"
+                ]
+              },
+              {
+                "title": "1705",
+                "description": "Calendar year",
+                "url": "https://en.wikipedia.org/wiki/1705",
+                "lead": "1705 (MDCCV) was a common year starting on Thursday of the Gregorian calendar and a common year starting on Monday of the Julian calendar, the 1705th year of the Common Era (CE) and Anno Domini (AD) designations, the 705th  year of the 2nd millennium, the 5th  year of the 18th century, and the  6th   year of the 1700s decade. As of the start of 1705, the Gregorian calendar was 11 days ahead of the Julian calendar, which remained in localized use until 1923.   In the Swedish calendar it was a common year starting on Sunday, one day ahead of the Julian and ten days behind the Gregorian calendar.",
+                "matched_section": null,
+                "section_url": null,
+                "section_content": null,
+                "sections": [
+                  "Events",
+                  "January–March",
+                  "April–June",
+                  "July–September",
+                  "October–December",
+                  "Date unknown",
+                  "Births",
+                  "Deaths"
+                ]
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "turn": 1,
+      "stop_reason": "tool_use",
+      "usage": {
+        "cache_creation": {
+          "ephemeral_1h_input_tokens": 0,
+          "ephemeral_5m_input_tokens": 9002
+        },
+        "cache_creation_input_tokens": 9002,
+        "cache_read_input_tokens": 0,
+        "inference_geo": "global",
+        "input_tokens": 1,
+        "output_tokens": 101,
+        "server_tool_use": null,
+        "service_tier": "standard"
+      },
+      "content": [
+        {
+          "citations": null,
+          "text": "Let me search directly for the list of Astronomers Royal.",
+          "type": "text"
+        },
+        {
+          "id": "toolu_01RTtqDA1n9kG6Vp514nfnyg",
+          "caller": {
+            "type": "direct"
+          },
+          "input": {
+            "query": "List of Astronomers Royal Halley successor"
+          },
+          "name": "search_wikipedia",
+          "type": "tool_use"
+        }
+      ],
+      "tool_results": [
+        {
+          "type": "tool_result",
+          "tool_use_id": "toolu_01RTtqDA1n9kG6Vp514nfnyg",
+          "content": {
+            "query": "List of Astronomers Royal Halley successor",
+            "did_you_mean": "list of astronomers royal harley succession",
+            "results": [
+              {
+                "title": "Halley Research Station",
+                "description": "Antarctic research facility on the Brunt Ice Shelf",
+                "url": "https://en.wikipedia.org/wiki/Halley_Research_Station",
+                "lead": "Halley Research Station is a research facility in Antarctica on the Brunt Ice Shelf operated by the British Antarctic Survey (BAS). The base was established in 1956 to study the Earth's atmosphere. Measurements from Halley led to the discovery of the ozone hole in 1985.\nThe current base is the sixth in a line of structures and includes design elements intended to overcome the challenge of building on a floating ice shelf without being buried and crushed by snow. As of 2020, the base has been left unstaffed through winter since 2017, due to concerns over the propagation of an ice crack and how this might cut off the evacuation route in an emergency. \nThe Halley Bay Important Bird Area with its emperor penguin colony lies in the vicinity of the base.",
+                "matched_section": "Halley I",
+                "section_url": "https://en.wikipedia.org/wiki/Halley_Research_Station#Halley_I",
+                "section_content": "Built: 1956\n1956: Main structure\n1961: Main living hut\n1964: Office block on surface\nAbandoned: 1968\nStructure: Timber hut",
+                "sections": [
+                  "History",
+                  "The buildings",
+                  "Halley I",
+                  "Halley II",
+                  "Halley III",
+                  "Halley IV",
+                  "Halley V",
+                  "Halley VI",
+                  "Design competition",
+                  "Design elements",
+                  "Relocation",
+                  "Climate",
+                  "Inhabitants",
+                  "Winter crew",
+                  "Base life",
+                  "In popular culture"
+                ]
+              },
+              {
+                "title": "History of astronomy",
+                "description": null,
+                "url": "https://en.wikipedia.org/wiki/History_of_astronomy",
+                "lead": "The history of astronomy focuses on the efforts of civilizations to understand the universe beyond earth's atmosphere. Astronomy is one of the oldest natural sciences, achieving a high level of success in the second half of the first millennium. Astronomy has origins in the religious, mythological, cosmological, calendrical, and astrological beliefs and practices of prehistory. Early astronomical records date back to the Babylonians around 1000 BC. There is also astronomical evidence of interest from early Chinese, Central American and North European cultures.\nAstronomy was used by early cultures for timekeeping, navigation, spiritual and religious practices, and agricultural planning. Ancient astronomers observed and charted the skies in an effort to learn about the workings of the universe. During the Renaissance Period, revolutionary ideas emerged about astronomy. One such idea was contributed in 1543 by Polish astronomer Nicolaus Copernicus, who developed a heliocentric model that depicted the planets orbiting the Sun. This was the start of the Copernican Revolution, with the invention of the telescope in 1608 playing a key part. Later developments included the reflecting teles […truncated]",
+                "matched_section": null,
+                "section_url": null,
+                "section_content": null,
+                "sections": [
+                  "Prehistory",
+                  "Ancient times",
+                  "Mesopotamia",
+                  "India",
+                  "Greece and Hellenistic world",
+                  "Ptolemaic system",
+                  "Egypt",
+                  "China",
+                  "Mesoamerica",
+                  "Middle Ages",
+                  "Middle East",
+                  "Western Europe",
+                  "Renaissance and Early Modern Europe",
+                  "Copernican Revolution",
+                  "Galileo",
+                  "Completing the Solar System",
+                  "Stellar astronomy",
+                  "Modern astronomy",
+                  "19th century",
+                  "20th century"
+                ]
+              },
+              {
+                "title": "De motu corporum in gyrum",
+                "description": "1684 document by Isaac Newton containing mathematical derivations of Kepler's laws",
+                "url": "https://en.wikipedia.org/wiki/De_motu_corporum_in_gyrum",
+                "lead": "De motu corporum in gyrum (from Latin: \"On the motion of bodies in an orbit\"; abbreviated De Motu) is the presumed title of a manuscript by Isaac Newton sent to Edmond Halley in November 1684. The manuscript was prompted by a visit from Halley earlier that year when he had questioned Newton about problems then occupying the minds of Halley and his scientific circle in London, including Sir Christopher Wren and Robert Hooke.\nThis manuscript gave important mathematical derivations relating to the three relations now known as \"Kepler's laws of planetary motion\" (before Newton's work, these had not been generally regarded as scientific laws).  Halley reported the communication from Newton to the Royal Society on 10 December 1684 (Old Style). After further encouragement from Halley, Newton developed the ideas outlined by De Motu into his book Philosophiæ Naturalis Principia Mathematica.",
+                "matched_section": "Halley's question",
+                "section_url": "https://en.wikipedia.org/wiki/De_motu_corporum_in_gyrum#Halley's_question",
+                "section_content": "The details of Edmund Halley's visit to Newton in 1684 are known to us only from reminiscences of thirty to forty years later. According to one of these reminiscences, Halley asked Newton, \"what he thought the Curve would be that would be described by the Planets supposing the force of attraction towards the Sun to be reciprocal to the square of their distance from it.\"\nAnother version of the question was given by Newton himself, but also about thirty years after the event: he wrote that Halley, asking him \"if I knew what figure the Planets described in their Orbs about the Sun was very desirous to have my Demonstration\" In light of these differing reports, both produced from old memories, it is hard to know exactly what words Halley used.",
+                "sections": [
+                  "Contents",
+                  "Theorem 1",
+                  "Theorem 2",
+                  "Theorem 3",
+                  "Theorem 4",
+                  "Commentaries on the contents",
+                  "Halley's question",
+                  "Role of Robert Hooke"
+                ]
+              },
+              {
+                "title": "Astronomy",
+                "description": "Scientific study of celestial objects",
+                "url": "https://en.wikipedia.org/wiki/Astronomy",
+                "lead": "Astronomy is a natural science that studies celestial objects and the phenomena that occur in the cosmos. It uses mathematics, physics, and chemistry to explain their origin and their overall evolution. Objects of interest include planets, moons, stars, nebulae, galaxies, meteoroids, asteroids, and comets. Relevant phenomena include supernova explosions, gamma ray bursts, quasars, blazars, pulsars, and cosmic microwave background radiation. More generally, astronomy studies everything that originates beyond Earth's atmosphere. Cosmology is the branch of astronomy that studies the universe as a whole.\nAstronomy is one of the oldest natural sciences. The early civilizations in recorded history made methodical observations of the night sky. These include the Egyptians, Babylonians, Greeks, Indians, Chinese, Maya, and many ancient indigenous peoples of the Americas. In the past, astronomy included disciplines as diverse as astrometry, celestial navigation, observational astronomy, and the making of calendars.\nAstronomy is one of the few sciences in which amateurs play an active role. This is especially true for the discovery and observation of transient events. Amateur astronomers have […truncated]",
+                "matched_section": "Use of terms \"astronomy\" and \"astrophysics\"",
+                "section_url": "https://en.wikipedia.org/wiki/Astronomy#Use_of_terms_\"astronomy\"_and_\"astrophysics\"",
+                "section_content": "\"Astronomy\" and \"astrophysics\" are broadly synonymous in modern usage. In dictionary definitions, \"astronomy\" is \"the study of objects and matter outside the Earth's atmosphere and of their physical and chemical properties\", while \"astrophysics\" is the branch of astronomy dealing with \"the behavior, physical properties, and dynamic processes of celestial objects and phenomena\". Sometimes, as in the introduction of the introductory textbook The Physical Universe by Frank Shu, \"astronomy\" means the qualitative study of the subject, whereas \"astrophysics\" is the physics-oriented version of the subject. Some fields, such as astrometry, are in this sense purely astronomy rather than also astrophysics. Research departments may use \"astronomy\" and \"astrophysics\" according to whether the department is historically affiliated with a physics department, and many professional astronomers have physics rather than astronomy degrees. Thus, in modern use, the two terms are often used interchangeably.",
+                "sections": [
+                  "Etymology",
+                  "Use of terms \"astronomy\" and \"astrophysics\"",
+                  "History",
+                  "Pre-historic",
+                  "Classical",
+                  "Post-classical",
+                  "Copernicus",
+                  "Early telescopic",
+                  "Galaxies",
+                  "Cosmology",
+                  "Observational astronomy",
+                  "Radio",
+                  "Infrared",
+                  "Optical",
+                  "Ultraviolet",
+                  "X-ray",
+                  "Gamma-ray",
+                  "Non-electromagnetic observation",
+                  "Astrometry and celestial mechanics",
+                  "Subfields by scale",
+                  "Physical cosmology",
+                  "Extragalactic",
+                  "Galactic",
+                  "Stellar",
+                  "Solar",
+                  "Planetary science",
+                  "Interdisciplinary subfields",
+                  "Astrochemistry",
+                  "Astrobiology",
+                  "Other",
+                  "Amateur",
+                  "Unsolved problems",
+                  "Lists"
+                ]
+              },
+              {
+                "title": "Isaac Newton",
+                "description": "English polymath (1642–1727)",
+                "url": "https://en.wikipedia.org/wiki/Isaac_Newton",
+                "lead": "Sir Isaac Newton ( ; 4 January [O.S. 25 December] 1643 – 31 March [O.S. 20 March] 1727) was an English polymath who was a mathematician, physicist, astronomer, alchemist, theologian, author and inventor. He was a key figure in the Scientific Revolution and the Enlightenment that followed. His book Philosophiæ Naturalis Principia Mathematica (Mathematical Principles of Natural Philosophy), first published in 1687, achieved the first great unification in physics and established classical mechanics. Newton also made seminal contributions to optics, and shares credit with the German mathematician Gottfried Wilhelm Leibniz for formulating infinitesimal calculus, although he developed calculus years before Leibniz. Newton contributed to and refined the scientific method, and his work is considered the most influential in bringing forth modern science.\nIn the Principia, Newton formulated the laws of motion and universal gravitation that formed the dominant scientific viewpoint for centuries until it was superseded by the theory of relativity. While this is the case, his laws still serve as excellent approximations for the vast majority of physical phenomena involving low speeds (much less […truncated]",
+                "matched_section": "Royal Mint",
+                "section_url": "https://en.wikipedia.org/wiki/Isaac_Newton#Royal_Mint",
+                "section_content": "In the 1690s, Newton wrote a number of religious tracts dealing with the literal and symbolic interpretation of the Bible. A manuscript Newton sent to John Locke in which he disputed the fidelity of 1 John 5:7—the Johannine Comma—and its fidelity to the original manuscripts of the New Testament, remained unpublished until 1785.\nNewton was also a member of the Parliament of England for Cambridge University in 1689 and 1701, but according to some accounts his only comments were to complain about a cold draught in the chamber and request that the window be closed. He was, however, noted by the Cambridge diarist Abraham de la Pryme to have rebuked students who were frightening locals by claiming that a house was haunted.\nNewton moved to London to take up the post of Warden of the Mint during the reign of King William III in 1696, a position that he had obtained through the patronage of Charles Montagu, 1st Earl of Halifax, then Chancellor of the Exchequer. He took charge of England's great recoining, clashed with Robert Lucas, 3rd Baron Lucas of Shenfield, the Governor of the Tower, and secured the job of deputy comptroller of the temporary Chester branch for Edmond Halley. Newton became perhaps the best-known Master of the Mint upon the death of Thomas Neale in 1699, a position he held for the last 30 years of his life. These appointments were intended as sinecures, but Newton took them seriously. He retired from his Cambridge duties in 1701, and exercised his authority to reform the currency and punish clippers and counterfeiters.\nAs Warden, and afterwards as Master, of the Royal Mint, Newton estimated that 20 per cent of the coins taken in during the Great Recoinage of 1696 were counterfeit. Counterfeiting was high treason, punishable by the felon being hanged, drawn and quartered. Despite this, convicting even the most flagrant criminals could be extremely difficult, but Newton proved equal to the task.\nDisguised as a habitué of bars and taverns, he gathered much of that evidence himself. For all the barriers placed to prosecution, and separating the branches of government, English law still had ancient and formidable customs of authority. Newton had himself made a justice of the peace in all the home counties. A draft letter regarding the matter is included in Newton's personal first edition of Philosophiæ Naturalis Principia Mathematica, which he must have been amending at the time. Then he conducted more than 100 cross-examinations of witnesses, informers, and suspects between June 1698 and Christmas 1699. He successfully prosecuted 28 coiners, including the serial counterfeiter William Chaloner, who was hanged.\nBeyond prosecuting counterfeiters, he improved minting technology and reduced the standard deviation of the weight of guineas from 1.3 grams to 0.75 grams. Starting in 1707, Newton introduced the practice of testing a small sample of coins, a pound in weight, in the trial of the pyx, which helped to reduce the size of admissible error. […later content omitted]",
+                "sections": [
+                  "Early life",
+                  "The King's School",
+                  "University of Cambridge",
+                  "Revision of Geographia Generalis",
+                  "Scientific studies",
+                  "Mathematics",
+                  "Optics",
+                  "Philosophiæ Naturalis Principia Mathematica",
+                  "Other significant work",
+                  "Philosophy of science",
+                  "Later life",
+                  "Royal Mint",
+                  "Knighthood",
+                  "Wealth",
+                  "Death",
+                  "Personality",
+                  "Theology",
+                  "Religious views",
+                  "Religious thought",
+                  "Alchemy",
+                  "Legacy",
+                  "Recognition",
+                  "Apple story",
+                  "Commemorations",
+                  "The Enlightenment",
+                  "Works",
+                  "Published in his lifetime",
+                  "Published posthumously",
+                  "Primary",
+                  "Alchemy further reading",
+                  "Religion",
+                  "Science",
+                  "Digital archives"
+                ]
+              },
+              {
+                "title": "Savilian Professor of Geometry",
+                "description": "Mathematics professorship at the University of Oxford",
+                "url": "https://en.wikipedia.org/wiki/Savilian_Professor_of_Geometry",
+                "lead": "The position of Savilian Professor of Geometry  was established at the University of Oxford in 1619. It was founded (at the same time as the Savilian Professorship of Astronomy) by Sir Henry Savile, a mathematician and classical scholar who was Warden of Merton College, Oxford, and Provost of Eton College, reacting to what has been described by one 20th-century mathematician as \"the wretched state of mathematical studies in England\" at that time. He appointed Henry Briggs as the first professor. Edward Titchmarsh (professor 1931–63) said when applying that he was not prepared to lecture on geometry, and the requirement was removed from the duties of the post to enable his appointment, although the title of the chair was not changed. The two Savilian chairs have been linked with professorial fellowships at New College, Oxford, since the late 19th century. Before then, for over 175 years until the middle of the 19th century, the geometry professors had an official residence adjoining the college in New College Lane.\nThere have been 20 professors; Frances Kirwan, the current (as of 2020) and first female holder of the chair, was appointed in 2017. The post has been held by a number of […truncated]",
+                "matched_section": null,
+                "section_url": null,
+                "section_content": null,
+                "sections": [
+                  "Foundation and duties",
+                  "Appointment",
+                  "Professors' house",
+                  "List of professors"
+                ]
+              },
+              {
+                "title": "Early life of Isaac Newton",
+                "description": null,
+                "url": "https://en.wikipedia.org/wiki/Early_life_of_Isaac_Newton",
+                "lead": "The following article is part of a biography of Sir Isaac Newton, the English mathematician and scientist, author of the Principia. It portrays the years after Newton's birth in 1643, his education, as well as his early scientific contributions, before the writing of his main work, the Principia Mathematica, in 1685.",
+                "matched_section": "Overview of Newton's life",
+                "section_url": "https://en.wikipedia.org/wiki/Early_life_of_Isaac_Newton#Overview_of_Newton's_life",
+                "section_content": "Sir Isaac Newton is known for many scientific findings. These discoveries include the laws of motion, the theory of gravity, and basic calculus. Although Newton was predominantly known for his discoveries in mathematics and physics, he also put much effort and study into chemistry, biblical history, and optics. One of Newton's most famous writings was the Principia where he described some of his major findings of time, physics, mathematics, and calculus. Although his theories soon became universal, he faced much opposition to his early theories. Specifically, his theory of gravity faced criticism from leading scientists such as Christiaan Huygens and Leibniz. After a few years of debate, Newton's concept of gravity became universally accepted as he became the dominant figure in the European continent.",
+                "sections": [
+                  "Overview of Newton's life",
+                  "Birth and education",
+                  "Academic career",
+                  "Newton's theory of colour",
+                  "Controversies",
+                  "Conflict over oratorship elections",
+                  "Newton's poverty",
+                  "Universal law of gravitation"
+                ]
+              },
+              {
+                "title": "Sydney Observatory",
+                "description": "Historic site in New South Wales, Australia",
+                "url": "https://en.wikipedia.org/wiki/Sydney_Observatory",
+                "lead": "The Sydney Observatory is a heritage-listed meteorological station, astronomical observatory, function venue, science museum, and education facility located on Observatory Hill at Upper Fort Street, in the inner city Sydney suburb of Millers Point in the City of Sydney local government area of New South Wales, Australia. It was designed by William Weaver (plans) and Alexander Dawson (supervision) and built from 1857 to 1859 by Charles Bingemann & Ebenezer Dewar. It is also known as The Sydney Observatory; Observatory; Fort Phillip; Windmill Hill; and Flagstaff Hill. It was added to the New South Wales State Heritage Register on 22 December 2000.\nThe site was formerly a defence fort, semaphore station, time ball station, meteorological station, observatory and windmills. The site evolved from a fort built on 'Windmill Hill' in the early 19th century to an observatory within the following 100 years. It is now a working museum where evening visitors can observe the stars and planets through a modern 40-centimetre (16 in) Schmidt-Cassegrain telescope and an historic 29-centimetre (11 in) refractor telescope built in 1874, the oldest telescope in Australia in regular use.",
+                "matched_section": "Heritage listing",
+                "section_url": "https://en.wikipedia.org/wiki/Sydney_Observatory#Heritage_listing",
+                "section_content": "As at 20 October 2005, the observatory is of exceptional significance in terms of European culture. Its dominant location beside and above the port town and, later, City of Sydney made it the site for a range of changing uses, all of which were important to, and reflected, stages in the development of the colony. These uses included: milling (the first windmill); defence (the first, and still extant, fort fabric); communications (the flagstaffs, first semaphore and first electric telegraph connection); astronomy, meteorology and time keeping. The surviving structures, both above and below ground, are themselves physical documentary evidence of 195 years' changes of use, technical development and ways of living. As such they are a continuing resource for investigation and public interpretation.\nThe place has an association with an extensive array of historical figures most of whom have helped shape its fabric. These include: colonial Governors Hunter, Bligh, Macquarie & Denison; military officers and engineers Macarthur; Barrallier; Bellasis and Minchin; convicts: the as yet unnamed constructors of the mill and fort; architects: Greenway (also a convict), Lewis, Blacket, Weaver, Dawson and Barnet; signallers and telegraphists such as Jones and the family Moffitt; astronomers: particularly PP King, Scott, Smalley, Russell, Cooke and Wood. The elevation of the site, with its harbour and city views and vistas framed by mature Moreton Bay fig (Ficus macrophylla) trees of the surrounding park, make it one of the most pleasant and spectacular locations in Sydney.\nThe picturesque Italianate character and stylistic interest of the observatory and residence building, together with the high level of competence of the masonry (brick and stone) of all major structures on the site, combine to create a precinct of unusual quality; Finally, the continued use of the observatory for astronomical observations and the survival of astronomical instruments, equipment (Appendix 4) and some early furniture (Appendix 3), although temporarily dispersed, and the retention of most interior spaces, joinery, plasterwork, fireplaces, and supports ensure that the observatory can remain the most intact and longest serving early scientific building in the State. Also of significance for relationship of Commonwealth and State powers. Site of the first intercolonial conference on meteorology and astronomy. An excellent example of a Colonial building erected for scientific purposes and continuing to perform its function at the present time. The structure makes an imposing composition atop the historic hill originally known as Flagstaff Hill and occupies the historic Fort Phillip site (1804–45). Designed by the colonial architect Alexander Dawson and built in 1858.\nSydney Observatory was listed on the New South Wales State Heritage Register on 22 December 2000 having satisfied the following criteria.\nThe place is important in demonstrating the course, or pattern, of cultural or natur […later content omitted]",
+                "sections": [
+                  "History",
+                  "Early use of the site",
+                  "Observatory",
+                  "Construction of an observatory",
+                  "Operations, 1858 to 1980s",
+                  "Disestablishment as a functioning observatory",
+                  "Georg Merz and Sons, vintage 7.25-inch refracting telescope",
+                  "Description",
+                  "Modifications and dates",
+                  "Heritage listing",
+                  "Attribution"
+                ]
+              },
+              {
+                "title": "Perth Observatory",
+                "description": "Observatory in Bickley, Western Australia",
+                "url": "https://en.wikipedia.org/wiki/Perth_Observatory",
+                "lead": "The Perth Observatory is the name of two astronomical observatories located in Western Australia (WA). In 1896, the original observatory was founded in West Perth on Mount Eliza overlooking the city of Perth (obs. code 319). Due to the city's expansion, the observatory moved to Bickley in 1965. The new Perth Observatory is sometimes referred to as Bickley Observatory (obs. code 322, 323).",
+                "matched_section": "WA Government Astronomers",
+                "section_url": "https://en.wikipedia.org/wiki/Perth_Observatory#WA_Government_Astronomers",
+                "section_content": "[…earlier content omitted] Government Astronomer was Harold Curlewis who wrote in 1929:\n\nSince the prevailing winds blow over the huge extent of King's Park, its excellence for astronomical work is not impaired by its proximity to the city, as is so often the case with other observatories. ...A glance from the tower, from which a wonderful panorama of Perth may be obtained, shows that no growth of the city can ever adversely affect observing conditions\n\n\n===== Curlewis and the WA border =====\n\nIn 1920 and 1921 Curlewis was involved with the Government Astronomer of South Australia, Dodwell, in determinations to fix positions for marking of the West Australian border on the ground with the South Australian border at Deakin, Western Australia. In 1921 the same group from the Deakin determinations travelled by the State Ship, MV Bambra to Wyndham, where they were guided by M.P. Durack to a point on Rosewood station near Argyle Downs close to the 129th meridian east longitude (129° east). They used the relatively new technology of the day, wireless radio time signals, and other methods to fix a position for the Northern Territory border with Western Australia.\nThese early determinations led to the 1968 agreement for the formation of Surveyor Generals Corner.\nThe WA border is not straight (see Western Australia border); at the 26th parallel south (26° south) there is an approximately 127-metre (417 ft) \"sideways\" section of the WA/NT border, which runs east–west.\n\n\n==== Hyman Solomon Spigl ====\nCurlewis's successor as Government Astronomer was Hyman Solomon Spigl between 1940 and 1962. Spigl, who was from a surveying background, progressed rebuilding a post war ravaged Observatory by rejuvenating the time service, seismology services, completing the Astrographic Catalogues, became involved in the International Geophysical Year by installing a Markowitz Moon camera and restarted the publications for the Royal Astronomical Society. Additionally, through a National Science Foundation of America grant, he was in the process of refurbishing the Observatory's 150-millimetre (6 in) meridian transit circle to recommence meridian observations. While he never achieved this before his death, and it was never used again, the instrument sits in the foyer of the Perth Observatory now fully refurbished.\nIn 1958 Spigl was awarded a Gledden Travelling Fellowship by the University of Western Australia; Spigl spent 12 months travelling in the US, UK and Europe. Spigl was actively searching for a new site for the Perth Observatory as a result of the decision for it to be relocated as an outcome of the implementation of the 1955 Stephenson-Hepburn Report. Spigl spent many years lecturing in surveying at the University of Western Australia and was involved in the Astronomical Society of Western Australia.\n\n\n==== John Bertrand Harris ====\nUpon the death of Spigl on 20 August 1962, John Bertrand Harris, who had been Spigl's assistant since 1957, became the fourth Government Astronomer of the Perth Ob […later content omitted]",
+                "sections": [
+                  "History",
+                  "First Perth Observatory",
+                  "WA Government Astronomers",
+                  "William Ernest Cooke",
+                  "Harold Burnham Curlewis",
+                  "Curlewis and the WA border",
+                  "Hyman Solomon Spigl",
+                  "John Bertrand Harris",
+                  "Dr Iwan (Ivan) Nikoloff",
+                  "Perth Observatory Directors",
+                  "Michael Philip Candy",
+                  "James D Biggs",
+                  "Ralph Martin (Acting)",
+                  "Earthquake records",
+                  "New observatory at Bickley",
+                  "Recent history",
+                  "Centenary 1996",
+                  "Bickley Observatory heritage listed",
+                  "Publication",
+                  "Perth Observatory today",
+                  "Honors"
+                ]
+              },
+              {
+                "title": "Discovery and exploration of the Solar System",
+                "description": null,
+                "url": "https://en.wikipedia.org/wiki/Discovery_and_exploration_of_the_Solar_System",
+                "lead": "Discovery and exploration of the Solar System is observation, visitation, and increase in knowledge and understanding of Earth's \"cosmic neighborhood\". This includes the Sun, Earth and the Moon, the major planets Mercury, Venus, Mars, Jupiter, Saturn, Uranus, and Neptune, their satellites, as well as smaller bodies including comets, asteroids, and dust.\nIn ancient and medieval times, only objects visible to the naked eye—the Sun, the Moon, the five classical planets, and comets, along with phenomena now known to take place in Earth's atmosphere, like meteors and aurorae—were known. Ancient astronomers were able to make geometric observations with various instruments. The collection of precise observations in the early modern period and the invention of the telescope helped determine the overall structure of the Solar System. Telescopic observations resulted in the discovery of moons and rings around planets, and new planets, comets and the asteroids; the recognition of planets as other worlds, of Earth as another planet, and stars as other suns; the identification of the Solar System as an entity in itself, and the determination of the distances to some nearby stars.\nFor millennia, […truncated]",
+                "matched_section": "Discovery of additional planets and moons",
+                "section_url": "https://en.wikipedia.org/wiki/Discovery_and_exploration_of_the_Solar_System#Discovery_of_additional_planets_and_moons",
+                "section_content": "The telescope made it possible for the first time to detect objects not visible to the naked eye. This took some time to accomplish, due to various logistical considerations such as the low magnification power of early equipment, the small area of the sky covered in any given observation, and the work involved in comparing multiple observations over different nights.\nIn 1781, William Herschel was looking for binary stars in the constellation of Taurus when he observed what he thought was a new comet. Its orbit revealed that it was a new planet, Uranus, the first ever discovered telescopically.\nGiuseppe Piazzi discovered Ceres in 1801, a small world between Mars and Jupiter. It was considered another planet, but after subsequent discoveries of other small worlds in the same region, it and the others were eventually reclassified as asteroids.\nBy 1846, discrepancies in the orbit of Uranus led many to suspect a large planet must be tugging at it from farther out. John Adams and Urbain Le Verrier's calculations eventually led to the discovery of Neptune. The excess perihelion precession of Mercury's orbit led Le Verrier to postulate the intra-Mercurian planet Vulcan in 1859, but that would turn out not to exist: the excess perihelion precession was finally explained by Einstein's general relativity, which displaced Newton's theory as the most accurate description of gravity on large scales.\nEventually, new moons were discovered also around Uranus starting in 1787 by Herschel, around Neptune starting in 1846 by William Lassell and around Mars in 1877 by Asaph Hall.\nFurther apparent discrepancies in the orbits of the outer planets led Percival Lowell to conclude that yet another planet, \"Planet X\", must lie beyond Neptune. After his death, his Lowell Observatory conducted a search that ultimately led to Clyde Tombaugh's discovery of Pluto in 1930. Pluto was, however, found to be too small to have disrupted the orbits of the outer planets, and its discovery was therefore coincidental. Like Ceres, it was initially considered to be a planet, but after the discovery of many other similarly sized objects in its vicinity it was reclassified in 2006 as a dwarf planet by the IAU.",
+                "sections": [
+                  "Pre-telescope",
+                  "Heliocentric model",
+                  "Telescopic observations",
+                  "Early telescopic discoveries",
+                  "Newtonian physics",
+                  "Discovery of additional planets and moons",
+                  "More technical improvements",
+                  "Discovery of the solar system as one among many",
+                  "Extrasolar planets and the Kuiper belt",
+                  "Observations by radar",
+                  "Observations by spacecraft",
+                  "Flybys",
+                  "Orbiters, landers, rovers and flying probes",
+                  "Sample return",
+                  "Spacecraft exploration",
+                  "Crewed exploration",
+                  "Exploration by country",
+                  "Exploration survey"
+                ]
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "turn": 2,
+      "stop_reason": "tool_use",
+      "usage": {
+        "cache_creation": {
+          "ephemeral_1h_input_tokens": 0,
+          "ephemeral_5m_input_tokens": 10832
+        },
+        "cache_creation_input_tokens": 10832,
+        "cache_read_input_tokens": 9002,
+        "inference_geo": "global",
+        "input_tokens": 1,
+        "output_tokens": 190,
+        "server_tool_use": null,
+        "service_tier": "standard"
+      },
+      "content": [
+        {
+          "citations": null,
+          "text": "Let me search for Edmond Halley directly to find his Wikipedia article and information about his Astronomer Royal role.",
+          "type": "text"
+        },
+        {
+          "id": "toolu_012dHK59wX3sCMHtbzJyNNx9",
+          "caller": {
+            "type": "direct"
+          },
+          "input": {
+            "query": "Edmond Halley biography Astronomer Royal Greenwich"
+          },
+          "name": "search_wikipedia",
+          "type": "tool_use"
+        },
+        {
+          "id": "toolu_01X5HA8xuSSRj9KP85oaMXmD",
+          "caller": {
+            "type": "direct"
+          },
+          "input": {
+            "query": "James Bradley Astronomer Royal 1742"
+          },
+          "name": "search_wikipedia",
+          "type": "tool_use"
+        }
+      ],
+      "tool_results": [
+        {
+          "type": "tool_result",
+          "tool_use_id": "toolu_012dHK59wX3sCMHtbzJyNNx9",
+          "content": {
+            "query": "Edmond Halley biography Astronomer Royal Greenwich",
+            "did_you_mean": null,
+            "results": [
+              {
+                "title": "Edmond Halley",
+                "description": "English astronomer (1656–1742)",
+                "url": "https://en.wikipedia.org/wiki/Edmond_Halley",
+                "lead": "Edmond (or Edmund) Halley  (; 8 November [O.S. 29 October] 1656 – 25 January 1742 [O.S. 14 January 1741]) was an English astronomer, mathematician and physicist. He was the second Astronomer Royal in Britain, succeeding John Flamsteed in 1720.\nFrom an observatory he constructed on Saint Helena in 1676–77, Halley catalogued the southern celestial hemisphere and recorded a transit of Mercury across the Sun. He realised that a similar transit of Venus could be used to determine the distances between Earth, Venus, and the Sun. Upon his return to England, he was made a fellow of the Royal Society, and with the help of King Charles II, was granted a master's degree from Oxford.\nHalley encouraged and helped fund the publication of Isaac Newton's influential Philosophiæ Naturalis Principia Mathematica (1687). From observations Halley made in September 1682, he used Newton's law of universal gravitation to compute the periodicity of Halley's Comet in his 1705 Synopsis of the Astronomy of Comets. It was named after him upon its predicted return in 1758, which he did not live to see.\nBeginning in 1698, Halley made sailing expeditions and made observations on the conditions of terrestrial magn […truncated]",
+                "matched_section": "Named after Edmond Halley",
+                "section_url": "https://en.wikipedia.org/wiki/Edmond_Halley#Named_after_Edmond_Halley",
+                "section_content": "Halley's Comet (orbital period (approximately) 75 years)\nHalley (lunar crater)\nHalley (Martian crater)\nHalley Research Station, Antarctica\nHalley's method, for the numerical solution of equations\nHalley Street, in Blackburn, Victoria, Australia\nEdmund Halley Road, Oxford Science Park, Oxford, OX4 4DQ UK\nEdmund Halley Drive, Reston, Virginia, United States\nEdmund Halley Way, Greenwich Peninsula, London\nHalley's Mount, Saint Helena (680m high)\nHalley Drive, Hackensack, New Jersey, intersects with Comet Way on the campus of Hackensack High School, home of the Comets\nRue Edmund Halley, Avignon, France\nThe Halley Academy, a school in London, England\nHalley House School, Hackney London (2015)\nHalley Gardens, Blackheath, London.",
+                "sections": [
+                  "Early life",
+                  "Career",
+                  "Publications and inventions",
+                  "Exploration years",
+                  "Life as an academic",
+                  "Personal life",
+                  "Named after Edmond Halley",
+                  "Pronunciation and spelling",
+                  "In popular media"
+                ]
+              },
+              {
+                "title": "Royal Observatory, Greenwich",
+                "description": "Observatory in London, England",
+                "url": "https://en.wikipedia.org/wiki/Royal_Observatory,_Greenwich",
+                "lead": "The Royal Observatory, Greenwich (ROG; known as the Old Royal Observatory from 1957 to 1998, when the working Royal Greenwich Observatory, RGO, temporarily moved south from Greenwich to Herstmonceux) is an observatory situated on a hill in Greenwich Park in south east London, overlooking the River Thames to the north. It played a major role in the history of astronomy and navigation, and because the Prime Meridian passed through it, it gave its name to Greenwich Mean Time, the precursor to today's Coordinated Universal Time (UTC). The ROG has the IAU observatory code of 000, the first in the list. ROG, the National Maritime Museum, the Queen's House and the clipper ship Cutty Sark are collectively designated Royal Museums Greenwich.\nThe observatory was commissioned in 1675 by King Charles II, with the foundation stone being laid on 10 August. The old hilltop site of Greenwich Castle was chosen by Sir Christopher Wren, a former Savilian Professor of Astronomy; as Greenwich Park was a royal estate, no new land needed to be bought. At that time the King also created the position of Astronomer Royal, to serve as the director of the observatory and to \"apply himself with the most exact […truncated]",
+                "matched_section": "Greenwich Meridian",
+                "section_url": "https://en.wikipedia.org/wiki/Royal_Observatory,_Greenwich#Greenwich_Meridian",
+                "section_content": "British astronomers have long used the Royal Observatory as a basis for measurement. Four separate meridians have passed through the buildings, defined by successive instruments. The basis of longitude, the meridian that passes through the Airy transit circle, first used in 1851, was adopted as the world's Prime Meridian at the International Meridian Conference at Washington, DC, on 22 October 1884 (voting took place on 13 October). Subsequently, nations across the world used it as their standard for mapping and timekeeping. The Prime Meridian was marked by a brass (later replaced by stainless steel) strip in the Observatory's courtyard once the buildings became a museum in 1960, and, since 16 December 1999, has been marked by a powerful green laser shining north across the London night sky.\nSince the first triangulation of Great Britain in the period 1783–1853, Ordnance Survey maps have been based on an earlier version of the Greenwich meridian, defined by the transit instrument of James Bradley. When the Airy circle (5.79 m to the east) became the reference for the meridian, the difference resulting from the change was considered small enough to be neglected. When a new triangulation was done between 1936 and 1962, scientists determined that in the Ordnance Survey system the longitude of the international Greenwich meridian was not 0° but 0°00'00.417\" (about 8 m) east. Besides the change of the reference line, imperfections of the surveying system added another discrepancy to the definition of the origin, so that the Bradley line itself is now 0°00'00.12\" east of the Ordnance Survey Zero Meridian (about 2.3 m).\nThis old astronomical prime meridian has been replaced by a more precise prime meridian. When Greenwich was an active observatory, geographical coordinates were referred to a local oblate spheroid called a datum known as a geoid, whose surface closely matched local mean sea level. Several datums were in use around the world, all using different spheroids, because mean sea level undulates by as much as 100 metres worldwide. Modern geodetic reference systems, such as the World Geodetic System and the International Terrestrial Reference Frame, use a single oblate spheroid, fixed to the Earth's gravitational centre. The shift from several local spheroids to one worldwide spheroid caused all geographical coordinates to shift by many metres, sometimes as much as several hundred metres. The Prime Meridian of these modern reference systems is the IERS Reference Meridian, in full the International Earth Rotation and Reference Systems Service Reference Meridian (in short called the IRM), which is 102.5 metres east of the Airy Greenwich astronomical meridian represented by the stainless steel strip, which is now 5.31 arcseconds west. The modern location of the Airy Transit is 51°28′40.1″N 0°0′5.3″W as the IRM is at 0 degree in longitude nowadays.\nInternational time from the end of the 19th century until UT1 was based on Simon Newcomb's equations, g […later content omitted]",
+                "sections": [
+                  "History",
+                  "Chronology",
+                  "Site",
+                  "Establishment",
+                  "Positional astronomy and star charts",
+                  "1832 transit of Mercury",
+                  "Greenwich Meridian",
+                  "Greenwich Mean Time",
+                  "Greenwich Time Ball",
+                  "1890s",
+                  "Early 20th century",
+                  "The Royal Observatory at Herstmonceux",
+                  "The Royal Observatory at Cambridge",
+                  "Greenwich site returns to active use",
+                  "Magnetic observations",
+                  "Observatory museum",
+                  "Gallery"
+                ]
+              },
+              {
+                "title": "John Flamsteed",
+                "description": "English astronomer (1646–1719)",
+                "url": "https://en.wikipedia.org/wiki/John_Flamsteed",
+                "lead": "John Flamsteed (19 August 1646 – 31 December 1719) was an English astronomer and the first Astronomer Royal. His main achievements were the preparation of a 3,000-star catalogue, Catalogus Britannicus, and a star atlas called Atlas Coelestis, both published posthumously. He also made the first recorded observations of Uranus, although he mistakenly catalogued it as a star, and he laid the foundation stone for the Royal Greenwich Observatory.",
+                "matched_section": null,
+                "section_url": null,
+                "section_content": null,
+                "sections": [
+                  "Life",
+                  "Scientific work",
+                  "Honours",
+                  "Star catalogues",
+                  "Atlas Coelestis"
+                ]
+              },
+              {
+                "title": "James Bradley",
+                "description": "English Astronomer Royal (1692–1762)",
+                "url": "https://en.wikipedia.org/wiki/James_Bradley",
+                "lead": "James Bradley (September 1692 – 13 July 1762) was an English astronomer and priest who served as the third Astronomer Royal from 1742. He is best known for two fundamental discoveries in astronomy, the aberration of light (1725–1728), and the nutation of the Earth's axis (1728–1748).\n\nThese two discoveries were called \"the most brilliant and useful of the century\" by Jean Baptiste Joseph Delambre, historian of astronomy, mathematical astronomer and director of the Paris Observatory. In his History of astronomy in the 18th century (1821), Delambre stated:\"It is to these two discoveries by Bradley that we owe the exactness of modern astronomy. ... This double service assures to their discoverer the most distinguished place (after Hipparchus and Kepler) above the greatest astronomers of all ages and all countries.\"",
+                "matched_section": "Biography",
+                "section_url": "https://en.wikipedia.org/wiki/James_Bradley#Biography",
+                "section_content": "Bradley was born at Sherborne, near Cheltenham in Gloucestershire, to William Bradley and Jane Pound in September 1692. His nephew John was also an astronomer. After attending Westwood's Grammar School at Northleach in Gloucestershire, he entered Balliol College, Oxford, on 15 March 1711, and took degrees of Bachelor of Arts and Master of Arts in 1714 and 1717 respectively. His early observations were made at the rectory of Wanstead in Essex, under the tutelage of James Pound, his uncle and a skilled astronomer. Bradley was elected a fellow of the Royal Society on 6 November 1718.\nHe took orders on becoming vicar of Bridstow in Herefordshire in the following year, and a small sinecure living in Wales was also procured for him by his friend Samuel Molyneux. He resigned his ecclesiastical preferments in 1721, when appointed to the Savilian chair of astronomy at Oxford. As reader on experimental philosophy from 1729 to 1760, he delivered 79 courses of lectures at the Ashmolean Museum.\nIn 1742, Bradley was appointed to succeed Edmond Halley as Astronomer Royal; his reputation enabled him to apply successfully for a set of instruments costing £1,000; and with an 8-foot quadrant completed for him in 1750 by John Bird, he accumulated at Greenwich in ten years materials of inestimable value for the reform of astronomy. A crown pension of £250 a year was conferred upon him in 1752.\nBradley retired in broken health, nine years later, to the Cotswold village of Chalford in Gloucestershire. He had medical attention from a local doctor, and Daniel Lysons from Oxford. He died at Skiveralls House on 13 July 1762 and was buried in the churchyard of Holy Trinity church, Minchinhampton in Gloucestershire. His wife died before him, in 1757 and he was survived by one daughter.",
+                "sections": [
+                  "Biography",
+                  "Works"
+                ]
+              },
+              {
+                "title": "Isaac Newton",
+                "description": "English polymath (1642–1727)",
+                "url": "https://en.wikipedia.org/wiki/Isaac_Newton",
+                "lead": "Sir Isaac Newton ( ; 4 January [O.S. 25 December] 1643 – 31 March [O.S. 20 March] 1727) was an English polymath who was a mathematician, physicist, astronomer, alchemist, theologian, author and inventor. He was a key figure in the Scientific Revolution and the Enlightenment that followed. His book Philosophiæ Naturalis Principia Mathematica (Mathematical Principles of Natural Philosophy), first published in 1687, achieved the first great unification in physics and established classical mechanics. Newton also made seminal contributions to optics, and shares credit with the German mathematician Gottfried Wilhelm Leibniz for formulating infinitesimal calculus, although he developed calculus years before Leibniz. Newton contributed to and refined the scientific method, and his work is considered the most influential in bringing forth modern science.\nIn the Principia, Newton formulated the laws of motion and universal gravitation that formed the dominant scientific viewpoint for centuries until it was superseded by the theory of relativity. While this is the case, his laws still serve as excellent approximations for the vast majority of physical phenomena involving low speeds (much less […truncated]",
+                "matched_section": "Royal Mint",
+                "section_url": "https://en.wikipedia.org/wiki/Isaac_Newton#Royal_Mint",
+                "section_content": "In the 1690s, Newton wrote a number of religious tracts dealing with the literal and symbolic interpretation of the Bible. A manuscript Newton sent to John Locke in which he disputed the fidelity of 1 John 5:7—the Johannine Comma—and its fidelity to the original manuscripts of the New Testament, remained unpublished until 1785.\nNewton was also a member of the Parliament of England for Cambridge University in 1689 and 1701, but according to some accounts his only comments were to complain about a cold draught in the chamber and request that the window be closed. He was, however, noted by the Cambridge diarist Abraham de la Pryme to have rebuked students who were frightening locals by claiming that a house was haunted.\nNewton moved to London to take up the post of Warden of the Mint during the reign of King William III in 1696, a position that he had obtained through the patronage of Charles Montagu, 1st Earl of Halifax, then Chancellor of the Exchequer. He took charge of England's great recoining, clashed with Robert Lucas, 3rd Baron Lucas of Shenfield, the Governor of the Tower, and secured the job of deputy comptroller of the temporary Chester branch for Edmond Halley. Newton became perhaps the best-known Master of the Mint upon the death of Thomas Neale in 1699, a position he held for the last 30 years of his life. These appointments were intended as sinecures, but Newton took them seriously. He retired from his Cambridge duties in 1701, and exercised his authority to reform the currency and punish clippers and counterfeiters.\nAs Warden, and afterwards as Master, of the Royal Mint, Newton estimated that 20 per cent of the coins taken in during the Great Recoinage of 1696 were counterfeit. Counterfeiting was high treason, punishable by the felon being hanged, drawn and quartered. Despite this, convicting even the most flagrant criminals could be extremely difficult, but Newton proved equal to the task.\nDisguised as a habitué of bars and taverns, he gathered much of that evidence himself. For all the barriers placed to prosecution, and separating the branches of government, English law still had ancient and formidable customs of authority. Newton had himself made a justice of the peace in all the home counties. A draft letter regarding the matter is included in Newton's personal first edition of Philosophiæ Naturalis Principia Mathematica, which he must have been amending at the time. Then he conducted more than 100 cross-examinations of witnesses, informers, and suspects between June 1698 and Christmas 1699. He successfully prosecuted 28 coiners, including the serial counterfeiter William Chaloner, who was hanged.\nBeyond prosecuting counterfeiters, he improved minting technology and reduced the standard deviation of the weight of guineas from 1.3 grams to 0.75 grams. Starting in 1707, Newton introduced the practice of testing a small sample of coins, a pound in weight, in the trial of the pyx, which helped to reduce the size of admissible error. […later content omitted]",
+                "sections": [
+                  "Early life",
+                  "The King's School",
+                  "University of Cambridge",
+                  "Revision of Geographia Generalis",
+                  "Scientific studies",
+                  "Mathematics",
+                  "Optics",
+                  "Philosophiæ Naturalis Principia Mathematica",
+                  "Other significant work",
+                  "Philosophy of science",
+                  "Later life",
+                  "Royal Mint",
+                  "Knighthood",
+                  "Wealth",
+                  "Death",
+                  "Personality",
+                  "Theology",
+                  "Religious views",
+                  "Religious thought",
+                  "Alchemy",
+                  "Legacy",
+                  "Recognition",
+                  "Apple story",
+                  "Commemorations",
+                  "The Enlightenment",
+                  "Works",
+                  "Published in his lifetime",
+                  "Published posthumously",
+                  "Primary",
+                  "Alchemy further reading",
+                  "Religion",
+                  "Science",
+                  "Digital archives"
+                ]
+              },
+              {
+                "title": "John Pond",
+                "description": "English astronomer (1767–1836)",
+                "url": "https://en.wikipedia.org/wiki/John_Pond",
+                "lead": "John Pond FRS (1767 – 7 September 1836) was an English astronomer who became the sixth Astronomer Royal, serving from 1811 to 1835.",
+                "matched_section": null,
+                "section_url": null,
+                "section_content": null,
+                "sections": [
+                  "Early life",
+                  "Career"
+                ]
+              },
+              {
+                "title": "Edward Haynes",
+                "description": "English astronomer",
+                "url": "https://en.wikipedia.org/wiki/Edward_Haynes",
+                "lead": "Edward Haynes or Haines  (fl. 1683–1708) was an English astronomer and Fellow of the Royal Society.\nHaynes observed the lunar eclipse of 11 February 1682 from Basing Lane in London, an event also observed by Edmond Halley and John Flamsteed, at Greenwich. He was elected a Fellow of the Royal Society on 2 May 1683, nominated by Flamsteed and Halley.\nA nonconformist, Haynes was in the congregation of Edmund Calamy the Younger, who died at his house in Totteridge, then in Hertfordshire A later published observation from Totteridge noted its distance from London and displacement to the west.",
+                "matched_section": null,
+                "section_url": null,
+                "section_content": null,
+                "sections": []
+              },
+              {
+                "title": "John Couch Adams",
+                "description": "British mathematician and astronomer (1819–1892)",
+                "url": "https://en.wikipedia.org/wiki/John_Couch_Adams",
+                "lead": "John Couch Adams ( KOOTCH; 5 June 1819 – 21 January 1892) was a British mathematician and astronomer.  He was born in Laneast, near Launceston, Cornwall, and died in Cambridge.\nHis most famous achievement was predicting the existence and position of Neptune, using only mathematics. The calculations were made to explain discrepancies with Uranus's orbit and the laws of Kepler and Newton. At the same time, but unknown to each other, the same calculations were made by Urbain Le Verrier. Le Verrier sent his co-ordinates to Berlin Observatory astronomer Johann Gottfried Galle, who confirmed the existence of the planet on 23 September 1846, finding it within 1° of Le Verrier's predicted location. (There was, and to some extent still is, some controversy over the apportionment of credit for the discovery; see Discovery of Neptune.) Later, Adams explained the origin of meteor showers, which holds to the present day.\nAdams was Lowndean Professor in the University of Cambridge from 1859 until his death. He won the Gold Medal of the Royal Astronomical Society in 1866.  In 1884, he attended the International Meridian Conference as a delegate for Britain.\nA crater on the Moon is jointly named a […truncated]",
+                "matched_section": null,
+                "section_url": null,
+                "section_content": null,
+                "sections": [
+                  "Early life",
+                  "Discovery of Neptune",
+                  "Work style",
+                  "Lunar theory – Secular acceleration of the Moon",
+                  "Leonids",
+                  "Later career",
+                  "Honours",
+                  "Family and death",
+                  "Memorials",
+                  "Obituaries",
+                  "About Adams and the discovery of Neptune",
+                  "By Adams"
+                ]
+              },
+              {
+                "title": "John Harrison",
+                "description": "English clockmaker (1693–1776)",
+                "url": "https://en.wikipedia.org/wiki/John_Harrison",
+                "lead": "John Harrison (3 April [O.S. 24 March] 1693 – 24 March 1776) was an English carpenter and clockmaker who invented the marine chronometer, a long-sought-after device for solving the problem of how to calculate longitude while at sea.\nHarrison's solution revolutionized navigation and greatly increased the safety of long-distance sea travel. The problem he solved had been considered so important following the Scilly naval disaster of 1707 that the British Parliament was offering financial rewards of up to £20,000 (equivalent to £3.83 million in 2025) under the 1714 Longitude Act, though Harrison never received the full reward due to political rivalries. He presented his first design in 1730, and worked over many years on improved designs, making several advances in time-keeping technology, finally turning to what were called sea watches. Harrison gained support from the Longitude Board in building and testing his designs. Towards the end of his life, he received recognition and a reward from Parliament.",
+                "matched_section": null,
+                "section_url": null,
+                "section_content": null,
+                "sections": [
+                  "Early life",
+                  "Longitude problem",
+                  "First three marine timekeepers",
+                  "Longitude watches",
+                  "\"Jefferys\" watch",
+                  "H4",
+                  "Death and memorials",
+                  "Later history",
+                  "In literature, television, drama and music",
+                  "Works"
+                ]
+              },
+              {
+                "title": "Nathaniel Bliss",
+                "description": "English astronomer",
+                "url": "https://en.wikipedia.org/wiki/Nathaniel_Bliss",
+                "lead": "Nathaniel Bliss (28 November 1700 – 2 September 1764) was an English astronomer of the 18th century, serving as Britain's fourth Astronomer Royal between 1762 and 1764.\nBliss studied at Oxford University and later became the Savilian Professor of Geometry. He made important meridian observations of a comet and a solar eclipse visible from Greenwich, and many of his observations proved useful in solving the longitude problem, and were bought by the Board of Longitude after his death.",
+                "matched_section": null,
+                "section_url": null,
+                "section_content": null,
+                "sections": [
+                  "Life",
+                  "Observations"
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "type": "tool_result",
+          "tool_use_id": "toolu_01X5HA8xuSSRj9KP85oaMXmD",
+          "content": {
+            "query": "James Bradley Astronomer Royal 1742",
+            "did_you_mean": null,
+            "results": [
+              {
+                "title": "James Bradley",
+                "description": "English Astronomer Royal (1692–1762)",
+                "url": "https://en.wikipedia.org/wiki/James_Bradley",
+                "lead": "James Bradley (September 1692 – 13 July 1762) was an English astronomer and priest who served as the third Astronomer Royal from 1742. He is best known for two fundamental discoveries in astronomy, the aberration of light (1725–1728), and the nutation of the Earth's axis (1728–1748).\n\nThese two discoveries were called \"the most brilliant and useful of the century\" by Jean Baptiste Joseph Delambre, historian of astronomy, mathematical astronomer and director of the Paris Observatory. In his History of astronomy in the 18th century (1821), Delambre stated:\"It is to these two discoveries by Bradley that we owe the exactness of modern astronomy. ... This double service assures to their discoverer the most distinguished place (after Hipparchus and Kepler) above the greatest astronomers of all ages and all countries.\"",
+                "matched_section": null,
+                "section_url": null,
+                "section_content": null,
+                "sections": [
+                  "Biography",
+                  "Works"
+                ]
+              },
+              {
+                "title": "Astronomer Royal",
+                "description": "Position in the Royal Households of the United Kingdom",
+                "url": "https://en.wikipedia.org/wiki/Astronomer_Royal",
+                "lead": "Astronomer Royal is a senior post in the Royal Households of the United Kingdom. There are two officers, the senior being the Astronomer Royal dating from 22 June 1675; the junior is the Astronomer Royal for Scotland dating from 1834. \nThe Astronomer Royal works to make observations to improve navigation, cartography, instrument design, and applications of geomagnetism. The position was created with the overall goal of discovering a way to determine longitude at sea when out of sight of land. The incumbent Astronomer Royal is Professor Michele Dougherty.",
+                "matched_section": null,
+                "section_url": null,
+                "section_content": null,
+                "sections": [
+                  "History",
+                  "Astronomers Royal",
+                  "Discoveries and works of Astronomers Royal",
+                  "In popular culture"
+                ]
+              },
+              {
+                "title": "Royal Observatory, Greenwich",
+                "description": "Observatory in London, England",
+                "url": "https://en.wikipedia.org/wiki/Royal_Observatory,_Greenwich",
+                "lead": "The Royal Observatory, Greenwich (ROG; known as the Old Royal Observatory from 1957 to 1998, when the working Royal Greenwich Observatory, RGO, temporarily moved south from Greenwich to Herstmonceux) is an observatory situated on a hill in Greenwich Park in south east London, overlooking the River Thames to the north. It played a major role in the history of astronomy and navigation, and because the Prime Meridian passed through it, it gave its name to Greenwich Mean Time, the precursor to today's Coordinated Universal Time (UTC). The ROG has the IAU observatory code of 000, the first in the list. ROG, the National Maritime Museum, the Queen's House and the clipper ship Cutty Sark are collectively designated Royal Museums Greenwich.\nThe observatory was commissioned in 1675 by King Charles II, with the foundation stone being laid on 10 August. The old hilltop site of Greenwich Castle was chosen by Sir Christopher Wren, a former Savilian Professor of Astronomy; as Greenwich Park was a royal estate, no new land needed to be bought. At that time the King also created the position of Astronomer Royal, to serve as the director of the observatory and to \"apply himself with the most exact […truncated]",
+                "matched_section": "The Royal Observatory at Herstmonceux",
+                "section_url": "https://en.wikipedia.org/wiki/Royal_Observatory,_Greenwich#The_Royal_Observatory_at_Herstmonceux",
+                "section_content": "After the Second World War, in 1947, the decision was made to move the Royal Observatory to Herstmonceux Castle and 320 adjacent acres (1.3 km2), 70 km south-southeast of Greenwich near Hailsham in East Sussex, due to light pollution in London. The Observatory was officially known as the Royal Greenwich Observatory, Herstmonceux. Although the Astronomer Royal Harold Spencer Jones moved to the castle in 1948, the scientific staff did not move until the observatory buildings were completed, in 1957. Shortly thereafter, other previously dispersed departments were reintegrated at Herstmonceux, such as the Nautical Almanac Office, Chronometer Department, the library, and observing equipment.\nThe largest telescope at Greenwich at that time, the Yapp telescope 36-inch reflector, was moved out to Herstmonceux in 1958. There it was reconstructed in Dome B of the facility. There it was used for astronomy in the 1960s, 1970s, and 1980s. It was left behind at Herstmonceux in 1990 in its dome when the organization moved once again.\nThe tricentennial of Sir Isaac Newton had passed during the Second World War, delaying festivities. One of the ground-swells was to build a 'big better' telescope in honour of the celebrated inventor of the Newtonian reflecting telescope. Some two decades of development led to the commissioning of the Isaac Newton Telescope at Herstmonceux. It proved so successful that the cloudy weather was felt to be a bottleneck to its productivity, and plans were made to get it to a higher spot with better weather.\nOn 1 December 1967, the Isaac Newton Telescope of the Royal Greenwich Observatory at Herstmonceux was inaugurated by Queen Elizabeth II. The telescope was the biggest telescope by aperture in the British Isles. It was moved to Roque de los Muchachos Observatory in Spain's Canary Islands in 1979. In 1990 the RGO moved to Cambridge. At Herstmonceux, the castle grounds became the home of the International Study Centre of Queen's University, Kingston, Canada, and the Observatory Science Centre, which is operated by an educational charity Science Project.\nThe Observatory Science Centre opened in April 1995. Some of the remaining telescopes, which were left behind in the move, have public observation events as part of operations of the centre. The centre has established itself as a noted tourist and education attraction in its own right, featuring many old observatory items as exhibits. It was getting 60,000 visitors per year in the early 21st century.",
+                "sections": [
+                  "History",
+                  "Chronology",
+                  "Site",
+                  "Establishment",
+                  "Positional astronomy and star charts",
+                  "1832 transit of Mercury",
+                  "Greenwich Meridian",
+                  "Greenwich Mean Time",
+                  "Greenwich Time Ball",
+                  "1890s",
+                  "Early 20th century",
+                  "The Royal Observatory at Herstmonceux",
+                  "The Royal Observatory at Cambridge",
+                  "Greenwich site returns to active use",
+                  "Magnetic observations",
+                  "Observatory museum",
+                  "Gallery"
+                ]
+              },
+              {
+                "title": "Edmond Halley",
+                "description": "English astronomer (1656–1742)",
+                "url": "https://en.wikipedia.org/wiki/Edmond_Halley",
+                "lead": "Edmond (or Edmund) Halley  (; 8 November [O.S. 29 October] 1656 – 25 January 1742 [O.S. 14 January 1741]) was an English astronomer, mathematician and physicist. He was the second Astronomer Royal in Britain, succeeding John Flamsteed in 1720.\nFrom an observatory he constructed on Saint Helena in 1676–77, Halley catalogued the southern celestial hemisphere and recorded a transit of Mercury across the Sun. He realised that a similar transit of Venus could be used to determine the distances between Earth, Venus, and the Sun. Upon his return to England, he was made a fellow of the Royal Society, and with the help of King Charles II, was granted a master's degree from Oxford.\nHalley encouraged and helped fund the publication of Isaac Newton's influential Philosophiæ Naturalis Principia Mathematica (1687). From observations Halley made in September 1682, he used Newton's law of universal gravitation to compute the periodicity of Halley's Comet in his 1705 Synopsis of the Astronomy of Comets. It was named after him upon its predicted return in 1758, which he did not live to see.\nBeginning in 1698, Halley made sailing expeditions and made observations on the conditions of terrestrial magn […truncated]",
+                "matched_section": null,
+                "section_url": null,
+                "section_content": null,
+                "sections": [
+                  "Early life",
+                  "Career",
+                  "Publications and inventions",
+                  "Exploration years",
+                  "Life as an academic",
+                  "Personal life",
+                  "Named after Edmond Halley",
+                  "Pronunciation and spelling",
+                  "In popular media"
+                ]
+              },
+              {
+                "title": "1742",
+                "description": "Calendar year",
+                "url": "https://en.wikipedia.org/wiki/1742",
+                "lead": "1742 (MDCCXLII) was a common year starting on Monday of the Gregorian calendar and a common year starting on Friday of the Julian calendar, the 1742nd year of the Common Era (CE) and Anno Domini (AD) designations, the 742nd  year of the 2nd millennium, the 42nd  year of the 18th century, and the  3rd   year of the 1740s decade. As of the start of 1742, the Gregorian calendar was 11 days ahead of the Julian calendar, which remained in localized use until 1923.",
+                "matched_section": null,
+                "section_url": null,
+                "section_content": null,
+                "sections": [
+                  "Events",
+                  "January–March",
+                  "April –June",
+                  "July–September",
+                  "October–December",
+                  "Date unknown",
+                  "Births",
+                  "Deaths"
+                ]
+              },
+              {
+                "title": "Rømer's determination of the speed of light",
+                "description": "1676 demonstration of light's finite speed by Danish astronomer Ole Rømer",
+                "url": "https://en.wikipedia.org/wiki/R%C3%B8mer%27s_determination_of_the_speed_of_light",
+                "lead": "In 1676, the Danish astronomer Ole Rømer demonstrated that light has an apprehensible, measurable speed and so does not travel instantaneously. Rømer was working at the Royal Observatory in Paris at the time.\nBy timing the eclipses of Jupiter's moon Io, Rømer estimated that light would take about 22 minutes to travel a distance equal to the diameter of Earth's orbit around the Sun. Using modern orbits, this would imply a speed of light of 226,663 kilometres per second, 24.4% lower than the true value of 299,792 km/s. In his calculations Rømer used the idea and observations that the apparent time between eclipses would be greater while the Earth is moving further from Jupiter and lesser while moving closer.\nRømer's theory was controversial at the time that he announced it and he never convinced the director of the Paris Observatory, Giovanni Domenico Cassini, to fully accept it. However, it quickly gained support among other natural philosophers of the period such as Christiaan Huygens and Isaac Newton. It was finally confirmed nearly two decades after Rømer's death, with the explanation in 1729 of stellar aberration by the English astronomer James Bradley.",
+                "matched_section": null,
+                "section_url": null,
+                "section_content": null,
+                "sections": [
+                  "Background",
+                  "Eclipses of Io",
+                  "Observations",
+                  "Initial announcement",
+                  "Rømer's reasoning",
+                  "Order of magnitude",
+                  "Cumulative effect",
+                  "Prediction",
+                  "Initial reactions",
+                  "Later measurements",
+                  "Later discussion",
+                  "Did Rømer measure the speed of light?",
+                  "Doppler method"
+                ]
+              },
+              {
+                "title": "1742 in Great Britain",
+                "description": null,
+                "url": "https://en.wikipedia.org/wiki/1742_in_Great_Britain",
+                "lead": "Events from the year 1742 in Great Britain.",
+                "matched_section": null,
+                "section_url": null,
+                "section_content": null,
+                "sections": [
+                  "Incumbents",
+                  "Events",
+                  "Publications",
+                  "Births",
+                  "Deaths"
+                ]
+              },
+              {
+                "title": "1742 in science",
+                "description": null,
+                "url": "https://en.wikipedia.org/wiki/1742_in_science",
+                "lead": "The year 1742 in science and technology involved some significant events.",
+                "matched_section": null,
+                "section_url": null,
+                "section_content": null,
+                "sections": [
+                  "Astronomy",
+                  "Mathematics",
+                  "Metrology",
+                  "Physiology and medicine",
+                  "Technology",
+                  "Awards",
+                  "Births",
+                  "Deaths"
+                ]
+              },
+              {
+                "title": "Nathaniel Bliss",
+                "description": "English astronomer",
+                "url": "https://en.wikipedia.org/wiki/Nathaniel_Bliss",
+                "lead": "Nathaniel Bliss (28 November 1700 – 2 September 1764) was an English astronomer of the 18th century, serving as Britain's fourth Astronomer Royal between 1762 and 1764.\nBliss studied at Oxford University and later became the Savilian Professor of Geometry. He made important meridian observations of a comet and a solar eclipse visible from Greenwich, and many of his observations proved useful in solving the longitude problem, and were bought by the Board of Longitude after his death.",
+                "matched_section": null,
+                "section_url": null,
+                "section_content": null,
+                "sections": [
+                  "Life",
+                  "Observations"
+                ]
+              },
+              {
+                "title": "Colin Campbell (astronomer)",
+                "description": "Scottish astronomer",
+                "url": "https://en.wikipedia.org/wiki/Colin_Campbell_(astronomer)",
+                "lead": "Colin Campbell  (died 26 January 1752) was a Scottish astronomer.\nHe grew up in Jamaica and died there in Kingston in 1752. He matriculated at Glasgow University, in 1720. He was invested as a fellow of the Royal Society (FRS) in 7 November 1734. He studied Newton's theory of the diminution of gravity away from the equator. He made astronomical observations, in correspondence with Edmund Halley.\nHe held the office of Member of the Council (Jamaica) in 1742.\nAfter 1742, he sold his astronomical instruments to Alexander Macfarlane.\nIn 1748, he lived at St. George Hanover Square, London.\nIn Jamaica, Campbell was a slaveholder and planter. In his will, Campbell bequeathed to his wife, Margaret Campbell, \"the use and enjoyment of any of my Negroes at her own choice\". In his will, he also bequeathed to his son, Colin, his \"Negroes\" at his two sugar plantations, Orange Bay and Fish River.",
+                "matched_section": null,
+                "section_url": null,
+                "section_content": null,
+                "sections": [
+                  "Family",
+                  "Works"
+                ]
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "turn": 3,
+      "stop_reason": "end_turn",
+      "usage": {
+        "cache_creation": {
+          "ephemeral_1h_input_tokens": 0,
+          "ephemeral_5m_input_tokens": 13009
+        },
+        "cache_creation_input_tokens": 13009,
+        "cache_read_input_tokens": 19834,
+        "inference_geo": "global",
+        "input_tokens": 1,
+        "output_tokens": 306,
+        "server_tool_use": null,
+        "service_tier": "standard"
+      },
+      "content": [
+        {
+          "citations": null,
+          "text": "I have all the information I need.\n\n## Answer\n\nThe famous periodic comet that next returns to perihelion in 2061 is **Halley's Comet**, named after the English astronomer **Edmond Halley**, who was the second Astronomer Royal in Britain, succeeding John Flamsteed in 1720 [Edmond Halley](https://en.wikipedia.org/wiki/Edmond_Halley).\n\nHalley was succeeded as Astronomer Royal by **James Bradley**, who served as the third Astronomer Royal from 1742. Bradley is best known for his discoveries of the aberration of light and the nutation of Earth's axis [James Bradley — Biography](https://en.wikipedia.org/wiki/James_Bradley#Biography).\n\n## Sources\n- https://en.wikipedia.org/wiki/Edmond_Halley\n- https://en.wikipedia.org/wiki/James_Bradley",
+          "type": "text"
+        }
+      ],
+      "tool_results": null
+    }
+  ],
+  "trajectory_path": "/Users/bwh/workdir/git-box/ant-prompt-takehome/trajectories/20260503-231829-who-succeeded-as-astronomer-royal-the-english-astronomer-for.json"
+}

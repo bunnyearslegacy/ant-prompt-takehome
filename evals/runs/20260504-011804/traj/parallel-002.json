@@ -1,0 +1,492 @@
+{
+  "question": "How many years apart were the elements argon and neon first discovered?",
+  "answer": "I have what I need.\n\n- **Argon** was first isolated in **1894** by Lord Rayleigh and Sir William Ramsay [Argon — History](https://en.wikipedia.org/wiki/Argon#History).\n- **Neon** was discovered in **1898** [Neon](https://en.wikipedia.org/wiki/Neon).\n\nThe two elements were discovered **4 years apart** (argon in 1894, neon in 1898).\n\n## Sources\n- [Argon — History](https://en.wikipedia.org/wiki/Argon#History)\n- [Neon](https://en.wikipedia.org/wiki/Neon)",
+  "stop_reason": "end_turn",
+  "turns": 3,
+  "search_calls": 3,
+  "model": "claude-opus-4-7",
+  "timestamp": "2026-05-04T01:20:06",
+  "transcript": [
+    {
+      "turn": 0,
+      "stop_reason": "tool_use",
+      "usage": {
+        "cache_creation": {
+          "ephemeral_1h_input_tokens": 0,
+          "ephemeral_5m_input_tokens": 0
+        },
+        "cache_creation_input_tokens": 0,
+        "cache_read_input_tokens": 2165,
+        "inference_geo": "global",
+        "input_tokens": 457,
+        "output_tokens": 161,
+        "server_tool_use": null,
+        "service_tier": "standard"
+      },
+      "content": [
+        {
+          "citations": null,
+          "text": "I'll search for the discovery dates of both elements.",
+          "type": "text"
+        },
+        {
+          "id": "toolu_01Geab6KF5zXQW1MxENWt1WT",
+          "caller": {
+            "type": "direct"
+          },
+          "input": {
+            "query": "argon element discovery Ramsay Rayleigh"
+          },
+          "name": "search_wikipedia",
+          "type": "tool_use"
+        },
+        {
+          "id": "toolu_01TcKJBWrW7mW5SYWSRmoB8b",
+          "caller": {
+            "type": "direct"
+          },
+          "input": {
+            "query": "neon element discovery Ramsay Travers"
+          },
+          "name": "search_wikipedia",
+          "type": "tool_use"
+        }
+      ],
+      "tool_results": [
+        {
+          "type": "tool_result",
+          "tool_use_id": "toolu_01Geab6KF5zXQW1MxENWt1WT",
+          "content": {
+            "query": "argon element discovery Ramsay Rayleigh",
+            "did_you_mean": null,
+            "results": [
+              {
+                "title": "Argon",
+                "description": "Chemical element with atomic number 18 (Ar)",
+                "url": "https://en.wikipedia.org/wiki/Argon",
+                "lead": "Argon is a chemical element; it has symbol Ar and atomic number 18. It is in group 18 of the periodic table and is a noble gas. Argon is the third most abundant gas in Earth's atmosphere, at 0.934% (9340 ppmv). It is more than twice as abundant as water vapor (which averages about 4000 ppmv, but varies greatly), 23 times as abundant as carbon dioxide (400 ppmv), and more than 500 times as abundant as neon (18 ppmv). Argon is the most abundant noble gas in Earth's crust, comprising 0.00015% of the crust.\nNearly all argon in Earth's atmosphere is radiogenic argon-40, derived from the decay of potassium-40 in Earth's crust. In the universe, argon-36 is by far the most common argon isotope, as it is the most easily produced by stellar nucleosynthesis in supernovas.\nThe name \"argon\" is derived from the Ancient Greek word ἀργόν, neuter singular form of ἀργός meaning 'lazy' or 'inactive', as a reference to the fact that the element undergoes almost no chemical reactions. The complete octet (eight electrons) in the outer atomic shell makes argon stable and resistant to bonding with other elements. Its triple point temperature of 83.8058 K is a defining fixed point in the International Temp […truncated]",
+                "matched_section": null,
+                "section_url": null,
+                "section_content": null,
+                "sections": [
+                  "Characteristics",
+                  "History",
+                  "Occurrence",
+                  "Isotopes",
+                  "Compounds",
+                  "Production",
+                  "Applications",
+                  "Industrial processes",
+                  "Scientific research",
+                  "Preservative",
+                  "Laboratory equipment",
+                  "Medical use",
+                  "Lighting",
+                  "Miscellaneous uses",
+                  "Safety"
+                ]
+              },
+              {
+                "title": "Timeline of chemical element discoveries",
+                "description": "List of history of chemical elements",
+                "url": "https://en.wikipedia.org/wiki/Timeline_of_chemical_element_discoveries",
+                "lead": "The discoveries of the 118 chemical elements known to exist as of 2026 are presented here in chronological order. The elements are listed generally in the order in which each was first defined as the pure element, as the exact date of discovery of most elements cannot be accurately determined. There are plans to synthesize more elements, and it is not known how many elements are possible.\nEach element's name, atomic number, year of first report, name of the discoverer, and notes related to the discovery are listed.",
+                "matched_section": null,
+                "section_url": null,
+                "section_content": null,
+                "sections": [
+                  "Periodic table of elements",
+                  "Graphical timeline",
+                  "Cumulative diagram",
+                  "Pre-modern and early modern discoveries",
+                  "Modern discoveries"
+                ]
+              },
+              {
+                "title": "History of the periodic table",
+                "description": "Development of the table of chemical elements",
+                "url": "https://en.wikipedia.org/wiki/History_of_the_periodic_table",
+                "lead": "The periodic table is an arrangement of the chemical elements, structured by their atomic number, electron configuration and recurring chemical properties. In the basic form, elements are presented in order of increasing atomic number, in the reading sequence. Then, rows and columns are created by starting new rows and inserting blank cells, so that rows (periods) and columns (groups) show elements with recurring properties (called periodicity). For example, all elements in group (column) 18 are noble gases that are largely—though not completely—unreactive.\nThe history of the periodic table reflects over two centuries of growth in the understanding of the chemical and physical properties of the elements, with major contributions made by Antoine-Laurent de Lavoisier, Johann Wolfgang Döbereiner, John Newlands, Julius Lothar Meyer, Dmitri Mendeleev, Glenn T. Seaborg, and others.",
+                "matched_section": "Priority of discovery",
+                "section_url": "https://en.wikipedia.org/wiki/History_of_the_periodic_table#Priority_of_discovery",
+                "section_content": "None of the proposals were accepted immediately, and many contemporary chemists found it too abstract to have any meaningful value. Of those chemists that proposed their categorizations, Mendeleev strove to back his work and promote his vision of periodicity, Meyer did not promote his work very actively, and Newlands did not make a single attempt to gain recognition abroad.\nBoth Mendeleev and Meyer created their respective tables for their pedagogical needs; the difference between their tables is well explained by the fact that the two chemists sought to use a formalized system to solve different problems. Mendeleev's intent was to aid composition of his textbook, Foundations of Chemistry, whereas Meyer was rather concerned with presentation of theories. Mendeleev's predictions emerged outside of the pedagogical scope in the realm of journal science, while Meyer made no predictions at all and explicitly stated his table and his textbook it was contained in, Modern Theories, should not be used for prediction in order to make the point to his students to not make too many purely theoretically constructed projections.\nMendeleev and Meyer differed in temperament, at least when it came to promotion of their respective works. Boldness of Mendeleev's predictions was noted by some contemporary chemists, however skeptical they may have been. Meyer referred to Mendeleev's \"boldness\" in an edition of Modern Theories, whereas Mendeleev mocked Meyer's indecisiveness to predict in an edition of Foundations of Chemistry.",
+                "sections": [
+                  "Early history",
+                  "First classification",
+                  "Comprehensive formalizations",
+                  "Priority dispute and recognition",
+                  "Mendeleev's predictions and inability to incorporate the rare-earth metals",
+                  "Priority of discovery",
+                  "Recognition of Mendeleev's table",
+                  "Inert gases and ether",
+                  "Inert gases",
+                  "Changes to the periodic table",
+                  "Ether",
+                  "Atomic theory and isotopes",
+                  "Radioactivity and isotopes",
+                  "Rutherford model and atomic number",
+                  "Electron shell and quantum mechanics",
+                  "Proton and neutron",
+                  "From short form into long form (into -A and -B groups)",
+                  "Later expansions and the end of the periodic table",
+                  "Actinides",
+                  "Relativistic effects and breakdown of the periodic law in period 7",
+                  "Expansions beyond period 7"
+                ]
+              },
+              {
+                "title": "Noble gas",
+                "description": "Group of low-reactive, gaseous chemical elements",
+                "url": "https://en.wikipedia.org/wiki/Noble_gas",
+                "lead": "The noble gases (historically the inert gases, sometimes referred to as aerogens) are the members of group 18 of the periodic table: helium (He), neon (Ne), argon (Ar), krypton (Kr), xenon (Xe), radon (Rn) and, in some cases, oganesson (Og). Under standard conditions, the first six of these elements are odorless, colorless, monatomic gases with very low chemical reactivity and cryogenic boiling points. The properties of oganesson are uncertain.\nThe intermolecular force between noble gas atoms is the very weak London dispersion force, so their boiling points are all cryogenic, below 165 K (−108 °C; −163 °F).\nThe noble gases' inertness, or tendency not to react with other chemical substances, results from their electron configuration: their outer shell of valence electrons is \"full\", giving them little tendency to participate in chemical reactions. Only a few hundred noble gas compounds are known to exist. The inertness of noble gases makes them useful whenever chemical reactions are unwanted. For example, argon is used as a shielding gas in welding and as a filler gas in incandescent light bulbs. Helium is used to provide buoyancy in blimps and balloons. Helium and neon are also use […truncated]",
+                "matched_section": "Argon",
+                "section_url": "https://en.wikipedia.org/wiki/Noble_gas#Argon",
+                "section_content": "Argon has three stable isotopes: 36Ar, 38Ar and 40Ar. 36Ar and 38Ar are primordial, with their inventory on the earth's crust dependent on the equilibration of meteoric water with the crustal fluids. This explains huge inventory of 36Ar in the atmosphere. Production of these two isotopes (36Ar and 38Ar) is negligible within the earth's crust, only limited concentrations of 38Ar can be produced by interaction between alpha particles from decay of 235,238U and 232Th and light elements (37Cl and 41K). While 36Ar is continuously being produced by Beta-decay of 36Cl. 40Ar is a product of radiogenic decay of 40K. Different endmembers values for 40Ar/36Ar have been reported; Air = 295.5, MORB = 40,000, and crust = 3000.",
+                "sections": [
+                  "History",
+                  "Physical and atomic properties",
+                  "Chemical properties",
+                  "Electron configuration",
+                  "Compounds",
+                  "Occurrence",
+                  "Extraction",
+                  "Biological chemistry",
+                  "Applications",
+                  "Noble gases in Earth sciences application",
+                  "Helium",
+                  "Neon",
+                  "Argon",
+                  "Krypton",
+                  "Xenon",
+                  "Sampling of noble gases",
+                  "Analysis of noble gases"
+                ]
+              },
+              {
+                "title": "Royal Institution",
+                "description": "Organisation for scientific research and education based in Westminster, UK",
+                "url": "https://en.wikipedia.org/wiki/Royal_Institution",
+                "lead": "The Royal Institution of Great Britain (often the Royal Institution, abbreviated Ri or RI) is an organisation for scientific education and research, based in the City of Westminster. It was founded in 1799 by the leading British scientists of the age, including Henry Cavendish and its first president, George Finch. Its foundational principles were diffusing the knowledge of, and facilitating the general introduction of useful mechanical inventions and improvements, as well as enhancing the application of science to the common purposes of life (including through teaching, courses of philosophical lectures, and experiments). \n\nMuch of the Institution's initial funding and the initial proposal for its founding were given by the Society for Bettering the Conditions and Improving the Comforts of the Poor, under the guidance of philanthropist Sir Thomas Bernard and American-born British scientist Sir Benjamin Thompson, Count Rumford. Since its founding it has been based at 21 Albemarle Street in Mayfair. Its Royal Charter was granted in 1800.",
+                "matched_section": null,
+                "section_url": null,
+                "section_content": null,
+                "sections": [
+                  "History",
+                  "Nobel laureates",
+                  "Chemical elements discovered or isolated",
+                  "Past presidents",
+                  "Past directors",
+                  "Andrade controversy",
+                  "Director Greenfield firing",
+                  "Current organisation",
+                  "Faraday Museum"
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "type": "tool_result",
+          "tool_use_id": "toolu_01TcKJBWrW7mW5SYWSRmoB8b",
+          "content": {
+            "query": "neon element discovery Ramsay Travers",
+            "did_you_mean": null,
+            "results": [
+              {
+                "title": "Neon",
+                "description": "Chemical element with atomic number 10 (Ne)",
+                "url": "https://en.wikipedia.org/wiki/Neon",
+                "lead": "Neon is a chemical element; it has the symbol Ne and the atomic number 10. It is the second noble gas in the periodic table. Neon is a colorless, odorless, inert monatomic gas under standard conditions, with approximately two-thirds the density of air.\nNeon was discovered in 1898 alongside krypton and xenon, identified as one of the three remaining rare inert elements in dry air after the removal of nitrogen, oxygen, argon, and carbon dioxide. Its discovery was marked by the distinctive bright red emission spectrum it exhibited, leading to its immediate recognition as a new element. The name neon originates from the Greek word νέον, a neuter singular form of νέος (neos), meaning 'new'. Neon is a chemically inert gas; although neon compounds do exist, they are primarily ionic molecules or fragile molecules held together by van der Waals forces.\nThe synthesis of most neon in the cosmos resulted from the nuclear fusion within stars of oxygen and helium through the alpha-capture process. Despite its abundant presence in the universe and Solar System—ranking fifth in cosmic abundance following hydrogen, helium, oxygen, and carbon—neon is comparatively scarce on Earth. It constitutes abo […truncated]",
+                "matched_section": null,
+                "section_url": null,
+                "section_content": null,
+                "sections": [
+                  "History",
+                  "Isotopes",
+                  "Characteristics",
+                  "Occurrence",
+                  "Chemistry",
+                  "Production",
+                  "2022 shortage",
+                  "Applications",
+                  "Lighting and signage",
+                  "Other"
+                ]
+              },
+              {
+                "title": "Neon lighting",
+                "description": "Electric lighting using rarefied gas",
+                "url": "https://en.wikipedia.org/wiki/Neon_lighting",
+                "lead": "Neon lighting consists of brightly glowing, electrified glass tubes or bulbs that contain rarefied neon or other gases.  Neon lights are a type of cold cathode gas-discharge light.  A neon tube is a sealed glass tube with a metal electrode at each end, filled with one of a number of gases at low pressure.  A high potential of several thousand volts applied to the electrodes ionizes the gas in the tube, causing it to emit colored light.  The color of the light depends on the gas in the tube.  Neon lights were named for neon, a noble gas which gives off a popular orange light, but other gases and chemicals called phosphors are used to produce other colors, such as hydrogen (purple-red), helium (yellow or pink), carbon dioxide (white), and mercury (blue).  Neon tubes can be fabricated in curving artistic shapes, to form letters or pictures. They are mainly used to make dramatic, multicolored glowing signage for advertising, called neon signs, which were popular from the 1920s to 1960s and again in the 1980s.     \nThe term can also refer to the miniature neon glow lamp, developed in 1917, about seven years after neon tube lighting. While neon tube lights are typically meters long, the […truncated]",
+                "matched_section": "Neon tube lighting and signs",
+                "section_url": "https://en.wikipedia.org/wiki/Neon_lighting#Neon_tube_lighting_and_signs",
+                "section_content": "When Georges Claude demonstrated an impressive, practical form of neon tube lighting in 1910, he apparently envisioned that it would be used as a form of lighting, which had been the application of the earlier Moore tubes that were based on nitrogen and carbon dioxide discharges. Claude's 1910 demonstration of neon lighting at the Grand Palais (Grand Palace) in Paris lit a peristyle of this large exhibition space. Claude's associate, Jacques Fonseque, realized the possibilities for a business based on signage and advertising. By 1913 a large sign for the vermouth Cinzano illuminated the night sky in Paris, and by 1919 the entrance to the Paris Opera was adorned with neon tube lighting.\nNeon signage was received with particular enthusiasm in the United States. In 1923, Earle C. Anthony purchased two neon signs from Claude for his Packard car dealership in Los Angeles, California; these literally stopped traffic. Claude's US patents had secured him a monopoly on neon signage, and following Anthony's success with neon signs, many companies arranged franchises with Claude to manufacture neon signs. In many cases companies were given exclusive licenses for the production of neon signs in a given geographical area; by 1931, the value of the neon sign business was $16.9 million, of which a significant percentage was paid to Claude Neon Lights, Inc. by the franchising arrangements. Claude's principal patent expired in 1932, which led to a great expansion in the production of neon signage. The industry's sales in 1939 were about $22.0 million; the expansion in volume from 1931 to 1939 was much larger than the ratio of sales in the two years suggests.\nRudi Stern has written, \"The 1930s were years of great creativity for neon, a period when many design and animation techniques were developed. ... Men like O. J. Gude and, in particular, Douglas Leigh took neon advertising further than Georges Claude and his associates had ever envisioned. Leigh, who conceived and created the archetypal Times Square spectacular, experimented with displays that incorporated smells, fog, and sounds as part of their total effect. ... Much of the visual excitement of Times Square in the thirties was a result of Leigh's genius as a kinetic and luminal artist.\" Major cities throughout the United States and in several other countries also had elaborate displays of neon signs. Events such as the Chicago Century of Progress Exposition (1933–34), the Paris World's Fair (1937) and New York World's Fair (1939) were remarkable for their extensive use of neon tubes as architectural features. Stern has argued that the creation of \"glorious\" neon displays for movie theaters led to an association of the two, \"One's joy in going to the movies became inseparably associated with neon.\"\n\nThe Second World War (1939–1945) arrested new sign installations around most of the world. Following the war, the industry resumed. Marcus Thielen writes of this era, \"...after World War II, government programs w […later content omitted]",
+                "sections": [
+                  "History and science",
+                  "Neon tube lighting and signs",
+                  "Neon glow lamps and plasma displays",
+                  "Neon lighting and artists in light",
+                  "List of neon light artists"
+                ]
+              },
+              {
+                "title": "Timeline of chemical element discoveries",
+                "description": "List of history of chemical elements",
+                "url": "https://en.wikipedia.org/wiki/Timeline_of_chemical_element_discoveries",
+                "lead": "The discoveries of the 118 chemical elements known to exist as of 2026 are presented here in chronological order. The elements are listed generally in the order in which each was first defined as the pure element, as the exact date of discovery of most elements cannot be accurately determined. There are plans to synthesize more elements, and it is not known how many elements are possible.\nEach element's name, atomic number, year of first report, name of the discoverer, and notes related to the discovery are listed.",
+                "matched_section": null,
+                "section_url": null,
+                "section_content": null,
+                "sections": [
+                  "Periodic table of elements",
+                  "Graphical timeline",
+                  "Cumulative diagram",
+                  "Pre-modern and early modern discoveries",
+                  "Modern discoveries"
+                ]
+              },
+              {
+                "title": "Neon lamp",
+                "description": "Light source based on gas discharge",
+                "url": "https://en.wikipedia.org/wiki/Neon_lamp",
+                "lead": "A neon lamp (also neon glow lamp) is a miniature gas-discharge lamp. The lamp typically consists of a small glass capsule that contains a mixture of neon and other gases at a low pressure and two electrodes (an anode and a cathode). When sufficient voltage is applied and sufficient current is supplied between the electrodes, the lamp produces an orange glow discharge. The glowing portion in the lamp is a thin region near the cathode; the larger and much longer neon signs are also glow discharges, but they use the positive column which is not present in the ordinary neon lamp. Neon glow lamps were widely used as indicator lamps in the displays of electronic instruments and appliances. They are still sometimes used for their electrical simplicity in high-voltage circuits.",
+                "matched_section": "Switching element/oscillator",
+                "section_url": "https://en.wikipedia.org/wiki/Neon_lamp#Switching_element/oscillator",
+                "section_content": "Like other gas discharge lamps, the neon lamp has negative resistance; its voltage falls with increasing current after the lamp reaches its breakdown voltage. Therefore, the lamp has hysteresis; its turn-off (extinction) voltage is lower than its turn-on (breakdown) voltage. \nThis allows it to be used as an active switching element. Neon lamps were used to make relaxation oscillator circuits, using this mechanism, sometimes referred to as the Pearson–Anson effect for low frequency applications such as flashing warning lights, stroboscopes tone generators in electronic organs, and as time bases and deflection oscillators in early cathode ray oscilloscopes. \nNeon lamps can also be bistable, and were even used to build digital logic circuits such as logic gates, flip-flop, binary memories, and digital counters. These applications were sufficiently common that manufacturers made neon lamps specifically for this use, sometimes called \"circuit-component\" lamps. At least some of these lamps have a glow concentrated into a small spot on the cathode, which made them unsuited to use as indicators. To provide more repeatable lamp characteristics and reduce \"dark effect\" ( a rise in starting voltage observed in lamps kept in total darkness), some types of lamp such as NE83 (5AH) include a small amount of a radioisotope to provide initial ionization.\nA variant of the NE-2 type lamp for circuit applications, the NE-77, have three wire electrodes in the lamp (in a plane) instead of the usual two, the third for use as a control electrode.",
+                "sections": [
+                  "History",
+                  "Description",
+                  "Limiting current",
+                  "Flicker flame",
+                  "Efficiency",
+                  "Environmental effects",
+                  "Applications",
+                  "Visual indicator",
+                  "Voltage surge suppression",
+                  "Voltage tester",
+                  "Voltage regulation",
+                  "Switching element/oscillator",
+                  "Detector",
+                  "Alphanumerical display",
+                  "Other",
+                  "Color"
+                ]
+              },
+              {
+                "title": "Krypton",
+                "description": "Chemical element with atomic number 36 (Kr)",
+                "url": "https://en.wikipedia.org/wiki/Krypton",
+                "lead": "Krypton (from Ancient Greek: κρυπτός, romanized: kryptos 'the hidden one') is a chemical element; it has symbol Kr and atomic number 36. It is a colorless, odorless noble gas that occurs in trace amounts in the atmosphere and is often used with other rare gases in fluorescent lamps. Krypton is chemically inert.\nKrypton, like the other noble gases, is used in lighting and photography. Krypton light has many spectral lines, and krypton plasma is useful in bright, high-powered gas lasers (krypton ion and excimer lasers), each of which resonates and amplifies a single spectral line. Krypton fluoride also makes a useful laser medium. From 1960 to 1983, the official definition of the metre was based on the wavelength of one spectral line of krypton-86, because of the high power and relative ease of operation of krypton discharge tubes.",
+                "matched_section": null,
+                "section_url": null,
+                "section_content": null,
+                "sections": [
+                  "History",
+                  "Characteristics",
+                  "Isotopes",
+                  "Chemistry",
+                  "Natural occurrence",
+                  "Applications",
+                  "Precautions"
+                ]
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "turn": 1,
+      "stop_reason": "tool_use",
+      "usage": {
+        "cache_creation": {
+          "ephemeral_1h_input_tokens": 0,
+          "ephemeral_5m_input_tokens": 8321
+        },
+        "cache_creation_input_tokens": 8321,
+        "cache_read_input_tokens": 2165,
+        "inference_geo": "global",
+        "input_tokens": 1,
+        "output_tokens": 159,
+        "server_tool_use": null,
+        "service_tier": "standard"
+      },
+      "content": [
+        {
+          "citations": null,
+          "text": "I have neon's discovery year (1898). I need to confirm argon's discovery year. The Argon article lead doesn't specify the year, but I know it was discovered by Rayleigh and Ramsay. Let me search for that specifically.",
+          "type": "text"
+        },
+        {
+          "id": "toolu_01MyhfXGDyQNvjcrLNHQKiLz",
+          "caller": {
+            "type": "direct"
+          },
+          "input": {
+            "query": "Argon discovered 1894 Rayleigh history"
+          },
+          "name": "search_wikipedia",
+          "type": "tool_use"
+        }
+      ],
+      "tool_results": [
+        {
+          "type": "tool_result",
+          "tool_use_id": "toolu_01MyhfXGDyQNvjcrLNHQKiLz",
+          "content": {
+            "query": "Argon discovered 1894 Rayleigh history",
+            "did_you_mean": null,
+            "results": [
+              {
+                "title": "John William Strutt, 3rd Baron Rayleigh",
+                "description": "British physicist (1842–1919)",
+                "url": "https://en.wikipedia.org/wiki/John_William_Strutt,_3rd_Baron_Rayleigh",
+                "lead": "John William Strutt, 3rd Baron Rayleigh ( RAY-lee; 12 November 1842 – 30 June 1919), was a British physicist and hereditary peer who received the Nobel Prize in Physics in 1904 for his discovery of argon.\nRayleigh provided the first theoretical treatment of the elastic scattering of light by particles much smaller than the light's wavelength, a phenomenon now known as Rayleigh scattering, which notably explains why the sky is blue. He studied and described transverse surface waves in solids, now known as Rayleigh waves. He contributed extensively to fluid dynamics, with concepts such as the Rayleigh number (a dimensionless number associated with natural convection), Rayleigh flow, the Rayleigh–Taylor instability, and Rayleigh's criterion for the stability of Taylor–Couette flow.\nRayleigh also formulated the circulation theory of aerodynamic lift. In optics, he proposed a well-known criterion for angular resolution. His derivation of the Rayleigh–Jeans law for classical black-body radiation later played an important role in the birth of quantum mechanics (see ultraviolet catastrophe). His textbook, The Theory of Sound (1877), is still used today by acousticians and engineers. He int […truncated]",
+                "matched_section": null,
+                "section_url": null,
+                "section_content": null,
+                "sections": [
+                  "Biography",
+                  "Religious views",
+                  "Recognition",
+                  "Memberships",
+                  "Awards",
+                  "Orders",
+                  "Commemoration",
+                  "Publications"
+                ]
+              },
+              {
+                "title": "Argon",
+                "description": "Chemical element with atomic number 18 (Ar)",
+                "url": "https://en.wikipedia.org/wiki/Argon",
+                "lead": "Argon is a chemical element; it has symbol Ar and atomic number 18. It is in group 18 of the periodic table and is a noble gas. Argon is the third most abundant gas in Earth's atmosphere, at 0.934% (9340 ppmv). It is more than twice as abundant as water vapor (which averages about 4000 ppmv, but varies greatly), 23 times as abundant as carbon dioxide (400 ppmv), and more than 500 times as abundant as neon (18 ppmv). Argon is the most abundant noble gas in Earth's crust, comprising 0.00015% of the crust.\nNearly all argon in Earth's atmosphere is radiogenic argon-40, derived from the decay of potassium-40 in Earth's crust. In the universe, argon-36 is by far the most common argon isotope, as it is the most easily produced by stellar nucleosynthesis in supernovas.\nThe name \"argon\" is derived from the Ancient Greek word ἀργόν, neuter singular form of ἀργός meaning 'lazy' or 'inactive', as a reference to the fact that the element undergoes almost no chemical reactions. The complete octet (eight electrons) in the outer atomic shell makes argon stable and resistant to bonding with other elements. Its triple point temperature of 83.8058 K is a defining fixed point in the International Temp […truncated]",
+                "matched_section": "History",
+                "section_url": "https://en.wikipedia.org/wiki/Argon#History",
+                "section_content": "Argon (Ancient Greek ἀργόν, neuter singular form of ἀργός meaning \"lazy\" or \"inactive\") is named in reference to its chemical inactivity. This chemical property of this first noble gas to be discovered impressed the namers. An unreactive gas was suspected to be a component of air by Henry Cavendish in 1785.\nArgon was first isolated from air in 1894 by Lord Rayleigh and Sir William Ramsay at University College London by removing oxygen, carbon dioxide, water, and nitrogen from a sample of clean air. They first accomplished this by replicating an experiment of Henry Cavendish's. They trapped a mixture of atmospheric air with additional oxygen in a test-tube (A) upside-down over a large quantity of dilute alkali solution (B), which in Cavendish's original experiment was potassium hydroxide, and conveyed a current through wires insulated by U-shaped glass tubes (CC) which sealed around the platinum wire electrodes, leaving the ends of the wires (DD) exposed to the gas and insulated from the alkali solution. The arc was powered by a battery of five Grove cells and a Ruhmkorff coil of medium size. The alkali absorbed the oxides of nitrogen produced by the arc and also carbon dioxide. They operated the arc until no more reduction of volume of the gas could be seen for at least an hour or two and the spectral lines of nitrogen disappeared when the gas was examined. The remaining oxygen was reacted with alkaline pyrogallate to leave behind an apparently non-reactive gas which they called argon.\n\nBefore isolating the gas, they had determined that nitrogen produced from chemical compounds was 0.5% lighter than nitrogen from the atmosphere. The difference was slight, but it was important enough to attract their attention for many months. They concluded that there was another gas in the air mixed in with the nitrogen. Argon was also encountered in 1882 through independent research of H. F. Newall and W. N. Hartley. Each observed new lines in the emission spectrum of air that did not match known elements.\nPrior to 1957, the symbol for argon was \"A\". This was changed to Ar after the International Union of Pure and Applied Chemistry published the work Nomenclature of Inorganic Chemistry in 1957.",
+                "sections": [
+                  "Characteristics",
+                  "History",
+                  "Occurrence",
+                  "Isotopes",
+                  "Compounds",
+                  "Production",
+                  "Applications",
+                  "Industrial processes",
+                  "Scientific research",
+                  "Preservative",
+                  "Laboratory equipment",
+                  "Medical use",
+                  "Lighting",
+                  "Miscellaneous uses",
+                  "Safety"
+                ]
+              },
+              {
+                "title": "William Ramsay",
+                "description": "Scottish chemist (1852–1916)",
+                "url": "https://en.wikipedia.org/wiki/William_Ramsay",
+                "lead": "Sir William Ramsay (; 2 October 1852 – 23 July 1916) was a Scottish chemist who discovered the noble gases and received the Nobel Prize in Chemistry in 1904 \"in recognition of his services in the discovery of the inert gaseous elements in air\" along with his collaborator, John William Strutt, 3rd Baron Rayleigh, who received the Nobel Prize in Physics that same year for their discovery of argon. After the two men identified argon, Ramsay investigated other atmospheric gases. His work in isolating argon, helium, neon, krypton, and xenon led to the development of a new section of the periodic table.",
+                "matched_section": null,
+                "section_url": null,
+                "section_content": null,
+                "sections": [
+                  "Early life",
+                  "Career",
+                  "Personal life",
+                  "Legacy"
+                ]
+              },
+              {
+                "title": "Noble gas",
+                "description": "Group of low-reactive, gaseous chemical elements",
+                "url": "https://en.wikipedia.org/wiki/Noble_gas",
+                "lead": "The noble gases (historically the inert gases, sometimes referred to as aerogens) are the members of group 18 of the periodic table: helium (He), neon (Ne), argon (Ar), krypton (Kr), xenon (Xe), radon (Rn) and, in some cases, oganesson (Og). Under standard conditions, the first six of these elements are odorless, colorless, monatomic gases with very low chemical reactivity and cryogenic boiling points. The properties of oganesson are uncertain.\nThe intermolecular force between noble gas atoms is the very weak London dispersion force, so their boiling points are all cryogenic, below 165 K (−108 °C; −163 °F).\nThe noble gases' inertness, or tendency not to react with other chemical substances, results from their electron configuration: their outer shell of valence electrons is \"full\", giving them little tendency to participate in chemical reactions. Only a few hundred noble gas compounds are known to exist. The inertness of noble gases makes them useful whenever chemical reactions are unwanted. For example, argon is used as a shielding gas in welding and as a filler gas in incandescent light bulbs. Helium is used to provide buoyancy in blimps and balloons. Helium and neon are also use […truncated]",
+                "matched_section": "Argon",
+                "section_url": "https://en.wikipedia.org/wiki/Noble_gas#Argon",
+                "section_content": "Argon has three stable isotopes: 36Ar, 38Ar and 40Ar. 36Ar and 38Ar are primordial, with their inventory on the earth's crust dependent on the equilibration of meteoric water with the crustal fluids. This explains huge inventory of 36Ar in the atmosphere. Production of these two isotopes (36Ar and 38Ar) is negligible within the earth's crust, only limited concentrations of 38Ar can be produced by interaction between alpha particles from decay of 235,238U and 232Th and light elements (37Cl and 41K). While 36Ar is continuously being produced by Beta-decay of 36Cl. 40Ar is a product of radiogenic decay of 40K. Different endmembers values for 40Ar/36Ar have been reported; Air = 295.5, MORB = 40,000, and crust = 3000.",
+                "sections": [
+                  "History",
+                  "Physical and atomic properties",
+                  "Chemical properties",
+                  "Electron configuration",
+                  "Compounds",
+                  "Occurrence",
+                  "Extraction",
+                  "Biological chemistry",
+                  "Applications",
+                  "Noble gases in Earth sciences application",
+                  "Helium",
+                  "Neon",
+                  "Argon",
+                  "Krypton",
+                  "Xenon",
+                  "Sampling of noble gases",
+                  "Analysis of noble gases"
+                ]
+              },
+              {
+                "title": "History of the periodic table",
+                "description": "Development of the table of chemical elements",
+                "url": "https://en.wikipedia.org/wiki/History_of_the_periodic_table",
+                "lead": "The periodic table is an arrangement of the chemical elements, structured by their atomic number, electron configuration and recurring chemical properties. In the basic form, elements are presented in order of increasing atomic number, in the reading sequence. Then, rows and columns are created by starting new rows and inserting blank cells, so that rows (periods) and columns (groups) show elements with recurring properties (called periodicity). For example, all elements in group (column) 18 are noble gases that are largely—though not completely—unreactive.\nThe history of the periodic table reflects over two centuries of growth in the understanding of the chemical and physical properties of the elements, with major contributions made by Antoine-Laurent de Lavoisier, Johann Wolfgang Döbereiner, John Newlands, Julius Lothar Meyer, Dmitri Mendeleev, Glenn T. Seaborg, and others.",
+                "matched_section": "Early history",
+                "section_url": "https://en.wikipedia.org/wiki/History_of_the_periodic_table#Early_history",
+                "section_content": "In the 5th century BCE, Leucippus and his pupil Democritus proposed that all matter was composed of small indivisible particles which they called \"atoms\". Atoms, Democritus believed, are too small to be detected by the senses; they are infinite in numbers and come in infinitely many varieties, and they have existed forever and that these atoms are in constant motion in the void or vacuum. What we perceive as water, fire, plants, or humans are merely combinations of atoms in the void.\nAround 330 BCE, the Greek philosopher Aristotle proposed that everything is made up of a mixture of one or more roots, an idea originally suggested by the Sicilian philosopher Empedocles. The four roots, which the Athenian philosopher Plato called elements, were earth, water, air and fire. Similar ideas existed in other ancient traditions, such as Indian philosophy with five elements: Earth, water, fire, air and aether collectively called 'pañca bhūta'. \nOf the chemical elements shown on the periodic table, nine – carbon, sulfur, iron, copper, silver, tin, gold, mercury, and lead – have been known since antiquity, as they are found in their native form and are relatively simple to mine with primitive tools. Five more elements were known in the age of alchemy: zinc, arsenic, antimony, and bismuth. Platinum was known to pre-Columbian South Americans, but knowledge of it did not reach Europe until the 16th century.",
+                "sections": [
+                  "Early history",
+                  "First classification",
+                  "Comprehensive formalizations",
+                  "Priority dispute and recognition",
+                  "Mendeleev's predictions and inability to incorporate the rare-earth metals",
+                  "Priority of discovery",
+                  "Recognition of Mendeleev's table",
+                  "Inert gases and ether",
+                  "Inert gases",
+                  "Changes to the periodic table",
+                  "Ether",
+                  "Atomic theory and isotopes",
+                  "Radioactivity and isotopes",
+                  "Rutherford model and atomic number",
+                  "Electron shell and quantum mechanics",
+                  "Proton and neutron",
+                  "From short form into long form (into -A and -B groups)",
+                  "Later expansions and the end of the periodic table",
+                  "Actinides",
+                  "Relativistic effects and breakdown of the periodic law in period 7",
+                  "Expansions beyond period 7"
+                ]
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "turn": 2,
+      "stop_reason": "end_turn",
+      "usage": {
+        "cache_creation": {
+          "ephemeral_1h_input_tokens": 0,
+          "ephemeral_5m_input_tokens": 4709
+        },
+        "cache_creation_input_tokens": 4709,
+        "cache_read_input_tokens": 10486,
+        "inference_geo": "global",
+        "input_tokens": 1,
+        "output_tokens": 211,
+        "server_tool_use": null,
+        "service_tier": "standard"
+      },
+      "content": [
+        {
+          "citations": null,
+          "text": "I have what I need.\n\n- **Argon** was first isolated in **1894** by Lord Rayleigh and Sir William Ramsay [Argon — History](https://en.wikipedia.org/wiki/Argon#History).\n- **Neon** was discovered in **1898** [Neon](https://en.wikipedia.org/wiki/Neon).\n\nThe two elements were discovered **4 years apart** (argon in 1894, neon in 1898).\n\n## Sources\n- [Argon — History](https://en.wikipedia.org/wiki/Argon#History)\n- [Neon](https://en.wikipedia.org/wiki/Neon)",
+          "type": "text"
+        }
+      ],
+      "tool_results": null
+    }
+  ],
+  "trajectory_path": "/Users/bwh/workdir/git-box/ant-prompt-takehome/trajectories/20260504-012006-how-many-years-apart-were-the-elements-argon-and-neon-first-.json"
+}

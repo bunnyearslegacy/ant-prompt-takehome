@@ -1,0 +1,643 @@
+{
+  "question": "What is the combined number of Wimbledon men's singles titles won by Pete Sampras and Bjorn Borg?",
+  "answer": "Pete Sampras won 7 Wimbledon men's singles titles, and Björn Borg won 5. Combined: **12**.\n\n- Pete Sampras won seven Wimbledon Championships titles. [Pete Sampras](https://en.wikipedia.org/wiki/Pete_Sampras)\n- Björn Borg won five consecutive Wimbledon titles. [Björn Borg](https://en.wikipedia.org/wiki/Bj%C3%B6rn_Borg)\n\nSources:\n- https://en.wikipedia.org/wiki/Pete_Sampras\n- https://en.wikipedia.org/wiki/Bj%C3%B6rn_Borg",
+  "stop_reason": "end_turn",
+  "turns": 2,
+  "model": "claude-opus-4-7",
+  "timestamp": "2026-05-03T23:18:11",
+  "transcript": [
+    {
+      "turn": 0,
+      "stop_reason": "tool_use",
+      "usage": {
+        "cache_creation": {
+          "ephemeral_1h_input_tokens": 0,
+          "ephemeral_5m_input_tokens": 0
+        },
+        "cache_creation_input_tokens": 0,
+        "cache_read_input_tokens": 0,
+        "inference_geo": "global",
+        "input_tokens": 1794,
+        "output_tokens": 152,
+        "server_tool_use": null,
+        "service_tier": "standard"
+      },
+      "content": [
+        {
+          "id": "toolu_01UTi3a1WyFdgRqsdJCqBdiP",
+          "caller": {
+            "type": "direct"
+          },
+          "input": {
+            "query": "Pete Sampras Wimbledon men's singles titles"
+          },
+          "name": "search_wikipedia",
+          "type": "tool_use"
+        },
+        {
+          "id": "toolu_01DtS5fvEUviJBVcxqw7mTVz",
+          "caller": {
+            "type": "direct"
+          },
+          "input": {
+            "query": "Bjorn Borg Wimbledon men's singles titles"
+          },
+          "name": "search_wikipedia",
+          "type": "tool_use"
+        }
+      ],
+      "tool_results": [
+        {
+          "type": "tool_result",
+          "tool_use_id": "toolu_01UTi3a1WyFdgRqsdJCqBdiP",
+          "content": {
+            "query": "Pete Sampras Wimbledon men's singles titles",
+            "did_you_mean": null,
+            "results": [
+              {
+                "title": "Pete Sampras",
+                "description": "American former tennis player (born 1971)",
+                "url": "https://en.wikipedia.org/wiki/Pete_Sampras",
+                "lead": "Pete Sampras (born August 12, 1971) is an American former professional tennis player. One of the most successful tennis players of all time, he was ranked as the world No. 1 in men's singles by the Association of Tennis Professionals (ATP) for 286 weeks (third-most of all time), and finished as the year-end No. 1 six consecutive times. Sampras won 64 ATP Tour-level singles titles, including 14 men's singles majors, which was an all-time record at the time of his retirement: seven Wimbledon Championships, two Australian Opens and an Open Era joint-record five US Opens. He also won five Tour Finals, two Grand Slam Cups, eleven Masters events, and was part of the winning United States Davis Cup teams in 1992 and 1995.\nSampras became the youngest male singles champion at the 1990 US Open at just 19 years, 28 days. He claimed his first Wimbledon title in 1993, and would win the title seven times in an eight-year span. Sampras remained the best player for the rest of the decade, finishing each year as No. 1 for a record six consecutive seasons. Following a decline in form at the turn of the century, Sampras claimed his 14th and last major at the 2002 US Open over long-time rival and comp […truncated]",
+                "matched_section": "1994: Australian and Wimbledon titles",
+                "section_url": "https://en.wikipedia.org/wiki/Pete_Sampras#1994:_Australian_and_Wimbledon_titles",
+                "section_content": "Sampras won the first of two Australian Open titles in 1994, defeating American Todd Martin in the final. Sampras was suffering from a stomach ailment as the start of the Key Biscayne final was delayed. Andre Agassi was offered a walkover but declined. Sampras recovered and served 7 aces in his final two service games to win in three sets. Sampras allowed Boris Becker a total of five games in three sets in the Italian Open final and entered the French Open trying to win his fourth consecutive Grand Slam. Sampras failed to become the first man since Rod Laver to win four consecutive Grand Slam titles, losing to Jim Courier in the quarters. Courier's ranking was falling and Sampras had won his previous four matches against him but the clay surface \"neutralized Sampras' serve\". Sampras then defended his Wimbledon in July, beating Ivanisevic in the final. Criticisms were made about the length of the points, as only three rallies contained more than five shots. Sampras was suffering from fatigue and lost in five sets to Jaime Yzaga in the fourth round of the US Open.",
+                "sections": [
+                  "Early life",
+                  "Professional career",
+                  "1988: Turning professional",
+                  "1989: First major match wins",
+                  "1990: US Open champion",
+                  "1991: Year-end title",
+                  "1992: First Masters title",
+                  "1993: Two major titles, world No. 1",
+                  "1994: Australian and Wimbledon titles",
+                  "1995: Wimbledon and US titles, world No. 1",
+                  "1996: Only Wimbledon loss over eight years",
+                  "1997: Australian and Wimbledon titles",
+                  "1998: Wimbledon title, six straight years No. 1",
+                  "1999: Wimbledon title",
+                  "2000:  13 majors and return to No. 1",
+                  "2001: Drop in ranking",
+                  "2002: 14th major and retirement",
+                  "Post-retirement activity",
+                  "Rivalries",
+                  "Sampras vs. Agassi",
+                  "Sampras vs. Becker",
+                  "Sampras vs. Rafter",
+                  "Playing style",
+                  "Equipment",
+                  "Personal life",
+                  "Tennis legacy",
+                  "Career statistics",
+                  "Grand Slam performance timeline",
+                  "Grand Slam finals 18 (14 titles, 4 runner-ups)",
+                  "Records and achievements",
+                  "Records",
+                  "Professional awards",
+                  "Other achievements",
+                  "Other awards",
+                  "Further viewing"
+                ]
+              },
+              {
+                "title": "2001 Wimbledon Championships – Men's singles",
+                "description": "2001 tennis event results",
+                "url": "https://en.wikipedia.org/wiki/2001_Wimbledon_Championships_%E2%80%93_Men%27s_singles",
+                "lead": "Goran Ivanišević defeated Patrick Rafter in the final, 6–3, 3–6, 6–3, 2–6, 9–7 to win the gentlemen's singles tennis title at the 2001 Wimbledon Championships. It was his first and only major title, following three runner-up finishes (all at Wimbledon in 1992, 1994, and 1998). Ivanišević was the first unseeded player to win the title since Boris Becker in 1985, and the first and only wild card to win a men's singles major. His ranking improved by 109 places following the win, from world No. 125 to world No. 16. The final was held on the third Monday of the event in front of a boisterous crowd, after Ivanišević's semifinal against Tim Henman took three days to complete due to rain.\nPete Sampras was the four-time defending champion, but lost in the fourth round to Roger Federer. The Sampras–Federer match was the pair's only professional meeting, with Federer being 19 years old and the soon-to-be 30 year old Sampras retiring from the sport the following year. This was the first major in which Federer was seeded. Sampras was attempting to equal Björn Borg's record of five consecutive Wimbledon titles (which Federer would himself achieve in 2007) and win a record eighth men's singles Wi […truncated]",
+                "matched_section": null,
+                "section_url": null,
+                "section_content": null,
+                "sections": [
+                  "Seeds",
+                  "Qualifying",
+                  "Draw",
+                  "Finals",
+                  "Top half",
+                  "Section 1",
+                  "Section 2",
+                  "Section 3",
+                  "Section 4",
+                  "Bottom half",
+                  "Section 5",
+                  "Section 6",
+                  "Section 7",
+                  "Section 8"
+                ]
+              },
+              {
+                "title": "2000 Wimbledon Championships – Men's singles",
+                "description": "2000 tennis event results",
+                "url": "https://en.wikipedia.org/wiki/2000_Wimbledon_Championships_%E2%80%93_Men%27s_singles",
+                "lead": "Three-time defending champion Pete Sampras defeated Patrick Rafter in the final, 6–7(10–12), 7–6(7–5), 6–4, 6–2 to win the gentlemen's singles tennis title at the 2000 Wimbledon Championships. It was his seventh and last Wimbledon title (matching William Renshaw's all-time men's singles record) and record 13th major men's singles title overall (surpassing Roy Emerson's all-time record).\nWith his first round victory against Greg Rusedski, Vince Spadea ended his 21-match losing streak, the longest such streak in the Open Era.",
+                "matched_section": null,
+                "section_url": null,
+                "section_content": null,
+                "sections": [
+                  "Seeds",
+                  "Qualifying",
+                  "Draw",
+                  "Finals",
+                  "Top half",
+                  "Section 1",
+                  "Section 2",
+                  "Section 3",
+                  "Section 4",
+                  "Bottom half",
+                  "Section 5",
+                  "Section 6",
+                  "Section 7",
+                  "Section 8"
+                ]
+              },
+              {
+                "title": "2025 Wimbledon Championships – Men's singles",
+                "description": "Tennis championship",
+                "url": "https://en.wikipedia.org/wiki/2025_Wimbledon_Championships_%E2%80%93_Men%27s_singles",
+                "lead": "Jannik Sinner defeated two-time defending champion Carlos Alcaraz in the final, 4–6, 6–4, 6–4, 6–4 to win the gentlemen's singles tennis title at the 2025 Wimbledon Championships.  It was his first Wimbledon title and fourth major title overall. With the win, Sinner ended Alcaraz's undefeated 5–0 record in major finals, and became the first Italian to win a Wimbledon singles title.\nAt 23 years, 331 days old, Sinner was the second-youngest (third-youngest as of 2026) player (after Jim Courier at 22 years, 321 days old. Alcaraz would break Courier’s record at the 2026 Australian Open at 22 years, 272 days old) to reach the final at all four majors, and the youngest to reach four consecutive major finals in the Open Era. Alcaraz was the tenth man in the Open Era to reach three consecutive Wimbledon finals, and the first player born in 1990 or later to do so. Sinner and Alcaraz joined Roger Federer and Rafael Nadal as the only men's pair to contest both the French Open and Wimbledon finals in the same season.\nWith his third round win, Novak Djokovic recorded his 100th match win at Wimbledon and became the second man to record 100 or more wins at two majors (after Federer), in addition […truncated]",
+                "matched_section": null,
+                "section_url": null,
+                "section_content": null,
+                "sections": [
+                  "Seeds",
+                  "Draw",
+                  "Finals",
+                  "Top half",
+                  "Section 1",
+                  "Section 2",
+                  "Section 3",
+                  "Section 4",
+                  "Bottom half",
+                  "Section 5",
+                  "Section 6",
+                  "Section 7",
+                  "Section 8",
+                  "Seeded players",
+                  "Withdrawn seeded players",
+                  "Other entry information",
+                  "Wildcards",
+                  "Protected ranking",
+                  "Qualifiers",
+                  "Lucky losers",
+                  "Withdrawals",
+                  "Finals statistics"
+                ]
+              },
+              {
+                "title": "1995 Wimbledon Championships – Men's singles",
+                "description": "1995 tennis event results",
+                "url": "https://en.wikipedia.org/wiki/1995_Wimbledon_Championships_%E2%80%93_Men%27s_singles",
+                "lead": "Two-time defending champion Pete Sampras defeated Boris Becker in the final, 6–7(5–7), 6–2, 6–4, 6–2 to win the gentlemen's singles tennis title at the 1995 Wimbledon Championships. It was his third Wimbledon title and sixth major title overall.\nThis remains the most recent edition of Wimbledon where the top four seeds all reached the semifinals.",
+                "matched_section": null,
+                "section_url": null,
+                "section_content": null,
+                "sections": [
+                  "Seeds",
+                  "Qualifying",
+                  "Draw",
+                  "Finals",
+                  "Top half",
+                  "Section 1",
+                  "Section 2",
+                  "Section 3",
+                  "Section 4",
+                  "Bottom half",
+                  "Section 5",
+                  "Section 6",
+                  "Section 7",
+                  "Section 8"
+                ]
+              },
+              {
+                "title": "1998 Wimbledon Championships – Men's singles",
+                "description": "1998 tennis event results",
+                "url": "https://en.wikipedia.org/wiki/1998_Wimbledon_Championships_%E2%80%93_Men%27s_singles",
+                "lead": "Defending champion Pete Sampras defeated Goran Ivanišević in the final, 6–7(2–7), 7–6(11–9), 6–4, 3–6, 6–2 to win the gentlemen's singles tennis title at the 1998 Wimbledon Championships. With the win, Sampras equalled Björn Borg's Open Era records of five Wimbledon titles and eleven major men's singles titles. It was Ivanišević's third runner-up finish at the event (he would win the title three years later).",
+                "matched_section": null,
+                "section_url": null,
+                "section_content": null,
+                "sections": [
+                  "Seeds",
+                  "Qualifying",
+                  "Draw",
+                  "Finals",
+                  "Top half",
+                  "Section 1",
+                  "Section 2",
+                  "Section 3",
+                  "Section 4",
+                  "Bottom half",
+                  "Section 5",
+                  "Section 6",
+                  "Section 7",
+                  "Section 8"
+                ]
+              },
+              {
+                "title": "2009 Wimbledon Championships – Men's singles",
+                "description": "2009 tennis event results",
+                "url": "https://en.wikipedia.org/wiki/2009_Wimbledon_Championships_%E2%80%93_Men%27s_singles",
+                "lead": "Roger Federer defeated Andy Roddick in the final, 5–7, 7–6(8–6), 7–6(7–5), 3–6, 16–14 to win the gentlemen's singles tennis title at the 2009 Wimbledon Championships. It was his sixth Wimbledon title and record 15th major men's singles title overall, breaking Pete Sampras' all-time record. It was the longest men's singles major final (in terms of games played) in history with 77 games, breaking the record of 71 games from the 1927 Australian Championships. The match also had the longest fifth set (16–14) in a major men's singles final, surpassing the 11–9 fifth set in the 1927 French Championships final. The match lasted 4 hours and 17 minutes, and the fifth set alone lasted 95 minutes. It was a rematch of the 2004 and 2005 finals, where Federer also beat Roddick to win the title. This was Federer's eleventh grass court men's singles title, surpassing Sampras' Open Era record. Notably, Roddick lost despite having his serve broken only once, in the last game of the match. By winning the title, Federer regained the world No. 1 singles ranking, and completed the Channel Slam.\nRafael Nadal was the reigning champion, but withdrew from the tournament due to knee tendinitis. This would be […truncated]",
+                "matched_section": null,
+                "section_url": null,
+                "section_content": null,
+                "sections": [
+                  "Seeds",
+                  "Qualifying",
+                  "Draw",
+                  "Finals",
+                  "Top half",
+                  "Section 1",
+                  "Section 2",
+                  "Section 3",
+                  "Section 4",
+                  "Bottom half",
+                  "Section 5",
+                  "Section 6",
+                  "Section 7",
+                  "Section 8"
+                ]
+              },
+              {
+                "title": "2024 Wimbledon Championships – Men's singles",
+                "description": "Tennis championship",
+                "url": "https://en.wikipedia.org/wiki/2024_Wimbledon_Championships_%E2%80%93_Men%27s_singles",
+                "lead": "Defending champion Carlos Alcaraz defeated Novak Djokovic in a rematch of the previous year's final, 6–2, 6–2, 7–6(7–4) to win the gentlemen's singles tennis title at the 2024 Wimbledon Championships. It was his second Wimbledon title and fourth major title overall, becoming the sixth and youngest man in the Open Era to complete the Channel Slam. Alcaraz was the second man in the Open Era, after Roger Federer, to win his first four major finals, and the first man outside of the Big Three to defend a major title since Gustavo Kuerten at the 2001 French Open. This marked Djokovic's record-extending 37th major final.\nThe tournament featured 37 five-set matches, the most at a major in the Open Era, breaking the previous record of 35 jointly held by the 1983 US Open and 2024 Australian Open. \nGiovanni Mpetshi Perricard was the first lucky loser to reach the fourth round of a major since Stéphane Robert at the 2014 Australian Open, and the first to do so at Wimbledon since Dick Norman in 1995.",
+                "matched_section": null,
+                "section_url": null,
+                "section_content": null,
+                "sections": [
+                  "Seeds",
+                  "Draw",
+                  "Finals",
+                  "Top half",
+                  "Section 1",
+                  "Section 2",
+                  "Section 3",
+                  "Section 4",
+                  "Bottom half",
+                  "Section 5",
+                  "Section 6",
+                  "Section 7",
+                  "Section 8",
+                  "Final match statistics",
+                  "Seeded players",
+                  "Withdrawn players",
+                  "Other entry information",
+                  "Wildcards",
+                  "Protected ranking",
+                  "Qualifiers",
+                  "Lucky losers",
+                  "Withdrawals"
+                ]
+              },
+              {
+                "title": "1993 Wimbledon Championships – Men's singles",
+                "description": "Tennis tournament",
+                "url": "https://en.wikipedia.org/wiki/1993_Wimbledon_Championships_%E2%80%93_Men%27s_singles",
+                "lead": "Pete Sampras defeated Jim Courier in the final, 7–6(7–3), 7–6(8–6), 3–6, 6–3 to win the gentlemen's singles tennis title at the 1993 Wimbledon Championships. It was his second major title and the first of seven Wimbledon men's singles titles, an all-time record shared with William Renshaw (later surpassed by Roger Federer in 2017).\nAndre Agassi was the defending champion, but was defeated in the quarterfinals by Sampras.\nThis marked Ivan Lendl's last Wimbledon appearance; he lost in the second round. He was a runner-up in two Wimbledon finals. This was the only major he did not win in his career.",
+                "matched_section": null,
+                "section_url": null,
+                "section_content": null,
+                "sections": [
+                  "Seeds",
+                  "Qualifying",
+                  "Draw",
+                  "Finals",
+                  "Top half",
+                  "Section 1",
+                  "Section 2",
+                  "Section 3",
+                  "Section 4",
+                  "Bottom half",
+                  "Section 5",
+                  "Section 6",
+                  "Section 7",
+                  "Section 8"
+                ]
+              },
+              {
+                "title": "1990 US Open – Men's singles",
+                "description": "1990 tennis event results",
+                "url": "https://en.wikipedia.org/wiki/1990_US_Open_%E2%80%93_Men%27s_singles",
+                "lead": "Pete Sampras defeated Andre Agassi in the final, 6–4, 6–3, 6–2 to win the men's singles tennis title at the 1990 US Open. It was his first major title, and the first of a record 14 men's singles major titles overall.\nBoris Becker was the defending champion, but lost to Agassi in the semifinals.\nSampras defeated Ivan Lendl in the quarterfinals, ending Lendl's record streak of eight consecutive men's finals appearances at the US Open.",
+                "matched_section": null,
+                "section_url": null,
+                "section_content": null,
+                "sections": [
+                  "Seeds",
+                  "Draw",
+                  "Finals",
+                  "Top half",
+                  "Section 1",
+                  "Section 2",
+                  "Section 3",
+                  "Section 4",
+                  "Bottom half",
+                  "Section 5",
+                  "Section 6",
+                  "Section 7",
+                  "Section 8"
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "type": "tool_result",
+          "tool_use_id": "toolu_01DtS5fvEUviJBVcxqw7mTVz",
+          "content": {
+            "query": "Bjorn Borg Wimbledon men's singles titles",
+            "did_you_mean": null,
+            "results": [
+              {
+                "title": "Björn Borg",
+                "description": "Swedish tennis player (born 1956)",
+                "url": "https://en.wikipedia.org/wiki/Bj%C3%B6rn_Borg",
+                "lead": "Björn Rune Borg (Swedish: [ˈbjœːɳ ˈbɔrj] ; born 6 June 1956) is a Swedish former professional tennis player. He was ranked as the world No. 1 in men's singles by the Association of Tennis Professionals (ATP) for 109 weeks. Borg won 66 singles titles during his career, including eleven majors: six at the French Open and five consecutively at Wimbledon. Borg was ATP Player of the Year from 1976 to 1980, the year-end No. 1 in the ATP rankings in 1979 and 1980, and the ITF World Champion from 1978 to 1980.\nA teenage sensation at the start of his career, Borg experienced unprecedented stardom and consistent success that helped propel the rising popularity of tennis during the 1970s. Between 1974 and 1981, Borg claimed 11 major singles titles, the most by any man in the Open Era up to that point. His rivalries with Jimmy Connors and John McEnroe became cultural touchstones beyond the world of tennis, with the latter rivalry peaking at the 1980 Wimbledon final, considered one of the greatest matches ever played. Following defeats to McEnroe in the 1981 Wimbledon and US Open finals, Borg unexpectedly retired from tennis at the age of 25. He made a brief and unsuccessful comeback in 1991.\nB […truncated]",
+                "matched_section": "1978 – French and Wimbledon titles",
+                "section_url": "https://en.wikipedia.org/wiki/Bj%C3%B6rn_Borg#1978_–_French_and_Wimbledon_titles",
+                "section_content": "Borg was at the height of his career from 1978 through 1980, completing the French Open-Wimbledon double all three years. In 1978, Borg won the French Open with a win over Vilas in the final. Borg did not drop a set during the tournament, a feat only he, Năstase (in 1973), and Rafael Nadal (in 2008, 2010, 2017, and 2020) have accomplished at the French Open during the open era. In round one of Wimbledon Borg was 2 sets to 1 down, 3–1 down, and 30–40 on his serve, one point from going a double break down against the big serving 6 feet 7 inches tall Victor Amaya. Borg came back to win in five sets. Borg beat Connors in straight sets in the final. At the 1978 US Open, now held on hard courts in Flushing Meadows, New York, he lost the final in straight sets to Connors. Borg was suffering from a bad blister on his thumb that required pre-match injections. That autumn, Borg faced John McEnroe for the first time in a semifinal of the Stockholm Open, and lost. Borg was named ATP Player of the Year and was the first ITF World Champion.",
+                "sections": [
+                  "Early life",
+                  "Career",
+                  "1972–73 – Davis Cup debut and first year on the tour",
+                  "1974 – First French Open title",
+                  "1975 – Retained French Open title",
+                  "1976 – First Wimbledon title",
+                  "1977 – Second Wimbledon title and world No.1 ranking",
+                  "1978 – French and Wimbledon titles",
+                  "1979 – French and Wimbledon titles and year-end No. 1 ranking",
+                  "1980 – French and fifth consecutive Wimbledon title",
+                  "1981 – Sixth and final French Open title",
+                  "1982–91: Retirement",
+                  "1991–93: Attempted comeback",
+                  "Playing style",
+                  "Mental approach",
+                  "Personal life",
+                  "Film",
+                  "Memorabilia preserved",
+                  "Distinctions and honors",
+                  "Recognition",
+                  "Laver Cup",
+                  "Career statistics",
+                  "Singles performance timeline",
+                  "Records",
+                  "All-time records",
+                  "Open Era records",
+                  "Professional awards",
+                  "Video"
+                ]
+              },
+              {
+                "title": "List of Wimbledon gentlemen's singles champions",
+                "description": null,
+                "url": "https://en.wikipedia.org/wiki/List_of_Wimbledon_gentlemen%27s_singles_champions",
+                "lead": "Wimbledon Championships is an annual British tennis tournament created in 1877 and played on outdoor grass courts at the All England Lawn Tennis and Croquet Club (AELTC) in the Wimbledon suburb of London, United Kingdom. The Gentlemen's Singles was the first event contested in 1877.",
+                "matched_section": null,
+                "section_url": null,
+                "section_content": null,
+                "sections": [
+                  "History",
+                  "Champions",
+                  "Amateur Era",
+                  "Open Era",
+                  "Statistics",
+                  "Multiple champions",
+                  "Championships by country"
+                ]
+              },
+              {
+                "title": "2008 Wimbledon Championships – Men's singles final",
+                "description": null,
+                "url": "https://en.wikipedia.org/wiki/2008_Wimbledon_Championships_%E2%80%93_Men%27s_singles_final",
+                "lead": "The 2008 Wimbledon Championships Men's Singles final was the championship tennis match of the men's singles tournament at the 2008 Wimbledon Championships. A part of the Federer–Nadal rivalry, it pitted then-top ranked Roger Federer against then second-ranked Rafael Nadal. After 4 hours and 48 minutes of play, Nadal defeated Federer 6–4, 6–4, 6–7(5–7), 6–7(8–10), 9–7. Due to the quality of play and the involvement of two of the greatest players ever, this final is regarded by many as the greatest tennis match ever played.",
+                "matched_section": null,
+                "section_url": null,
+                "section_content": null,
+                "sections": [
+                  "Background",
+                  "Match details",
+                  "Statistics",
+                  "Significance"
+                ]
+              },
+              {
+                "title": "Borg vs McEnroe",
+                "description": "2017 film by Janus Metz Pedersen",
+                "url": "https://en.wikipedia.org/wiki/Borg_vs_McEnroe",
+                "lead": "Borg vs McEnroe (Swedish: Borg, Finnish: Borg/McEnroe) is a 2017 biographical sports drama film, focusing on the famous professional rivalry between tennis players, Björn Borg and John McEnroe at the 1980 Wimbledon Championships, culminating in their encounter in the men's singles final, one of the most dramatic tennis matches of all time. The film, a production between Sweden, Denmark and Finland, was directed by Janus Metz Pedersen, from a screenplay written by Ronnie Sandahl, and stars Sverrir Guðnason, Shia LaBeouf, Stellan Skarsgård, Tuva Novotny and Robert Emms. The film opened the 2017 Toronto International Film Festival.",
+                "matched_section": null,
+                "section_url": null,
+                "section_content": null,
+                "sections": [
+                  "Synopsis",
+                  "Cast",
+                  "Production",
+                  "Development",
+                  "Casting",
+                  "Filming",
+                  "Release",
+                  "Reception",
+                  "Critical response",
+                  "Accolades"
+                ]
+              },
+              {
+                "title": "1977 Wimbledon Championships – Men's singles",
+                "description": "1977 tennis event results",
+                "url": "https://en.wikipedia.org/wiki/1977_Wimbledon_Championships_%E2%80%93_Men%27s_singles",
+                "lead": "Defending champion Björn Borg defeated Jimmy Connors in the final, 3–6, 6–2, 6–1, 5–7, 6–4 to win the gentlemen's singles tennis title at the 1977 Wimbledon Championships. It was his second Wimbledon title and fourth major title overall.\nThis marked the first Wimbledon singles appearance of future three-time champion John McEnroe, who entered as a qualifier and reached the semifinals before losing to Connors. It was also the final major appearance of four-time Wimbledon champion and eleven-time Grand Slam tournament champion Rod Laver.",
+                "matched_section": null,
+                "section_url": null,
+                "section_content": null,
+                "sections": [
+                  "Seeds",
+                  "Qualifying",
+                  "Draw",
+                  "Finals",
+                  "Top half",
+                  "Section 1",
+                  "Section 2",
+                  "Section 3",
+                  "Section 4",
+                  "Bottom half",
+                  "Section 5",
+                  "Section 6",
+                  "Section 7",
+                  "Section 8"
+                ]
+              },
+              {
+                "title": "2017 Wimbledon Championships – Men's singles",
+                "description": "2017 tennis event results",
+                "url": "https://en.wikipedia.org/wiki/2017_Wimbledon_Championships_%E2%80%93_Men%27s_singles",
+                "lead": "Roger Federer defeated Marin Čilić in the final, 6–3, 6–1, 6–4 to win the gentlemen's singles title at the 2017 Wimbledon Championships. It was his record eighth Wimbledon men's singles title (surpassing Pete Sampras and William Renshaw's all-time record) and record-extending 19th major title overall. Federer did not lose a set during the tournament, the second man to do so at Wimbledon in the Open Era after Björn Borg in 1976. It was his record-equaling 70th appearance at a men's singles major, and a record eleventh men's singles final at the same major. With his third-round win over Mischa Zverev, Federer won his Open Era record 317th major singles match. With his first-round win, Federer surpassed Jimmy Connors' record for the most match wins at Wimbledon. In the same match, he hit his 10,000th career ace, only the third man to do so. This tournament marked the fifth season where Rafael Nadal won the French Open and Federer won Wimbledon.\t\nAndy Murray was the defending champion and top seed, but was defeated by Sam Querrey in the quarterfinals – the second consecutive year in which Querrey beat the defending champion and world No. 1 at Wimbledon, after beating Novak Djokovic in […truncated]",
+                "matched_section": null,
+                "section_url": null,
+                "section_content": null,
+                "sections": [
+                  "Seeds",
+                  "Draw",
+                  "Finals",
+                  "Top half",
+                  "Section 1",
+                  "Section 2",
+                  "Section 3",
+                  "Section 4",
+                  "Bottom half",
+                  "Section 5",
+                  "Section 6",
+                  "Section 7",
+                  "Section 8",
+                  "Seeded players",
+                  "Withdrawals",
+                  "Other entry information",
+                  "Wild cards",
+                  "Protected ranking",
+                  "Qualifiers",
+                  "Lucky loser",
+                  "Retirements"
+                ]
+              },
+              {
+                "title": "1980 Wimbledon Championships – Men's singles",
+                "description": "1980 tennis event results",
+                "url": "https://en.wikipedia.org/wiki/1980_Wimbledon_Championships_%E2%80%93_Men%27s_singles",
+                "lead": "Four-time defending champion Björn Borg defeated John McEnroe in the final, 1–6, 7–5, 6–3, 6–7(16–18), 8–6 to win the gentlemen's singles tennis title at the 1980 Wimbledon Championships. It was his fifth consecutive Wimbledon title and tenth major title overall.  The final has often been called one of the greatest and most exciting matches of all time, and was the core of the Borg–McEnroe rivalry. A dramatic depiction of the final featured as the central event of the 2017 movie Borg vs McEnroe.",
+                "matched_section": null,
+                "section_url": null,
+                "section_content": null,
+                "sections": [
+                  "Seeds",
+                  "Qualifying",
+                  "Draw",
+                  "Finals",
+                  "Top half",
+                  "Section 1",
+                  "Section 2",
+                  "Section 3",
+                  "Section 4",
+                  "Bottom half",
+                  "Section 5",
+                  "Section 6",
+                  "Section 7",
+                  "Section 8"
+                ]
+              },
+              {
+                "title": "1981 Wimbledon Championships – Men's singles",
+                "description": "1981 tennis event results",
+                "url": "https://en.wikipedia.org/wiki/1981_Wimbledon_Championships_%E2%80%93_Men%27s_singles",
+                "lead": "John McEnroe defeated five-time defending champion Björn Borg in a rematch of the previous year's final, 4–6, 7–6(7–1), 7–6(7–4), 6–4 to win the gentlemen's singles tennis title at the 1981 Wimbledon Championships. It was his first Wimbledon singles title and third major singles title overall. Borg was attempting to equal William Renshaw's record of six consecutive Wimbledon titles and Roy Emerson's all-time record of 12 Grand Slam tournament singles titles. It was Borg's last Wimbledon appearance.\nDuring this tournament, McEnroe famously shouted \"You cannot be serious!\" to the chair umpire in response to a serve being called \"out\". The disagreement took place on 22 June, during his first-round match against Tom Gullikson.",
+                "matched_section": null,
+                "section_url": null,
+                "section_content": null,
+                "sections": [
+                  "Seeds",
+                  "Qualifying",
+                  "Draw",
+                  "Finals",
+                  "Top half",
+                  "Section 1",
+                  "Section 2",
+                  "Section 3",
+                  "Section 4",
+                  "Bottom half",
+                  "Section 5",
+                  "Section 6",
+                  "Section 7",
+                  "Section 8"
+                ]
+              },
+              {
+                "title": "2025 Wimbledon Championships – Men's singles",
+                "description": "Tennis championship",
+                "url": "https://en.wikipedia.org/wiki/2025_Wimbledon_Championships_%E2%80%93_Men%27s_singles",
+                "lead": "Jannik Sinner defeated two-time defending champion Carlos Alcaraz in the final, 4–6, 6–4, 6–4, 6–4 to win the gentlemen's singles tennis title at the 2025 Wimbledon Championships.  It was his first Wimbledon title and fourth major title overall. With the win, Sinner ended Alcaraz's undefeated 5–0 record in major finals, and became the first Italian to win a Wimbledon singles title.\nAt 23 years, 331 days old, Sinner was the second-youngest (third-youngest as of 2026) player (after Jim Courier at 22 years, 321 days old. Alcaraz would break Courier’s record at the 2026 Australian Open at 22 years, 272 days old) to reach the final at all four majors, and the youngest to reach four consecutive major finals in the Open Era. Alcaraz was the tenth man in the Open Era to reach three consecutive Wimbledon finals, and the first player born in 1990 or later to do so. Sinner and Alcaraz joined Roger Federer and Rafael Nadal as the only men's pair to contest both the French Open and Wimbledon finals in the same season.\nWith his third round win, Novak Djokovic recorded his 100th match win at Wimbledon and became the second man to record 100 or more wins at two majors (after Federer), in addition […truncated]",
+                "matched_section": null,
+                "section_url": null,
+                "section_content": null,
+                "sections": [
+                  "Seeds",
+                  "Draw",
+                  "Finals",
+                  "Top half",
+                  "Section 1",
+                  "Section 2",
+                  "Section 3",
+                  "Section 4",
+                  "Bottom half",
+                  "Section 5",
+                  "Section 6",
+                  "Section 7",
+                  "Section 8",
+                  "Seeded players",
+                  "Withdrawn seeded players",
+                  "Other entry information",
+                  "Wildcards",
+                  "Protected ranking",
+                  "Qualifiers",
+                  "Lucky losers",
+                  "Withdrawals",
+                  "Finals statistics"
+                ]
+              },
+              {
+                "title": "1976 Wimbledon Championships – Men's singles",
+                "description": "1976 tennis event results",
+                "url": "https://en.wikipedia.org/wiki/1976_Wimbledon_Championships_%E2%80%93_Men%27s_singles",
+                "lead": "Björn Borg defeated Ilie Năstase in the final, 6–4, 6–2, 9–7 to win the gentlemen's singles tennis title at the 1976 Wimbledon Championships. It was the first of his five consecutive Wimbledon titles, and his third major title overall. Borg did not lose a set during the tournament, the first man in the Open Era to do so.\nArthur Ashe was the defending champion, but lost in the fourth round to Vitas Gerulaitis.",
+                "matched_section": null,
+                "section_url": null,
+                "section_content": null,
+                "sections": [
+                  "Seeds",
+                  "Qualifying",
+                  "Draw",
+                  "Finals",
+                  "Top half",
+                  "Section 1",
+                  "Section 2",
+                  "Section 3",
+                  "Section 4",
+                  "Bottom half",
+                  "Section 5",
+                  "Section 6",
+                  "Section 7",
+                  "Section 8"
+                ]
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "turn": 1,
+      "stop_reason": "end_turn",
+      "usage": {
+        "cache_creation": {
+          "ephemeral_1h_input_tokens": 0,
+          "ephemeral_5m_input_tokens": 13447
+        },
+        "cache_creation_input_tokens": 13447,
+        "cache_read_input_tokens": 0,
+        "inference_geo": "global",
+        "input_tokens": 1,
+        "output_tokens": 232,
+        "server_tool_use": null,
+        "service_tier": "standard"
+      },
+      "content": [
+        {
+          "citations": null,
+          "text": "Pete Sampras won 7 Wimbledon men's singles titles, and Björn Borg won 5. Combined: **12**.\n\n- Pete Sampras won seven Wimbledon Championships titles. [Pete Sampras](https://en.wikipedia.org/wiki/Pete_Sampras)\n- Björn Borg won five consecutive Wimbledon titles. [Björn Borg](https://en.wikipedia.org/wiki/Bj%C3%B6rn_Borg)\n\nSources:\n- https://en.wikipedia.org/wiki/Pete_Sampras\n- https://en.wikipedia.org/wiki/Bj%C3%B6rn_Borg",
+          "type": "text"
+        }
+      ],
+      "tool_results": null
+    }
+  ],
+  "trajectory_path": "/Users/bwh/workdir/git-box/ant-prompt-takehome/trajectories/20260503-231811-what-is-the-combined-number-of-wimbledon-men-s-singles-title.json"
+}

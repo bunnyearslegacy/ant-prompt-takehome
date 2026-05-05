@@ -1,0 +1,5 @@
+{
+  "correctness": "pass",
+  "faithfulness": "fail",
+  "reasoning": "The answer correctly identifies Norman Borlaug as the 1970 Nobel Peace Prize recipient and Iowa as his birthplace. However, the tool results never explicitly state Borlaug's birthplace as Iowa/Cresco in the returned content - the Wikipedia article was found but only the 'Borlaug hypothesis' section was returned, not the 'Early life' section. The agent cited the Wikipedia URL as supporting the Iowa birthplace claim, but the actual tool result content does not contain that specific information, making the citation unsupported by the retrieved content."
+}

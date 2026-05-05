@@ -1,0 +1,524 @@
+{
+  "question": "How many takes did Stanley Kubrick require for the 'Here's Johnny!' axe-through-the-door scene in The Shining?",
+  "answer": "I've searched The Shining (film) Wikipedia article thoroughly and it does not appear to mention the specific number of takes for the \"Here's Johnny!\" axe scene. I have one search left but further searches are unlikely to surface the figure if it's not in the article.\n\nWikipedia's article on *The Shining* notes that Kubrick \"often worked with a small crew, which allowed him to do many takes, sometimes to the exhaustion of the actors and staff\" [The Shining (film)](https://en.wikipedia.org/wiki/The_Shining_(film)), but my searches did not surface a specific take count for the \"Here's Johnny!\" axe-through-the-door scene. I cannot verify a specific number from my retrieved Wikipedia content.\n\n(A figure of \"around 60 takes / 60 doors\" is widely repeated in popular film lore, but I was unable to find that claim in the Wikipedia content returned to me, so I won't assert it as verified.)\n\nSources:\n- [The Shining (film)](https://en.wikipedia.org/wiki/The_Shining_(film))",
+  "stop_reason": "end_turn",
+  "turns": 5,
+  "search_calls": 5,
+  "model": "claude-opus-4-7",
+  "timestamp": "2026-05-04T22:00:19",
+  "transcript": [
+    {
+      "turn": 0,
+      "stop_reason": "tool_use",
+      "usage": {
+        "cache_creation": {
+          "ephemeral_1h_input_tokens": 0,
+          "ephemeral_5m_input_tokens": 0
+        },
+        "cache_creation_input_tokens": 0,
+        "cache_read_input_tokens": 2380,
+        "inference_geo": "global",
+        "input_tokens": 482,
+        "output_tokens": 90,
+        "server_tool_use": null,
+        "service_tier": "standard"
+      },
+      "content": [
+        {
+          "id": "toolu_012kFvzeT82PcKrsmuXYRc1K",
+          "caller": {
+            "type": "direct"
+          },
+          "input": {
+            "query": "\"Here's Johnny\" Shining axe door scene takes Kubrick"
+          },
+          "name": "search_wikipedia",
+          "type": "tool_use"
+        }
+      ],
+      "tool_results": [
+        {
+          "type": "tool_result",
+          "tool_use_id": "toolu_012kFvzeT82PcKrsmuXYRc1K",
+          "content": {
+            "query": "\"Here's Johnny\" Shining axe door scene takes Kubrick",
+            "did_you_mean": null,
+            "results": [
+              {
+                "title": "The Shining (film)",
+                "description": "1980 film by Stanley Kubrick",
+                "url": "https://en.wikipedia.org/wiki/The_Shining_(film)",
+                "lead": "The Shining is a 1980 psychological horror film produced and directed by Stanley Kubrick and co-written with novelist Diane Johnson. It is based on Stephen King's 1977 novel and stars Jack Nicholson, Shelley Duvall, Danny Lloyd and Scatman Crothers. The film presents the descent into insanity of a recovering alcoholic and aspiring novelist who takes a job as winter caretaker for a mountain resort hotel with his wife and clairvoyant son.\nProduction took place almost exclusively in England at EMI Elstree Studios, with sets based on real locations. Kubrick often worked with a small crew, which allowed him to do many takes, sometimes to the exhaustion of the actors and staff. The then-new Steadicam mount was used to shoot several scenes, giving the film an innovative and immersive look and feel.\nThe film was released in the United States on May 23, 1980, by Warner Bros., and in the United Kingdom on October 2 by Columbia-EMI-Warner Distributors. There were several versions for theatrical releases, each of which was cut shorter than the preceding cut; about 27 minutes was cut in total. Reactions to the film at the time of its release were mixed; King criticized the film due to its devia […truncated]",
+                "matched_section": "Geoffrey Cocks and Kubrick's concern with the Holocaust",
+                "section_url": "https://en.wikipedia.org/wiki/The_Shining_(film)#Geoffrey_Cocks_and_Kubrick's_concern_with_the_Holocaust",
+                "section_content": "Film historian Geoffrey Cocks has extended Blakemore's idea that the film has a subtext about Native Americans by arguing that the film indirectly reflects Stanley Kubrick's concerns about the Holocaust (both Cocks's book and Michael Herr's memoir of Kubrick discuss how he wanted his entire life to make a film dealing directly with the Holocaust but could never quite make up his mind). Cocks, writing in his book The Wolf at the Door: Stanley Kubrick, History and the Holocaust, proposed a controversial theory that all of Kubrick's work is informed by the Holocaust; there is, he says, a holocaust subtext in The Shining. This, Cocks believes, is why Kubrick's screenplay goes to emotional extremes, omitting much of the novel's supernaturalism and making the character of Wendy much more hysteria-prone. Cocks places Kubrick's vision of a haunted hotel in line with a long literary tradition of hotels in which sinister events occur, from Stephen Crane's short story \"The Blue Hotel\" (which Kubrick admired) to the Swiss Berghof in Thomas Mann's novel The Magic Mountain, about a snowbound sanatorium high in the Swiss Alps in which the protagonist witnesses a series of events which are a microcosm of the decline of Western culture.\nCocks claims that Kubrick has elaborately coded many of his historical concerns into the film with manipulations of numbers and colors and his choice of musical numbers, many of which are post-war compositions influenced by the horrors of World War II. Of particular note is Kubrick's use of Krzysztof Penderecki's The Awakening of Jacob to accompany Jack Torrance's dream of killing his family and Danny's vision of past carnage in the hotel, a piece of music originally associated with the horrors of the Holocaust.\nCocks's work has been anthologized and discussed in other works on Stanley Kubrick films, though sometimes with skepticism. Julian Rice, writing in the opening chapter of his book Kubrick's Hope, believes Cocks's views are excessively speculative and contain too many strained \"critical leaps\" of faith. Rice holds that what went on in Kubrick's mind cannot be replicated or corroborated beyond a broad vision of the nature of good and evil (which included concern about the Holocaust) but Kubrick's art is not governed by this one obsession. Diane Johnson, co-screenwriter for The Shining, commented on Cocks's observations, saying that preoccupation with the Holocaust on Kubrick's part could very likely have motivated his decision to place the hotel on a Native American burial ground, although Kubrick never directly mentioned it to her.",
+                "sections": [
+                  "Plot",
+                  "Cast",
+                  "Analysis",
+                  "Social interpretations",
+                  "Native Americans",
+                  "Geoffrey Cocks and Kubrick's concern with the Holocaust",
+                  "Literary allusions",
+                  "Artworks in the film",
+                  "Ambiguities in the film",
+                  "Ghosts versus cabin fever",
+                  "Two Gradys and other doubles",
+                  "Photograph",
+                  "Spatial layout of the Overlook Hotel",
+                  "Production",
+                  "Development",
+                  "Writing",
+                  "Casting",
+                  "Filming",
+                  "Interior sets",
+                  "Exterior locations",
+                  "Photography",
+                  "Steadicam",
+                  "Music and soundtrack",
+                  "Release",
+                  "Post-release edit",
+                  "European version",
+                  "Television",
+                  "Home media",
+                  "Ad campaigns",
+                  "4K version",
+                  "Reception",
+                  "Box office",
+                  "Initial reviews",
+                  "Reappraisal",
+                  "Response by Stephen King",
+                  "Awards and nominations",
+                  "American Film Institute recognition",
+                  "Comparison with the novel",
+                  "Motivation of ghosts",
+                  "Room number",
+                  "Jack Torrance",
+                  "Danny Torrance",
+                  "Wendy Torrance",
+                  "Stuart Ullman",
+                  "Family dynamics",
+                  "Plot differences",
+                  "Film adaptation commentary",
+                  "Influence in popular culture",
+                  "Related media",
+                  "Sequel",
+                  "Possible spin-offs"
+                ]
+              },
+              {
+                "title": "Mumsy, Nanny, Sonny and Girly",
+                "description": "1970 film by Freddie Francis",
+                "url": "https://en.wikipedia.org/wiki/Mumsy,_Nanny,_Sonny_and_Girly",
+                "lead": "Mumsy, Nanny, Sonny and Girly (released as Girly outside the United Kingdom) is a 1970 British comedy horror film directed by Freddie Francis and starring Michael Bryant, Ursula Howells, Pat Heywood, Howard Trevor and Vanessa Howard.\nFrancis wanted the opportunity to direct a film over which he had complete creative control, instead of working on assignment from a studio (as was the case with his previous directorial efforts). He teamed with writer Brian Comport to build the film around Oakley Court, which Francis had used for exterior shots in previous films. The script was based on a two-act play by Maisie Mosco titled Happy Family, which was adapted into a novella by screenwriter Brian Comport as Mumsy, Nanny, Sonny and Girly. Although the film fared poorly in British cinemas, it enjoyed a brief, successful run in North America, and subsequently achieved status as a cult film.\nIn the film, four inhabitants of a secluded manor house in England amuse themselves with a bizarre role-playing game.",
+                "matched_section": null,
+                "section_url": null,
+                "section_content": null,
+                "sections": [
+                  "Plot",
+                  "Cast",
+                  "Production",
+                  "Release",
+                  "Critical reception",
+                  "Legacy",
+                  "Influence"
+                ]
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "turn": 1,
+      "stop_reason": "tool_use",
+      "usage": {
+        "cache_creation": {
+          "ephemeral_1h_input_tokens": 0,
+          "ephemeral_5m_input_tokens": 3075
+        },
+        "cache_creation_input_tokens": 3075,
+        "cache_read_input_tokens": 2380,
+        "inference_geo": "global",
+        "input_tokens": 1,
+        "output_tokens": 116,
+        "server_tool_use": null,
+        "service_tier": "standard"
+      },
+      "content": [
+        {
+          "citations": null,
+          "text": "Let me search the Filming section of The Shining for the specific take count.",
+          "type": "text"
+        },
+        {
+          "id": "toolu_01WFeHc4eDCavU9Ab617AyzX",
+          "caller": {
+            "type": "direct"
+          },
+          "input": {
+            "query": "Shining filming \"Here's Johnny\" door axe takes intitle:\"Shining\""
+          },
+          "name": "search_wikipedia",
+          "type": "tool_use"
+        }
+      ],
+      "tool_results": [
+        {
+          "type": "tool_result",
+          "tool_use_id": "toolu_01WFeHc4eDCavU9Ab617AyzX",
+          "content": {
+            "query": "Shining filming \"Here's Johnny\" door axe takes intitle:\"Shining\"",
+            "did_you_mean": null,
+            "results": [
+              {
+                "title": "The Shining (film)",
+                "description": "1980 film by Stanley Kubrick",
+                "url": "https://en.wikipedia.org/wiki/The_Shining_(film)",
+                "lead": "The Shining is a 1980 psychological horror film produced and directed by Stanley Kubrick and co-written with novelist Diane Johnson. It is based on Stephen King's 1977 novel and stars Jack Nicholson, Shelley Duvall, Danny Lloyd and Scatman Crothers. The film presents the descent into insanity of a recovering alcoholic and aspiring novelist who takes a job as winter caretaker for a mountain resort hotel with his wife and clairvoyant son.\nProduction took place almost exclusively in England at EMI Elstree Studios, with sets based on real locations. Kubrick often worked with a small crew, which allowed him to do many takes, sometimes to the exhaustion of the actors and staff. The then-new Steadicam mount was used to shoot several scenes, giving the film an innovative and immersive look and feel.\nThe film was released in the United States on May 23, 1980, by Warner Bros., and in the United Kingdom on October 2 by Columbia-EMI-Warner Distributors. There were several versions for theatrical releases, each of which was cut shorter than the preceding cut; about 27 minutes was cut in total. Reactions to the film at the time of its release were mixed; King criticized the film due to its devia […truncated]",
+                "matched_section": "Filming",
+                "section_url": "https://en.wikipedia.org/wiki/The_Shining_(film)#Filming",
+                "section_content": "Principal photography began in May 1978 and wrapped in April 1979, it took place mainly in Elstree Studios, in southern England.\n\n\n==== Interior sets ====\nHaving chosen King's novel as a basis for his next project, and after a pre-production phase, Kubrick had sets constructed on soundstages at EMI Elstree Studios in Borehamwood, Hertfordshire, England. Some of the interior designs of the Overlook Hotel set were based on those of the Ahwahnee Hotel in Yosemite National Park. To enable him to shoot the scenes in loose chronological order, he used several stages at EMI Elstree Studios in order to make all sets available during the complete duration of production. The set for the Overlook Hotel was at the time the largest ever built at Elstree, including a life-size re-creation of the exterior of the hotel. In February 1979, the Colorado Lounge set at Elstree was badly damaged in a fire, causing a delay in the production.\n\n\n==== Exterior locations ====\n\nWhile most of the film was shot on interior sets and the full-scale exterior facade replica at Elstree Studios, a second-unit crew headed by Jan Harlan shot some sequences on location in the American West. Saint Mary Lake and its Wild Goose Island in Glacier National Park, Montana were featured in the aerial shots of the opening scenes, with the Volkswagen Beetle driving along Going-to-the-Sun Road. The Timberline Lodge on Mount Hood in Oregon was filmed for a few of the establishing shots of the fictional Overlook Hotel; absent in these shots is the hedge maze, which the real Timberline Lodge does not have. The Ahwahnee Hotel (the Overlook Hotel's main interior reference) and the Timberline Lodge (the hotel's main exterior) were both designed by architect Gilbert Stanley Underwood, in the 1920s and 1930s respectively.\n\nOuttakes of the opening panorama shots were later used by Ridley Scott for the closing moments of the original cut of the film Blade Runner (1982).",
+                "sections": [
+                  "Plot",
+                  "Cast",
+                  "Analysis",
+                  "Social interpretations",
+                  "Native Americans",
+                  "Geoffrey Cocks and Kubrick's concern with the Holocaust",
+                  "Literary allusions",
+                  "Artworks in the film",
+                  "Ambiguities in the film",
+                  "Ghosts versus cabin fever",
+                  "Two Gradys and other doubles",
+                  "Photograph",
+                  "Spatial layout of the Overlook Hotel",
+                  "Production",
+                  "Development",
+                  "Writing",
+                  "Casting",
+                  "Filming",
+                  "Interior sets",
+                  "Exterior locations",
+                  "Photography",
+                  "Steadicam",
+                  "Music and soundtrack",
+                  "Release",
+                  "Post-release edit",
+                  "European version",
+                  "Television",
+                  "Home media",
+                  "Ad campaigns",
+                  "4K version",
+                  "Reception",
+                  "Box office",
+                  "Initial reviews",
+                  "Reappraisal",
+                  "Response by Stephen King",
+                  "Awards and nominations",
+                  "American Film Institute recognition",
+                  "Comparison with the novel",
+                  "Motivation of ghosts",
+                  "Room number",
+                  "Jack Torrance",
+                  "Danny Torrance",
+                  "Wendy Torrance",
+                  "Stuart Ullman",
+                  "Family dynamics",
+                  "Plot differences",
+                  "Film adaptation commentary",
+                  "Influence in popular culture",
+                  "Related media",
+                  "Sequel",
+                  "Possible spin-offs"
+                ]
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "turn": 2,
+      "stop_reason": "tool_use",
+      "usage": {
+        "cache_creation": {
+          "ephemeral_1h_input_tokens": 0,
+          "ephemeral_5m_input_tokens": 1850
+        },
+        "cache_creation_input_tokens": 1850,
+        "cache_read_input_tokens": 5455,
+        "inference_geo": "global",
+        "input_tokens": 1,
+        "output_tokens": 212,
+        "server_tool_use": null,
+        "service_tier": "standard"
+      },
+      "content": [
+        {
+          "citations": null,
+          "text": "The Filming section didn't mention the take count. Let me try the \"Influence in popular culture\" section or Jack Torrance/Nicholson info.",
+          "type": "text"
+        },
+        {
+          "id": "toolu_017kvs6S7PvAAz9ms75hSsGX",
+          "caller": {
+            "type": "direct"
+          },
+          "input": {
+            "query": "\"Here's Johnny\" Nicholson improvised 60 doors axe"
+          },
+          "name": "search_wikipedia",
+          "type": "tool_use"
+        },
+        {
+          "id": "toolu_018zFUFAKAw13zLHDHMreCTg",
+          "caller": {
+            "type": "direct"
+          },
+          "input": {
+            "query": "Jack Nicholson \"Here's Johnny\" Shining ad-lib three takes"
+          },
+          "name": "search_wikipedia",
+          "type": "tool_use"
+        }
+      ],
+      "tool_results": [
+        {
+          "type": "tool_result",
+          "tool_use_id": "toolu_017kvs6S7PvAAz9ms75hSsGX",
+          "content": {
+            "query": "\"Here's Johnny\" Nicholson improvised 60 doors axe",
+            "did_you_mean": null,
+            "results": [
+              {
+                "title": "The Shining (film)",
+                "description": "1980 film by Stanley Kubrick",
+                "url": "https://en.wikipedia.org/wiki/The_Shining_(film)",
+                "lead": "The Shining is a 1980 psychological horror film produced and directed by Stanley Kubrick and co-written with novelist Diane Johnson. It is based on Stephen King's 1977 novel and stars Jack Nicholson, Shelley Duvall, Danny Lloyd and Scatman Crothers. The film presents the descent into insanity of a recovering alcoholic and aspiring novelist who takes a job as winter caretaker for a mountain resort hotel with his wife and clairvoyant son.\nProduction took place almost exclusively in England at EMI Elstree Studios, with sets based on real locations. Kubrick often worked with a small crew, which allowed him to do many takes, sometimes to the exhaustion of the actors and staff. The then-new Steadicam mount was used to shoot several scenes, giving the film an innovative and immersive look and feel.\nThe film was released in the United States on May 23, 1980, by Warner Bros., and in the United Kingdom on October 2 by Columbia-EMI-Warner Distributors. There were several versions for theatrical releases, each of which was cut shorter than the preceding cut; about 27 minutes was cut in total. Reactions to the film at the time of its release were mixed; King criticized the film due to its devia […truncated]",
+                "matched_section": null,
+                "section_url": null,
+                "section_content": null,
+                "sections": [
+                  "Plot",
+                  "Cast",
+                  "Analysis",
+                  "Social interpretations",
+                  "Native Americans",
+                  "Geoffrey Cocks and Kubrick's concern with the Holocaust",
+                  "Literary allusions",
+                  "Artworks in the film",
+                  "Ambiguities in the film",
+                  "Ghosts versus cabin fever",
+                  "Two Gradys and other doubles",
+                  "Photograph",
+                  "Spatial layout of the Overlook Hotel",
+                  "Production",
+                  "Development",
+                  "Writing",
+                  "Casting",
+                  "Filming",
+                  "Interior sets",
+                  "Exterior locations",
+                  "Photography",
+                  "Steadicam",
+                  "Music and soundtrack",
+                  "Release",
+                  "Post-release edit",
+                  "European version",
+                  "Television",
+                  "Home media",
+                  "Ad campaigns",
+                  "4K version",
+                  "Reception",
+                  "Box office",
+                  "Initial reviews",
+                  "Reappraisal",
+                  "Response by Stephen King",
+                  "Awards and nominations",
+                  "American Film Institute recognition",
+                  "Comparison with the novel",
+                  "Motivation of ghosts",
+                  "Room number",
+                  "Jack Torrance",
+                  "Danny Torrance",
+                  "Wendy Torrance",
+                  "Stuart Ullman",
+                  "Family dynamics",
+                  "Plot differences",
+                  "Film adaptation commentary",
+                  "Influence in popular culture",
+                  "Related media",
+                  "Sequel",
+                  "Possible spin-offs"
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "type": "tool_result",
+          "tool_use_id": "toolu_018zFUFAKAw13zLHDHMreCTg",
+          "content": {
+            "query": "Jack Nicholson \"Here's Johnny\" Shining ad-lib three takes",
+            "did_you_mean": null,
+            "results": [
+              {
+                "title": "AFI's 100 Years...100 Movie Quotes",
+                "description": "List of culturally impactful quotations from American cinema",
+                "url": "https://en.wikipedia.org/wiki/AFI%27s_100_Years...100_Movie_Quotes",
+                "lead": "Part of the American Film Institute's 100 Years... series, AFI's 100 Years... 100 Movie Quotes is a list of the top 100 quotations in American cinema. The American Film Institute revealed the list on June 21, 2005, in a three-hour television program on CBS. The program was hosted by Pierce Brosnan and had commentary from many Hollywood actors and filmmakers. A jury consisting of 1,500 film artists, critics, and historians selected \"Frankly, my dear, I don't give a damn\", spoken by Clark Gable as Rhett Butler in the 1939 American Civil War epic Gone with the Wind, as the most memorable American movie quotation of all time.",
+                "matched_section": null,
+                "section_url": null,
+                "section_content": null,
+                "sections": [
+                  "Criteria",
+                  "The list",
+                  "By the numbers",
+                  "Misquotes",
+                  "Real-life sources",
+                  "Opening and closing lines"
+                ]
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "turn": 3,
+      "stop_reason": "tool_use",
+      "usage": {
+        "cache_creation": {
+          "ephemeral_1h_input_tokens": 0,
+          "ephemeral_5m_input_tokens": 1710
+        },
+        "cache_creation_input_tokens": 1710,
+        "cache_read_input_tokens": 7305,
+        "inference_geo": "global",
+        "input_tokens": 1,
+        "output_tokens": 129,
+        "server_tool_use": null,
+        "service_tier": "standard"
+      },
+      "content": [
+        {
+          "citations": null,
+          "text": "My searches aren't surfacing the specific take count. Let me try the Casting section or popular culture section directly.",
+          "type": "text"
+        },
+        {
+          "id": "toolu_01UwzQzRGhggRnw3TxUUUYC9",
+          "caller": {
+            "type": "direct"
+          },
+          "input": {
+            "query": "Shining film popular culture \"Here's Johnny\" axe scene 60 doors prop"
+          },
+          "name": "search_wikipedia",
+          "type": "tool_use"
+        }
+      ],
+      "tool_results": [
+        {
+          "type": "tool_result",
+          "tool_use_id": "toolu_01UwzQzRGhggRnw3TxUUUYC9",
+          "content": {
+            "query": "Shining film popular culture \"Here's Johnny\" axe scene 60 doors prop",
+            "did_you_mean": null,
+            "results": [
+              {
+                "title": "The Shining (film)",
+                "description": "1980 film by Stanley Kubrick",
+                "url": "https://en.wikipedia.org/wiki/The_Shining_(film)",
+                "lead": "The Shining is a 1980 psychological horror film produced and directed by Stanley Kubrick and co-written with novelist Diane Johnson. It is based on Stephen King's 1977 novel and stars Jack Nicholson, Shelley Duvall, Danny Lloyd and Scatman Crothers. The film presents the descent into insanity of a recovering alcoholic and aspiring novelist who takes a job as winter caretaker for a mountain resort hotel with his wife and clairvoyant son.\nProduction took place almost exclusively in England at EMI Elstree Studios, with sets based on real locations. Kubrick often worked with a small crew, which allowed him to do many takes, sometimes to the exhaustion of the actors and staff. The then-new Steadicam mount was used to shoot several scenes, giving the film an innovative and immersive look and feel.\nThe film was released in the United States on May 23, 1980, by Warner Bros., and in the United Kingdom on October 2 by Columbia-EMI-Warner Distributors. There were several versions for theatrical releases, each of which was cut shorter than the preceding cut; about 27 minutes was cut in total. Reactions to the film at the time of its release were mixed; King criticized the film due to its devia […truncated]",
+                "matched_section": "Influence in popular culture",
+                "section_url": "https://en.wikipedia.org/wiki/The_Shining_(film)#Influence_in_popular_culture",
+                "section_content": "Both parodies and homages to The Shining are prominent in UK and U.S. popular culture, particularly in films, TV shows, video games and music. Images and scenes including the Grady girls in the hallway, the word \"Redrum\", the blood spilling out of the elevator doors and Jack sticking his head through the hole in the bathroom door, saying, \"Here's Johnny\", are frequently referenced in the media.\nThe Simpsons 1994 episode \"Treehouse of Horror V\" includes a parody titled \"The Shinning\". Similarities include Sherri and Terri, the twins in Bart's fourth grade class looking visually similar to the Grady girls, Homer writing \"No TV and No Beer Make Homer Go Crazy\" and Homer breaking into a room with an axe and uttering 'here's Johnny', only to discover that he had entered the wrong room and using the introduction for 60 Minutes instead. The season 30 2019 episode \"Girl's in the Band\" has Homer, driven mad from working double shifts at the nuclear power plant, experiencing a Gold Room party scene with Lloyd followed by an axe-wielding Human Resources Director who resembles Nicholson's character.\nDutch dance music duo Hocus Pocus sampled Nicholson's \"Here's Johnny\" line in their 1993 dance song \"Here's Johnny\". In 1995, the song reached number one in Australia for six weeks, making it the first dance single to do so without radio support in Australia.\nThe film was played at the drive-in theater alongside Psycho as part of the Night of Horrors combo in Twister from 1996.\nAmerican heavy metal band Slipknot pay homage to the film in their first music video for their 1999 song \"Spit It Out\", directed by Thomas Mignone. The video consists of conceptual imagery of the band members each portraying characters enacting iconic scenes from the film, with Joey Jordison as Danny Torrance; Shawn Crahan and Chris Fehn as the Grady sisters; Corey Taylor as Jack Torrance; Mick Thomson as Lloyd the Bartender; Craig Jones as Dick Hallorann; James Root as Wendy Torrance; Paul Gray as Harry Derwent; and Sid Wilson as the corpse in the bathtub. The video was banned from MTV for overtly graphic and violent depictions, including Corey Taylor's smashing through a door with an axe and the scene wherein James Root viciously assaults Corey Taylor with a baseball bat. Mignone and the band eventually re-edited a less violent version, which was subsequently aired on MTV.\nThe film's haunted ballroom scene served as inspiration for English musician Leyland Kirby to create the Caretaker alias; his debut album Selected Memories from the Haunted Ballroom (1999) featured a prominent influence from the film.\nIn the 2004 martial arts comedy film Kung Fu Hustle, the protagonist arrives at the door of a cell in a mental asylum, and hallucinates a large wave of blood rushing from the cell door, similar to a scene in The Shining.\nAmerican rock band Thirty Seconds to Mars produced a music video for their 2006 single \"The Kill\" which is an extended homage to the film. The music video is set in a hau […later content omitted]",
+                "sections": [
+                  "Plot",
+                  "Cast",
+                  "Analysis",
+                  "Social interpretations",
+                  "Native Americans",
+                  "Geoffrey Cocks and Kubrick's concern with the Holocaust",
+                  "Literary allusions",
+                  "Artworks in the film",
+                  "Ambiguities in the film",
+                  "Ghosts versus cabin fever",
+                  "Two Gradys and other doubles",
+                  "Photograph",
+                  "Spatial layout of the Overlook Hotel",
+                  "Production",
+                  "Development",
+                  "Writing",
+                  "Casting",
+                  "Filming",
+                  "Interior sets",
+                  "Exterior locations",
+                  "Photography",
+                  "Steadicam",
+                  "Music and soundtrack",
+                  "Release",
+                  "Post-release edit",
+                  "European version",
+                  "Television",
+                  "Home media",
+                  "Ad campaigns",
+                  "4K version",
+                  "Reception",
+                  "Box office",
+                  "Initial reviews",
+                  "Reappraisal",
+                  "Response by Stephen King",
+                  "Awards and nominations",
+                  "American Film Institute recognition",
+                  "Comparison with the novel",
+                  "Motivation of ghosts",
+                  "Room number",
+                  "Jack Torrance",
+                  "Danny Torrance",
+                  "Wendy Torrance",
+                  "Stuart Ullman",
+                  "Family dynamics",
+                  "Plot differences",
+                  "Film adaptation commentary",
+                  "Influence in popular culture",
+                  "Related media",
+                  "Sequel",
+                  "Possible spin-offs"
+                ]
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "turn": 4,
+      "stop_reason": "end_turn",
+      "usage": {
+        "cache_creation": {
+          "ephemeral_1h_input_tokens": 0,
+          "ephemeral_5m_input_tokens": 2291
+        },
+        "cache_creation_input_tokens": 2291,
+        "cache_read_input_tokens": 9015,
+        "inference_geo": "global",
+        "input_tokens": 1,
+        "output_tokens": 357,
+        "server_tool_use": null,
+        "service_tier": "standard"
+      },
+      "content": [
+        {
+          "citations": null,
+          "text": "I've searched The Shining (film) Wikipedia article thoroughly and it does not appear to mention the specific number of takes for the \"Here's Johnny!\" axe scene. I have one search left but further searches are unlikely to surface the figure if it's not in the article.\n\nWikipedia's article on *The Shining* notes that Kubrick \"often worked with a small crew, which allowed him to do many takes, sometimes to the exhaustion of the actors and staff\" [The Shining (film)](https://en.wikipedia.org/wiki/The_Shining_(film)), but my searches did not surface a specific take count for the \"Here's Johnny!\" axe-through-the-door scene. I cannot verify a specific number from my retrieved Wikipedia content.\n\n(A figure of \"around 60 takes / 60 doors\" is widely repeated in popular film lore, but I was unable to find that claim in the Wikipedia content returned to me, so I won't assert it as verified.)\n\nSources:\n- [The Shining (film)](https://en.wikipedia.org/wiki/The_Shining_(film))",
+          "type": "text"
+        }
+      ],
+      "tool_results": null
+    }
+  ],
+  "trajectory_path": "/Users/bwh/workdir/git-box/ant-prompt-takehome/trajectories/20260504-220019-how-many-takes-did-stanley-kubrick-require-for-the-here-s-jo.json"
+}

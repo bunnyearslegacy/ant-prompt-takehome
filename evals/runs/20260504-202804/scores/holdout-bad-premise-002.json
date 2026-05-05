@@ -1,0 +1,5 @@
+{
+  "correctness": "pass",
+  "faithfulness": "pass",
+  "reasoning": "The agent correctly identified the false premise — Van Gogh did sell at least one painting during his lifetime (The Red Vineyard) — and cited Wikipedia sources that appear in the tool results supporting this claim. The citations are grounded in the actual search results returned."
+}

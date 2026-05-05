@@ -1,0 +1,5 @@
+{
+  "correctness": "pass",
+  "faithfulness": "pass",
+  "reasoning": "The agent correctly identified the false premise, noting that Everest lies on the China-Nepal border, not the Nepal-India border. The citation to the Mount Everest Wikipedia article is supported by the tool results, which confirm 'marks part of the China–Nepal border at its summit.' The Timeline citation is also present in the tool results. Both citations are legitimate and support the claims made."
+}

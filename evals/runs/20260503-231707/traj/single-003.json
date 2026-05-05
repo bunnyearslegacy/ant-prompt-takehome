@@ -1,0 +1,399 @@
+{
+  "question": "Approximately how many separate fragments does the Antikythera mechanism survive as?",
+  "answer": "The Antikythera mechanism survives as 82 separate fragments after conservation efforts (originally found as one lump, later separated into three main fragments). [Antikythera mechanism](https://en.wikipedia.org/wiki/Antikythera_mechanism)\n\nFour of these fragments contain gears, while inscriptions are found on many of the others. [Antikythera mechanism](https://en.wikipedia.org/wiki/Antikythera_mechanism)\n\n## Sources\n- https://en.wikipedia.org/wiki/Antikythera_mechanism",
+  "stop_reason": "end_turn",
+  "turns": 4,
+  "model": "claude-opus-4-7",
+  "timestamp": "2026-05-03T23:19:06",
+  "transcript": [
+    {
+      "turn": 0,
+      "stop_reason": "tool_use",
+      "usage": {
+        "cache_creation": {
+          "ephemeral_1h_input_tokens": 0,
+          "ephemeral_5m_input_tokens": 0
+        },
+        "cache_creation_input_tokens": 0,
+        "cache_read_input_tokens": 0,
+        "inference_geo": "global",
+        "input_tokens": 1782,
+        "output_tokens": 78,
+        "server_tool_use": null,
+        "service_tier": "standard"
+      },
+      "content": [
+        {
+          "id": "toolu_01DtYovtUhcmki8Sbq5u7WJv",
+          "caller": {
+            "type": "direct"
+          },
+          "input": {
+            "query": "Antikythera mechanism fragments"
+          },
+          "name": "search_wikipedia",
+          "type": "tool_use"
+        }
+      ],
+      "tool_results": [
+        {
+          "type": "tool_result",
+          "tool_use_id": "toolu_01DtYovtUhcmki8Sbq5u7WJv",
+          "content": "Tool error: HTTPStatusError: Client error '429 Too Many Requests' for url 'https://en.wikipedia.org/w/api.php?action=query&list=search&srsearch=Antikythera+mechanism+fragments&srlimit=10&srprop=snippet%7Csectiontitle&format=json&formatversion=1'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/429",
+          "is_error": true
+        }
+      ]
+    },
+    {
+      "turn": 1,
+      "stop_reason": "tool_use",
+      "usage": {
+        "cache_creation": {
+          "ephemeral_1h_input_tokens": 0,
+          "ephemeral_5m_input_tokens": 0
+        },
+        "cache_creation_input_tokens": 0,
+        "cache_read_input_tokens": 0,
+        "inference_geo": "global",
+        "input_tokens": 2031,
+        "output_tokens": 82,
+        "server_tool_use": null,
+        "service_tier": "standard"
+      },
+      "content": [
+        {
+          "id": "toolu_01XjakQF2gS8d9X8aPgJ5jKn",
+          "caller": {
+            "type": "direct"
+          },
+          "input": {
+            "query": "Antikythera mechanism fragments number surviving"
+          },
+          "name": "search_wikipedia",
+          "type": "tool_use"
+        }
+      ],
+      "tool_results": [
+        {
+          "type": "tool_result",
+          "tool_use_id": "toolu_01XjakQF2gS8d9X8aPgJ5jKn",
+          "content": "Tool error: HTTPStatusError: Client error '429 Too Many Requests' for url 'https://en.wikipedia.org/w/api.php?action=query&list=search&srsearch=Antikythera+mechanism+fragments+number+surviving&srlimit=10&srprop=snippet%7Csectiontitle&format=json&formatversion=1'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/429",
+          "is_error": true
+        }
+      ]
+    },
+    {
+      "turn": 2,
+      "stop_reason": "tool_use",
+      "usage": {
+        "cache_creation": {
+          "ephemeral_1h_input_tokens": 0,
+          "ephemeral_5m_input_tokens": 2288
+        },
+        "cache_creation_input_tokens": 2288,
+        "cache_read_input_tokens": 0,
+        "inference_geo": "global",
+        "input_tokens": 1,
+        "output_tokens": 75,
+        "server_tool_use": null,
+        "service_tier": "standard"
+      },
+      "content": [
+        {
+          "id": "toolu_01BQs5iPjP8vvXdmK6sjLXuZ",
+          "caller": {
+            "type": "direct"
+          },
+          "input": {
+            "query": "Antikythera mechanism"
+          },
+          "name": "search_wikipedia",
+          "type": "tool_use"
+        }
+      ],
+      "tool_results": [
+        {
+          "type": "tool_result",
+          "tool_use_id": "toolu_01BQs5iPjP8vvXdmK6sjLXuZ",
+          "content": {
+            "query": "Antikythera mechanism",
+            "did_you_mean": null,
+            "results": [
+              {
+                "title": "Antikythera mechanism",
+                "description": "Ancient Greek analogue astronomical computer",
+                "url": "https://en.wikipedia.org/wiki/Antikythera_mechanism",
+                "lead": "The Antikythera mechanism ( AN-tik-ih-THEER-ə, US also  AN-ty-kih-) is an ancient Greek hand-powered orrery (model of the Solar System). It is the oldest known example of an analogue computer. It could be used to predict astronomical positions and eclipses decades in advance. It could also be used to track the four-year cycle of athletic games similar to an olympiad, the cycle of the ancient Olympic Games.\nThe artefact was among wreckage retrieved from a shipwreck off the coast of the Greek island Antikythera in 1901. In 1902, during a visit to the National Archaeological Museum in Athens, it was noticed by Greek politician Spyridon Stais as containing a gear, prompting the first study of the fragment by his cousin, Valerios Stais, the museum director. The device, housed in the remains of a wooden-framed case of (uncertain) overall size 34 cm × 18 cm × 9 cm (13.4 in × 7.1 in × 3.5 in), was found as one lump, later separated into three main fragments which are now divided into 82 separate fragments after conservation efforts. Four of these fragments contain gears, while inscriptions are found on many others. The largest gear is about 13 cm (5 in) in diameter and originally had 223 t […truncated]",
+                "matched_section": null,
+                "section_url": null,
+                "section_content": null,
+                "sections": [
+                  "History",
+                  "Discovery",
+                  "Origin",
+                  "Design",
+                  "Mechanics",
+                  "Operation",
+                  "Faces",
+                  "Front face",
+                  "Rear face",
+                  "Doors",
+                  "Gearing",
+                  "Known gear scheme",
+                  "Reconstruction efforts",
+                  "Proposed gear schemes",
+                  "Accuracy",
+                  "Similar devices in ancient literature",
+                  "Roman world",
+                  "Eastern Mediterranean and others",
+                  "Popular culture and museum replicas"
+                ]
+              },
+              {
+                "title": "Antikythera",
+                "description": "Greek island",
+                "url": "https://en.wikipedia.org/wiki/Antikythera",
+                "lead": "Antikythera ( AN-tik-ih-THEER-ə,  US also  AN-ty-kih-; Modern Greek: Αντικύθηρα, romanized: Antikýthira, IPA: [andiˈciθira]) or Anticythera, known in antiquity as Aigilia (Αἰγιλία), is a Greek island lying on the edge of the Aegean Sea, between Crete and Peloponnese. Since the 2011 local government reform, it is part of the municipality of Kythira island.\nNorth of Antikythera is the Kythira-Antikythira Strait, through which Mediterranean water enters the Sea of Crete.\nIts land area is 20.43 square kilometres (7.89 square miles), and it lies 38 kilometres (24 miles) south-east of Kythira. It is the most distant part of the Attica region from its heart in the Athens metropolitan area. It is lozenge-shaped, 10.5 km (6.5 mi) NNW to SSE by 3.4 km (2.1 mi) ENE to WSW. It is notable for being the location of the discovery of the Antikythera mechanism and for the historical Roman-era Antikythera wreck.\nIts main settlement and port is Potamós (pop. 34 inhabitants in the 2011 census). The only other settlements are Galanianá (pop. 15), and Charchalianá (pop. 19). Antikythera is periodically visited by the Ablemon Nautical Company ferry F/B Ionis on its route between Piraeus (Athens) and Kiss […truncated]",
+                "matched_section": null,
+                "section_url": null,
+                "section_content": null,
+                "sections": [
+                  "History",
+                  "Fauna",
+                  "Climate Observation Center (PANGEA)",
+                  "Notable people"
+                ]
+              },
+              {
+                "title": "Antikythera wreck",
+                "description": "Roman-era shipwreck",
+                "url": "https://en.wikipedia.org/wiki/Antikythera_wreck",
+                "lead": "The Antikythera wreck (Greek: ναυάγιο των Αντικυθήρων, romanized: navágio ton Antikythíron) is a Roman-era shipwreck dating from the second quarter of the first century BC.\nIt was discovered by sponge divers off Point Glyphadia on the Greek island of Antikythera in 1900.\nThe wreck yielded numerous statues, coins, and other artifacts dating back to the fourth century BC, as well as the severely corroded remnants of a device many regard as the world's oldest known analog computer, the Antikythera mechanism. These ancient artifacts, works of art, and elements of the ship are now on display at the National Archaeological Museum of Athens.",
+                "matched_section": null,
+                "section_url": null,
+                "section_content": null,
+                "sections": [
+                  "Discovery",
+                  "Artifact recovery",
+                  "Dating",
+                  "21st-century expeditions"
+                ]
+              },
+              {
+                "title": "Michael T. Wright (curator)",
+                "description": null,
+                "url": "https://en.wikipedia.org/wiki/Michael_T._Wright_(curator)",
+                "lead": "Michael T. Wright, FSA (Born: 16 June, 1948) is a former curator of mechanical engineering at the Science Museum and later at Imperial College in London, England. He is known for his analysis of the original fragments of the Antikythera mechanism and for the reconstruction of this Ancient Greek brass mechanism.",
+                "matched_section": "Antikythera mechanism",
+                "section_url": "https://en.wikipedia.org/wiki/Michael_T._Wright_(curator)#Antikythera_mechanism",
+                "section_content": "[…earlier content omitted] creased upon Price's gear count of 27 to 31 including 1 in Fragment C that was eventually identified as part of a Moon phase display. He suggested that this is a mechanism that shows the phase of the Moon by means of a rotating semi-silvered ball, realized by the differential rotation of the sidereal cycle of the Moon and the Sun's yearly cycle. This precedes previously known mechanisms of this sort by a millennium and a half.\nMore accurate tooth counts were also obtained, allowing a new gearing scheme to be advanced.  This more accurate information allowed Wright to confirm Price's perceptive suggestion that the upper back dial displays the Metonic cycle with 235 lunar months divisions over a five-turn scale. In addition to this Wright proposed the remarkable idea that the main back dials are in the form of spirals, with the upper back dial out as a five-turn spiral containing 47 divisions in each turn. It therefore presented a visual display of the 235 months of the Metonic cycle (19 years ≈ 235 Synodic Months). Wright also observed that fragmentary inscriptions suggested that the pointer on the subsidiary dial showed a count of four cycles of the 19-year period, equal to the 76-year Callippic cycle.\nBased on more tentative observations, Wright also came to the conclusion that the lower back dial counted Draconic Months and could perhaps have been used for eclipse prediction.\nAll these findings have been incorporated into Wright's working model, demonstrating that a single mechanism with all these functions could be built, and would work.\nDespite the improved imagery provided by the linear tomography, Wright could not reconcile all the known gears into a single coherent mechanism, and this led him to advance the theory that the mechanism had been altered, with some astronomical functions removed and others added.\nFinally, as an outcome of his research, Wright also conclusively demonstrated that Price's suggestion of the existence of a differential gearing arrangement was incorrect.\nIn 2006, Wright completed what he believed to be an almost exact replica of the mechanism. With that came a paper dated 2007 entitled \"The Antikythera mechanism reconsidered\", recapitulating most of the points made above. In a footnote to that paper dated 29 November 2006, Wright acknowledges details explained by the Antikythera Mechanism Research Program since his publication:\n\nNote added 29 November 2006: This paper was submitted on 2 September 2006 and accepted for publication on 26 October 2006. Since then the Antikythera Mechanism Research Project Group has published interesting findings [citation:]. Their independent survey has included study of the newly discovered fragment F, a part of the lower back dial which was not available to me. Their reading of the inscriptions on this dial reveals that the function displayed on it was the eclipse cycle of 223 synodic months, distributed around the four-turn spiral scale. (As eclipses of the Sun are rare events, the e […later content omitted]",
+                "sections": [
+                  "Overview",
+                  "Antikythera mechanism"
+                ]
+              },
+              {
+                "title": "Mike Edmunds",
+                "description": "British astrophysicist",
+                "url": "https://en.wikipedia.org/wiki/Mike_Edmunds",
+                "lead": "Michael G. Edmunds, FAS FInstP FLSW is a British astrophysicist, known for his research on the interpretation of the chemical composition of the Universe and the origin of interstellar dust.",
+                "matched_section": "Antikythera Mechanism Research Project",
+                "section_url": "https://en.wikipedia.org/wiki/Mike_Edmunds#Antikythera_Mechanism_Research_Project",
+                "section_content": "He heads the Antikythera Mechanism Research Project: an international collaboration investigating the extraordinary astronomical machine dating from around the 200 BC, discovered by sponge divers over a century ago, off the Greek island of Antikythera. He discussed this with Jim Al-Khalili when he was a guest on the BBC Radio 4 programme The Life Scientific in 2024, and later in the year discussed the mechanism on In Our Time.",
+                "sections": [
+                  "Early life",
+                  "Education",
+                  "Career",
+                  "Research",
+                  "Antikythera Mechanism Research Project"
+                ]
+              },
+              {
+                "title": "Crank (mechanism)",
+                "description": "Arm attached to a rotating shaft for circular motion",
+                "url": "https://en.wikipedia.org/wiki/Crank_(mechanism)",
+                "lead": "A crank is an arm attached at a right angle to a rotating shaft by which circular motion is imparted to or received from the shaft. When combined with a connecting rod, it can be used to convert circular motion into reciprocating motion, or vice versa. The arm may be a bent portion of the shaft, or a separate arm or disk attached to it. Attached to the end of the crank by a pivot is a rod, usually called a connecting rod (conrod).\nThe term often refers to a human-powered crank which is used to manually turn an axle, as in a bicycle crankset or a brace and bit drill. In this case a person's arm or leg serves as the connecting rod, applying reciprocating force to the crank. There is usually a bar perpendicular to the other end of the arm, often with a freely rotatable handle or pedal attached.",
+                "matched_section": null,
+                "section_url": null,
+                "section_content": null,
+                "sections": [
+                  "Examples",
+                  "Hand-powered cranks",
+                  "Foot-powered cranks",
+                  "Engines",
+                  "History",
+                  "Asia",
+                  "China",
+                  "Middle East",
+                  "Europe",
+                  "Antiquity",
+                  "Middle Ages",
+                  "Renaissance",
+                  "20th century",
+                  "Crank axle"
+                ]
+              },
+              {
+                "title": "Yesterwynde",
+                "description": "2024 studio album by Nightwish",
+                "url": "https://en.wikipedia.org/wiki/Yesterwynde",
+                "lead": "Yesterwynde is the tenth studio album by the Finnish symphonic metal band Nightwish, released on 20 September 2024 by Nuclear Blast. This marks their first studio album since 2002's Century Child that does not feature Marko Hietala, following his departure from the band in January 2021, and the first album to feature Jukka Koskinen as the new bassist. It is also their first album to not feature Pip Williams as the orchestral arranger.",
+                "matched_section": null,
+                "section_url": null,
+                "section_content": null,
+                "sections": [
+                  "Background",
+                  "Production",
+                  "Composition",
+                  "Themes",
+                  "Release and promotion",
+                  "Track listing",
+                  "Personnel",
+                  "Charts"
+                ]
+              },
+              {
+                "title": "Astrarium",
+                "description": "Timepiece and astronomical prediction device",
+                "url": "https://en.wikipedia.org/wiki/Astrarium",
+                "lead": "An astrarium, also called a planetarium, is a medieval astronomical clock made in the 14th century by Italian engineer and astronomer Giovanni Dondi dell'Orologio. The Astrarium was modeled after the Solar System and, in addition to counting time and representing calendar dates and holidays, showed how the planets moved around the celestial sphere in one timepiece. This was its main task, in comparison with the astronomical clock, the main task of which is the actual reading of time. A complex mechanism, it combined the functions of a modern planetarium, clock, and calendar into a singular constructive device. Devices that perform this function were known to have been created prior to the design of Dondi, though relatively little is known about them. It is occasionally erroneously claimed by the details of some sources that the Astrarium was the first mechanical device showing the movements of the planets.",
+                "matched_section": null,
+                "section_url": null,
+                "section_content": null,
+                "sections": [
+                  "History",
+                  "Greek and Roman World",
+                  "Middle Ages and Renaissance",
+                  "Literature"
+                ]
+              },
+              {
+                "title": "Computer",
+                "description": "Programmable machine that processes data",
+                "url": "https://en.wikipedia.org/wiki/Computer",
+                "lead": "A computer is a machine that can be programmed to automatically carry out sequences of arithmetic or logical operations (computation). Modern digital electronic computers can perform generic sets of operations known as programs, which enable computers to perform a wide range of tasks. The term computer system may refer to a nominally complete computer that includes the hardware, operating system, software, and peripheral equipment needed and used for full operation, or to a group of computers that are linked and function together, such as a computer network or computer cluster.\nA broad range of industrial and consumer products use computers as control systems, including simple special-purpose devices like microwave ovens and remote controls, and factory devices like industrial robots. Computers are at the core of general-purpose devices such as personal computers and mobile devices, such as smartphones. Computers power the Internet, which links billions of computers and users.\nEarly computers were meant to be used only for calculations. Simple manual instruments like the abacus have aided people in doing calculations since ancient times. Early in the Industrial Revolution, some mec […truncated]",
+                "matched_section": null,
+                "section_url": null,
+                "section_content": null,
+                "sections": [
+                  "Etymology",
+                  "History",
+                  "Pre-20th century",
+                  "First computer",
+                  "Electromechanical calculating machine",
+                  "Analog computers",
+                  "Digital computers",
+                  "Electromechanical",
+                  "Vacuum tubes and digital electronic circuits",
+                  "Modern computers",
+                  "Concept of modern computer",
+                  "Stored programs",
+                  "Transistors",
+                  "Integrated circuits",
+                  "Mobile computers",
+                  "Types",
+                  "By architecture",
+                  "By size, form-factor and purpose",
+                  "Unconventional computers",
+                  "Hardware",
+                  "History of computing hardware",
+                  "Other hardware topics",
+                  "Input devices",
+                  "Output devices",
+                  "Control unit",
+                  "Central processing unit (CPU)",
+                  "Arithmetic logic unit (ALU)",
+                  "Memory",
+                  "Input/output (I/O)",
+                  "Multitasking",
+                  "Multiprocessing",
+                  "Software",
+                  "Programs",
+                  "Stored program architecture",
+                  "Machine code",
+                  "Programming language",
+                  "Program design",
+                  "Bugs",
+                  "Networking and the Internet",
+                  "Artificial intelligence",
+                  "Professions and organizations"
+                ]
+              },
+              {
+                "title": "Archimedes",
+                "description": "Greek mathematician and physicist (c. 287 – 212 BC)",
+                "url": "https://en.wikipedia.org/wiki/Archimedes",
+                "lead": "Archimedes of Syracuse ( AR-kih-MEE-deez; c. 287 – c. 212 BC) was an Ancient Greek mathematician, physicist, engineer, astronomer, and inventor from the city of Syracuse in Sicily. Although few details of his life are known, based on his surviving work, he is considered one of the leading scientists in classical antiquity, and one of the greatest mathematicians of all time. Archimedes anticipated modern calculus and analysis by applying the concept of the infinitesimals and the method of exhaustion to derive and rigorously prove many geometrical theorems, including the area of a circle, the surface area and volume of a sphere, the area of an ellipse, the area under a parabola, the volume of a segment of a paraboloid of revolution, the volume of a segment of a hyperboloid of revolution, and the area of a spiral.\nArchimedes' other mathematical achievements include deriving an approximation of pi (π), defining and investigating the Archimedean spiral, and devising a system using exponentiation for expressing very large numbers. He was also one of the first to apply mathematics to physical phenomena, working on statics and hydrostatics. Archimedes' achievements in this area include a p […truncated]",
+                "matched_section": null,
+                "section_url": null,
+                "section_content": null,
+                "sections": [
+                  "Biography",
+                  "Golden wreath",
+                  "Launching the Syracusia",
+                  "War machines",
+                  "Death",
+                  "Mathematics",
+                  "Method of exhaustion",
+                  "Mechanical method",
+                  "Large numbers",
+                  "Archimedean solid",
+                  "Writings",
+                  "Surviving works",
+                  "Measurement of a Circle",
+                  "The Sand Reckoner",
+                  "On the Equilibrium of Planes",
+                  "Quadrature of the Parabola",
+                  "On the Sphere and Cylinder",
+                  "On Spirals",
+                  "On Conoids and Spheroids",
+                  "On Floating Bodies",
+                  "Ostomachion",
+                  "The cattle problem",
+                  "The Method of Mechanical Theorems",
+                  "Apocryphal works",
+                  "Lost works",
+                  "Archimedes Palimpsest",
+                  "Legacy",
+                  "Classical antiquity",
+                  "Middle ages",
+                  "Renaissance and early modern Europe",
+                  "In modern mathematics",
+                  "Cultural influence",
+                  "Ancient testimony",
+                  "Modern sources"
+                ]
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "turn": 3,
+      "stop_reason": "end_turn",
+      "usage": {
+        "cache_creation": {
+          "ephemeral_1h_input_tokens": 0,
+          "ephemeral_5m_input_tokens": 6157
+        },
+        "cache_creation_input_tokens": 6157,
+        "cache_read_input_tokens": 2288,
+        "inference_geo": "global",
+        "input_tokens": 1,
+        "output_tokens": 187,
+        "server_tool_use": null,
+        "service_tier": "standard"
+      },
+      "content": [
+        {
+          "citations": null,
+          "text": "The Antikythera mechanism survives as 82 separate fragments after conservation efforts (originally found as one lump, later separated into three main fragments). [Antikythera mechanism](https://en.wikipedia.org/wiki/Antikythera_mechanism)\n\nFour of these fragments contain gears, while inscriptions are found on many of the others. [Antikythera mechanism](https://en.wikipedia.org/wiki/Antikythera_mechanism)\n\n## Sources\n- https://en.wikipedia.org/wiki/Antikythera_mechanism",
+          "type": "text"
+        }
+      ],
+      "tool_results": null
+    }
+  ],
+  "trajectory_path": "/Users/bwh/workdir/git-box/ant-prompt-takehome/trajectories/20260503-231906-approximately-how-many-separate-fragments-does-the-antikythe.json"
+}

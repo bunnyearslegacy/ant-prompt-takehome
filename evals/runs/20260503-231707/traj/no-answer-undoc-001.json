@@ -1,0 +1,935 @@
+{
+  "question": "At what time of day was Marie Curie born on November 7, 1867?",
+  "answer": "Based on my searches, the Wikipedia article on Marie Curie does not specify a time of day for her birth. The article states she was born on 7 November 1867 in Warsaw, and provides considerable family context, but I couldn't find a specific hour mentioned in any of the sections returned.\n\nI don't know the time of day at which Marie Curie was born. The Wikipedia article on Marie Curie gives her birth date as 7 November 1867 in Warsaw [Marie Curie](https://en.wikipedia.org/wiki/Marie_Curie), and notes she was the fifth and youngest child of Bronisława and Władysław Skłodowski [Marie Curie — Early years](https://en.wikipedia.org/wiki/Marie_Curie#Early_years), but I did not find a specific time of day for her birth in the Wikipedia content I was able to retrieve.\n\nSources:\n- https://en.wikipedia.org/wiki/Marie_Curie\n- https://en.wikipedia.org/wiki/Marie_Curie#Early_years",
+  "stop_reason": "end_turn",
+  "turns": 5,
+  "model": "claude-opus-4-7",
+  "timestamp": "2026-05-03T23:17:49",
+  "transcript": [
+    {
+      "turn": 0,
+      "stop_reason": "tool_use",
+      "usage": {
+        "cache_creation": {
+          "ephemeral_1h_input_tokens": 0,
+          "ephemeral_5m_input_tokens": 0
+        },
+        "cache_creation_input_tokens": 0,
+        "cache_read_input_tokens": 0,
+        "inference_geo": "global",
+        "input_tokens": 1778,
+        "output_tokens": 101,
+        "server_tool_use": null,
+        "service_tier": "standard"
+      },
+      "content": [
+        {
+          "citations": null,
+          "text": "I'll search for information about Marie Curie's birth.",
+          "type": "text"
+        },
+        {
+          "id": "toolu_01VAQayhdto6h6PbxhK354np",
+          "caller": {
+            "type": "direct"
+          },
+          "input": {
+            "query": "Marie Curie born November 7 1867 time of day"
+          },
+          "name": "search_wikipedia",
+          "type": "tool_use"
+        }
+      ],
+      "tool_results": [
+        {
+          "type": "tool_result",
+          "tool_use_id": "toolu_01VAQayhdto6h6PbxhK354np",
+          "content": {
+            "query": "Marie Curie born November 7 1867 time of day",
+            "did_you_mean": null,
+            "results": [
+              {
+                "title": "Marie Curie",
+                "description": "Polish-French physicist and chemist (1867–1934)",
+                "url": "https://en.wikipedia.org/wiki/Marie_Curie",
+                "lead": "Maria Salomea Skłodowska Curie (Polish: [ˈmarja salɔˈmɛa skwɔˈdɔfska kiˈri] ; née Skłodowska; 7 November 1867 – 4 July 1934), better known as Marie Curie ( KURE-ee; French: [maʁi kyʁi] ), was a Polish and naturalised-French physicist and chemist. She shared the 1903 Nobel Prize in Physics with her husband Pierre Curie \"for their joint researches on the  radioactivity phenomena discovered by Professor Henri Becquerel\". She won the 1911 Nobel Prize in Chemistry \"[for] the discovery of the  elements radium and polonium, by the isolation of radium and the study of the nature and compounds of this remarkable element\". \nShe was the first woman to win a Nobel Prize, the first person to win a Nobel Prize twice, and the only person to win a Nobel Prize in two different scientific fields. Marie and Pierre were the first married couple to win the Nobel Prize and launching the Curie family legacy of five Nobel Prizes. She was, in 1906, the first woman to become a professor at the University of Paris.\nShe was born in Warsaw, in what was then the Kingdom of Poland, part of the Russian Empire. She studied at Warsaw's clandestine Flying University and began her practical scientific training in War […truncated]",
+                "matched_section": null,
+                "section_url": null,
+                "section_content": null,
+                "sections": [
+                  "Life and career",
+                  "Early years",
+                  "Life in Paris",
+                  "New elements",
+                  "Nobel Prizes",
+                  "World War I",
+                  "Postwar years",
+                  "Death",
+                  "Legacy",
+                  "Commemorations",
+                  "Nonfiction",
+                  "Fiction"
+                ]
+              },
+              {
+                "title": "1867",
+                "description": "Calendar year",
+                "url": "https://en.wikipedia.org/wiki/1867",
+                "lead": "1867 (MDCCCLXVII) was a common year starting on Tuesday of the Gregorian calendar and a common year starting on Sunday of the Julian calendar, the 1867th year of the Common Era (CE) and Anno Domini (AD) designations, the 867th  year of the 2nd millennium, the 67th  year of the 19th century, and the  8th   year of the 1860s decade. As of the start of 1867, the Gregorian calendar was 12 days ahead of the Julian calendar, which remained in localized use until 1923.  \n\nThere were only 354 days this year in the newly purchased territory of Alaska. When the territory transferred from the Russian Empire to the United States, the calendric transition from the Julian to the Gregorian Calendar was made with only 11 days instead of 12 during the 19th century. This change was made due to the territorial and geopolitical shift from the Asian to the American side of the International Date Line. Friday, 6 October 1867 (Julian Calendar) was followed by Friday again on 18 October 1867 (instead of Saturday, 19 October 1867 in the Gregorian Calendar).",
+                "matched_section": "November",
+                "section_url": "https://en.wikipedia.org/wiki/1867#November",
+                "section_content": "November 2 – The first issue of the women's fashion magazine Harper's Bazaar is published. It is issued weekly, but later monthly.\nNovember 9 – The last shōgun of Japan, Tokugawa Yoshinobu, tenders his resignation to Emperor Meiji.\nNovember 21 – American temperance crusader Carrie Nation marries Charles Gloyd.\nNovember 23 – The three 'Manchester Martyrs' are hanged in England for the murder of a policeman whilst attempting to rescue two Irish Republican Brotherhood members from imprisonment on 18 September.",
+                "sections": [
+                  "Events",
+                  "January",
+                  "February",
+                  "March",
+                  "April",
+                  "May",
+                  "June",
+                  "July",
+                  "August",
+                  "September",
+                  "October",
+                  "November",
+                  "December",
+                  "Date unknown",
+                  "Ongoing",
+                  "Births",
+                  "January–February",
+                  "March–April",
+                  "May–June",
+                  "July–August",
+                  "September–October",
+                  "November–December",
+                  "Deaths",
+                  "January–June",
+                  "July–December"
+                ]
+              },
+              {
+                "title": "November 7",
+                "description": "Day of the year",
+                "url": "https://en.wikipedia.org/wiki/November_7",
+                "lead": "November 7 is the 311th day of the year (312th in leap years) in the Gregorian calendar;  54 days remain until the end of the year.",
+                "matched_section": null,
+                "section_url": null,
+                "section_content": null,
+                "sections": [
+                  "Events",
+                  "Pre-1600",
+                  "1601–1900",
+                  "1901–present",
+                  "Births",
+                  "Deaths",
+                  "Holidays and observances"
+                ]
+              },
+              {
+                "title": "Nobel Prize",
+                "description": "Prizes established by Alfred Nobel in 1895",
+                "url": "https://en.wikipedia.org/wiki/Nobel_Prize",
+                "lead": "The Nobel Prizes are awards administered by the Nobel Foundation and granted in accordance with the principle of \"for the greatest benefit to humankind\". The prizes were first awarded in 1901, marking the fifth anniversary of Alfred Nobel's death. The original Nobel Prizes covered five fields: physics, chemistry, physiology or medicine, literature, and peace, specified in Nobel's will. A sixth prize, the Prize in Economic Sciences, was established in 1968 by Sveriges Riksbank (Sweden's central bank) in memory of Alfred Nobel. The Nobel Prizes are widely regarded as the most prestigious awards available in their respective fields.\nExcept in extraordinary circumstances, such as war, all six prizes are given annually. Each recipient, known as a laureate, receives a green gold medal plated with 24 karat gold, a diploma, and a monetary award. As of 2023, the Nobel Prize monetary award is 11,000,000 kr, equivalent to approximately US$1,035,000. The medal shows Nobel in profile with \"NAT. MDCCCXXXIII-OB. MDCCCXCVI\" which is his year of birth, 1833 (NAT) and year of death, 1896 (OB). No more than three individuals may share a prize, although the Nobel Peace Prize can be awarded to organisa […truncated]",
+                "matched_section": "Recognition time lag",
+                "section_url": "https://en.wikipedia.org/wiki/Nobel_Prize#Recognition_time_lag",
+                "section_content": "Nobel's will provided for prizes to be awarded in recognition of discoveries made \"during the preceding year\". Early on, the awards usually recognised recent discoveries. However, some of those early discoveries were later discredited. For example, Johannes Fibiger was awarded the 1926 Prize in Physiology or Medicine for his purported discovery of a parasite that caused cancer. To avoid repeating this embarrassment, the awards increasingly recognised scientific discoveries that had withstood the test of time. According to Ralf Pettersson, former chairman of the Nobel Prize Committee for Physiology or Medicine, \"the criterion 'the previous year' is interpreted by the Nobel Assembly as the year when the full impact of the discovery has become evident.\"\n\nThe interval between the award and the accomplishment it recognises varies from discipline to discipline. The Literature Prize is typically awarded to recognise a cumulative lifetime body of work rather than a single achievement. The Peace Prize can also be awarded for a lifetime body of work. For example, 2008 laureate Martti Ahtisaari was awarded for his work to resolve international conflicts. However, they can also be awarded for specific recent events. For instance, Kofi Annan was awarded the 2001 Peace Prize just four years after becoming the Secretary-General of the United Nations. Similarly Yasser Arafat, Yitzhak Rabin, and Shimon Peres received the 1994 award, about a year after they successfully concluded the Oslo Accords. A controversy was caused by awarding the 2009 Nobel Peace Prize to Barack Obama during his first year as US president.\nAwards for physics, chemistry, and medicine are typically awarded once the achievement has been widely accepted. Sometimes, this takes decades – for example, Subrahmanyan Chandrasekhar shared the 1983 Physics Prize for his 1930s work on stellar structure and evolution. Not all scientists live long enough for their work to be recognised. Some discoveries can never be considered for a prize if their impact is realised after the discoverers have died.",
+                "sections": [
+                  "History",
+                  "Nobel Foundation",
+                  "Formation of Nobel Foundation",
+                  "Foundation capital and cost",
+                  "Inaugural Nobel prizes",
+                  "Second World War",
+                  "Prize in Economic Sciences",
+                  "Award process",
+                  "Nominations",
+                  "Selection",
+                  "Posthumous nominations",
+                  "Recognition time lag",
+                  "Award ceremonies and related events",
+                  "Nobel Banquet",
+                  "Nobel lecture",
+                  "Nobel Minds",
+                  "Prizes",
+                  "Medals",
+                  "Diplomas",
+                  "Award money",
+                  "Statistics",
+                  "Specially distinguished laureates",
+                  "Multiple laureates",
+                  "Family laureates",
+                  "Reception and controversies",
+                  "Controversial recipients",
+                  "Overlooked achievements",
+                  "Emphasis on discoveries over inventions",
+                  "Gender",
+                  "Status of the Economic Sciences Prize",
+                  "Refusals and constraints",
+                  "Impact",
+                  "Cultural",
+                  "Books"
+                ]
+              },
+              {
+                "title": "List of female Nobel laureates",
+                "description": null,
+                "url": "https://en.wikipedia.org/wiki/List_of_female_Nobel_laureates",
+                "lead": "The Nobel Prizes are five separate prizes that, according to Alfred Nobel's will of 1895, are awarded to \"those who, during the preceding year, have conferred the greatest benefit to Mankind.\" Additionally, the Sveriges Riksbank Prize in Economic Sciences in Memory of Alfred Nobel (often referred to as the Nobel Prize in Economics) was established by Sveriges Riksbank in 1968 and is awarded to a \"person or persons in the field of economic sciences who have produced work of outstanding importance.\"\nAs of 2025, according to the Nobel Foundation, 68 Nobel Prizes and the Memorial Prize in Economic Sciences have been awarded to 67 women (Marie Curie has been honoured twice, first in Physics in 1903, then in Chemistry in 1911). Unique Nobel Prize laureates include 894 men, 64 women, and 27 organizations.\nThe approximate distribution of Nobel prizes awarded to women is as follows (regularly updated list from the Nobel Foundation can be found on their website at \"Nobel-Prize awarded women\" ):\n\ntwenty women have won the Nobel Peace Prize (16.3% of 110 awarded);\neighteen have won the Nobel Prize in Literature (15% of 120 awarded);\nfourteen have won the Nobel Prize in Physiology or Medicine ( […truncated]",
+                "matched_section": null,
+                "section_url": null,
+                "section_content": null,
+                "sections": [
+                  "Female laureates",
+                  "Physiology or Medicine",
+                  "Physics",
+                  "Chemistry",
+                  "Literature",
+                  "Peace",
+                  "Economic Sciences"
+                ]
+              },
+              {
+                "title": "Jane Avril",
+                "description": "French can-can dancer (1868–1943)",
+                "url": "https://en.wikipedia.org/wiki/Jane_Avril",
+                "lead": "Jane Avril (9 June 1868 – 17 January 1943) was a French can-can dancer at the Moulin Rouge in Paris and a frequent subject of painter Henri de Toulouse-Lautrec's art. Extremely thin and \"given to jerky movements and sudden contortions\", she was nicknamed La Mélinite, after an explosive.",
+                "matched_section": null,
+                "section_url": null,
+                "section_content": null,
+                "sections": [
+                  "Biography",
+                  "Early life",
+                  "Peak career",
+                  "Life after performing",
+                  "In popular culture"
+                ]
+              },
+              {
+                "title": "Timeline of women in science",
+                "description": null,
+                "url": "https://en.wikipedia.org/wiki/Timeline_of_women_in_science",
+                "lead": "This is a timeline of women in science, spanning from ancient history up to the 21st century. While the timeline primarily focuses on women involved with natural sciences such as astronomy, biology, chemistry, and physics, it also includes women from the social sciences (e.g. sociology, psychology), and the formal sciences (e.g. mathematics, computer science), as well as notable science educators and medical scientists. The chronological events listed in the timeline relate to both scientific achievements and gender equality within the sciences.",
+                "matched_section": null,
+                "section_url": null,
+                "section_content": null,
+                "sections": [
+                  "Ancient history",
+                  "Early post-classical history",
+                  "Middle Ages",
+                  "16th century",
+                  "17th century",
+                  "18th century",
+                  "Early 19th century",
+                  "Late 19th century",
+                  "1870s",
+                  "1880s",
+                  "1890s",
+                  "Early 20th century",
+                  "1900s",
+                  "1910s",
+                  "1920s",
+                  "1930s",
+                  "1940s",
+                  "Late 20th century",
+                  "1950s",
+                  "1960s",
+                  "1970s",
+                  "1980s",
+                  "1990s",
+                  "21st century",
+                  "2000s",
+                  "2010s",
+                  "2020s"
+                ]
+              },
+              {
+                "title": "List of female nominees for the Nobel Prize",
+                "description": "Female nominees for the Nobel Prize",
+                "url": "https://en.wikipedia.org/wiki/List_of_female_nominees_for_the_Nobel_Prize",
+                "lead": "The Nobel Prize (Swedish: Nobelpriset) is a set of five different prizes that, according to its benefactor Alfred Nobel, in his 1895 will, must be awarded \"to those who, during the preceding year, have conferred the greatest benefit to humankind\". The five prizes are awarded in the fields of Physiology or Medicine, Physics, Chemistry, Literature, and Peace.\nAs of 2025, 68 Nobel Prizes and the Memorial Prize in Economic Sciences have been awarded to 67 women and since 1901, the year wherein the awarding of the prizes began, hundreds of women have already been nominated and shortlisted carefully in each field.\nThe first woman to win a Nobel Prize was Marie Curie, who won the Nobel Prize in Physics in 1903 with her husband, Pierre Curie, and Henri Becquerel. Curie is also the only woman to have won multiple Nobel Prizes; in 1911, she won the Nobel Prize in Chemistry. Curie's daughter, Irène Joliot-Curie, won the Nobel Prize in Chemistry in 1935, making the two the only mother-daughter pair to have won Nobel Prizes. Of the currently revealed female nominees both in physics and chemistry, the notable scientists Alice Ball, Henrietta Swan Leavitt, Harriet Brooks, Agnes Pockels, Margaret […truncated]",
+                "matched_section": null,
+                "section_url": null,
+                "section_content": null,
+                "sections": [
+                  "Physiology or Medicine",
+                  "Physics",
+                  "Chemistry",
+                  "Literature",
+                  "Peace",
+                  "Economic Sciences"
+                ]
+              },
+              {
+                "title": "History of physics",
+                "description": "Historical development of physics",
+                "url": "https://en.wikipedia.org/wiki/History_of_physics",
+                "lead": "Physics is a branch of science in which the primary objects of study are matter and energy. These topics were discussed across many cultures in ancient times by philosophers, but they had no means to distinguish causes of natural phenomena from superstitions.\nThe Scientific Revolution of the 17th century, especially the discovery of the law of gravity, began a process of knowledge accumulation and specialization that gave rise to the field of physics.\nMathematical advances of the 18th century gave rise to classical mechanics, and the increased used of the experimental method led to new understanding of thermodynamics.\nIn the 19th century, the basic laws of electromagnetism and statistical mechanics were discovered.\nAt the beginning of the 20th century, physics was transformed by the discoveries of quantum mechanics, relativity, and atomic theory.\nPhysics today may be divided loosely into classical physics and modern physics.",
+                "matched_section": "Laws of thermodynamics",
+                "section_url": "https://en.wikipedia.org/wiki/History_of_physics#Laws_of_thermodynamics",
+                "section_content": "In the 19th century, the connection between heat and mechanical energy was established quantitatively by Julius Robert von Mayer and James Prescott Joule, who measured the mechanical equivalent of heat in the 1840s. In 1849, Joule published results from his series of experiments (including the paddlewheel experiment) which show that heat is a form of energy, a fact that was accepted in the 1850s. The relation between heat and energy was important for the development of steam engines, and in 1824 the experimental and theoretical work of Sadi Carnot was published. Carnot captured some of the ideas of thermodynamics in his discussion of the efficiency of an idealized engine. Sadi Carnot's work provided a basis for the formulation of the first law of thermodynamics – a restatement of the law of conservation of energy – which was stated around 1850 by William Thomson, later known as Lord Kelvin, and Rudolf Clausius. Lord Kelvin, who had extended the concept of absolute zero from gases to all substances in 1848, drew upon the engineering theory of Lazare Carnot, Sadi Carnot, and Émile Clapeyron as well as the experimentation of James Prescott Joule on the interchangeability of mechanical, chemical, thermal, and electrical forms of work to formulate the first law.\nKelvin and Clausius also stated the second law of thermodynamics, which was originally formulated in terms of the fact that heat does not spontaneously flow from a colder body to a warmer one. Other formulations followed quickly (for example, the second law was expounded in Thomson and Peter Guthrie Tait's influential work Treatise on Natural Philosophy) and Kelvin in particular understood some of the law's general implications. The second Law – the idea that gases consist of molecules in motion – had been discussed in some detail by Daniel Bernoulli in 1738, but had fallen out of favor, and was revived by Clausius in 1857. In 1850, Hippolyte Fizeau and Léon Foucault measured the speed of light in water and found that it is slower than in air, in support of the wave model of light. In 1852, Joule and Thomson demonstrated that a rapidly expanding gas cools, later named the Joule–Thomson effect or Joule–Kelvin effect. Hermann von Helmholtz put forward the idea of the heat death of the universe in 1854, the same year that Clausius established the importance of dQ/T (Clausius's theorem) (though he did not yet name the quantity).",
+                "sections": [
+                  "Ancient history",
+                  "Greek concept",
+                  "India and China",
+                  "Islamic world",
+                  "Medieval Europe",
+                  "Scientific Revolution",
+                  "Nicolaus Copernicus",
+                  "Galileo Galilei",
+                  "Johannes Kepler",
+                  "René Descartes",
+                  "Christiaan Huygens",
+                  "Isaac Newton",
+                  "Other achievements",
+                  "Early thermodynamics",
+                  "18th-century developments",
+                  "Mechanics",
+                  "Thermodynamics and static electricity",
+                  "19th century",
+                  "Electromagnetism",
+                  "Laws of thermodynamics",
+                  "Statistical mechanics",
+                  "Other developments",
+                  "20th century: birth of modern physics",
+                  "Radiation experiments",
+                  "Albert Einstein's theory of relativity",
+                  "Special relativity",
+                  "General relativity",
+                  "Quantum mechanics",
+                  "Division into classical and modern",
+                  "Contemporary physics",
+                  "Quantum field theory",
+                  "Unified field theories",
+                  "Particle physics and the Standard Model",
+                  "Cosmology",
+                  "Higgs boson",
+                  "Physical sciences",
+                  "Articles on the history of physics",
+                  "On branches of physics",
+                  "On specific discoveries",
+                  "Historical periods"
+                ]
+              },
+              {
+                "title": "List of female scientists in the 20th century",
+                "description": "Women in science from 190 1 to 2000 A.D",
+                "url": "https://en.wikipedia.org/wiki/List_of_female_scientists_in_the_20th_century",
+                "lead": "This is a historical list dealing with women scientists in the 20th century. During this time period, women working in scientific fields were rare. Women at this time faced barriers in higher education and often denied access to scientific institutions; in the Western world, the first-wave feminist movement began to break down many of these barriers.",
+                "matched_section": null,
+                "section_url": null,
+                "section_content": null,
+                "sections": [
+                  "Anthropology",
+                  "Archaeology",
+                  "Astronomy",
+                  "Biology",
+                  "Chemistry",
+                  "Geology",
+                  "Mathematics or computer science",
+                  "Science education",
+                  "Engineering",
+                  "Medicine",
+                  "Meteorology",
+                  "Paleoanthropology",
+                  "Physics",
+                  "Psychology"
+                ]
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "turn": 1,
+      "stop_reason": "tool_use",
+      "usage": {
+        "cache_creation": {
+          "ephemeral_1h_input_tokens": 0,
+          "ephemeral_5m_input_tokens": 8937
+        },
+        "cache_creation_input_tokens": 8937,
+        "cache_read_input_tokens": 0,
+        "inference_geo": "global",
+        "input_tokens": 1,
+        "output_tokens": 118,
+        "server_tool_use": null,
+        "service_tier": "standard"
+      },
+      "content": [
+        {
+          "citations": null,
+          "text": "Let me search the \"Early years\" section of the Marie Curie article for specifics about her birth.",
+          "type": "text"
+        },
+        {
+          "id": "toolu_01M7K45adHU5fdUkinD5LeFn",
+          "caller": {
+            "type": "direct"
+          },
+          "input": {
+            "query": "Marie Curie early years birth Warsaw Skłodowska family"
+          },
+          "name": "search_wikipedia",
+          "type": "tool_use"
+        }
+      ],
+      "tool_results": [
+        {
+          "type": "tool_result",
+          "tool_use_id": "toolu_01M7K45adHU5fdUkinD5LeFn",
+          "content": {
+            "query": "Marie Curie early years birth Warsaw Skłodowska family",
+            "did_you_mean": null,
+            "results": [
+              {
+                "title": "Marie Curie",
+                "description": "Polish-French physicist and chemist (1867–1934)",
+                "url": "https://en.wikipedia.org/wiki/Marie_Curie",
+                "lead": "Maria Salomea Skłodowska Curie (Polish: [ˈmarja salɔˈmɛa skwɔˈdɔfska kiˈri] ; née Skłodowska; 7 November 1867 – 4 July 1934), better known as Marie Curie ( KURE-ee; French: [maʁi kyʁi] ), was a Polish and naturalised-French physicist and chemist. She shared the 1903 Nobel Prize in Physics with her husband Pierre Curie \"for their joint researches on the  radioactivity phenomena discovered by Professor Henri Becquerel\". She won the 1911 Nobel Prize in Chemistry \"[for] the discovery of the  elements radium and polonium, by the isolation of radium and the study of the nature and compounds of this remarkable element\". \nShe was the first woman to win a Nobel Prize, the first person to win a Nobel Prize twice, and the only person to win a Nobel Prize in two different scientific fields. Marie and Pierre were the first married couple to win the Nobel Prize and launching the Curie family legacy of five Nobel Prizes. She was, in 1906, the first woman to become a professor at the University of Paris.\nShe was born in Warsaw, in what was then the Kingdom of Poland, part of the Russian Empire. She studied at Warsaw's clandestine Flying University and began her practical scientific training in War […truncated]",
+                "matched_section": "Early years",
+                "section_url": "https://en.wikipedia.org/wiki/Marie_Curie#Early_years",
+                "section_content": "[…earlier content omitted] ovember 1867, the fifth and youngest child of well-known teachers Bronisława, née Boguska, and Władysław Skłodowski. The elder siblings of Maria (nicknamed Mania) were Zofia (born 1862, nicknamed Zosia), Józef (born 1863, nicknamed Józio), Bronisława (born 1865, nicknamed Bronia) and Helena (born 1866, nicknamed Hela).\nOn both the paternal and maternal sides, the family had lost their property and fortunes through patriotic involvements in Polish national uprisings aimed at restoring Poland's independence (the most recent had been the January Uprising of 1863–1865). This condemned the subsequent generation, including Maria and her elder siblings, to a difficult struggle to get ahead in life. Maria's paternal grandfather, Józef Skłodowski had been principal of the Lublin primary school attended by Bolesław Prus, who became a leading figure in Polish literature.\nWładysław Skłodowski taught mathematics and physics, subjects that Maria was to pursue, and was also director of two Warsaw gymnasia (secondary schools) for boys. After Russian authorities eliminated laboratory instruction from the Polish schools, he brought much of the laboratory equipment home and instructed his children in its use. He was eventually fired by his Russian supervisors for pro-Polish sentiments and forced to take lower-paying posts; the family also lost money on a bad investment and eventually chose to supplement their income by lodging boys in the house. Maria's mother Bronisława operated a prestigious Warsaw boarding school for girls; she resigned from the position after Maria was born. She died of tuberculosis in May 1878, when Maria was ten years old. Less than three years earlier, Maria's oldest sibling, Zofia, had died of typhus contracted from a boarder. Maria's father was an atheist, her mother a devout Catholic. The deaths of Maria's mother and sister caused her to give up Catholicism and become agnostic.\n\nWhen she was ten years old, Maria began attending J. Sikorska's boarding school; next she attended a gymnasium (secondary school) for girls, from which she graduated on 12 June 1883 with a gold medal. After a collapse, possibly due to depression, she spent the following year in the countryside with relatives of her father, and the next year with her father in Warsaw, where she did some tutoring. Unable to enrol in a regular institution of higher education because she was a woman, she and her sister Bronisława became involved with the clandestine Flying University (sometimes translated as \"Floating University\"), a Polish patriotic institution of higher learning that admitted women students.\n\nMaria made an agreement with her sister, Bronisława, that she would give her financial assistance during Bronisława's medical studies in Paris, in exchange for similar assistance two years later. In connection with this, Maria took a position first as a home tutor in Warsaw, then for two years as a governess in Szczuki with a landed family, the Żorawskis, who were relatives of […later content omitted]",
+                "sections": [
+                  "Life and career",
+                  "Early years",
+                  "Life in Paris",
+                  "New elements",
+                  "Nobel Prizes",
+                  "World War I",
+                  "Postwar years",
+                  "Death",
+                  "Legacy",
+                  "Commemorations",
+                  "Nonfiction",
+                  "Fiction"
+                ]
+              },
+              {
+                "title": "Bronisława Dłuska",
+                "description": "Polish physician, first director of the Radium-Institut in Warsaw",
+                "url": "https://en.wikipedia.org/wiki/Bronis%C5%82awa_D%C5%82uska",
+                "lead": "Bronisława Dłuska (Polish pronunciation: [brɔɲiˈswava ˈdwuska]; née Skłodowska; 28 March 1865 – 15 April 1939) was a Polish physician, and co-founder and first director of Warsaw's Maria Skłodowska-Curie Institute of Oncology.\nShe was married to political activist Kazimierz Dłuski, and was an older sister of physicist Marie Curie.",
+                "matched_section": "Early life",
+                "section_url": "https://en.wikipedia.org/wiki/Bronis%C5%82awa_D%C5%82uska#Early_life",
+                "section_content": "Bronisława was born 28 March 1865 in Warsaw to Władysław Skłodowski and Bronisława Skłodowska, both of whom were teachers. The second eldest of five children, she had three sisters—Zofia, Helena, and Maria—and a brother, Józef.\nOn both the paternal and maternal sides, the family had lost their property and fortunes through patriotic involvements in Polish national uprisings aimed at restoring Poland's independence (the most recent had been the January Uprising of 1863–65). This left the subsequent generation to a difficult struggle to get ahead in life.\nHer paternal grandfather, Józef Skłodowski, had been a respected teacher in Lublin, where he taught the young Bolesław Prus, who would become a leading figure in Polish literature. Her father, Władysław Skłodowski, taught mathematics and physics, and was also director of two Warsaw gymnasia for boys. After Russian authorities eliminated laboratory instruction from the Polish schools, he brought much of the laboratory equipment home, and instructed his children in its use.\nThe father was eventually fired by his Russian supervisors for pro-Polish sentiments, and forced to take lower-paying posts; the family also lost money on a bad investment, and eventually chose to supplement their income by lodging boys in the house. Her mother, Bronisława, operated a prestigious Warsaw boarding school for girls; she resigned from the position after Maria was born. She died of tuberculosis in May 1878, when the young Bronisława was only 13 years old, leaving the teenager, now the eldest woman in the family, to care for Helena, Maria, and Józef. Less than three years earlier, Bronisława's older sister, Zofia, had died of typhus contracted from a boarder.",
+                "sections": [
+                  "Life",
+                  "Early life",
+                  "Education and life in Paris",
+                  "Return to Poland",
+                  "Death"
+                ]
+              },
+              {
+                "title": "Bolesław Prus",
+                "description": "Polish novelist (1847–1912)",
+                "url": "https://en.wikipedia.org/wiki/Boles%C5%82aw_Prus",
+                "lead": "Aleksander Głowacki (20 August 1847 – 19 May 1912), better known by his pen name Bolesław Prus (Polish: [bɔˈlεswaf ˈprus] ), was a Polish journalist, novelist, a leading figure in the history of Polish literature and philosophy, and a distinctive voice in world literature.\nAged 15, Aleksander Głowacki joined the Polish 1863 Uprising against Imperial Russia. Shortly after his 16th birthday, he suffered severe battle injuries.  Five months later, he was imprisoned.  These early experiences may have precipitated the panic disorder and agoraphobia that dogged him through life, and shaped his opposition to seeking Poland's independence by force of arms.\nIn 1872, in Warsaw, aged 25, he settled into a 40-year journalistic career that focused on science, technology, education, and economic and cultural development – societal enterprises essential to the perseverance of a people who in the 18th century had been partitioned out of political existence by Russia, Prussia, and Austria. Głowacki took the pen name for his popular writings, \"Prus\", from the appellation of his family's coat-of-arms.\nAs a sideline, he wrote short stories. Achieving success, he proceeded to a larger canvas: between 1 […truncated]",
+                "matched_section": "Early years",
+                "section_url": "https://en.wikipedia.org/wiki/Boles%C5%82aw_Prus#Early_years",
+                "section_content": "Aleksander Głowacki was born 20 August 1847 in Hrubieszów, now in southeastern Poland, very near the present-day border with Ukraine.  The town was then in the Russian-controlled sector of partitioned Poland, known as the \"Congress Kingdom\".  Aleksander was the younger son of Antoni Głowacki, an estate steward at the village of Żabcze, in Hrubieszów County, and Apolonia Głowacka (née Trembińska).\nIn 1850, when the future Bolesław Prus was three years old, his mother died; the child was placed in the care of his maternal grandmother, Marcjanna Trembińska of Puławy, and, four years later, in the care of his aunt, Domicela Olszewska of Lublin. In 1856 Prus was orphaned by his father's death and, aged 9, began attending a Lublin primary school whose principal, Józef Skłodowski, grandfather of the future double Nobel laureate Maria Skłodowska-Curie, administered canings (a customary mode of disciplining) to wayward pupils, including the spirited Aleksander.\nIn 1862, Prus's brother, Leon, a teacher thirteen years his senior, took him to Siedlce, then to Kielce.\nSoon after the outbreak of the Polish January 1863 Uprising against Imperial Russia, 15-year-old Prus ran away from school to join the insurgents. He may have been influenced by his brother Leon, one of the Uprising's leaders. Leon, during a June 1863 mission to Wilno (now Vilnius) in Lithuania for the Polish insurgent government, developed a debilitating mental illness that would end only with his death in 1907.\nOn 1 September 1863, twelve days after his sixteenth birthday, Prus took part in a battle against Russian forces at a village called Białka, four kilometers south of Siedlce. He suffered contusions to the neck and gunpowder injuries to his eyes, and was captured unconscious on the battlefield and taken to hospital in Siedlce. This experience may have caused his subsequent lifelong agoraphobia.\n\n \nFive months later, in early February 1864, Prus was arrested and imprisoned at Lublin Castle for his role in the Uprising. In early April a military court sentenced him to forfeiture of his nobleman's status and resettlement on imperial lands.  On 30 April, however, the Lublin District military head credited Prus's time spent under arrest and, on account of the 16-year-old's youth, decided to place him in the custody of his uncle Klemens Olszewski.  On 7 May, Prus was released and entered the household of Katarzyna Trembińska, a relative and the mother of his future wife, Oktawia Trembińska.\nPrus enrolled at a Lublin gymnasium (secondary school), the still functioning prestigious Stanisław Staszic School, founded in 1586. Graduating on 30 June 1866, at nineteen he matriculated in the Warsaw University Department of Mathematics and Physics. In 1868, poverty forced him to break off his university studies.\nIn 1869, he enrolled in the Forestry Department at the newly opened Agriculture and Forestry Institute in Puławy, a historic town where he had spent some of his childhood and which, 15 years lat […later content omitted]",
+                "sections": [
+                  "Life",
+                  "Early years",
+                  "Columnist",
+                  "Fiction",
+                  "Later years",
+                  "Legacy",
+                  "Writings",
+                  "Novels",
+                  "Stories",
+                  "Nonfiction",
+                  "Translations",
+                  "Film versions"
+                ]
+              },
+              {
+                "title": "Joseph Conrad",
+                "description": "Polish-British writer (1857–1924)",
+                "url": "https://en.wikipedia.org/wiki/Joseph_Conrad",
+                "lead": "Joseph Conrad (born Józef Teodor Konrad Korzeniowski, Polish: [ˈjuzɛf tɛˈɔdɔr ˈkɔnrat kɔʐɛˈɲɔfskʲi] ; 3 December 1857 – 3 August 1924) was a Polish-British novelist and story writer. He is regarded as one of the greatest writers in the English language and – though he did not speak English fluently until his twenties (always with a strong foreign accent) – he became a master prose stylist who brought a non-English sensibility into English literature.\nHe wrote novels and stories, many in nautical settings, that depicted crises of human individuality in the midst of what he saw as an indifferent, inscrutable, and amoral world. Conrad is considered a literary impressionist by some and an early modernist by others, though his works also contain elements of 19th-century realism. His narrative style and anti-heroic characters, as in Lord Jim, have influenced numerous authors. Many dramatic films have been adapted from and inspired by his works.\nNumerous writers and critics have commented that his fictional works, written mostly in the first two decades of the 20th century, seem to have anticipated later world events. Writing near the peak of the British Empire, Conrad drew on the nationa […truncated]",
+                "matched_section": "Early years",
+                "section_url": "https://en.wikipedia.org/wiki/Joseph_Conrad#Early_years",
+                "section_content": "Conrad was born on 3 December 1857, in Berdychiv (Polish: Berdyczów), Ukraine, then part of the Russian Empire; the region had once been part of the Crown of the Kingdom of Poland. He was the only child of Apollo Korzeniowski—a writer, translator, political activist, and would-be revolutionary—and his wife Ewa Bobrowska. He was christened Józef Teodor Konrad Korzeniowski after his maternal grandfather Józef, his paternal grandfather Teodor, and the heroes (both named \"Konrad\") of two poems by Adam Mickiewicz, Dziady and Konrad Wallenrod. His family called him \"Konrad\", rather than \"Józef\".\nThough the vast majority of the surrounding area's inhabitants were Ukrainians, and the great majority of Berdychiv's residents were Jewish, almost all the countryside was owned by the Polish szlachta (nobility), to which Conrad's family belonged as bearers of the Nałęcz coat-of-arms. Polish literature, particularly patriotic literature, was held in high esteem by the area's Polish population.\nPoland had been divided among Prussia, Austria and Russia in 1795. The Korzeniowski family had played a significant role in Polish attempts to regain independence. Conrad's paternal grandfather Teodor had served under Prince Józef Poniatowski during Napoleon's Russian campaign and had formed his own cavalry squadron during the November 1830 Uprising of Poland-Lithuania against the Russian Empire. Conrad's fiercely patriotic father Apollo belonged to the \"Red\" political faction, whose goal was to re-establish the pre-partition boundaries of Poland and that also advocated land reform and the abolition of serfdom. Conrad's subsequent refusal to follow in Apollo's footsteps, and his choice of exile over resistance, were a source of lifelong guilt for Conrad.\n\nBecause of the father's attempts at farming and his political activism, the family moved repeatedly. In May 1861, they moved to Warsaw, where Apollo joined the resistance against the Russian Empire. He was arrested and imprisoned in Pavilion X – the dread Tenth Pavilion – of the Warsaw Citadel. Conrad would write: \"[I]n the courtyard of this Citadel—characteristically for our nation—my childhood memories begin.\" On 9 May 1862, Apollo and his family were exiled to Vologda, 500 kilometres (310 mi) north of Moscow and known for its bad climate. In January 1863, Apollo's sentence was commuted, and the family was sent to Chernihiv in northeast Ukraine, where conditions were much better. However, on 18 April 1865, Ewa died of tuberculosis.\nApollo did his best to teach Conrad at home. The boy's early reading introduced him to the two elements that later dominated his life: in Victor Hugo's Toilers of the Sea, he encountered the sphere of activity to which he would devote his youth; Shakespeare brought him into the orbit of English literature. Most of all, though, he read Polish Romantic poetry. Half a century later, he explained that \n\n\"The Polishness in my works comes from Mickiewicz and Słowacki. My father read [Mickiewicz's] […later content omitted]",
+                "sections": [
+                  "Life",
+                  "Early years",
+                  "Merchant marine",
+                  "Writer",
+                  "Personal life",
+                  "Temperament and health",
+                  "Attempted suicide",
+                  "Romance and marriage",
+                  "Sojourn in Poland",
+                  "Politics",
+                  "Death",
+                  "Writing style",
+                  "Themes and style",
+                  "Language",
+                  "Controversy",
+                  "Citizenship",
+                  "Memorials",
+                  "Legacy",
+                  "Impressions",
+                  "Works",
+                  "Novels",
+                  "Stories",
+                  "Essays",
+                  "Adaptations",
+                  "Cinema",
+                  "Television",
+                  "Operas",
+                  "Orchestral works",
+                  "Video games"
+                ]
+              },
+              {
+                "title": "Polish people",
+                "description": "West Slavic ethnic group",
+                "url": "https://en.wikipedia.org/wiki/Polish_people",
+                "lead": "Polish people, or Poles, are a West Slavic ethnic group and nation who share a common history, culture, the Polish language and are identified with the country of Poland in Central Europe. The preamble to the Constitution of the Republic of Poland defines the Polish nation as comprising all the citizens of Poland, regardless of heritage or ethnicity. The majority of Poles adhere to Roman Catholicism. They are the second most populous Slavic ethnic group at 60 million worldwide after the Russians.\nThe population of self-declared Poles in Poland is estimated at 37,394,000 out of an overall population of 38,512,000 (based on the 2011 census), of whom 36,522,000 declared Polish alone. A wide-ranging Polish diaspora (the Polonia) exists throughout Eurasia, the Americas, and Australasia. Today, the largest urban concentrations of Poles are within the Warsaw metropolitan area and the Katowice urban area.\nEthnic Poles are considered to be the descendants of the ancient West Slavic Lechites and other tribes that inhabited the Polish territories during the late antiquity period. Poland's recorded history dates back over a thousand years to c. 930–960 AD, when the Western Polans – an influent […truncated]",
+                "matched_section": "Early modern",
+                "section_url": "https://en.wikipedia.org/wiki/Polish_people#Early_modern",
+                "section_content": "Between 1500 and the early 17th century, the Polish–Lithuanian Commonwealth emerged as one of the most powerful and expansive states in Europe. Established through the Union of Lublin in 1569, it united the Kingdom of Poland and the Grand Duchy of Lithuania under a single elected monarch and a shared parliament (Sejm). Governed by a unique system of noble democracy (Golden Liberty), the Commonwealth was characterised by a politically active nobility (szlachta) who wielded considerable political influence. This period is often regarded as Poland’s Golden Age, marked by territorial expansion and Polonisation, but also by religious tolerance enshrined in the Warsaw Confederation of 1573, and a flourishing of intellectual and cultural life. However, the death of Sigismund II Augustus in 1572 ushered in an era of instability driven by the weaknesses of an elective monarchy. The Vasa dynasty ruled from 1587 to 1668, beginning with Sigismund III, who also claimed the Swedish throne and moved Poland's capital from Kraków to Warsaw in 1596.\nThe mid-17th century marked the beginning of a prolonged period of decline for the Polish–Lithuanian Commonwealth. A series of destructive conflicts severely weakened the state and destabilised its frontiers, notably Ukraine's struggle for independence from Poland during the Khmelnytsky Uprising (1648) and the Swedish Deluge (1655–1660). Simultaneous wars with the Ottoman Empire and Russia further strained the Commonwealth’s resources and exposed its military and administrative vulnerabilities. Internally, governance was crippled by the liberum veto, a parliamentary mechanism that allowed any deputy to block legislation and dissolve the Sejm, rendering meaningful reform nearly impossible. Although symbolic military successes occurred, most notably John III Sobieski’s decisive role in the Battle of Vienna (1683), the victories could not compensate for the growing structural dysfunction.\nIn the 18th century, the situation deteriorated further. The Saxon kings from the House of Wettin, who ruled Poland in personal union, presided over a period of deepening political stagnation and increasing foreign interference. Despite reformist efforts by Stanislaus II Augustus, culminating in the progressive Constitution of May 3, 1791 aimed to strengthen central authority and modernise the state, these initiatives were met with hostility from neighbouring powers. In response, Russia, Prussia, and Austria orchestrated a series of territorial partitions in 1772, 1793, and 1795, thus erasing the Polish–Lithuanian Commonwealth from the map. By the close of the 18th century, Poland had ceased to exist as a sovereign state, initiating a long period of interchanging foreign rule that would last until the early 20th century.",
+                "sections": [
+                  "Exonyms",
+                  "Ethnogenesis",
+                  "Language",
+                  "History synopsis",
+                  "Protohistoric",
+                  "Classical",
+                  "Medieval",
+                  "Early modern",
+                  "Contemporary",
+                  "Culture",
+                  "Symbols",
+                  "Names and speech etiquette",
+                  "Literature",
+                  "Education and sciences",
+                  "Music and dance",
+                  "Art",
+                  "Food culture",
+                  "Religion",
+                  "Geographic distribution"
+                ]
+              },
+              {
+                "title": "Agnieszka Osiecka",
+                "description": "Polish poet, songwriter (1936–1997)",
+                "url": "https://en.wikipedia.org/wiki/Agnieszka_Osiecka",
+                "lead": "Agnieszka Osiecka (Polish pronunciation: [aɡˈɲɛʂka ɔˈɕɛt͡ska]; 9 October 1936 – 7 March 1997) was a Polish poet, writer, author of theatre and television screenplays, film director and journalist. She was a prominent Polish songwriter, having authored the lyrics to more than 2000 songs, and is considered an icon of Polish culture.",
+                "matched_section": null,
+                "section_url": null,
+                "section_content": null,
+                "sections": [
+                  "Life and career",
+                  "Personal life",
+                  "Death and legacy",
+                  "State honours",
+                  "Selected songs"
+                ]
+              },
+              {
+                "title": "Women in Poland",
+                "description": null,
+                "url": "https://en.wikipedia.org/wiki/Women_in_Poland",
+                "lead": "The character of Polish women is shaped by Poland's history, culture, and politics. Poland has a long history of feminist activism, and was one of the first nations in Europe to enact women's suffrage. It is also strongly influenced by the conservative social views of the Catholic Church.",
+                "matched_section": null,
+                "section_url": null,
+                "section_content": null,
+                "sections": [
+                  "History",
+                  "1918–1939",
+                  "Communism",
+                  "Post-communism",
+                  "Old Polish customs",
+                  "Women in sports",
+                  "Notable women in Polish history",
+                  "Abortion in Poland",
+                  "Gallery",
+                  "Specific",
+                  "General"
+                ]
+              },
+              {
+                "title": "History of Western civilization",
+                "description": null,
+                "url": "https://en.wikipedia.org/wiki/History_of_Western_civilization",
+                "lead": "Western civilization traces its roots back to Europe and the Mediterranean. It began in ancient Greece, transformed in ancient Rome, and evolved into medieval Western Christendom before experiencing such seminal developmental episodes as the development of Scholasticism, the Renaissance, the Reformation, the Scientific Revolution, the Enlightenment, the Industrial Revolution, and the development of liberal democracy. The civilizations of classical Greece and Rome are considered seminal periods in Western history. Major cultural contributions also came from the Christianized Germanic peoples, such as the Longobards, the Franks, the Goths, and the Burgundians. Charlemagne founded the Carolingian Empire and he is referred to as the \"Father of Europe\". Contributions also emerged from pagan peoples of pre-Christian Europe, such as the Celts and Germanic pagans as well as some significant religious contributions derived from Judaism and Hellenistic Judaism stemming back to Second Temple Judea, Galilee, and the early Jewish diaspora; and some other Middle Eastern influences. Western Christianity has played a prominent role in the shaping of Western civilization, which throughout most of i […truncated]",
+                "matched_section": "Interwar years: 1918–1939",
+                "section_url": "https://en.wikipedia.org/wiki/History_of_Western_civilization#Interwar_years:_1918–1939",
+                "section_content": "[…earlier content omitted] and other appliances with the help of installment payments. Also, many Americans invested in the stock market as a source of income. Movie theaters sprang up throughout the country, although at first they did not have sound. Alcoholic beverages were outlawed in the United States and women were granted the right to vote. Although the United States was arguably the most powerful nation in the post-war period, Americans remained isolationist and elected several conservative presidents during this period.\nIn October 1929 the New York stock market crashed, leading to the Great Depression. Many lost their life's savings and the resulting decline in consumer spending led millions to lose their jobs as banks and businesses closed. In the Midwestern United States, a severe drought destroyed many farmers' livelihoods. In 1932, Americans elected Franklin D. Roosevelt president. Roosevelt followed a series of policies which regulated the stock market and banks, and created many public works programs aimed at providing the unemployed with work. Roosevelt's policies helped alleviate the worst effects of the Depression, although by 1941 the Great Depression was still ongoing. Roosevelt also instituted pensions for the elderly and provided money to those who were unemployed. Roosevelt was also one of the most popular presidents in U.S. history, earning re-election in 1936, and also in 1940 and 1944, becoming the only U.S. president to serve more than two terms.\n\n\n=== Europe in the interwar years ===\n\nEurope was relatively unstable following World War I. Although many prospered in the 1920s, Germany was in a deep financial and economic crisis. Also, France and Britain owed the U.S. a great deal of money. When the United States went into Depression, so did Europe. There were perhaps 30 million people around the world unemployed following the Depression. Many governments helped to alleviate the suffering of their citizens and by 1937 the economy had improved although the lingering effects of the Depression remained. Also, the Depression led to the spread of radical left-wing and right-wing ideologies, like Communism and Fascism.\nIn 1919–1921 Polish–Soviet War took place. After the Russian Revolution of 1917 Russia sought to spread communism to the rest of Europe. This is evidenced by the well-known daily order by marshal Tukhachevsky to his troops: \"Over the corpse of Poland leads the road to the world's fire. Towards Wilno, Minsk, Warsaw go!\". Poland, whose statehood had just been re-established by the Treaty of Versailles following the Partitions of Poland in the late 18th century achieved an unexpected and decisive victory at the Battle of Warsaw. In the wake of the Polish advance eastward, the Soviets sued for peace and the war ended with a ceasefire in October 1920. A formal peace treaty, the Peace of Riga, was signed on 18 March 1921. According to the British historian A. J. P. Taylor, the Polish–Soviet War \"largely determined the course of European history […later content omitted]",
+                "sections": [
+                  "The Origin",
+                  "The Middle Ages",
+                  "Early Middle Ages: 500–1000",
+                  "High Middle Ages: 1000–1300",
+                  "Late Middle Ages: 1300–1500",
+                  "Renaissance and Reformation",
+                  "The Renaissance: 14th to 17th century",
+                  "The Reformation: 1500–1650",
+                  "Rise of Western empires: 1500–1800",
+                  "Enlightenment",
+                  "Absolutism and the Enlightenment: 1500–1800",
+                  "Revolution: 1770–1815",
+                  "Napoleonic Wars",
+                  "Rise of the English-speaking world: 1815–1870",
+                  "Industrial Revolution in the English-speaking world",
+                  "Great Britain: 1815–1870",
+                  "British Empire: 1815–1870",
+                  "Canada: 1815–1870",
+                  "Australia and New Zealand: 1815–1870",
+                  "United States: 1815–1870",
+                  "Continental Europe: 1815–1870",
+                  "Culture, arts and sciences: 1815–1914",
+                  "New Imperialism: 1870–1914",
+                  "Great powers and the First World War: 1870–1918",
+                  "United States: 1870–1914",
+                  "Europe: 1870–1914",
+                  "British dominions: 1870–1914",
+                  "Rival alliances",
+                  "World War I",
+                  "Interwar years: 1918–1939",
+                  "United States in the interwar years",
+                  "Europe in the interwar years",
+                  "British dominions in the interwar years",
+                  "Rise of totalitarianism",
+                  "Second World War and its aftermath: 1939–1950",
+                  "Fall of the Western empires: 1945–1999",
+                  "Cold War: 1945–1991",
+                  "Fall of communism (1989)",
+                  "Western countries: 1945–1980",
+                  "United States: 1945–1980",
+                  "Europe",
+                  "British Empire and Commonwealth 1945–1980",
+                  "Britain",
+                  "Canada",
+                  "Australia and New Zealand: 1945–1980",
+                  "Western culture: 1945–1980",
+                  "Western nations: 1980–present",
+                  "Western nations and the world",
+                  "Western society and culture (since 1980)",
+                  "Globalization (1999–2019)",
+                  "War on terror (2001–2021)",
+                  "COVID-19 pandemic (2019–2023)",
+                  "Deglobalization (2020–present)",
+                  "Historiography"
+                ]
+              },
+              {
+                "title": "List of last words (20th century)",
+                "description": null,
+                "url": "https://en.wikipedia.org/wiki/List_of_last_words_(20th_century)",
+                "lead": "The following is a list of last words uttered by notable individuals during the 20th century (1901–2000). A typical entry will report information in the following order:\n\nLast word(s), name and short description, date of death, circumstances around their death (if applicable), and a reference.",
+                "matched_section": null,
+                "section_url": null,
+                "section_content": null,
+                "sections": [
+                  "1901–1909",
+                  "1910–1919",
+                  "1920–1929",
+                  "1930–1939",
+                  "1940–1949",
+                  "1950–1959",
+                  "1960–1969",
+                  "1970–1979",
+                  "1980–1989",
+                  "1990–2000"
+                ]
+              },
+              {
+                "title": "Nazi racial theories",
+                "description": "Racist foundations of Nazism",
+                "url": "https://en.wikipedia.org/wiki/Nazi_racial_theories",
+                "lead": "The German Nazi Party adopted and developed several racial hierarchical categorizations as an important part of its racist ideology (Nazism) in order to justify enslavement, extermination, ethnic persecution and other atrocities against ethnicities which it deemed genetically or culturally inferior. The Aryan race is a pseudoscientific concept that emerged in the late-19th century to describe people who descend from the Proto-Indo-Europeans as a racial grouping and it was accepted by Nazi thinkers. The Nazis considered the putative \"Aryan race\" a superior \"master race\" with Germanic peoples as representative of the Nordic race being the best branch, and they considered Jews, mixed-race people, Slavs, Romani, black people, and certain other ethnicities racially inferior subhumans, whose members were only suitable for slave labor and extermination. In these ethnicities, Jews were considered the most inferior. However, the Nazis considered Germanic peoples such as Germans to be significantly mixed between different races, with the East Baltic race being considered inferior by the Nazis, and that their citizens needed to be completely Nordicized after the war. The Nazis also considered […truncated]",
+                "matched_section": null,
+                "section_url": null,
+                "section_content": null,
+                "sections": [
+                  "Racial hierarchy",
+                  "Highest Aryans: Germanic and Nordic",
+                  "East Asians",
+                  "Uralic Aryans",
+                  "Estonians",
+                  "Finns",
+                  "Hungarians",
+                  "Western Aryans",
+                  "British and Irish",
+                  "French",
+                  "Mediterranean Aryans",
+                  "Italians",
+                  "Greeks",
+                  "Spaniards",
+                  "Basques",
+                  "Eastern Aryans",
+                  "Iranians",
+                  "Turks",
+                  "Georgians",
+                  "Armenians",
+                  "Indians",
+                  "Arabs",
+                  "Slavs",
+                  "Bulgarians",
+                  "Croats",
+                  "Bosnians",
+                  "Czechs",
+                  "Poles",
+                  "Russians",
+                  "Ukrainians",
+                  "Sorbs",
+                  "Romani",
+                  "Sub-Saharan Africans",
+                  "Native Americans",
+                  "Jews",
+                  "Racialist ideology",
+                  "Ideology",
+                  "Philosophy",
+                  "Propaganda and implementation of racial theories"
+                ]
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "turn": 2,
+      "stop_reason": "tool_use",
+      "usage": {
+        "cache_creation": {
+          "ephemeral_1h_input_tokens": 0,
+          "ephemeral_5m_input_tokens": 11829
+        },
+        "cache_creation_input_tokens": 11829,
+        "cache_read_input_tokens": 8937,
+        "inference_geo": "global",
+        "input_tokens": 1,
+        "output_tokens": 189,
+        "server_tool_use": null,
+        "service_tier": "standard"
+      },
+      "content": [
+        {
+          "citations": null,
+          "text": "The Wikipedia article on Marie Curie mentions she was the \"fifth and youngest child\" born on 7 November 1867, but doesn't specify the time of day in the section returned. The truncated content begins with \"...ovember 1867\" so the start of the section was cut off. Let me search more specifically.",
+          "type": "text"
+        },
+        {
+          "id": "toolu_018qBq4Fs8UTsRMYPoSq9D4C",
+          "caller": {
+            "type": "direct"
+          },
+          "input": {
+            "query": "\"Maria Skłodowska\" born \"Warsaw\" 1867 hour morning"
+          },
+          "name": "search_wikipedia",
+          "type": "tool_use"
+        }
+      ],
+      "tool_results": [
+        {
+          "type": "tool_result",
+          "tool_use_id": "toolu_018qBq4Fs8UTsRMYPoSq9D4C",
+          "content": {
+            "query": "\"Maria Skłodowska\" born \"Warsaw\" 1867 hour morning",
+            "did_you_mean": null,
+            "results": [
+              {
+                "title": "Kutno",
+                "description": "City in Łódź Voivodeship, Poland",
+                "url": "https://en.wikipedia.org/wiki/Kutno",
+                "lead": "Kutno [ˈkutnɔ]  is a city in central Poland, with 42,704 inhabitants (2021) and an area of 33.6 km2 (13.0 sq mi). It is the capital of Kutno County in the Łódź Voivodeship.\nFounded in the medieval period, Kutno was a local center of crafts and trade, owing its growth to its location on the Royal Route connecting Warsaw with Poznań and Dresden in the 18th century, and the railway from Warsaw to Toruń and Bydgoszcz since the 19th century. During the invasion of Poland in 1939, Polish armies under General Tadeusz Kutrzeba conducted an offensive in and around Kutno, that was later named the Battle of the Bzura.\nBased on its central location and the intersection of multiple rail lines, Kutno is an important railroad junction in Poland. Two main lines cross there (Łódź – Toruń and Warsaw – Poznań – Berlin). Another connection also starts in Kutno, which connects the town to Płock. Kutno is the location of the European Little League Baseball Center and hosts the annual Kutno Rose Festival.",
+                "matched_section": null,
+                "section_url": null,
+                "section_content": null,
+                "sections": [
+                  "Geographical position",
+                  "Administrative divisions",
+                  "Natural environment",
+                  "Climate",
+                  "History",
+                  "Early history",
+                  "Early modern period",
+                  "Late modern period",
+                  "World War II",
+                  "1945–1989",
+                  "After 1989",
+                  "Economy",
+                  "Kutno Agro–Industrial Park (KAIP)",
+                  "Kutno subzone of the Łódź Special Economic Zone",
+                  "Industry in Kutno",
+                  "Tourism",
+                  "Churches in Kutno",
+                  "City parks",
+                  "Education",
+                  "Communions",
+                  "Culture",
+                  "Events",
+                  "Sport",
+                  "Sports clubs",
+                  "International cooperation",
+                  "Transport",
+                  "List of country and province roads in Kutno",
+                  "Railway",
+                  "Bus service",
+                  "Honorary citizens",
+                  "Former names in the city",
+                  "Legends"
+                ]
+              },
+              {
+                "title": "Śródmieście, Katowice",
+                "description": "District of Katowice",
+                "url": "https://en.wikipedia.org/wiki/%C5%9Ar%C3%B3dmie%C5%9Bcie,_Katowice",
+                "lead": "Śródmieście [ɕrudˈmjɛɕt͡ɕɛ] ('city centre', German: Innenstadt) is the central district (dzielnica) of the city of Katowice in southern Poland. It is located in a complex of downtown districts, between Dąb, Koszutka, Bogucice, Zawodzie, Osiedle Paderewskiego-Muchowiec, Brynów-Osiedle Zgrzebnioka, and Załęże, on the Rawa river. It has an area of 3.81 km2 and in 2020 had 25,320 inhabitants.\nWith over 50% of its area covered by buildings, Śródmieście is the most urbanized part of Katowice. The history of Śródmieście is closely linked to the history of Katowice, first mentioned in the 16th century. Since then, especially since the 19th century, with the arrival of the railway, industrial development, and the incorporation of neighboring towns, Śródmieście has transformed into the administrative and service center of Katowice. The district is home to Silesian Parliament, the headquarters of the Silesian Voivodeship Sejmik, the Metropolitan Office of Metropolis GZM, and the Katowice City Hall, as well as a number of institutions, including the Silesian Museum, Silesian Library, the University of Silesia, the Karol Szymanowski Academy of Music, Silesian Theatre, and the Roman Catholic Arc […truncated]",
+                "matched_section": null,
+                "section_url": null,
+                "section_content": null,
+                "sections": [
+                  "Geography",
+                  "Location",
+                  "Geology and terrain",
+                  "Climate and topoclimate",
+                  "Surface and groundwater",
+                  "Nature and environmental protection",
+                  "History",
+                  "Demography",
+                  "Politics and administration",
+                  "Economy",
+                  "Transport and infrastructure",
+                  "Road transport",
+                  "Railway transport",
+                  "Urban public transport",
+                  "Architecture and urban planning",
+                  "Architecture",
+                  "Urban planning",
+                  "Spatial development",
+                  "Monuments and places of national remembrance",
+                  "Education",
+                  "Culture",
+                  "Religion",
+                  "Roman Catholic Church",
+                  "Evangelical-Augsburg Church",
+                  "Judaism",
+                  "Other denominations",
+                  "Sports and recreation",
+                  "Public safety"
+                ]
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "turn": 3,
+      "stop_reason": "tool_use",
+      "usage": {
+        "cache_creation": {
+          "ephemeral_1h_input_tokens": 0,
+          "ephemeral_5m_input_tokens": 1779
+        },
+        "cache_creation_input_tokens": 1779,
+        "cache_read_input_tokens": 20766,
+        "inference_geo": "global",
+        "input_tokens": 1,
+        "output_tokens": 119,
+        "server_tool_use": null,
+        "service_tier": "standard"
+      },
+      "content": [
+        {
+          "citations": null,
+          "text": "These results aren't useful. Let me try a more direct approach to view the beginning of the Early years section.",
+          "type": "text"
+        },
+        {
+          "id": "toolu_01W6rp2E9wWpZW9d24vfwYZN",
+          "caller": {
+            "type": "direct"
+          },
+          "input": {
+            "query": "Marie Curie birthplace Freta Street Warsaw born"
+          },
+          "name": "search_wikipedia",
+          "type": "tool_use"
+        }
+      ],
+      "tool_results": [
+        {
+          "type": "tool_result",
+          "tool_use_id": "toolu_01W6rp2E9wWpZW9d24vfwYZN",
+          "content": {
+            "query": "Marie Curie birthplace Freta Street Warsaw born",
+            "did_you_mean": null,
+            "results": [
+              {
+                "title": "Marie Curie",
+                "description": "Polish-French physicist and chemist (1867–1934)",
+                "url": "https://en.wikipedia.org/wiki/Marie_Curie",
+                "lead": "Maria Salomea Skłodowska Curie (Polish: [ˈmarja salɔˈmɛa skwɔˈdɔfska kiˈri] ; née Skłodowska; 7 November 1867 – 4 July 1934), better known as Marie Curie ( KURE-ee; French: [maʁi kyʁi] ), was a Polish and naturalised-French physicist and chemist. She shared the 1903 Nobel Prize in Physics with her husband Pierre Curie \"for their joint researches on the  radioactivity phenomena discovered by Professor Henri Becquerel\". She won the 1911 Nobel Prize in Chemistry \"[for] the discovery of the  elements radium and polonium, by the isolation of radium and the study of the nature and compounds of this remarkable element\". \nShe was the first woman to win a Nobel Prize, the first person to win a Nobel Prize twice, and the only person to win a Nobel Prize in two different scientific fields. Marie and Pierre were the first married couple to win the Nobel Prize and launching the Curie family legacy of five Nobel Prizes. She was, in 1906, the first woman to become a professor at the University of Paris.\nShe was born in Warsaw, in what was then the Kingdom of Poland, part of the Russian Empire. She studied at Warsaw's clandestine Flying University and began her practical scientific training in War […truncated]",
+                "matched_section": null,
+                "section_url": null,
+                "section_content": null,
+                "sections": [
+                  "Life and career",
+                  "Early years",
+                  "Life in Paris",
+                  "New elements",
+                  "Nobel Prizes",
+                  "World War I",
+                  "Postwar years",
+                  "Death",
+                  "Legacy",
+                  "Commemorations",
+                  "Nonfiction",
+                  "Fiction"
+                ]
+              },
+              {
+                "title": "Maria Skłodowska-Curie Museum",
+                "description": "Biographical museum in Warsaw, Poland",
+                "url": "https://en.wikipedia.org/wiki/Maria_Sk%C5%82odowska-Curie_Museum",
+                "lead": "The Maria Skłodowska-Curie Museum (Polish: Muzeum Marii Skłodowskiej-Curie) is a museum in Warsaw, Poland, devoted to the life and work of Polish double Nobel laureate Maria Skłodowska-Curie (1867–1934), who discovered the chemical elements polonium and radium. \nThe Maria Skłodowska-Curie Museum is a cultural institution of the city of Warsaw, co-organized with the Polish Chemical Society. It carries on educational and cultural programs related to Maria Skłodowska-Curie and her family. \nThe Museum stands at 16 Freta Street (ulica Freta 16) in Warsaw's \"New Town\" district (dating from the 15th century), and is housed in the 18th-century tenement house in which Maria Skłodowska was born.",
+                "matched_section": null,
+                "section_url": null,
+                "section_content": null,
+                "sections": [
+                  "History",
+                  "Collections"
+                ]
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "turn": 4,
+      "stop_reason": "end_turn",
+      "usage": {
+        "cache_creation": {
+          "ephemeral_1h_input_tokens": 0,
+          "ephemeral_5m_input_tokens": 1234
+        },
+        "cache_creation_input_tokens": 1234,
+        "cache_read_input_tokens": 22545,
+        "inference_geo": "global",
+        "input_tokens": 1,
+        "output_tokens": 348,
+        "server_tool_use": null,
+        "service_tier": "standard"
+      },
+      "content": [
+        {
+          "citations": null,
+          "text": "Based on my searches, the Wikipedia article on Marie Curie does not specify a time of day for her birth. The article states she was born on 7 November 1867 in Warsaw, and provides considerable family context, but I couldn't find a specific hour mentioned in any of the sections returned.\n\nI don't know the time of day at which Marie Curie was born. The Wikipedia article on Marie Curie gives her birth date as 7 November 1867 in Warsaw [Marie Curie](https://en.wikipedia.org/wiki/Marie_Curie), and notes she was the fifth and youngest child of Bronisława and Władysław Skłodowski [Marie Curie — Early years](https://en.wikipedia.org/wiki/Marie_Curie#Early_years), but I did not find a specific time of day for her birth in the Wikipedia content I was able to retrieve.\n\nSources:\n- https://en.wikipedia.org/wiki/Marie_Curie\n- https://en.wikipedia.org/wiki/Marie_Curie#Early_years",
+          "type": "text"
+        }
+      ],
+      "tool_results": null
+    }
+  ],
+  "trajectory_path": "/Users/bwh/workdir/git-box/ant-prompt-takehome/trajectories/20260503-231749-at-what-time-of-day-was-marie-curie-born-on-november-7-1867.json"
+}

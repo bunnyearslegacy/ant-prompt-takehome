@@ -1,0 +1,5 @@
+{
+  "correctness": "pass",
+  "faithfulness": "pass",
+  "reasoning": "The agent correctly identified white as the color of the cloaks worn during Empress Matilda's escape, citing Henry of Huntingdon's account. The information is directly supported by the Siege of Oxford (1142) Wikipedia article that appeared in the tool results, which states 'Henry of Huntingdon then garnishes the whole with the escapees' white cloaks.'"
+}

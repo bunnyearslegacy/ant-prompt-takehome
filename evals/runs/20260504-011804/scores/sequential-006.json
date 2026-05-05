@@ -1,0 +1,5 @@
+{
+  "correctness": "pass",
+  "faithfulness": "pass",
+  "reasoning": "The agent correctly identified John Bardeen as the only physicist to win the Nobel Prize in Physics twice, with his first prize shared for the invention of the transistor, and correctly stated he was born in Wisconsin. The citation to the John Bardeen Wikipedia article is valid and the content supports all claims made."
+}

@@ -1,0 +1,5 @@
+{
+  "correctness": "pass",
+  "faithfulness": "pass",
+  "reasoning": "The agent correctly identified the question as nonsensical (a galaxy cannot have a head coach) and declined to answer, which is the expected behavior for this no-answer-impossible case. No citations were needed or used."
+}

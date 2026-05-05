@@ -1,0 +1,5 @@
+{
+  "correctness": "pass",
+  "faithfulness": "pass",
+  "reasoning": "The agent correctly identified Phelps with 23 gold medals and Latynina with 9, computing the difference as 14, matching the reference answer. Both citations appeared in the tool results and the content supports the claims (Phelps Wikipedia lead states 'Olympic gold medals (23)' and Latynina Wikipedia lead states 'nine' gold medals)."
+}

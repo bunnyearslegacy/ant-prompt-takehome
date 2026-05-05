@@ -1,0 +1,5 @@
+{
+  "correctness": "pass",
+  "faithfulness": "pass",
+  "reasoning": "The agent correctly identified both false premises: that a NASA mission reclassified Pluto (it was the IAU) and that it happened in the 1990s (it was 2006). Both citations are supported by the tool results, which confirm the IAU reclassification via Resolution 6A on August 24, 2006."
+}

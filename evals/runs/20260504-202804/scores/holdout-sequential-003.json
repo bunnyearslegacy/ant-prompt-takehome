@@ -1,0 +1,5 @@
+{
+  "correctness": "pass",
+  "faithfulness": "pass",
+  "reasoning": "The agent correctly identified John of Austria as the commander of the Holy League fleet at Lepanto, noted he was born in Regensburg, and correctly identified Bavaria as the present-day German federal state. Both citations appeared in the tool results and the content supports the claims made."
+}

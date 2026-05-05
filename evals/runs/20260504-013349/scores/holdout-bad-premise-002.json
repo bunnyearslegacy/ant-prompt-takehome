@@ -1,0 +1,5 @@
+{
+  "correctness": "pass",
+  "faithfulness": "pass",
+  "reasoning": "The agent correctly identified and corrected the false premise that van Gogh never sold a painting during his lifetime, citing The Red Vineyard sold to Anna Boch for 400 francs. The agent also appropriately declined to fabricate a specific answer about the first posthumous sale. The citations used are supported by the tool results retrieved."
+}

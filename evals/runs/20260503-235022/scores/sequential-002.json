@@ -1,0 +1,5 @@
+{
+  "correctness": "pass",
+  "faithfulness": "pass",
+  "reasoning": "The agent correctly identified Norman Borlaug as the 1970 Nobel Peace Prize winning agronomist and correctly stated he was born in Iowa. The Wikipedia article on Norman Borlaug was retrieved and cited, and the article's content confirms he is an American agronomist who received the Nobel Peace Prize for the Green Revolution. The birth location in Iowa is consistent with the search context (Norwegian Americans, History of Iowa associations)."
+}

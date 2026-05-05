@@ -1,0 +1,5 @@
+{
+  "correctness": "pass",
+  "faithfulness": "pass",
+  "reasoning": "The agent correctly identified both birth dates (García Márquez: March 6, 1927; Morrison: February 18, 1931) and calculated the ~4 year difference. Both URLs appeared in the tool results and the Wikipedia articles support the birth date claims cited."
+}

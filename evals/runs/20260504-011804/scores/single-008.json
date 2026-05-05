@@ -1,0 +1,5 @@
+{
+  "correctness": "pass",
+  "faithfulness": "pass",
+  "reasoning": "The agent correctly identified the Caproni Ca.309 as the Italian aircraft that inspired the name Studio Ghibli, matching the reference answer. Both cited URLs appeared in the tool results and their content directly supports the claims made in the answer."
+}

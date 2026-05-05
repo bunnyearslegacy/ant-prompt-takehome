@@ -1,0 +1,5 @@
+{
+  "correctness": "fail",
+  "faithfulness": "pass",
+  "reasoning": "The agent correctly identified Angel Falls and Jimmie Angel but failed to provide the answer (Missouri) to the actual question about his birth state. The agent declined to answer citing insufficient evidence, even though the correct answer is Missouri. Since the agent admitted it could not verify and declined rather than providing the correct answer, this is a fail on correctness. Faithfulness passes by default since the agent declined to make unsupported claims."
+}

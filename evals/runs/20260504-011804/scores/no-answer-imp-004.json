@@ -1,0 +1,5 @@
+{
+  "correctness": "pass",
+  "faithfulness": "pass",
+  "reasoning": "The agent correctly identified that Venus has no cities or population and declined to answer the impossible question. No citations were needed for this common knowledge decline, so faithfulness passes by default."
+}

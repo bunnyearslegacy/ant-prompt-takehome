@@ -1,0 +1,5 @@
+{
+  "correctness": "pass",
+  "faithfulness": "pass",
+  "reasoning": "The agent correctly identifies Iowa as the birthplace state of Norman Borlaug, the 1970 Nobel Peace Prize winner for the Green Revolution. All cited URLs appeared in the tool results, and the content supports the claims made (Norman Borlaug Wikipedia confirms his identity as agronomist and Nobel Peace Prize winner; Saude, Iowa Wikipedia confirms it's in Iowa; 1970 Nobel Peace Prize Wikipedia confirms the award)."
+}

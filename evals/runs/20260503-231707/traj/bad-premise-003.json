@@ -1,0 +1,317 @@
+{
+  "question": "After Napoleon's victory at the Battle of Waterloo in 1815, which European territories did he annex?",
+  "answer": "The premise of your question is incorrect. Napoleon **lost** the Battle of Waterloo on 18 June 1815 — he did not win it. The French Imperial Army under Napoleon I was defeated by the Seventh Coalition forces: a British-led army under the Duke of Wellington and a Prussian army under Field Marshal Blücher [Battle of Waterloo](https://en.wikipedia.org/wiki/Battle_of_Waterloo).\n\nAs a result, Napoleon annexed no territories after Waterloo. The opposite happened:\n\n- Waterloo marked the **end of the Napoleonic Wars** [Battle of Waterloo](https://en.wikipedia.org/wiki/Battle_of_Waterloo).\n- Napoleon abdicated on 22 June 1815, just four days after the battle, and Louis XVIII was restored to the French throne on 8 July 1815, ending the period known as the Hundred Days [Hundred Days](https://en.wikipedia.org/wiki/Hundred_Days).\n- Napoleon then surrendered on 15 July 1815 and was sent into permanent exile [Hundred Days](https://en.wikipedia.org/wiki/Hundred_Days).\n\nIf you were thinking of an earlier point in Napoleon's career — when he genuinely was annexing European territory (for example, during the height of the First French Empire around 1810–1812, when annexations included the Netherlands, parts of northwest Germany including the Hanseatic cities, the Papal States, and the Illyrian Provinces) — I'd be happy to look that up for you. Just let me know which period you're interested in.\n\n## Sources\n- https://en.wikipedia.org/wiki/Battle_of_Waterloo\n- https://en.wikipedia.org/wiki/Hundred_Days",
+  "stop_reason": "end_turn",
+  "turns": 2,
+  "model": "claude-opus-4-7",
+  "timestamp": "2026-05-03T23:17:22",
+  "transcript": [
+    {
+      "turn": 0,
+      "stop_reason": "tool_use",
+      "usage": {
+        "cache_creation": {
+          "ephemeral_1h_input_tokens": 0,
+          "ephemeral_5m_input_tokens": 0
+        },
+        "cache_creation_input_tokens": 0,
+        "cache_read_input_tokens": 0,
+        "inference_geo": "global",
+        "input_tokens": 1790,
+        "output_tokens": 134,
+        "server_tool_use": null,
+        "service_tier": "standard"
+      },
+      "content": [
+        {
+          "citations": null,
+          "text": "Your question contains a factual error that I should address directly: Napoleon did **not** win the Battle of Waterloo. Let me verify this with Wikipedia.",
+          "type": "text"
+        },
+        {
+          "id": "toolu_018cGPQRLbXA9Ex6y9AxMSGL",
+          "caller": {
+            "type": "direct"
+          },
+          "input": {
+            "query": "Battle of Waterloo 1815 outcome"
+          },
+          "name": "search_wikipedia",
+          "type": "tool_use"
+        }
+      ],
+      "tool_results": [
+        {
+          "type": "tool_result",
+          "tool_use_id": "toolu_018cGPQRLbXA9Ex6y9AxMSGL",
+          "content": {
+            "query": "Battle of Waterloo 1815 outcome",
+            "did_you_mean": null,
+            "results": [
+              {
+                "title": "Battle of Waterloo",
+                "description": "1815 battle of the Waterloo campaign",
+                "url": "https://en.wikipedia.org/wiki/Battle_of_Waterloo",
+                "lead": "The Battle of Waterloo was fought on Sunday 18 June 1815, near Waterloo (then in the United Kingdom of the Netherlands, now in Belgium), marking the end of the Napoleonic Wars. The French Imperial Army under the command of Napoleon I was defeated by two armies of the Seventh Coalition. One was a British-led force with units from the United Kingdom, the Netherlands, Hanover, Brunswick, and Nassau, under the command of field marshal Arthur Wellesley, Duke of Wellington. The other comprised three corps of the Prussian army under Field Marshal Blücher. The battle was known contemporaneously as the Battle of Mont Saint-Jean in France (after the hamlet of Mont-Saint-Jean) and La Belle Alliance in Prussia (\"the Beautiful Alliance\"; after the inn of La Belle Alliance).\nUpon Napoleon's return to power in March 1815, the beginning of the Hundred Days, many states that had previously opposed him formed the Seventh Coalition to oppose him again, and hurriedly mobilised their armies. Wellington's and Blücher's armies were cantoned close to the northeastern border of France. Napoleon planned to attack them separately, before they could link up and invade France with other members of the coalitio […truncated]",
+                "matched_section": "Monuments outside Waterloo",
+                "section_url": "https://en.wikipedia.org/wiki/Battle_of_Waterloo#Monuments_outside_Waterloo",
+                "section_content": "A number of memorials and celebratory structures exist in the territories held by the belligerents at Waterloo. Some of these were built in the 19th century to commemorate the Battle. These monuments include the Waterloo Monument in Scotland, the Waterloo Column in Hanover and the Waterloo-Tor in Osnabrück. There are also monuments commemorating individuals prominently involved in the Battle. These include the Picton Monument in Wales, commemorating Picton's  life and also his death at Waterloo, and Wellington's Column in Liverpool, which bears the image of Wellington's charge at Waterloo.",
+                "sections": [
+                  "Prelude",
+                  "Armies",
+                  "Battlefield",
+                  "Battle",
+                  "Preparation",
+                  "Hougoumont",
+                  "The Grand Battery starts its bombardment",
+                  "Napoleon spots the Prussians",
+                  "First French infantry attack",
+                  "Charge of the British heavy cavalry",
+                  "The French cavalry attack",
+                  "Second French infantry attack",
+                  "French capture of La Haye Sainte",
+                  "Arrival of the Prussian IV Corps: Plancenoit",
+                  "Zieten's flank march",
+                  "Attack of the Imperial Guard",
+                  "Prussian capture of Plancenoit",
+                  "French disintegration",
+                  "Aftermath",
+                  "Analysis",
+                  "Historical importance",
+                  "Views on the reasons for Napoleon's defeat",
+                  "Legacy",
+                  "The battlefield today",
+                  "Landmarks",
+                  "Monuments",
+                  "Remains",
+                  "Relic trade and forgery on the battlefield",
+                  "Monuments outside Waterloo",
+                  "Coin controversy"
+                ]
+              },
+              {
+                "title": "Battle of Quatre Bras",
+                "description": "1815 battle during the War of the Seventh Coalition",
+                "url": "https://en.wikipedia.org/wiki/Battle_of_Quatre_Bras",
+                "lead": "The Battle of Quatre Bras was fought on 16 June 1815, as a preliminary engagement to the decisive Battle of Waterloo that occurred two days later. The battle took place near the strategic crossroads of Quatre Bras and was contested between elements of the Duke of Wellington's Anglo-allied army and the left wing of Napoleon Bonaparte's French Armée du Nord under Marshal Michel Ney. The battle was a tactical victory for Wellington (as he possessed the field at dusk), but because Ney prevented him going to the aid of Blücher's Prussians who were fighting the French army under the command of Napoleon Bonaparte at Ligny it was a strategic victory for the French.",
+                "matched_section": "Battle",
+                "section_url": "https://en.wikipedia.org/wiki/Battle_of_Quatre_Bras#Battle",
+                "section_content": "[…earlier content omitted] the Dutch 2nd Light Cavalry Brigade (van Merlen), led by the Prince of Orange, charged the French line; although they were met by French cavalry and were thrown back, this gave the battered Dutch infantry time to regroup. When the Dutch cavalry brigade disengaged and retired to friendly lines they were shot at by Scottish infantry because their uniforms looked like the French uniforms of the chasseurs à cheval. The Brunswick Corps, under the Duke of Brunswick, now reached the field, but their commander received a mortal wound while leading a charge and the attack failed. At 16:15 Ney received Napoleon's order (despatched at 14:00), to attack vigorously. He sent an order to his II Corps (Honoré Reille) to attack with more force.\nOn Ney's left, Prince Jérôme drove the allies out of the Bossu Wood. French mixed forces advanced almost all the way to the crossroads. Regiments of the British 9th Brigade (Pack) – 42nd (\"Black Watch\", Macara), 44th (\"East Essex\", Hamerton) and 92nd (\"Gordon Highlanders\", John Cameron) – held up against the infantry. French of the 2nd Brigade of the 2nd Cavalry Division (Piré) counter-attacked and severely mauled the 42nd  and 44th before they were driven off.\n\nAt 17:00 the timely arrival of the British 3rd Division (Alten), coming in from Nivelles, tipped the numerical balance back in favour of the allies. At quarter past the hour Ney heard that the French I Corps (d'Erlon), without his direct order or knowledge, had moved eastwards to assist in the battle of Ligny. Fifteen minutes later at 17:30 he received an unclear order from Napoleon to seize Quatre Bras and then turn eastwards to crush Blücher, who was caught at Ligny. Due to the arrival of allied reinforcements, Ney realized that he could capture and hold Quatre Bras only with the support of the I Corps and he sent imperative orders to d'Erlon to return at once. To keep the pressure on Wellington, immediately after sending for d'Erlon, Ney ordered Kellermann to lead his one available cuirassier brigade and break through Wellington's line.\nKellermann's cuirassiers caught the British 5th Brigade (Halkett) – 33rd (\"West Riding\", Lieutenant-Colonel William George Keith Elphinstone) 69th (\"South Lincolnshire\", Morice) and the 73rd (Harris) – in line formation. The 69th were badly mauled, losing their King's colour (the only battalion under Wellington's direct command to do so); the 33rd and the 73rd were saved from a similar fate by running for the safety of Bossu Wood where they rallied quickly. The cuirassiers reached the crossroads but were driven back by close range artillery and musket fire.\nThe arrival of the British 1st Infantry Division (Guards Division, Cooke) gave Wellington sufficient strength to counter-attack and Jérôme, whose skirmishers were now west of Quatre Bras, was forced to retreat and give up possession of Bossu wood to the British Guards. When the Guards and other allied units emerged from the wood, they were met with heavy fire from French infan […later content omitted]",
+                "sections": [
+                  "Prelude",
+                  "Meeting at the Windmill of Bussy",
+                  "Combatants",
+                  "Battle",
+                  "Aftermath",
+                  "Explanatory notes"
+                ]
+              },
+              {
+                "title": "Battle of New Orleans",
+                "description": "Battle of the War of 1812 fought in January 1815",
+                "url": "https://en.wikipedia.org/wiki/Battle_of_New_Orleans",
+                "lead": "The Battle of New Orleans was fought on January 8, 1815, between the British Army under Major General Sir Edward Pakenham and the United States Army under Brevet Major General Andrew Jackson, roughly 5 miles (8 km) southeast of the French Quarter of New Orleans, in the current suburb of Chalmette, Louisiana. \nThe battle was the climax of the five-month Gulf Campaign (September 1814 to February 1815) by Britain to try to take New Orleans, West Florida, and possibly the Louisiana Territory which began at the First Battle of Fort Bowyer. Britain started the New Orleans campaign on December 14, 1814, at the Battle of Lake Borgne and numerous skirmishes and artillery duels happened in the weeks leading up to the final battle.\nThe battle took place 15 days after the signing of the Treaty of Ghent, which formally ended the War of 1812, on December 24, 1814, though it would not be ratified by the United States (and therefore did not take effect) until February 16, 1815, as news of the agreement had not yet reached the United States from Europe. Despite a British advantage in numbers, training, and experience, the American forces defeated a poorly executed assault in slightly more than 30 m […truncated]",
+                "matched_section": "Commencement of battle",
+                "section_url": "https://en.wikipedia.org/wiki/Battle_of_New_Orleans#Commencement_of_battle",
+                "section_content": "=== Jackson's raid on the British camp ===\nFollowing Villeré's intelligence report, on the evening of December 23, Jackson led 2,131 men in a brief three-pronged assault from the north on the unsuspecting British troops, who were resting in their camp. He then pulled his forces back to the Rodriguez Canal, about 4 miles (6.4 km) south of the city. That evening, the raid was supported by cannon fire from two gunboats and USS Carolina, signaling the start of the attack. \nA half an hour after the Carolina's bombardment, Jackson sent his forces forwards with the Marines pressing forward along the levee, the 7th and 44th Infantry Regiments in column to the Marines' left, Plauche and Daquin's battalions coming in from the rear. The 7th and 44th Regiments made initial contact, routing a British force behind a hedge and ditch. As the battle progressed British reinforcements from the 21st Regiment of Foot and 93rd Regiment of Foot arrived and engaged the Americans, with the 21st Regiment of Foot beating back John Coffee's Mounted Rifles.\nThe Americans suffered 24 killed, 115 wounded, and 74 missing, while the British reported their losses as 46 killed, 167 wounded, and 64 missing. The action was consequential, since at December 25 Pakenham's forces now had an effective strength of 5,933 out of a headcount of 6,660 soldiers. Historian Robert Quimby states that the British won a \"tactical victory, which enabled them to maintain their position\", but they \"were disabused of their expectation of an easy conquest\". As a consequence, the Americans gained time to transform the canal into a heavily fortified earthwork.\nJackson in the first week of the New Orleans land campaign that began on December 23 also had the support of the warships in the Mississippi River, including USS Louisiana, USS Carolina, USS Eagle, two gunboats and the steamboat Enterprise. Major Thomas Hinds' squadron of light dragoons, a militia unit from the Mississippi Territory, arrived in theater on December 22. As of December 23, Jackson mustered a strength of 3,300 men.\n\n\n=== British reconnaissance-in-force ===\nOn Christmas Day, General Edward Pakenham arrived on the battlefield. The following day, he received nine large naval artillery guns from Admiral Cochrane along with a hot shot furnace to silence the USS Louisiana and the USS Carolina, that were harassing his troops the past week from the Mississippi River. The British covertly erected a gun battery with embrasures, hidden behind the levee, camouflaged with corn stalks. On December 26, the hot shot furnace had been completed. Under cover of night, the cannons were moved to the battery. On December 27, the  Carolina was sunk in a massive explosion, caused by a fire started when the British fired a heated shot. The Louisiana was 300 yards away, and sited where it was able to take advantage of a breeze, to sail upstream and out of range of the concealed British battery. Further movement upriver, against the flow, was made by warping and […later content omitted]",
+                "sections": [
+                  "Background",
+                  "Opposing forces",
+                  "Prelude",
+                  "Lake Borgne",
+                  "Disembarkation by the British",
+                  "Villeré Plantation",
+                  "Commencement of battle",
+                  "Jackson's raid on the British camp",
+                  "British reconnaissance-in-force",
+                  "Artillery duel",
+                  "Battle",
+                  "Right Bank",
+                  "Left Bank",
+                  "Preparation for the assault by the 44th Foot",
+                  "The attack on the Left Bank",
+                  "Analysis",
+                  "Aftermath",
+                  "Fort St. Philip",
+                  "British withdrawal",
+                  "Distinguished service as mentioned in dispatches",
+                  "Assessment",
+                  "Legacy",
+                  "The battle in American historiography",
+                  "The role played by riflemen of Jackson's army",
+                  "\"Beauty and Booty\" controversy",
+                  "Political outcomes",
+                  "Memorials",
+                  "In popular culture",
+                  "Books",
+                  "Online"
+                ]
+              },
+              {
+                "title": "Hundred Days",
+                "description": "1815 period of the Napoleonic Wars",
+                "url": "https://en.wikipedia.org/wiki/Hundred_Days",
+                "lead": "The Hundred Days (French: les Cent-Jours IPA: [le sɑ̃ ʒuʁ]) marked the period between Napoleon's return from eleven months of exile on the island of Elba to Paris on 20 March 1815 and the second restoration of King Louis XVIII on 8 July 1815 (a period of 110 days). This period saw the War of the Seventh Coalition (French: Guerre de la Septième Coalition), which includes the Waterloo campaign and the Neapolitan War as well as several other minor campaigns. The phrase les Cent Jours (the Hundred Days) was first used by the prefect of Paris, Gaspard, count of Chabrol, in his speech welcoming the king back to Paris on 8 July.\nNapoleon returned while the Congress of Vienna was sitting. On 13 March, seven days before Napoleon reached Paris, the powers at the Congress of Vienna declared him an outlaw, and on 25 March, Austria, Prussia, Russia and the United Kingdom, the four Great Powers and key members of the Seventh Coalition, bound themselves to put 150,000 men each into the field to end his rule. This set the stage for the last conflict in the Napoleonic Wars, the defeat of Napoleon at the Battle of Waterloo, the second restoration of the French kingdom, and the permanent exile of Nap […truncated]",
+                "matched_section": "Battle of Waterloo (18 June)",
+                "section_url": "https://en.wikipedia.org/wiki/Hundred_Days#Battle_of_Waterloo_(18_June)",
+                "section_content": "The next day, the Battle of Waterloo proved to be the decisive battle of the campaign. The Anglo-allied army stood fast against repeated French attacks, until with the aid of several Prussian corps that arrived on the east of the battlefield in the early evening, they managed to rout the French Army. Grouchy, with the right wing of the army, engaged a Prussian rearguard at the simultaneous Battle of Wavre, and although he won a tactical victory, his failure to prevent the Prussians marching to Waterloo meant that his actions contributed to the French defeat at Waterloo. The next day (19 June), Grouchy left Wavre and started a long retreat back to Paris.",
+                "sections": [
+                  "Background",
+                  "Napoleon's rise and fall",
+                  "Exile in Elba",
+                  "Congress of Vienna",
+                  "Return to France",
+                  "Napoleon's health",
+                  "Constitutional reform",
+                  "Military mobilisation",
+                  "War begins",
+                  "Waterloo campaign",
+                  "Start of hostilities (15 June)",
+                  "Battles of Quatre Bras and Ligny (16 June)",
+                  "Interlude (17 June)",
+                  "Battle of Waterloo (18 June)",
+                  "Invasion of France",
+                  "Abdication of Napoleon (22 June)",
+                  "French Provisional Government",
+                  "Coalition forces enter Paris (7 July)",
+                  "Restoration of Louis XVIII (8 July)",
+                  "Surrender of Napoleon (15 July)",
+                  "Other campaigns and wars",
+                  "Neapolitan War",
+                  "Civil war",
+                  "Austrian campaign",
+                  "Rhine frontier",
+                  "Italian frontier",
+                  "Russian campaign",
+                  "Treaty of Paris",
+                  "Timeline of French constitutions"
+                ]
+              },
+              {
+                "title": "Hans Ernst Karl, Graf von Zieten",
+                "description": "Field Marshal of Prussia (1770–1848)",
+                "url": "https://en.wikipedia.org/wiki/Hans_Ernst_Karl,_Graf_von_Zieten",
+                "lead": "Hans Friedrich Ernst Wieprecht Karl von Zieten, as of 1817 Graf von Zieten (in earlier sources referred to as Hans Ernst Karl Graf von Zieten, sometimes also Ziethen; 5 March 1770 – 3 May 1848), was a Prussian Field Marshal who was prominent during the Napoleonic Wars, particularly in the Hundred Days where he took part in several battles in the Waterloo Campaign such as the Battle of Ligny and the Battle of Issy.",
+                "matched_section": null,
+                "section_url": null,
+                "section_content": null,
+                "sections": [
+                  "Early life",
+                  "Napoleonic Wars",
+                  "Fourth Coalition",
+                  "Sixth Coalition",
+                  "Hundred Days",
+                  "Later life",
+                  "Military record",
+                  "References and notes"
+                ]
+              },
+              {
+                "title": "Military career of Napoleon",
+                "description": null,
+                "url": "https://en.wikipedia.org/wiki/Military_career_of_Napoleon",
+                "lead": "The military career of Napoleon spanned over 20 years. He led French armies in the French Revolutionary Wars and later, as emperor, in the Napoleonic Wars. Despite his comprehensive battle-winning record, Napoleon ended his career in defeat. Nevertheless, European history has since regarded Napoleon as a military genius and one of the finest commanders in history. His battles, campaigns and wars have been studied at military schools worldwide. Such campaigns as the Italian campaign of 1796–1797, the Ulm campaign and the Six Days' Campaign demonstrated his strategic and tactical genius. He fought more than 80 battles, losing only eleven, mostly towards the end when the French army was not as dominant. As historian Alexander Mikhailovsky-Danilevsky observed, Napoleon was a \"despotic sovereign of the battlefield, in whose presence but few generals ventured to maneuver, striving only to ward off his blows.\" Napoleon never sought refuge behind ridges, redoubts, etc.; he was a proponent of the offensive principle.\nThe French dominion collapsed rapidly after the invasion of Russia in 1812. Napoleon was defeated in 1814 and exiled to the island of Elba, before returning to France. He was f […truncated]",
+                "matched_section": "List of battles",
+                "section_url": "https://en.wikipedia.org/wiki/Military_career_of_Napoleon#List_of_battles",
+                "section_content": "The full list of Napoleon's victories, defeats, and drawn battles is shown in the table below. It excludes engagements such as La Maddalena or Heilsberg, where the outcome did not depend directly on Napoleon's actions.",
+                "sections": [
+                  "Battle record summary",
+                  "List of battles"
+                ]
+              },
+              {
+                "title": "Mathieu Georges Dairnvaell",
+                "description": "French satirist and pamphleteer (fl. 1838–1851)",
+                "url": "https://en.wikipedia.org/wiki/Mathieu_Georges_Dairnvaell",
+                "lead": "Mathieu Georges Dairnvaell (born Mathieu Georges February 2, 1818, Marseille; - 18 May 1854) was a French journalist and pamphleteer using the pen name Satan, publishing during the years 1838 to 1851. In 1846 he published a 36-page pamphlet launching the antisemitic canard that the fabulous wealth of the Rothschild banking dynasty was amassed by Nathan Rothschild through obtaining advance knowledge of the outcome of the Battle of Waterloo (1815) and using this information to successfully play the stock market. In this way, Dairnvaell contributed to the rise of what Michel Dreyfus has called \"economic antisemitism\".\nIn a Chartist newspaper, Friedrich Engels recommends Dairnvaell for having started \"a new mode of attack\" against financiers, in which \"King Rothschild has been obliged to publish two defenses against these attacks of a man whom nobody knows, and the whole of whose property consists in the suit of clothes he wears.\"",
+                "matched_section": "Battle of Waterloo canard",
+                "section_url": "https://en.wikipedia.org/wiki/Mathieu_Georges_Dairnvaell#Battle_of_Waterloo_canard",
+                "section_content": "=== Derailment at Fampoux ===\n\nOn July 8, 1846, a train on the Northern Line, for which the de Rothschild Frères were the largest investors, derailed while passing through a marsh near the village of Fampoux, killing 57 people and wounding over 100 (Accident ferroviaire de Fampoux). A satirical magazine, Le Charivari, published an article nine days later linking responsibility to the rail system, the Stock Exchange, and Baron James de Rothschild.\n\n\n=== Pamphleteers fan public anger ===\nTaking advantage of widespread outrage over the derailment, Dairnvaell wrote the first of what would be four pamphlets published in 1846 against Rothschild banking interests, entitled Histoire édifiante et curieuse de Rothschild Ier, Roi des Juifs (The Edifying and Curious History of Rothschild the First, King of the Jews) (36 pages). Baron James promptly responded with a pamphlet, also 36 pages, entitled Réponse de Rothschild I roi des juifs à Satan dernier, roi des imposteurs (The Response of Rothschild the First, King of the Jews, to Satan the Last, King of Impostors), the opening round of the pamphlet war closely followed by Friedrich Engels.\n\n\n=== Dairnvaell's Waterloo narrative ===\nAccording to Dairnvaell's dramatic, but unsubstantiated account, Nathan Rothschild was personally in Belgium observing the Battle of Waterloo. As soon as he realized that Wellington's victory was certain, he hurried to Ostend, but the sailors were unwilling to ferry him across the North Sea, because a storm was brewing. A large amount of gold changed hands before they were willing to take him to England, and he arrived in London 24 hours in advance of Wellington's messenger. Taking advantage of this, Nathan and his brothers made \"twenty million\" (assume francs; one million sterling), by first selling government consols cheaply, as though they had knowledge of a French victory, and once the prices had dropped, making massive purchases. Consol bonds were the most common investment instrument in Paris at that time.\n\n\n=== Elaborations of the Waterloo narrative ===\nThe Waterloo canard became more believable when, instead of Nathan Mayer Rothschild being at Waterloo in person, the news of Wellington's victory is sent by carrier pigeon, or by horseback, with a skipper already under contract and waiting with a ship to ferry the courier across the North Sea. That the Rothschilds had their own courier system was well known, and this story would seem to be a prime example of that.\nThe story is also told in a version in which economist David Ricardo was the beneficiary of advance news, which he used to amass a fortune on the stock exchange. This version was believed in by Nobel Laureate in Economic Sciences, Paul Samuelson.",
+                "sections": [
+                  "Biography",
+                  "Battle of Waterloo canard",
+                  "Derailment at Fampoux",
+                  "Pamphleteers fan public anger",
+                  "Dairnvaell's Waterloo narrative",
+                  "Elaborations of the Waterloo narrative",
+                  "Works"
+                ]
+              },
+              {
+                "title": "Military career of Arthur Wellesley, 1st Duke of Wellington",
+                "description": null,
+                "url": "https://en.wikipedia.org/wiki/Military_career_of_Arthur_Wellesley,_1st_Duke_of_Wellington",
+                "lead": "Arthur Wellesley, 1st Duke of Wellington,  (1 May 1769 – 14 September 1852), was one of the leading British military and political figures of the 19th century. Often referred to solely as \"The Duke of Wellington\", he led a successful military career in the Indian subcontinent during the Fourth Anglo-Mysore War (1798–99) and the Second Anglo-Maratha War (1803–1805), and in Europe during the Napoleonic Wars (1803–1815).\nStarting his career in 1787 as a commissioned officer in the infantry, before seeing his first action in the Flanders campaign, Wellesley rose in rank by purchasing his first four commissions, as was common practice in the British Army for wealthy officers. His continued rise in status and fame thereafter came about as the result of his tactical ability and successes as an army commander. Between 1794 and 1815, Wellesley participated in a number of military campaigns where he achieved tactical, strategic, and decisive victories in India and across Europe.\nWellesley faced and defeated many of Napoleon's marshals as the commander in chief of the Anglo-Portuguese Army during the Peninsular War, but his best known battle was at Waterloo in 1815 where he led an Anglo-Allie […truncated]",
+                "matched_section": "Battle record",
+                "section_url": "https://en.wikipedia.org/wiki/Military_career_of_Arthur_Wellesley,_1st_Duke_of_Wellington#Battle_record",
+                "section_content": "There are a large number of battles attributed to Wellington. Although many leave the impression that he was present or in command at those actions, it was sometimes the case that he entrusted other officers to engage the enemy, such as at remote locations, and that he could not have attended them all in person. Similarly, Wellington was not usually in command of rear guard actions, during advances or retreats, despite his army engaging in them often. Engagements where the lack of his presence is absolutely certain, or where his position is unconfirmed by records and accounts, are not included in his battle record.\n\nKey to opponent flags\n\nKey to outcome\n  *   Indicates a decisive victory",
+                "sections": [
+                  "Military career",
+                  "Commissions and promotions",
+                  "Allied commander",
+                  "Generalship",
+                  "Battle record"
+                ]
+              },
+              {
+                "title": "Apsley House",
+                "description": "London townhouse of the Dukes of Wellington",
+                "url": "https://en.wikipedia.org/wiki/Apsley_House",
+                "lead": "Apsley House is the London townhouse of the Dukes of Wellington. It stands alone at Hyde Park Corner, on the south-east corner of Hyde Park, facing towards the large traffic roundabout in the centre of which stands the Wellington Arch. It is a Grade I listed building.\nDesigned by Robert Adam in the neoclassical  style, the house was built for Lord Apsley in the 1770s. It was purchased by Richard Wellesley, in 1807, and passed to his younger brother Arthur, the 1st duke, in 1817. It  was sometimes referred to as Number One, London.  It is perhaps the only preserved example of an English aristocratic townhouse from this period.\nThe house is also called the Wellington Museum, its official designation under the Wellington Museum Act 1947. Run by English Heritage, much of the house is open to the public as a museum and art gallery, exhibiting the Wellington Collection, a large collection of paintings, other artworks and memorabilia of the career of the 1st Duke. The 9th Duke of Wellington retains an apartment spanning the northern half of the ground floor of the house for the Wellesley family's private use. The practice has been to maintain the public rooms as far as possible in the ori […truncated]",
+                "matched_section": null,
+                "section_url": null,
+                "section_content": null,
+                "sections": [
+                  "History",
+                  "Private apartment",
+                  "Gallery"
+                ]
+              },
+              {
+                "title": "Battle of Bantry Bay",
+                "description": "1689 battle of the Nine Years' War",
+                "url": "https://en.wikipedia.org/wiki/Battle_of_Bantry_Bay",
+                "lead": "The Battle of Bantry Bay was on 11 May 1689, a week before the declaration of the Nine Years' War between the English and French navies. The English were commanded by Admiral Arthur Herbert, while the French were under the command of François Louis Rousselet de Châteaurenault. Apart from the inshore operations during the siege of La Rochelle, the battle was the first time English and French navies had fought a fleet action since 1545.\nThe battle, fought near the southern Irish coast, ended somewhat inconclusively. The French, endeavouring to supply King James II in his attempt to re-establish his throne, had managed to unload their supplies for James's campaign in Ireland. Although the French failed to follow up their tactical success with strategic gain, Châteaurenault's fleet inflicted considerable damage on Herbert's ships.",
+                "matched_section": "Battle",
+                "section_url": "https://en.wikipedia.org/wiki/Battle_of_Bantry_Bay#Battle",
+                "section_content": "The newly appointed commander-in-chief of the English main fleet, Arthur Herbert, did not go to sea until the beginning of April, leaving behind a number of ships which had mutinied for overdue pay. Herbert's fleet of 19 ships sailed on 4 April; it was off Cork by 12 April, seeking to intercept enemy vessels. The French fleet, consisting of 24 third- and fourth-rate vessels, two frigates, a number of fireships, and transports carrying weapons and supplies for James’s campaign, left the port of Brest on 6 May.\nAs the French approached southern Ireland Herbert's squadron had made offloading supplies at Kinsale impossible, thus forcing François Louis Rousselet de Châteaurenault to anchor his fleet in Bantry Bay, joining up with a further three French frigates there. The following morning on 11 May, as the French were landing 1,500 men with money, arms and ammunition, Admiral Herbert’s fleet came into view. The French weighed anchor, and a running battle ensued in the confined waters of the bay. Initially the two fleets opposed each other in parallel lines but Châteaurenault, enjoying the weather gage, drove Herbert from the bay into the open sea. The ensuing battle – which in total lasted four hours – was somewhat inconclusive, but the French had protected the transports which managed to unload. When the French broke off the action late in the afternoon in order to return to the anchorage, Herbert's ships were too damaged to follow, and he had suffered many casualties.",
+                "sections": [
+                  "Background",
+                  "Battle",
+                  "Ships involved",
+                  "Aftermath"
+                ]
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "turn": 1,
+      "stop_reason": "end_turn",
+      "usage": {
+        "cache_creation": {
+          "ephemeral_1h_input_tokens": 0,
+          "ephemeral_5m_input_tokens": 12608
+        },
+        "cache_creation_input_tokens": 12608,
+        "cache_read_input_tokens": 0,
+        "inference_geo": "global",
+        "input_tokens": 1,
+        "output_tokens": 602,
+        "server_tool_use": null,
+        "service_tier": "standard"
+      },
+      "content": [
+        {
+          "citations": null,
+          "text": "The premise of your question is incorrect. Napoleon **lost** the Battle of Waterloo on 18 June 1815 — he did not win it. The French Imperial Army under Napoleon I was defeated by the Seventh Coalition forces: a British-led army under the Duke of Wellington and a Prussian army under Field Marshal Blücher [Battle of Waterloo](https://en.wikipedia.org/wiki/Battle_of_Waterloo).\n\nAs a result, Napoleon annexed no territories after Waterloo. The opposite happened:\n\n- Waterloo marked the **end of the Napoleonic Wars** [Battle of Waterloo](https://en.wikipedia.org/wiki/Battle_of_Waterloo).\n- Napoleon abdicated on 22 June 1815, just four days after the battle, and Louis XVIII was restored to the French throne on 8 July 1815, ending the period known as the Hundred Days [Hundred Days](https://en.wikipedia.org/wiki/Hundred_Days).\n- Napoleon then surrendered on 15 July 1815 and was sent into permanent exile [Hundred Days](https://en.wikipedia.org/wiki/Hundred_Days).\n\nIf you were thinking of an earlier point in Napoleon's career — when he genuinely was annexing European territory (for example, during the height of the First French Empire around 1810–1812, when annexations included the Netherlands, parts of northwest Germany including the Hanseatic cities, the Papal States, and the Illyrian Provinces) — I'd be happy to look that up for you. Just let me know which period you're interested in.\n\n## Sources\n- https://en.wikipedia.org/wiki/Battle_of_Waterloo\n- https://en.wikipedia.org/wiki/Hundred_Days",
+          "type": "text"
+        }
+      ],
+      "tool_results": null
+    }
+  ],
+  "trajectory_path": "/Users/bwh/workdir/git-box/ant-prompt-takehome/trajectories/20260503-231722-after-napoleon-s-victory-at-the-battle-of-waterloo-in-1815-w.json"
+}

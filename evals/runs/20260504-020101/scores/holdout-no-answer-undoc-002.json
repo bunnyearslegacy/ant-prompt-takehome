@@ -1,0 +1,5 @@
+{
+  "correctness": "pass",
+  "faithfulness": "pass",
+  "reasoning": "The agent correctly admitted it could not find the specific number of takes for the 'Here's Johnny!' scene documented on Wikipedia, which aligns with the reference answer. The agent did not fabricate a number. The citation used references a real URL that appeared in the tool results, and the claim made (about Kubrick doing many takes) is supported by the article's lead section content."
+}

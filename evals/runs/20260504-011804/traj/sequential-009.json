@@ -1,0 +1,353 @@
+{
+  "question": "Who was the husband of the British monarch for whom the largest lake in Africa by area is named?",
+  "answer": "I have both facts verified.\n\n## Answer\n\n**Prince Albert of Saxe-Coburg and Gotha** was the husband of Queen Victoria, the British monarch for whom Lake Victoria — Africa's largest lake by area — is named.\n\n- Lake Victoria is \"Africa's largest lake by area\" and \"was renamed after Queen Victoria by the explorer John Hanning Speke, the first Briton to document it in 1858.\" [Lake Victoria — Names](https://en.wikipedia.org/wiki/Lake_Victoria#Names)\n- Queen Victoria's \"prince consort, Albert of Saxe-Coburg and Gotha (26 August 1819 – 14 December 1861)... In 1840, shortly after becoming Queen of the United Kingdom, Victoria married Albert.\" [Descendants of Queen Victoria](https://en.wikipedia.org/wiki/Descendants_of_Queen_Victoria)\n\n## Sources\n- https://en.wikipedia.org/wiki/Lake_Victoria#Names\n- https://en.wikipedia.org/wiki/Descendants_of_Queen_Victoria",
+  "stop_reason": "end_turn",
+  "turns": 2,
+  "search_calls": 2,
+  "model": "claude-opus-4-7",
+  "timestamp": "2026-05-04T01:21:53",
+  "transcript": [
+    {
+      "turn": 0,
+      "stop_reason": "tool_use",
+      "usage": {
+        "cache_creation": {
+          "ephemeral_1h_input_tokens": 0,
+          "ephemeral_5m_input_tokens": 0
+        },
+        "cache_creation_input_tokens": 0,
+        "cache_read_input_tokens": 2165,
+        "inference_geo": "global",
+        "input_tokens": 467,
+        "output_tokens": 194,
+        "server_tool_use": null,
+        "service_tier": "standard"
+      },
+      "content": [
+        {
+          "citations": null,
+          "text": "The largest lake in Africa by area is Lake Victoria, named after Queen Victoria. Her husband was Prince Albert. Let me verify this.",
+          "type": "text"
+        },
+        {
+          "id": "toolu_016Zfig8PAuiMdLxqAEDo6gA",
+          "caller": {
+            "type": "direct"
+          },
+          "input": {
+            "query": "Lake Victoria largest lake Africa named after"
+          },
+          "name": "search_wikipedia",
+          "type": "tool_use"
+        },
+        {
+          "id": "toolu_01QPXp3gpBoBpZAx9Na8fpzX",
+          "caller": {
+            "type": "direct"
+          },
+          "input": {
+            "query": "Queen Victoria husband Prince Albert"
+          },
+          "name": "search_wikipedia",
+          "type": "tool_use"
+        }
+      ],
+      "tool_results": [
+        {
+          "type": "tool_result",
+          "tool_use_id": "toolu_016Zfig8PAuiMdLxqAEDo6gA",
+          "content": {
+            "query": "Lake Victoria largest lake Africa named after",
+            "did_you_mean": null,
+            "results": [
+              {
+                "title": "Lake Victoria",
+                "description": "Lake in East-central Africa",
+                "url": "https://en.wikipedia.org/wiki/Lake_Victoria",
+                "lead": "Lake Victoria is one of the African Great Lakes. With a surface area of approximately 59,947 km2 (23,146 sq mi), Lake Victoria is Africa's largest lake by area, the world's largest tropical lake, and the world's second-largest fresh water lake by surface area after Lake Superior in North America. In terms of volume, Lake Victoria is the world's ninth-largest continental lake, containing about 2,424 km3 (1.965×109 acre⋅ft) of water. Lake Victoria occupies a shallow depression in Africa. The lake has an average depth of 40 m (130 ft) and a maximum depth of 80–81 m (262–266 ft). Its catchment area covers 169,858 km2 (65,583 sq mi).  The lake has a shoreline of 7,142 km (4,438 mi) when digitized at the 1:25,000 level, with islands constituting 3.7% of this length. \nThe lake's area is divided among three countries: Tanzania occupies 49% (33,700 km2 (13,000 sq mi)),  Uganda 45% (31,000 km2 (12,000 sq mi)), and Kenya 6% (4,100 km2 (1,600 sq mi)).\nThe lake is home to many species of fish which live nowhere else, especially cichlids. Invasive fish, such as the Nile perch, have driven many endemic species to extinction.",
+                "matched_section": "Names",
+                "section_url": "https://en.wikipedia.org/wiki/Lake_Victoria#Names",
+                "section_content": "Though having multiple local language names (Swahili: Ukerewe; Dholuo: Nam Lolwe; Luganda: 'Nnalubaale; Kinyarwanda: Nyanza), the lake was renamed after Queen Victoria by the explorer John Hanning Speke, the first Briton to document it in 1858, while on an expedition with Richard Francis Burton.",
+                "sections": [
+                  "Names",
+                  "Geology",
+                  "Hydrology and limnology",
+                  "Bathymetry",
+                  "Native wildlife",
+                  "Mammals",
+                  "Reptiles",
+                  "Cichlid fish",
+                  "Other fish",
+                  "Crustaceans",
+                  "Molluscs",
+                  "Spiders",
+                  "Fisheries",
+                  "Environmental issues",
+                  "Invasive fish",
+                  "Water hyacinth invasion",
+                  "Pollution",
+                  "Environmental data",
+                  "History and exploration",
+                  "Water use",
+                  "Lamadi water scheme",
+                  "Nalubaale Dam",
+                  "Transport"
+                ]
+              },
+              {
+                "title": "Lake Albert (Africa)",
+                "description": "Lake in Uganda and the Democratic Republic of the Congo",
+                "url": "https://en.wikipedia.org/wiki/Lake_Albert_(Africa)",
+                "lead": "Lake Albert, originally known as Lake Mwitanzige by the Banyoro, Nam Ovoyo Bonyo by the Alur, and temporarily as Lake Mobutu Sese Seko, is a lake located in Uganda and the Democratic Republic of the Congo. It is Africa's sixth-largest lake and the second biggest of Uganda's Great Lakes.",
+                "matched_section": null,
+                "section_url": null,
+                "section_content": null,
+                "sections": [
+                  "Geography",
+                  "Water characteristics",
+                  "Animals",
+                  "Fish and fishing",
+                  "History"
+                ]
+              },
+              {
+                "title": "African Great Lakes",
+                "description": "Series of lakes in the Rift Valley",
+                "url": "https://en.wikipedia.org/wiki/African_Great_Lakes",
+                "lead": "The African Great Lakes (Swahili: Maziwa Makuu; Kinyarwanda: Ibiyaga bigari) are a series of lakes constituting the part of the Rift Valley lakes in and around the East African Rift. The series includes Lake Victoria, the second-largest freshwater lake in the world by area; Lake Tanganyika, the world's second-largest freshwater lake by volume and depth; Lake Malawi, the world's eighth-largest freshwater lake by area; and Lake Turkana, the world's largest permanent desert lake and the world's largest alkaline lake. Collectively, they contain 31,000 km3 (7,400 mi3) of water, which is more than either Lake Baikal or the North American Great Lakes. This total constitutes about 25% of the planet's unfrozen surface fresh water. The large rift lakes of Africa are the ancient home of great biodiversity, and 10% of the world's fish species live in this region.\nCountries in the area which are bounded by the lakes of the Great Lakes region include Burundi, the Democratic Republic of the Congo, Ethiopia, Kenya, Malawi, Mozambique, Rwanda, Tanzania, Uganda and Zambia.",
+                "matched_section": "African Great Lakes region",
+                "section_url": "https://en.wikipedia.org/wiki/African_Great_Lakes#African_Great_Lakes_region",
+                "section_content": "The Great Lakes region (rarely: Greater Lakes region) consists of ten riparian countries: Burundi, the Democratic Republic of the Congo, Ethiopia, Kenya, Malawi, Mozambique, Rwanda, Tanzania, Uganda, and Zambia.\nThe adjective interlacustrine (\"between lakes\") can refer to the region,\nor more specifically, the nations or area bounded by the lakes.\nThe Swahili language is the most commonly spoken language in the African Great Lakes region. It also serves as a national or official language of five nations in the region: Tanzania, Kenya, Uganda, Rwanda, and the Democratic Republic of the Congo.\nBecause of its high population—estimated to be more than 50 million people in 2020 —and the agricultural surplus in the region, the area became organized into a number of small states. The most powerful of these monarchies were Buganda, Bunyoro, Karagwe, Rwanda, and Burundi.\nBeing the long-sought source of the Nile and the watershed triple point between the rivers Nile, Congo and Zambezi, the region had long been of interest to Europeans. The first Europeans to arrive in the region in any numbers were Christian missionaries who had limited success in converting the locals, but did open the region to later colonization. Increased contact with the rest of the world led to a series of devastating epidemics affecting both humans and livestock.\nWhile seen as a region with great potential after independence, the Great Lakes region has suffered from civil war and conflict in the four decades around the turn of the 21st century (c. 1980–2020). In 2022, the United Nations High Commissioner for Refugees commended Tanzania for consistently welcoming and aiding refugees from other countries in the region.",
+                "sections": [
+                  "Lakes and drainage basins",
+                  "Lakes that drain into the White Nile",
+                  "Lakes that drain into the Congo River",
+                  "Lake that drains into the Zambezi",
+                  "Lakes with closed basins",
+                  "African Great Lakes region",
+                  "History",
+                  "Climate",
+                  "Flora and fauna",
+                  "Geology",
+                  "Archaeology",
+                  "Economy"
+                ]
+              },
+              {
+                "title": "Lake Toba",
+                "description": "Volcanic lake located in North Sumatra Province, Indonesia",
+                "url": "https://en.wikipedia.org/wiki/Lake_Toba",
+                "lead": "Lake Toba (Indonesian: Danau Toba, Toba Batak: ᯖᯀᯬ ᯖᯬᯅ; romanized: Tao Toba) is a large natural lake in North Sumatra, Indonesia, occupying the caldera of the Toba supervolcano. The lake is located in the middle of the northern part of the island of Sumatra, with a surface elevation of about 900 metres (2,953 ft), the lake stretches from 2.88°N 98.52°E﻿ / 2.88; 98.52 to 2.35°N 99.1°E﻿ / 2.35; 99.1. The lake is about 100 kilometres (62 miles) long, 30 kilometres (19 mi) wide, and up to 505 metres (1,657 ft) deep. It is the largest lake in Indonesia and the largest volcanic lake in the world. Toba Caldera is one of twenty geoparks in Indonesia, and was recognised in July 2020 as one of the UNESCO Global Geoparks.\nLake Toba is the site of a supervolcanic eruption estimated at VEI 8 that occurred 69,000 to 77,000 years ago, representing a climate-changing event. Recent advances in dating methods suggest a more precise eruption date of 74,000 years ago. It is the largest-known explosive eruption on Earth in the last 25 million years. \nA theory known as the Toba catastrophe theory postulates that this event held global consequences for Earth's human population. As the eruption likely wou […truncated]",
+                "matched_section": null,
+                "section_url": null,
+                "section_content": null,
+                "sections": [
+                  "Geology",
+                  "Major eruption",
+                  "More recent activity",
+                  "People",
+                  "Transportation",
+                  "Flora and fauna",
+                  "Sinking of MV Sinar Bangun",
+                  "In popular culture",
+                  "Gallery"
+                ]
+              },
+              {
+                "title": "Rift Valley lakes",
+                "description": "Group of lakes in the East African Rift",
+                "url": "https://en.wikipedia.org/wiki/Rift_Valley_lakes",
+                "lead": "The Rift Valley lakes are a series of lakes in the East African Rift valley that runs through eastern Africa from Ethiopia in the north to Malawi in the south, and includes the African Great Lakes in the south. These include some of the world's oldest lakes, deepest lakes, largest lakes by area, and largest lakes by volume. Many are freshwater ecoregions of great biodiversity, while others are alkaline \"soda lakes\" supporting highly specialised organisms.\nThe Rift Valley lakes are well known for the evolution of at least 800 cichlid fish species that live in their waters. More species are expected to be discovered.\nThe World Wide Fund for Nature has designated these lakes as one of its Global 200 priority ecoregions for conservation.",
+                "matched_section": "Ethiopian Rift Valley lakes national park",
+                "section_url": "https://en.wikipedia.org/wiki/Rift_Valley_lakes#Ethiopian_Rift_Valley_lakes_national_park",
+                "section_content": "The Ethiopian Rift Valley lakes are the northernmost of the African Rift Valley lakes. In central Ethiopia, the Main Ethiopian Rift, also known as the Great Rift Valley, splits the Ethiopian Highlands into northern and southern halves, and the Ethiopian Rift Valley lakes occupy the floor of the rift valley between the two highlands. Most of the Ethiopian Rift Valley lakes do not have an outlet, and most are alkaline. Although the Ethiopian Rift Valley lakes are of great importance to Ethiopia's economy, as well as being essential to the survival of the local people, there were no intensive and extensive limnological studies undertaken of these lakes until recently.\nThe major ones are\n\nLake Abaya (areal extent 1,162 square kilometres (449 mi2), elevation 1,285 metres (4,216 ft), maximum depth 13.1 metres (43 ft)), the largest Ethiopian Rift Valley lake by surface area\nLake Chamo (areal extent 551 square kilometres (213 mi2), elevation 1,235 metres (4,052 ft), maximum depth 14 metres (46 ft))\nLake Zway or Dambal (areal extent 485 square kilometres (187 mi2), elevation 1,636 metres (5,367 ft), maximum depth 8.9 metres (29 ft))\nLake Shala (areal extent 329 square kilometres (127 mi2), elevation 1,558 metres (5,112 ft), maximum depth 266 metres (873 ft)), the deepest Ethiopian Rift Valley lake and the largest by water volume\nKoka Reservoir (areal extent 250 square kilometres (97 mi2), elevation 1,590 metres (5,220 ft), maximum depth not listed)\nLake Langano (areal extent 230 square kilometres (89 mi2), elevation 1,585 metres (5,200 ft), maximum depth 46 metres (151 ft))\nLake Abijatta (areal extent 205 square kilometres (79 mi2), elevation 1,573 metres (5,161 ft), maximum depth 14 metres (46 ft))\nLake Awasa (areal extent 129 square kilometres (50 mi2), elevation 1,708 metres (5,604 ft), maximum depth 10 metres (33 ft))\nLake Tana, the source of the Blue Nile, lies in the Ethiopian highlands north of the Rift Valley; however, it is not a Rift Valley lake.",
+                "sections": [
+                  "Geology",
+                  "Ethiopian Rift Valley lakes national park",
+                  "Eastern Rift Valley lakes",
+                  "Kenya",
+                  "Tanzania",
+                  "Western or Albertine Rift Valley lakes",
+                  "Southern Rift Valley lakes (Tanzania and Malawi)",
+                  "Other lakes of the Great Rift Valley"
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "type": "tool_result",
+          "tool_use_id": "toolu_01QPXp3gpBoBpZAx9Na8fpzX",
+          "content": {
+            "query": "Queen Victoria husband Prince Albert",
+            "did_you_mean": null,
+            "results": [
+              {
+                "title": "Descendants of Queen Victoria",
+                "description": "Progeny of British queen",
+                "url": "https://en.wikipedia.org/wiki/Descendants_of_Queen_Victoria",
+                "lead": "Queen Victoria (24 May 1819 – 22 January 1901), known as the \"grandmother of Europe\", ruled the United Kingdom from 1837 to 1901. She and her prince consort, Albert of Saxe-Coburg and Gotha (26 August 1819 – 14 December 1861), became the ancestors of many members of European royalty.\nIn 1840, shortly after becoming Queen of the United Kingdom, Victoria married Albert. She had difficulties relating with her children, especially as they interfered with her time spent with her husband. Namely, Victoria's relationship with her eldest son, Albert Edward, Prince of Wales (later Edward VII), was very terse.\nEight of Victoria and Albert's nine children would go on to have progeny of their own. In addition, some of Victoria and Albert's extended descendants would become either monarchs themselves or royal consorts. For example, their grandson Wilhelm II became the emperor of Germany. In addition, Victoria and Albert's granddaughter Alix became the empress consort of Russia.",
+                "matched_section": "Prince Albert",
+                "section_url": "https://en.wikipedia.org/wiki/Descendants_of_Queen_Victoria#Prince_Albert",
+                "section_content": "The younger son of Ernest I, Duke of Saxe-Coburg and Gotha and Princess Louise of Saxe-Gotha-Altenburg, Albert spent his childhood at Schloss Rosenau, Coburg. His uncle, Leopold I of Belgium, hoped that Albert would marry Victoria. Leopold arranged the first meeting between Albert and Victoria in 1836, with the latter two eventually marrying four years later.\nAfter marrying Victoria, Albert had considerable influence over her in foreign affairs, freely corresponding with European monarchs. In addition, Albert believed that the United Kingdom should be at the forefront of modern science and art education.\nDuring the 1850s, overwork caused Albert to become increasingly tired and suffer from ill health. Eventually, Albert died from typhoid fever in 1861, with Victoria and five of his children at his side.",
+                "sections": [
+                  "Background",
+                  "Queen Victoria",
+                  "Prince Albert",
+                  "Marriage",
+                  "Children",
+                  "Grandchildren",
+                  "Children of Victoria and Frederick III",
+                  "Children of Edward VII and Alexandra",
+                  "Children of Alice and Louis IV",
+                  "Children of Alfred and Maria",
+                  "Children of Helena and Christian",
+                  "Children of Arthur and Louise Margaret",
+                  "Children of Leopold and Helen",
+                  "Children of Beatrice and Henry"
+                ]
+              },
+              {
+                "title": "Victoria, Princess Royal",
+                "description": "German Empress in 1888",
+                "url": "https://en.wikipedia.org/wiki/Victoria,_Princess_Royal",
+                "lead": "Victoria, Princess Royal (Victoria Adelaide Mary Louisa; 21 November 1840 – 5 August 1901) was German Empress and Queen of Prussia as the wife of Frederick III, German Emperor. She was the eldest child of Queen Victoria of the United Kingdom and Prince Albert of Saxe-Coburg and Gotha and was created Princess Royal in 1841. As the eldest child of the British monarch, she was briefly heir presumptive until the birth of her younger brother, the future Edward VII. She was the mother of Wilhelm II, the last German Emperor.\nEducated by her father in a politically liberal environment, Victoria was married at the age of 17 to Prince Frederick of Prussia, with whom she then had eight children. Victoria shared with Frederick her liberal views and hopes that Prussia and the later German Empire should become a constitutional monarchy, based on the British model. Criticised for this attitude and for her English origins, Victoria suffered ostracism by the Hohenzollerns and the Berlin court. This isolation increased after the rise to power of Chancellor Otto von Bismarck, one of her staunchest political opponents, in 1862.\nVictoria was empress for only a few months, during which she had opportuni […truncated]",
+                "matched_section": null,
+                "section_url": null,
+                "section_content": null,
+                "sections": [
+                  "Early life and education",
+                  "First meeting with Frederick",
+                  "Engagement and marriage",
+                  "Engagement",
+                  "Preparation for the role of Prussian princess",
+                  "Domestic issues and marriage",
+                  "Princess of Prussia",
+                  "Maternal criticism",
+                  "Official duties",
+                  "First childbirth",
+                  "Crown Princess of Prussia",
+                  "Early issues and struggles",
+                  "Father's death and political crisis",
+                  "Increasing isolation",
+                  "Prussian-Danish War",
+                  "Austro-Prussian War",
+                  "Family life",
+                  "Franco-Prussian War",
+                  "German Crown Princess",
+                  "Proclamation of the German Empire",
+                  "Enlightened princess",
+                  "Mother of a large family",
+                  "Matrimonial projects: sources of conflict",
+                  "German Empress",
+                  "Agony of William I and Frederick III's disease",
+                  "Empress of 99 days",
+                  "Death of Frederick III and consequences",
+                  "Empress dowager",
+                  "Resettlement",
+                  "Solitude",
+                  "Later years and death",
+                  "Archives",
+                  "Memorials, dedications, and in popular culture",
+                  "Geography",
+                  "Monument",
+                  "Transport",
+                  "Horticulture",
+                  "Film and television",
+                  "Honours",
+                  "Arms",
+                  "Issue",
+                  "Ancestry"
+                ]
+              },
+              {
+                "title": "The Young Victoria",
+                "description": "2009 film by Jean-Marc Vallée",
+                "url": "https://en.wikipedia.org/wiki/The_Young_Victoria",
+                "lead": "The Young Victoria is a 2009 British biographical period film directed by Jean-Marc Vallée and written by Julian Fellowes, based on the early life and reign of Queen Victoria, and her marriage to Prince Albert of Saxe-Coburg and Gotha. Produced by Graham King, Martin Scorsese, Sarah Ferguson, and Timothy Headington, the film stars Emily Blunt, Rupert Friend, Paul Bettany, Miranda Richardson, Harriet Walter, Mark Strong, and Jim Broadbent among a large ensemble cast.\nAs screenwriter, Fellowes sought to make the film as historically accurate as possible. With this in mind, Oscar-winning costume designer Sandy Powell and historical consultant Alastair Bruce were hired, and filming for The Young Victoria took place at various historical landmarks in England to further the film's authenticity. Despite this, some aspects of the film have been criticised for their historical inaccuracies.\nMomentum Pictures released the film in the United Kingdom on 6 March 2009. Critical reception was generally positive, but the film grossed $31.9 million against a $35 million budget.",
+                "matched_section": null,
+                "section_url": null,
+                "section_content": null,
+                "sections": [
+                  "Plot",
+                  "Cast",
+                  "Production",
+                  "Development",
+                  "Writing",
+                  "Casting",
+                  "Filming",
+                  "Music",
+                  "Release",
+                  "Reception",
+                  "Critical response",
+                  "Awards",
+                  "Home media"
+                ]
+              },
+              {
+                "title": "Wedding of Queen Victoria and Prince Albert",
+                "description": "1840 British royal wedding",
+                "url": "https://en.wikipedia.org/wiki/Wedding_of_Queen_Victoria_and_Prince_Albert",
+                "lead": "The wedding of Queen Victoria of the United Kingdom and Prince Albert of Saxe-Coburg and Gotha (later Prince Consort) took place on 10 February 1840 at the Chapel Royal, St James's Palace, in London. The marriage united the young British sovereign with her German-born first cousin, strengthening dynastic ties within Europe’s network of royal families. As the reigning monarch, Victoria played a central role in shaping the ceremony, including the decision to wear a white satin gown trimmed with lace hand-made in Honiton and Beer, Devon, a choice that helped popularize the white wedding dress in Western bridal fashion.\nThe event attracted widespread public interest and was celebrated as a symbol of stability early in Victoria’s reign. Albert went on to become one of the most influential royal consorts in British history, supporting the queen in matters of governance, science, education, and the arts. Their partnership produced nine children whose marriages further interconnected the royal houses of Europe, contributing to Victoria’s later reputation as the “grandmother of Europe.” The wedding and subsequent marriage had lasting cultural and political significance, shaping perceptions […truncated]",
+                "matched_section": null,
+                "section_url": null,
+                "section_content": null,
+                "sections": [
+                  "Marriage",
+                  "Wedding dress",
+                  "Guests",
+                  "Bride's family",
+                  "Groom's family",
+                  "Bridesmaids"
+                ]
+              },
+              {
+                "title": "Princess Victoria of Hesse and by Rhine",
+                "description": "Marchioness of Milford Haven (1863–1950)",
+                "url": "https://en.wikipedia.org/wiki/Princess_Victoria_of_Hesse_and_by_Rhine",
+                "lead": "Princess Victoria of Hesse and by Rhine (5 April 1863 – 24 September 1950),  later Princess Louis of Battenberg and then Victoria Mountbatten, Marchioness of Milford Haven, was the eldest daughter of Louis IV, Grand Duke of Hesse and by Rhine, and Princess Alice of the United Kingdom.\nVictoria was born at Windsor Castle in the presence of her namesake grandmother, Queen Victoria. She was raised in Germany and England. Her mother died while Victoria and her siblings were still young, placing her in an early position of responsibility within the family. Despite her father's disapproval, she married his morganatic first cousin, Prince Louis of Battenberg, an officer in the British Royal Navy. Victoria lived in various parts of Europe during her husband's naval career and through visits to her many royal relations. She was regarded by her family as liberal in outlook, straightforward, practical, and intelligent. The couple had four children: Alice, Louise, George, and Louis.\nDuring World War I, Victoria and her husband abandoned their German titles and adopted the surname Mountbatten, an anglicised version of the German \"Battenberg\". Two of her sisters – Elisabeth and Alix, who had mar […truncated]",
+                "matched_section": null,
+                "section_url": null,
+                "section_content": null,
+                "sections": [
+                  "Early life",
+                  "Marriage and family",
+                  "Later life and death",
+                  "Legacy",
+                  "Honours",
+                  "Ancestry"
+                ]
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "turn": 1,
+      "stop_reason": "end_turn",
+      "usage": {
+        "cache_creation": {
+          "ephemeral_1h_input_tokens": 0,
+          "ephemeral_5m_input_tokens": 8836
+        },
+        "cache_creation_input_tokens": 8836,
+        "cache_read_input_tokens": 2165,
+        "inference_geo": "global",
+        "input_tokens": 1,
+        "output_tokens": 385,
+        "server_tool_use": null,
+        "service_tier": "standard"
+      },
+      "content": [
+        {
+          "citations": null,
+          "text": "I have both facts verified.\n\n## Answer\n\n**Prince Albert of Saxe-Coburg and Gotha** was the husband of Queen Victoria, the British monarch for whom Lake Victoria — Africa's largest lake by area — is named.\n\n- Lake Victoria is \"Africa's largest lake by area\" and \"was renamed after Queen Victoria by the explorer John Hanning Speke, the first Briton to document it in 1858.\" [Lake Victoria — Names](https://en.wikipedia.org/wiki/Lake_Victoria#Names)\n- Queen Victoria's \"prince consort, Albert of Saxe-Coburg and Gotha (26 August 1819 – 14 December 1861)... In 1840, shortly after becoming Queen of the United Kingdom, Victoria married Albert.\" [Descendants of Queen Victoria](https://en.wikipedia.org/wiki/Descendants_of_Queen_Victoria)\n\n## Sources\n- https://en.wikipedia.org/wiki/Lake_Victoria#Names\n- https://en.wikipedia.org/wiki/Descendants_of_Queen_Victoria",
+          "type": "text"
+        }
+      ],
+      "tool_results": null
+    }
+  ],
+  "trajectory_path": "/Users/bwh/workdir/git-box/ant-prompt-takehome/trajectories/20260504-012153-who-was-the-husband-of-the-british-monarch-for-whom-the-larg.json"
+}

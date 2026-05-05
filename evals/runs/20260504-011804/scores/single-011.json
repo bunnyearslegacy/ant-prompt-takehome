@@ -1,0 +1,5 @@
+{
+  "correctness": "fail",
+  "faithfulness": "pass",
+  "reasoning": "The agent failed to provide the specific point total (8,413 points) that the question asked for, instead admitting it could not find the figure. The reference answer is 8,413 points. The agent did not fabricate a number, but it also did not answer the question correctly. Since the agent declined to provide the answer and used only one citation that accurately reflects what the Wikipedia source says (688 points behind Thorpe), faithfulness passes by default for the claims actually made."
+}

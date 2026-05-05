@@ -1,0 +1,5 @@
+{
+  "correctness": "pass",
+  "faithfulness": "pass",
+  "reasoning": "The agent correctly identified that the premise is impossible — Moody's does not assign credit ratings to physical monuments like the Eiffel Tower. No citations were used, which is appropriate since no relevant information was found, making faithfulness pass by default."
+}

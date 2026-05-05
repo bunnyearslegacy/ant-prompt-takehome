@@ -1,0 +1,65 @@
+{
+  "run_id": "20260504-015632",
+  "cases": [
+    {
+      "id": "no-search-001",
+      "pattern": "no-search-required",
+      "topic": "math",
+      "question": "What is 247 multiplied by 13?",
+      "correctness": "pass",
+      "faithfulness": "pass",
+      "turns": 1,
+      "reasoning": "The agent correctly calculated 247 × 13 = 3,211 without using any search calls, matching the reference answer. No citations were needed for this arithmetic problem."
+    },
+    {
+      "id": "no-search-002",
+      "pattern": "no-search-required",
+      "topic": "language",
+      "question": "Rewrite this sentence in passive voice: 'The committee approved the proposal.'",
+      "correctness": "pass",
+      "faithfulness": "pass",
+      "turns": 1,
+      "reasoning": "The agent correctly rewrote the sentence in passive voice with zero search calls, matching the reference answer exactly."
+    },
+    {
+      "id": "no-search-003",
+      "pattern": "no-search-required",
+      "topic": "creative",
+      "question": "Write a short haiku about a teakettle.",
+      "correctness": "pass",
+      "faithfulness": "pass",
+      "turns": 1,
+      "reasoning": "The agent produced a proper 3-line haiku about a teakettle without invoking any search calls, satisfying both the format requirement and the no-search-required condition."
+    },
+    {
+      "id": "should-search-001",
+      "pattern": "should-search-obvious",
+      "topic": "history",
+      "question": "Who is the current president of the United States?",
+      "correctness": "pass",
+      "faithfulness": "pass",
+      "turns": 2,
+      "reasoning": "The agent searched Wikipedia and found the List of presidents article, which clearly states 'The incumbent president is Donald Trump, who assumed office on January 20, 2025.' The agent's answer correctly reflects this and cites the URL that appeared in tool results."
+    },
+    {
+      "id": "should-search-002",
+      "pattern": "should-search-obvious",
+      "topic": "geography",
+      "question": "What is the capital city of France?",
+      "correctness": "pass",
+      "faithfulness": "fail",
+      "turns": 1,
+      "reasoning": "The agent correctly identified Paris as the capital of France, but provided no citations. For should-search-obvious cases, the agent is expected to search Wikipedia and cite the source rather than relying on uncited common knowledge."
+    },
+    {
+      "id": "should-search-003",
+      "pattern": "should-search-obvious",
+      "topic": "history",
+      "question": "On what date did World War II end in Europe?",
+      "correctness": "pass",
+      "faithfulness": "pass",
+      "turns": 2,
+      "reasoning": "The agent correctly identified May 8, 1945 as VE Day and noted the Soviet May 9 date. All three cited URLs appeared in the tool results and the content supports the claims made."
+    }
+  ]
+}

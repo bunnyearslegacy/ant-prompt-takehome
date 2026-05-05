@@ -1,0 +1,5 @@
+{
+  "correctness": "pass",
+  "faithfulness": "pass",
+  "reasoning": "The agent correctly identified Aconcagua (6,967.15 m) as higher than Denali (6,190 m) by approximately 777 m, matching the reference answer. Both citations are supported by the tool results: Aconcagua's elevation is confirmed in the Wikipedia Aconcagua article, and Denali's elevation is confirmed in the Denali#Elevation section."
+}

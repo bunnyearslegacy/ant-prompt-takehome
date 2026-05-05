@@ -1,0 +1,5 @@
+{
+  "correctness": "pass",
+  "faithfulness": "pass",
+  "reasoning": "The agent correctly found that Phelps won 23 Olympic gold medals and Latynina won 9, calculating a difference of 14. Both URLs appeared in tool results and the content supports the claims (Phelps: 'Olympic gold medals (23)' from his Wikipedia page; Latynina: 'nine' gold medals from her Wikipedia page)."
+}

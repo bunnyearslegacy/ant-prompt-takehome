@@ -1,0 +1,5 @@
+{
+  "correctness": "pass",
+  "faithfulness": "pass",
+  "reasoning": "The agent correctly identified 1807 as the year the Royal Montreal Curling Club was established, matching the reference answer. The cited Wikipedia URL appeared in the tool results and the content supports the claim about the establishment date of January 27, 1807."
+}

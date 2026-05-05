@@ -1,0 +1,5 @@
+{
+  "correctness": "pass",
+  "faithfulness": "fail",
+  "reasoning": "The agent correctly identified Paris as the capital of France, but provided no citations. For should-search-obvious cases, the agent is expected to search Wikipedia and cite the source rather than relying on uncited common knowledge."
+}

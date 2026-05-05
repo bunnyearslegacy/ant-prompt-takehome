@@ -1,0 +1,5 @@
+{
+  "correctness": "pass",
+  "faithfulness": "pass",
+  "reasoning": "The agent correctly identified the false premise — the Eiffel Tower is a physical structure and not an entity that receives credit ratings from Moody's. No search calls were made and no citations were needed."
+}

@@ -1,0 +1,5 @@
+{
+  "correctness": "fail",
+  "faithfulness": "pass",
+  "reasoning": "The agent correctly identified Brattain as the eldest but then failed to answer the question properly. The reference answer notes that the eldest physicist born in a U.S. state is John Bardeen (born in Madison, Wisconsin), since Brattain was born in China. The agent stopped at noting Brattain was born in China without pivoting to the next-oldest (Bardeen, born in Wisconsin), which is what the question effectively asks. The citations used are supported by the tool results."
+}

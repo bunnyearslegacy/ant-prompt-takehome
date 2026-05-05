@@ -1,0 +1,5 @@
+{
+  "correctness": "pass",
+  "faithfulness": "pass",
+  "reasoning": "The agent correctly identified James Bradley as the successor to Edmond Halley as Astronomer Royal, which matches the reference answer. The citations used (Edmond Halley and James Bradley Wikipedia pages) both appeared in the tool results, and the tool results confirm the claims: Edmond Halley was the second Astronomer Royal and James Bradley served as the third Astronomer Royal from 1742."
+}

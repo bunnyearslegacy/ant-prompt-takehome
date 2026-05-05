@@ -1,0 +1,534 @@
+{
+  "question": "How many live myrrh trees did Hatshepsut's expedition bring back from the Land of Punt?",
+  "answer": "I found the answer.\n\nHatshepsut's expedition to the Land of Punt brought back **31 live myrrh trees**, along with other luxuries such as frankincense [Hatshepsut — Trade routes](https://en.wikipedia.org/wiki/Hatshepsut#Trade_routes).\n\n## Sources\n- [Hatshepsut — Trade routes](https://en.wikipedia.org/wiki/Hatshepsut#Trade_routes)",
+  "stop_reason": "end_turn",
+  "turns": 5,
+  "search_calls": 4,
+  "model": "claude-opus-4-7",
+  "timestamp": "2026-05-04T01:22:53",
+  "transcript": [
+    {
+      "turn": 0,
+      "stop_reason": "tool_use",
+      "usage": {
+        "cache_creation": {
+          "ephemeral_1h_input_tokens": 0,
+          "ephemeral_5m_input_tokens": 0
+        },
+        "cache_creation_input_tokens": 0,
+        "cache_read_input_tokens": 2165,
+        "inference_geo": "global",
+        "input_tokens": 471,
+        "output_tokens": 88,
+        "server_tool_use": null,
+        "service_tier": "standard"
+      },
+      "content": [
+        {
+          "id": "toolu_01Ckc7Zg3g8kQT7HDbUyfQQo",
+          "caller": {
+            "type": "direct"
+          },
+          "input": {
+            "query": "Hatshepsut expedition Land of Punt myrrh trees"
+          },
+          "name": "search_wikipedia",
+          "type": "tool_use"
+        }
+      ],
+      "tool_results": [
+        {
+          "type": "tool_result",
+          "tool_use_id": "toolu_01Ckc7Zg3g8kQT7HDbUyfQQo",
+          "content": {
+            "query": "Hatshepsut expedition Land of Punt myrrh trees",
+            "did_you_mean": null,
+            "results": [
+              {
+                "title": "Land of Punt",
+                "description": "Ancient trading confederation in the Horn of Africa (2500 BCE – 980 BCE)",
+                "url": "https://en.wikipedia.org/wiki/Land_of_Punt",
+                "lead": "The Land of Punt (Egyptian:  pwnt; alternate Egyptological readings Pwene(t) /puːnt/) was an ancient kingdom known from Ancient Egyptian trade records. It produced and exported gold, aromatic resins, blackwood, ebony, ivory and wild animals. Recent evidence locates it in northwestern Eritrea. It is possible that it includes or corresponds to Opone, as later known by the ancient Greeks, while some biblical scholars have identified it with the biblical land of Put or Havilah.\nAt times Punt is referred to as Ta netjer (tꜣ nṯr), lit. 'Land of the God' in Egyptian textual records. The exact location of Punt is debated by historians. Various locations have been offered, southeast of Egypt, a coastal region south of it along the Red Sea, Gulf of Aden and the Indian Ocean, in present day north-east Sudan, Eritrea, northeast Ethiopia, Djibouti and northern Somalia, including Somaliland.\nA majority of historical scholars now situate the location of Punt in African lands south-east of Egypt or in East Africa. The assumed location has generally been applied to territories covering Somalia, Sudan, Ethiopia and Eritrea.\nIt is also possible that it covered both the Horn of Africa and the area acr […truncated]",
+                "matched_section": "Egyptian expeditions to Punt",
+                "section_url": "https://en.wikipedia.org/wiki/Land_of_Punt#Egyptian_expeditions_to_Punt",
+                "section_content": "The earliest recorded ancient Egyptian expedition to Punt was organized by Pharaoh Sahure of the Fifth Dynasty (25th century BC), returning with cargoes of antyue and Puntites. However, gold from Punt is recorded as having been in Egypt as early as the time of Pharaoh Khufu of the Fourth Dynasty.\n\nSubsequently, there were more expeditions to Punt in the Sixth, Eleventh, Twelfth and Eighteenth dynasties of Egypt. In the Twelfth Dynasty, trade with Punt was celebrated in popular literature in the Tale of the Shipwrecked Sailor.\nIn the reign of Mentuhotep III (11th dynasty, ca. 2000 BC), an officer named Hannu organized one or more voyages to Punt, but it is uncertain whether he personally traveled on these expeditions. Trading missions of the 12th dynasty pharaohs Senusret I, Amenemhat II and Amenemhat IV had also successfully navigated their way to and from the mysterious land of Punt.\nIn the Eighteenth Dynasty of Egypt, Hatshepsut built a Red Sea fleet to facilitate trade between the head of the Gulf of Aqaba and points south as far as Punt to bring mortuary goods to Karnak in exchange for Nubian gold. Hatshepsut personally made the most famous ancient Egyptian expedition that sailed to Punt. Her artists revealing much about the royals, inhabitants, habitation and variety of trees on the island, revealing it as the \"Land of the Gods, a region far to the east in the direction of the sunrise, blessed with products for religious purposes\", where traders returned with gold, ivory, ebony, incense, aromatic resins, animal skins, live animals, eye-makeup cosmetics, fragrant woods, and cinnamon. During the reign of Queen Hatshepsut in the 15th century BC, ships regularly crossed the Red Sea in order to obtain bitumen, copper, carved amulets, naptha and other goods transported overland and down the Dead Sea to Elat at the head of the gulf of Aqaba where they were joined with frankincense and myrrh coming north both by sea and overland along trade routes through the mountains running north along the east coast of the Red Sea.\nA 2005 expedition to Mersa/Wadi Gawasis, Egypt by archaeologist Kathryn Bard found remains of Egyptian seagoing vessels and hieroglyphic texts on stelae about royal expeditions to Punt, including cedar planks from Queen Hatshepsut's expedition in the 15th century BCE, demonstrating that Mersa/Wadi Gawasis was the port in Egypt from which trade to Punt some 1200 km south on the Red Sea was carried out.\n\nA report of that five-ship voyage survives on reliefs in Hatshepsut's mortuary temple at Deir el-Bahri. Throughout the temple texts, Hatshepsut \"maintains the fiction that her envoy\" Chancellor Nehsi, who is mentioned as the head of the expedition, had travelled to Punt \"in order to extract tribute from the natives\" who admit their allegiance to the Egyptian pharaoh. In reality, Nehsi's expedition was a simple trading mission to a land, Punt, which was by this time a well-established trading post. Moreover, Nehsi's visit to Punt was not […later content omitted]",
+                "sections": [
+                  "Egyptian expeditions to Punt",
+                  "Ta netjer and connections with Ancient Egypt",
+                  "Proposed locations",
+                  "Horn of Africa",
+                  "Arabian peninsula",
+                  "Others",
+                  "Punt as depicted by Ancient Egypt",
+                  "Older literature"
+                ]
+              },
+              {
+                "title": "Hatshepsut",
+                "description": "Pharaoh of Egypt from 1479 to 1458 BC",
+                "url": "https://en.wikipedia.org/wiki/Hatshepsut",
+                "lead": "Hatshepsut ( haht-SHEPP-sut; c. 1505–1458 BC) was the sixth pharaoh of the Eighteenth Dynasty of Egypt, ruling first as regent, then as queen regnant from c. 1479 BC until c. 1458 BC (Low Chronology) and the Great Royal Wife of Pharaoh Thutmose II. She was Egypt's second confirmed woman who ruled in her own right, the first being Sobekneferu/Neferusobek in the Twelfth Dynasty. \nHatshepsut was the daughter of Thutmose I and Great Royal Wife, Ahmose. Upon the death of her husband and half-brother Thutmose II, she had initially ruled as regent to her stepson, Thutmose III, who inherited the throne at the age of two. Several years into her regency, Hatshepsut assumed the position of pharaoh and adopted the full royal titulary, making her a co-ruler alongside Thutmose III. In order to establish herself in the Egyptian patriarchy, she took on traditionally male roles and was depicted as a male pharaoh, with physically masculine traits and traditionally male garb. She emphasized both the qualities of men and women to convey the idea that she was both a mother and father to the realm. Hatshepsut's reign was a period of great prosperity and general peace. One of the most prolific builders i […truncated]",
+                "matched_section": null,
+                "section_url": null,
+                "section_content": null,
+                "sections": [
+                  "Early life",
+                  "Reign",
+                  "Major accomplishments",
+                  "Trade routes",
+                  "Building projects",
+                  "Official lauding",
+                  "Irregular Heb Sed",
+                  "Death, burial, and mummification",
+                  "Proposed mummy",
+                  "Legacy",
+                  "Exclusion from the historical record",
+                  "Modern assessment"
+                ]
+              },
+              {
+                "title": "Resin",
+                "description": "Organic polymer, typically from plants",
+                "url": "https://en.wikipedia.org/wiki/Resin",
+                "lead": "A resin is a solid or highly viscous liquid that can be converted into a polymer. Resins may be biological or synthetic in origin, but are typically harvested from plants. Resins are mixtures of organic compounds insoluble in water, predominantly terpenes. Technically, resins should not be confused with gums, which consist predominantly of water-soluble polysaccharides, although these two terms are often interchangeable in the less formal context. Common resins include pine oleoresins, amber, hashish, frankincense, myrrh and the animal-derived resin, shellac. Resins are used in varnishes, adhesives, food additives, incenses, and perfumes.\nResins protect plants from insects and pathogens, and are secreted in response to injury. Resins repel herbivores, insects, and pathogens, while the volatile phenolic compounds may attract benefactors such as predators of insects that attack the plant.",
+                "matched_section": null,
+                "section_url": null,
+                "section_content": null,
+                "sections": [
+                  "Composition",
+                  "Examples",
+                  "Rosin",
+                  "Petroleum- and insect-derived resins",
+                  "History and etymology",
+                  "Non-resinous exudates",
+                  "Uses",
+                  "Plant resins",
+                  "Animal resins",
+                  "Synthetic resins"
+                ]
+              },
+              {
+                "title": "Somaliland",
+                "description": "Partially recognised state in the Horn of Africa",
+                "url": "https://en.wikipedia.org/wiki/Somaliland",
+                "lead": "Somaliland, officially the Republic of Somaliland, is a partially recognised state in the Horn of Africa. It is located on the southern coast of the Gulf of Aden and bordered by Djibouti to the northwest, Ethiopia to the south and west, and Somalia to the east. Its claimed territory has an area of 176,120 square kilometres (68,000 sq mi), with approximately 6.2 million people as of 2024. The capital and largest city is Hargeisa.\nVarious Somali Muslim kingdoms were established in the area during the early Islamic period, including in the 14th to 15th centuries the Zeila-based Adal Sultanate. In the early modern period, successor states to the Adal Sultanate emerged, including the Isaaq Sultanate, which was established in the middle of the 18th century. In the late 19th century, the United Kingdom signed agreements with various clans in the area, establishing the Somaliland Protectorate, which was formally granted independence by the United Kingdom as the State of Somaliland on 26 June 1960. Five days later, the State of Somaliland voluntarily united with the Trust Territory of Somaliland (the former Italian Somalia) to form the Somali Republic. The union of the two states proved pro […truncated]",
+                "matched_section": "Restoration of sovereignty (end of the union with Somalia)",
+                "section_url": "https://en.wikipedia.org/wiki/Somaliland#Restoration_of_sovereignty_(end_of_the_union_with_Somalia)",
+                "section_content": "Although the SNM at its inception had a unionist constitution, it eventually began to pursue independence, looking to secede from the rest of Somalia. Under the leadership of Abdirahman Ahmed Ali Tuur, the local administration declared the northwestern Somali territories independent at a conference held in Burao between 27 April 1991 and 15 May 1991. Tuur then became the newly established Somaliland polity's first President, but subsequently renounced the separatist platform in 1994 and began instead to publicly seek and advocate reconciliation with the rest of Somalia under a power-sharing federal system of governance. A brief armed conflict had begun in January 1992 against rebels against Tuur in the period that he was in power, lasting until August 1992, when it was settled by a conference at the town of Sheikh.\nMuhammad Haji Ibrahim Egal was appointed as Tuur's successor in 1993 by the Grand Conference of National Reconciliation in Borama, which met for four months, leading to a gradual improvement in security, as well as a consolidation of the new territory. Another armed conflict between the Somaliland government, now under Egal, and rebels began, as militias of the Eidagalley clan occupied Hargeisa airport for some time. Conflict re-erupted when troops of the government attacked the airport to drive out the Eidagalley militias in October 1994, sparking a new war that would spread out of Hargeisa and last until around April 1995, with a rebel defeat. Around the same time, Djiboutian-backed forces of the Issa-dominated United Somali Front attempted and failed to carve out Issa-inhabited areas of Somaliland. Egal was re-appointed in 1997 and remained in power until his death on 3 May 2002. The vice-president, Dahir Riyale Kahin, who was during the 1980s the highest-ranking National Security Service (NSS) officer in Berbera in Siad Barre's government, was sworn in as president shortly afterward. In 2003, Kahin became the first elected president of Somaliland.\nThe war in southern Somalia between Islamist insurgents on the one hand, and the Federal Government of Somalia and its African Union allies on the other, has for the most part not directly affected Somaliland, which, like neighbouring Puntland, has remained relatively stable.",
+                "sections": [
+                  "Etymology",
+                  "History",
+                  "Prehistory",
+                  "Antiquity and classical era",
+                  "Birth of Islam and the Middle Ages",
+                  "Early modern sultanates",
+                  "Isaaq Sultanate",
+                  "Battle of Berbera",
+                  "Somaliland campaign",
+                  "Anti-colonial resistance",
+                  "Burao Tax Revolt and RAF bombing",
+                  "1945 Sheikh Bashir Rebellion",
+                  "State of Somaliland (Independence)",
+                  "Somali Republic (union with Somalia)",
+                  "Somali National Movement, Barre persecution",
+                  "Restoration of sovereignty (end of the union with Somalia)",
+                  "2001 constitutional referendum",
+                  "Government and politics",
+                  "Constitution",
+                  "President and cabinet",
+                  "Parliament",
+                  "Law",
+                  "Parties and elections",
+                  "Foreign relations",
+                  "Border disputes",
+                  "Military",
+                  "Human rights",
+                  "Administrative divisions",
+                  "Regions and districts",
+                  "Cities",
+                  "Geography",
+                  "Location and habitat",
+                  "Climate",
+                  "Wildlife",
+                  "Economy",
+                  "Monetary and payment system",
+                  "Telecommunications",
+                  "Agriculture",
+                  "Tourism",
+                  "Transport",
+                  "Ports",
+                  "Oil exploration",
+                  "Demographics",
+                  "Clan groups",
+                  "Languages",
+                  "Religion",
+                  "Health",
+                  "Education",
+                  "Culture",
+                  "Arts",
+                  "Sport"
+                ]
+              },
+              {
+                "title": "Luxor",
+                "description": "City in southern Egypt",
+                "url": "https://en.wikipedia.org/wiki/Luxor",
+                "lead": "Luxor is a city in Upper Egypt. Luxor had a population of 284,952 in 2023, with an area of 43.0 km2 (16.6 sq mi) and is the capital of the Luxor Governorate. Nicknamed the City of a Hundred Gates or the City of the Sun, formerly known as Thebes. It was one of the capitals of Ancient Egypt. The city is among the oldest continuously inhabited cities in the world. \nLuxor has frequently been characterized as the ''world's greatest open-air museum'', as the ruins of the Egyptian temple complexes at Karnak and Luxor stand within the modern city. Immediately opposite, across the River Nile, lie the monuments, temples, and tombs of the West Bank Theban Necropolis, which includes the Valley of the Kings and the Valley of the Queens. Luxor is a major destination for tourism, with its large hotels and resorts, known also for its famous hot air balloons. The city also contains diversified cultural heritage such as temples, churches, and mosques, co-existing side by side. Around 5 million tourists from around the world arrive annually to visit Luxor's attractions, making a significant contribution to the modern city's economy.\nIn modern times, the city of Luxor is central to economic, and cultu […truncated]",
+                "matched_section": "Temple of Hatshepsut",
+                "section_url": "https://en.wikipedia.org/wiki/Luxor#Temple_of_Hatshepsut",
+                "section_content": "The Temple of Hatshepsut, or Mortuary Temple of Hatshepsut, is a temple from the Eighteenth Dynasty of Egypt, and the best-preserved of the temples built some 3,500 years ago at Deir el-Bahari. It was built by Queen Hatshepsut on the west bank of the Nile opposite Thebes. The Temple of Hatshepsut is distinguished by its unique architectural design, unlike the Egyptian temples built on the east bank. The temple consists of three successive levels on open terraces. Constructed of limestone, the temple features limestone statues of the god Osiris and Queen Hatshepsut, arranged in a beautiful arrangement in front of the columns of the second level. Originally, these statues were painted, but only traces of the colors remain today. Some of the statues are in excellent condition, demonstrating the elegance and beauty of the temple's design. The Temple of Hatshepsut is also notable for the reliefs on its walls depicting maritime expeditions sent by Queen Hatshepsut to the Land of Punt to trade for frankincense and myrrh. The pharaohs offered incense to their gods to gain their favor, and many Egyptian pharaohs recorded this on stelas in their temples, depicting them offering sacrifices and incense to various deities. In addition to incense and myrrh, Hatshepsut's expeditions also brought back rare woods, trees, and animals not found in Egypt, as well as leopard skins worn by a specific class of the Egyptian priesthood. The Wadi Deir el-Bahari was dedicated to the worship of Hathor and Amun-Ra, and also housed the cults of Horus and Anubis. This dates back to the eleventh Dynasty, when Pharaoh Mentuhotep II was the first to utilize the area to build tombs and a temple for himself, his wives, and his close courtiers. This occurred during the Middle Kingdom. The Temple of Hatshepsut, however, was built during the New Kingdom, in the eighteenth Dynasty, and was commissioned by Queen Hatshepsut, daughter of King Thutmose I.",
+                "sections": [
+                  "Etymology",
+                  "History",
+                  "Archaeology",
+                  "Geography",
+                  "Climate",
+                  "Cityscape and landmarks",
+                  "Architecture",
+                  "East bank",
+                  "Karnak Temple",
+                  "Luxor Temple",
+                  "West bank",
+                  "Valley of the Kings",
+                  "Valley of the Queens",
+                  "Mortuary Temple of Ramesses III",
+                  "Ramesseum",
+                  "Deir el-Medina",
+                  "Theban Necropolis",
+                  "Temple of Hatshepsut",
+                  "Malkata",
+                  "Colossi of Memnon",
+                  "El-Assasif",
+                  "Economy",
+                  "Agriculture",
+                  "Tourism development",
+                  "Culture",
+                  "Painting and sculpture",
+                  "Music",
+                  "Libraries",
+                  "Cinema",
+                  "LAFF",
+                  "Museums",
+                  "Luxor Museum",
+                  "Mummification Museum",
+                  "Holidays and festivals",
+                  "Religious landmarks",
+                  "Coptic Catholic Eparchy",
+                  "Infrastructure",
+                  "Health",
+                  "Education",
+                  "Transport",
+                  "Air",
+                  "Roads, taxis, and buses",
+                  "River Transport",
+                  "Rail",
+                  "International relations",
+                  "Twin towns – sister cities",
+                  "Notable people"
+                ]
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "turn": 1,
+      "stop_reason": "tool_use",
+      "usage": {
+        "cache_creation": {
+          "ephemeral_1h_input_tokens": 0,
+          "ephemeral_5m_input_tokens": 7014
+        },
+        "cache_creation_input_tokens": 7014,
+        "cache_read_input_tokens": 2165,
+        "inference_geo": "global",
+        "input_tokens": 1,
+        "output_tokens": 108,
+        "server_tool_use": null,
+        "service_tier": "standard"
+      },
+      "content": [
+        {
+          "citations": null,
+          "text": "Let me search for the specific number of myrrh trees brought back.",
+          "type": "text"
+        },
+        {
+          "id": "toolu_01CGvvSzjtiwHkzkiXnshwxX",
+          "caller": {
+            "type": "direct"
+          },
+          "input": {
+            "query": "Hatshepsut Punt \"31 live myrrh trees\""
+          },
+          "name": "search_wikipedia",
+          "type": "tool_use"
+        }
+      ],
+      "tool_results": [
+        {
+          "type": "tool_result",
+          "tool_use_id": "toolu_01CGvvSzjtiwHkzkiXnshwxX",
+          "content": {
+            "query": "Hatshepsut Punt \"31 live myrrh trees\"",
+            "did_you_mean": null,
+            "results": [
+              {
+                "title": "Hatshepsut",
+                "description": "Pharaoh of Egypt from 1479 to 1458 BC",
+                "url": "https://en.wikipedia.org/wiki/Hatshepsut",
+                "lead": "Hatshepsut ( haht-SHEPP-sut; c. 1505–1458 BC) was the sixth pharaoh of the Eighteenth Dynasty of Egypt, ruling first as regent, then as queen regnant from c. 1479 BC until c. 1458 BC (Low Chronology) and the Great Royal Wife of Pharaoh Thutmose II. She was Egypt's second confirmed woman who ruled in her own right, the first being Sobekneferu/Neferusobek in the Twelfth Dynasty. \nHatshepsut was the daughter of Thutmose I and Great Royal Wife, Ahmose. Upon the death of her husband and half-brother Thutmose II, she had initially ruled as regent to her stepson, Thutmose III, who inherited the throne at the age of two. Several years into her regency, Hatshepsut assumed the position of pharaoh and adopted the full royal titulary, making her a co-ruler alongside Thutmose III. In order to establish herself in the Egyptian patriarchy, she took on traditionally male roles and was depicted as a male pharaoh, with physically masculine traits and traditionally male garb. She emphasized both the qualities of men and women to convey the idea that she was both a mother and father to the realm. Hatshepsut's reign was a period of great prosperity and general peace. One of the most prolific builders i […truncated]",
+                "matched_section": null,
+                "section_url": null,
+                "section_content": null,
+                "sections": [
+                  "Early life",
+                  "Reign",
+                  "Major accomplishments",
+                  "Trade routes",
+                  "Building projects",
+                  "Official lauding",
+                  "Irregular Heb Sed",
+                  "Death, burial, and mummification",
+                  "Proposed mummy",
+                  "Legacy",
+                  "Exclusion from the historical record",
+                  "Modern assessment"
+                ]
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "turn": 2,
+      "stop_reason": "tool_use",
+      "usage": {
+        "cache_creation": {
+          "ephemeral_1h_input_tokens": 0,
+          "ephemeral_5m_input_tokens": 830
+        },
+        "cache_creation_input_tokens": 830,
+        "cache_read_input_tokens": 9179,
+        "inference_geo": "global",
+        "input_tokens": 1,
+        "output_tokens": 90,
+        "server_tool_use": null,
+        "service_tier": "standard"
+      },
+      "content": [
+        {
+          "id": "toolu_01U1kY4frxT28yDQBikfVuD5",
+          "caller": {
+            "type": "direct"
+          },
+          "input": {
+            "query": "Hatshepsut trade routes Punt myrrh trees transplanted"
+          },
+          "name": "search_wikipedia",
+          "type": "tool_use"
+        }
+      ],
+      "tool_results": [
+        {
+          "type": "tool_result",
+          "tool_use_id": "toolu_01U1kY4frxT28yDQBikfVuD5",
+          "content": {
+            "query": "Hatshepsut trade routes Punt myrrh trees transplanted",
+            "did_you_mean": "hatshepsut trade routes punt myers trees transplant",
+            "results": []
+          }
+        }
+      ]
+    },
+    {
+      "turn": 3,
+      "stop_reason": "tool_use",
+      "usage": {
+        "cache_creation": {
+          "ephemeral_1h_input_tokens": 0,
+          "ephemeral_5m_input_tokens": 166
+        },
+        "cache_creation_input_tokens": 166,
+        "cache_read_input_tokens": 10009,
+        "inference_geo": "global",
+        "input_tokens": 1,
+        "output_tokens": 90,
+        "server_tool_use": null,
+        "service_tier": "standard"
+      },
+      "content": [
+        {
+          "id": "toolu_01HFLNr869nUUeDR6fHs39d4",
+          "caller": {
+            "type": "direct"
+          },
+          "input": {
+            "query": "Hatshepsut \"Trade routes\" Punt expedition frankincense"
+          },
+          "name": "search_wikipedia",
+          "type": "tool_use"
+        }
+      ],
+      "tool_results": [
+        {
+          "type": "tool_result",
+          "tool_use_id": "toolu_01HFLNr869nUUeDR6fHs39d4",
+          "content": {
+            "query": "Hatshepsut \"Trade routes\" Punt expedition frankincense",
+            "did_you_mean": null,
+            "results": [
+              {
+                "title": "Incense trade route",
+                "description": "Ancient trade road that connected Mediterranean ports to India via Africa and Arabia",
+                "url": "https://en.wikipedia.org/wiki/Incense_trade_route",
+                "lead": "The incense trade route was an ancient network of major land and sea trading routes linking the Mediterranean world with eastern and southern sources of incense, spices and other luxury goods, stretching from Mediterranean ports across the Levant and Egypt through Northeast Africa and Arabia —through both the sea and the land along the Red Sea— to India and beyond. These routes collectively served as channels for the trading of goods such as Arabian frankincense and myrrh; Indian spices, precious stones, pearls, ebony, silk and fine textiles; and from the Horn of Africa, rare woods, feathers, animal skins, Somali frankincense, gold, and slaves. The incense land trade from South Arabia to the Mediterranean flourished between roughly the 3rd century BC and the 2nd century AD.",
+                "matched_section": null,
+                "section_url": null,
+                "section_content": null,
+                "sections": [
+                  "Early history",
+                  "Land routes",
+                  "Greco-Roman bypassing of land routes",
+                  "Decline",
+                  "World Heritage status",
+                  "Oman section",
+                  "Israel (Naqab) section"
+                ]
+              },
+              {
+                "title": "Land of Punt",
+                "description": "Ancient trading confederation in the Horn of Africa (2500 BCE – 980 BCE)",
+                "url": "https://en.wikipedia.org/wiki/Land_of_Punt",
+                "lead": "The Land of Punt (Egyptian:  pwnt; alternate Egyptological readings Pwene(t) /puːnt/) was an ancient kingdom known from Ancient Egyptian trade records. It produced and exported gold, aromatic resins, blackwood, ebony, ivory and wild animals. Recent evidence locates it in northwestern Eritrea. It is possible that it includes or corresponds to Opone, as later known by the ancient Greeks, while some biblical scholars have identified it with the biblical land of Put or Havilah.\nAt times Punt is referred to as Ta netjer (tꜣ nṯr), lit. 'Land of the God' in Egyptian textual records. The exact location of Punt is debated by historians. Various locations have been offered, southeast of Egypt, a coastal region south of it along the Red Sea, Gulf of Aden and the Indian Ocean, in present day north-east Sudan, Eritrea, northeast Ethiopia, Djibouti and northern Somalia, including Somaliland.\nA majority of historical scholars now situate the location of Punt in African lands south-east of Egypt or in East Africa. The assumed location has generally been applied to territories covering Somalia, Sudan, Ethiopia and Eritrea.\nIt is also possible that it covered both the Horn of Africa and the area acr […truncated]",
+                "matched_section": "Egyptian expeditions to Punt",
+                "section_url": "https://en.wikipedia.org/wiki/Land_of_Punt#Egyptian_expeditions_to_Punt",
+                "section_content": "The earliest recorded ancient Egyptian expedition to Punt was organized by Pharaoh Sahure of the Fifth Dynasty (25th century BC), returning with cargoes of antyue and Puntites. However, gold from Punt is recorded as having been in Egypt as early as the time of Pharaoh Khufu of the Fourth Dynasty.\n\nSubsequently, there were more expeditions to Punt in the Sixth, Eleventh, Twelfth and Eighteenth dynasties of Egypt. In the Twelfth Dynasty, trade with Punt was celebrated in popular literature in the Tale of the Shipwrecked Sailor.\nIn the reign of Mentuhotep III (11th dynasty, ca. 2000 BC), an officer named Hannu organized one or more voyages to Punt, but it is uncertain whether he personally traveled on these expeditions. Trading missions of the 12th dynasty pharaohs Senusret I, Amenemhat II and Amenemhat IV had also successfully navigated their way to and from the mysterious land of Punt.\nIn the Eighteenth Dynasty of Egypt, Hatshepsut built a Red Sea fleet to facilitate trade between the head of the Gulf of Aqaba and points south as far as Punt to bring mortuary goods to Karnak in exchange for Nubian gold. Hatshepsut personally made the most famous ancient Egyptian expedition that sailed to Punt. Her artists revealing much about the royals, inhabitants, habitation and variety of trees on the island, revealing it as the \"Land of the Gods, a region far to the east in the direction of the sunrise, blessed with products for religious purposes\", where traders returned with gold, ivory, ebony, incense, aromatic resins, animal skins, live animals, eye-makeup cosmetics, fragrant woods, and cinnamon. During the reign of Queen Hatshepsut in the 15th century BC, ships regularly crossed the Red Sea in order to obtain bitumen, copper, carved amulets, naptha and other goods transported overland and down the Dead Sea to Elat at the head of the gulf of Aqaba where they were joined with frankincense and myrrh coming north both by sea and overland along trade routes through the mountains running north along the east coast of the Red Sea.\nA 2005 expedition to Mersa/Wadi Gawasis, Egypt by archaeologist Kathryn Bard found remains of Egyptian seagoing vessels and hieroglyphic texts on stelae about royal expeditions to Punt, including cedar planks from Queen Hatshepsut's expedition in the 15th century BCE, demonstrating that Mersa/Wadi Gawasis was the port in Egypt from which trade to Punt some 1200 km south on the Red Sea was carried out.\n\nA report of that five-ship voyage survives on reliefs in Hatshepsut's mortuary temple at Deir el-Bahri. Throughout the temple texts, Hatshepsut \"maintains the fiction that her envoy\" Chancellor Nehsi, who is mentioned as the head of the expedition, had travelled to Punt \"in order to extract tribute from the natives\" who admit their allegiance to the Egyptian pharaoh. In reality, Nehsi's expedition was a simple trading mission to a land, Punt, which was by this time a well-established trading post. Moreover, Nehsi's visit to Punt was not […later content omitted]",
+                "sections": [
+                  "Egyptian expeditions to Punt",
+                  "Ta netjer and connections with Ancient Egypt",
+                  "Proposed locations",
+                  "Horn of Africa",
+                  "Arabian peninsula",
+                  "Others",
+                  "Punt as depicted by Ancient Egypt",
+                  "Older literature"
+                ]
+              },
+              {
+                "title": "Hatshepsut",
+                "description": "Pharaoh of Egypt from 1479 to 1458 BC",
+                "url": "https://en.wikipedia.org/wiki/Hatshepsut",
+                "lead": "Hatshepsut ( haht-SHEPP-sut; c. 1505–1458 BC) was the sixth pharaoh of the Eighteenth Dynasty of Egypt, ruling first as regent, then as queen regnant from c. 1479 BC until c. 1458 BC (Low Chronology) and the Great Royal Wife of Pharaoh Thutmose II. She was Egypt's second confirmed woman who ruled in her own right, the first being Sobekneferu/Neferusobek in the Twelfth Dynasty. \nHatshepsut was the daughter of Thutmose I and Great Royal Wife, Ahmose. Upon the death of her husband and half-brother Thutmose II, she had initially ruled as regent to her stepson, Thutmose III, who inherited the throne at the age of two. Several years into her regency, Hatshepsut assumed the position of pharaoh and adopted the full royal titulary, making her a co-ruler alongside Thutmose III. In order to establish herself in the Egyptian patriarchy, she took on traditionally male roles and was depicted as a male pharaoh, with physically masculine traits and traditionally male garb. She emphasized both the qualities of men and women to convey the idea that she was both a mother and father to the realm. Hatshepsut's reign was a period of great prosperity and general peace. One of the most prolific builders i […truncated]",
+                "matched_section": "Trade routes",
+                "section_url": "https://en.wikipedia.org/wiki/Hatshepsut#Trade_routes",
+                "section_content": "Hatshepsut re-established a number of trade networks that had been disrupted during the Hyksos occupation of Egypt during the Second Intermediate Period. She oversaw the preparations and funding for a mission to the Land of Punt.\nHatshepsut's delegation returned from Punt bearing 31 live myrrh trees and other luxuries such as frankincense. Hatshepsut would grind the charred frankincense into kohl eyeliner. This is the first recorded use of the resin.\nHatshepsut had the expedition commemorated in relief at Deir el-Bahari, which is also famous for its realistic depiction of Queen Ati of the Land of Punt. Hatshepsut also sent raiding expeditions to Byblos and the Sinai Peninsula shortly after the Punt expedition. Very little is known about these expeditions. Although many Egyptologists have claimed that her foreign policy was mainly peaceful, it is possible that she led military campaigns against Nubia and Canaan.",
+                "sections": [
+                  "Early life",
+                  "Reign",
+                  "Major accomplishments",
+                  "Trade routes",
+                  "Building projects",
+                  "Official lauding",
+                  "Irregular Heb Sed",
+                  "Death, burial, and mummification",
+                  "Proposed mummy",
+                  "Legacy",
+                  "Exclusion from the historical record",
+                  "Modern assessment"
+                ]
+              },
+              {
+                "title": "Ancient maritime history",
+                "description": null,
+                "url": "https://en.wikipedia.org/wiki/Ancient_maritime_history",
+                "lead": "Maritime history dates back thousands of years. The first prehistoric boats are presumed to have been dugout canoes which were developed independently by various Stone Age populations around 10,000 years ago, with the oldest surviving boat being the Pesse canoe. In ancient history, various vessels were used for coastal fishing and travel. Some evidence suggests that humans may have crossed the sea as early as 700,000 years ago.\nThe first true ocean-going boats were invented by the Austronesian peoples, using technologies like multihulls, outriggers, crab claw sails, and tanja sails. This enabled the rapid spread of Austronesians into the islands of both the Indian and the Pacific Oceans, known as the Austronesian expansion. They laid the groundwork for the maritime trade routes into South Asia and the Arabian Sea by around 1000 to 600 BC, which would later become the Maritime Silk Road.\nIn ancient maritime history, evidence of maritime trade between civilizations dates back at least five millennia. Egyptians had trade routes through the Red Sea, importing spices from the \"Land of Punt\" and from Arabia, and the Sumerians traded with the Indus Valley civilization around the same time […truncated]",
+                "matched_section": "Kingdom of Punt",
+                "section_url": "https://en.wikipedia.org/wiki/Ancient_maritime_history#Kingdom_of_Punt",
+                "section_content": "In ancient times the Kingdom of Punt, which is believed by several Egyptologists to have been situated in the area of modern-day Somalia, had a steady trade link with the Ancient Egyptians and exported the precious natural resources such as myrrh, frankincense and gum. This trade network continued all the way into the classical era. The city states of Mossylon, Opone, Malao, Mundus and Tabae in Somalia engaged in a lucrative trade network connecting Somali merchants with Phoenicia, Ptolemic Egypt, Greece, Parthian Persia, Saba, Nabataea and the Roman Empire. Somali sailors used the ancient Somali maritime vessel known as the beden to transport their cargo.",
+                "sections": [
+                  "Maritime prehistory",
+                  "General principles",
+                  "Island Southeast Asia into greater Australia",
+                  "Austronesian expansion",
+                  "Ancient routes and locations",
+                  "Sumer",
+                  "Egypt",
+                  "Kingdom of Punt",
+                  "The Mediterranean",
+                  "The Persian Wars",
+                  "Punic Wars",
+                  "Pre-Roman Britain",
+                  "Northern Europe",
+                  "Maritime Southeast Asia",
+                  "Indian subcontinent",
+                  "Japan",
+                  "Ancient Rome"
+                ]
+              },
+              {
+                "title": "History of Somaliland",
+                "description": null,
+                "url": "https://en.wikipedia.org/wiki/History_of_Somaliland",
+                "lead": "The history of Somaliland, a partially recognized country in the Horn of Africa, bordered by the Gulf of Aden, and the East African land mass, begins with human habitation tens of thousands of years ago. It includes the civilizations of Punt, the Ottomans, and colonial influences from Europe and the Middle East.\nIslam was introduced to the area early on by the first Muslims of Mecca fleeing prosecution during the first Hejira with Masjid al-Qiblatayn in Zeila being built before the Qiblah towards Mecca. It is one of the oldest mosques in Africa. In the late 9th century, Al-Yaqubi wrote that Muslims were living along the northern Somali seaboard. Various Somali Muslim kingdoms were established in the area in the early Islamic period. In the 14th to 15th centuries, the Zeila-based Adal Sultanate battled the Ethiopian Empire, at one point bringing the three-quarters of Christian Abyssinia under the control of the Muslim empire under military leader Imam Ahmad ibn Ibrahim al-Ghazi\nIn the early modern period, successor states to the Adal Sultanate began to flourish in the region, including the Isaaq Sultanate led by the Guled dynasty. The modern Guled Dynasty of the Isaaq Sultanate was […truncated]",
+                "matched_section": "Land of Punt",
+                "section_url": "https://en.wikipedia.org/wiki/History_of_Somaliland#Land_of_Punt",
+                "section_content": "Most scholars locate the ancient Land of Punt in the Horn of Africa between present-day Opone in Somaliland, Somalia, Djibouti, and Eritrea. This is based in part on the fact that the products of Punt, as depicted on the Queen Hatshepsut murals at Deir el-Bahri, were abundantly found in the region but were less common or sometimes absent in the Arabian Peninsula. These products included gold and aromatic resins such as myrrh, and ebony; the wild animals depicted in Punt include giraffes, baboons, hippopotami, and leopards. Says Richard Pankhurst : \"[Punt] has been identified with territory on both the Arabian and the Horn of Africa coasts. Consideration of the articles which the Egyptians obtained from Punt, notably gold and ivory, suggests, however, that these were primarily of African origin. ... This leads us to suppose that the term Punt probably applied more to African than Arabian territory.\" The inhabitants of Punt procured myrrh, spices, gold, ebony, short-horned cattle, ivory and frankincense which was coveted by the Ancient Egyptians. An Ancient Egyptian expedition sent to Punt by the 18th dynasty Queen Hatshepsut is recorded on the temple reliefs at Deir el-Bahari, during the reign of the Puntite King Parahu and Queen Ati.",
+                "sections": [
+                  "Prehistory",
+                  "Antiquity",
+                  "Land of Punt",
+                  "Periplus",
+                  "Early Islamic states",
+                  "Early modern period",
+                  "Early European Conflict",
+                  "British Somaliland",
+                  "Moves toward independence",
+                  "State of Somaliland",
+                  "Union with the Trust Territory of Somaliland",
+                  "Repression of the Isaaq clan under the authoritarian president and the move toward renewed independence",
+                  "Declassified U.S. Intelligence (1950s–1990s)",
+                  "Restoration of Sovereignty",
+                  "Declaration of Independence",
+                  "National Reconciliation Conference and the Presidency of Egal: Transition from Clan Governance to Government Institutions",
+                  "Third President Kahin",
+                  "Fourth President Silanyo",
+                  "Fifth President Muse Bihi Abdi",
+                  "Sixth President Abdirahman Mohamed Abdullahi"
+                ]
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "turn": 4,
+      "stop_reason": "end_turn",
+      "usage": {
+        "cache_creation": {
+          "ephemeral_1h_input_tokens": 0,
+          "ephemeral_5m_input_tokens": 5748
+        },
+        "cache_creation_input_tokens": 5748,
+        "cache_read_input_tokens": 10175,
+        "inference_geo": "global",
+        "input_tokens": 1,
+        "output_tokens": 157,
+        "server_tool_use": null,
+        "service_tier": "standard"
+      },
+      "content": [
+        {
+          "citations": null,
+          "text": "I found the answer.\n\nHatshepsut's expedition to the Land of Punt brought back **31 live myrrh trees**, along with other luxuries such as frankincense [Hatshepsut — Trade routes](https://en.wikipedia.org/wiki/Hatshepsut#Trade_routes).\n\n## Sources\n- [Hatshepsut — Trade routes](https://en.wikipedia.org/wiki/Hatshepsut#Trade_routes)",
+          "type": "text"
+        }
+      ],
+      "tool_results": null
+    }
+  ],
+  "trajectory_path": "/Users/bwh/workdir/git-box/ant-prompt-takehome/trajectories/20260504-012253-how-many-live-myrrh-trees-did-hatshepsut-s-expedition-bring-.json"
+}

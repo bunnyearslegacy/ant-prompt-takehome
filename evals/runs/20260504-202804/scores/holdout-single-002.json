@@ -1,0 +1,5 @@
+{
+  "correctness": "pass",
+  "faithfulness": "pass",
+  "reasoning": "The agent correctly identified the 70-foot (21-metre) fall and named the correct individuals. The cited URL (Defenestrations of Prague#1618_Defenestration_of_Prague) appeared in the tool results and its content explicitly states 'they survived the 70-foot (21-metre) fall from the third floor,' directly supporting the claim."
+}

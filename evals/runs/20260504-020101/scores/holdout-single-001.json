@@ -1,0 +1,5 @@
+{
+  "correctness": "pass",
+  "faithfulness": "pass",
+  "reasoning": "The agent correctly identified Dirk Coster as the Dutch physicist who helped Lise Meitner flee to the Netherlands on 13–14 July 1938. The Wikipedia article on Lise Meitner, which was retrieved and cited, explicitly states 'she fled to the Netherlands with the help of Dirk Coster,' supporting the claim."
+}

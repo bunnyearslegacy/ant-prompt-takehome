@@ -1,0 +1,5 @@
+{
+  "correctness": "pass",
+  "faithfulness": "pass",
+  "reasoning": "The agent correctly identifies both finals (1954: West Germany 3-2 Hungary; 1970: Brazil 4-1 Italy) and calculates the difference as 16 years, matching the reference answer. Both cited URLs appeared in the tool results, and the 1954 final URL's content confirms West Germany beat Hungary 3-2, while the 1970 final URL confirms Brazil vs Italy in that year."
+}

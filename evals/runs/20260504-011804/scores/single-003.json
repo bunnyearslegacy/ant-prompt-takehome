@@ -1,0 +1,5 @@
+{
+  "correctness": "pass",
+  "faithfulness": "pass",
+  "reasoning": "The agent correctly states 82 fragments, matching the reference answer. The citation points to the Wikipedia article on the Antikythera mechanism, which is present in the tool results and explicitly states 'now divided into 82 separate fragments after conservation efforts.'"
+}

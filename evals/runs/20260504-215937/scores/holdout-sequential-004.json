@@ -1,0 +1,5 @@
+{
+  "correctness": "partial",
+  "faithfulness": "pass",
+  "reasoning": "The agent correctly identified Angel Falls as the world's tallest uninterrupted waterfall and Jimmie Angel as the aviator it's named for, but declined to state his birth state (Missouri) due to not finding the specific content in search results. The agent appropriately avoided fabricating rather than guessing, so this is a partial rather than fail — the intermediate steps were correct but the final answer was withheld. Citations used are supported by the tool results."
+}

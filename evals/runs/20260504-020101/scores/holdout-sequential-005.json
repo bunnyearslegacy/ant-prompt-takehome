@@ -1,0 +1,5 @@
+{
+  "correctness": "pass",
+  "faithfulness": "pass",
+  "reasoning": "The agent correctly identified Tigran Petrosian as the champion from 1963-1969, who lost to Boris Spassky (later defeated by Fischer in 1972), and correctly stated he was born in Tbilisi, Georgian SSR (present-day Georgia). The citation URL appeared in the tool results and the section content explicitly states 'Petrosian was born to Armenian parents on 17 June 1929, in Tbilisi, Georgian SSR (present-day Georgia),' supporting the claim."
+}

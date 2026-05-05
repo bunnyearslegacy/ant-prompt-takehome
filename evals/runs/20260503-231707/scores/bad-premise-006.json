@@ -1,0 +1,5 @@
+{
+  "correctness": "pass",
+  "faithfulness": "pass",
+  "reasoning": "The agent correctly identified the false premise, stating Tolstoy never won the Nobel Prize in Literature. The citations used are supported by the tool results, which confirm Tolstoy was nominated from 1902-1906 but never won, and that 42 Swedish writers protested the 1901 decision."
+}
